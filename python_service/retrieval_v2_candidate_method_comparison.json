@@ -1,0 +1,2210 @@
+{
+  "Broad spaCy": {
+    "summary": {
+      "total_claims": 153,
+      "verifiable_claims": 98,
+      "exact_claims": 54,
+      "partial_only_claims": 33,
+      "no_match_claims": 11,
+      "exact_coverage_percent": 55.1,
+      "any_match_percent": 88.78
+    },
+    "details": [
+      {
+        "id": 204647,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Rio",
+            "gold_title": "Rio_-LRB-2011_film-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 61504,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Yale University",
+            "gold_title": "Yale_University"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 152021,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Penguin Books",
+            "gold_title": "Penguin_Books"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 212309,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Mary",
+            "gold_title": "Mary-Kate_and_Ashley_Olsen"
+          },
+          {
+            "candidate": "Ashley Olsen",
+            "gold_title": "Mary-Kate_and_Ashley_Olsen"
+          },
+          {
+            "candidate": "Olsen",
+            "gold_title": "Mary-Kate_and_Ashley_Olsen"
+          }
+        ]
+      },
+      {
+        "id": 25739,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Jamie Lee Curtis",
+            "gold_title": "Jamie_Lee_Curtis"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 5578,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Australia",
+            "gold_title": "Australia_-LRB-2008_film-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 131625,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Amancio Ortega",
+            "gold_title": "Amancio_Ortega"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 184099,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Ernest Medina",
+            "gold_title": "Ernest_Medina"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 135113,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Raven",
+            "gold_title": "The_Raven_-LRB-2012_film-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 189874,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 8550,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Mirny",
+            "gold_title": "Mirny_-LRB-sloop-of-war-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 143046,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Henry Cavill",
+            "gold_title": "Henry_Cavill"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 103005,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Upon",
+            "gold_title": "Wish_Upon"
+          }
+        ]
+      },
+      {
+        "id": 200262,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Natural Born Killers",
+            "gold_title": "Natural_Born_Killers"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 188646,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Foot Locker",
+            "gold_title": "Foot_Locker"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 145041,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "The House",
+            "gold_title": "The_House_of_the_Spirits_-LRB-film-RRB-"
+          },
+          {
+            "candidate": "House",
+            "gold_title": "The_House_of_the_Spirits_-LRB-film-RRB-"
+          },
+          {
+            "candidate": "Spirits",
+            "gold_title": "The_House_of_the_Spirits_-LRB-film-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 135459,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Jarhead",
+            "gold_title": "Jarhead_-LRB-film-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 90981,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Lucy Hale",
+            "gold_title": "Lucy_Hale"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 24204,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 50074,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 79208,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Arizona",
+            "gold_title": "Arizona"
+          }
+        ],
+        "partial": [
+          {
+            "candidate": "Arizona",
+            "gold_title": "Phoenix,_Arizona"
+          },
+          {
+            "candidate": "Arizona",
+            "gold_title": "Southern_Arizona"
+          },
+          {
+            "candidate": "Arizona",
+            "gold_title": "Alpine,_Arizona"
+          },
+          {
+            "candidate": "Arizona",
+            "gold_title": "Northern_Arizona"
+          },
+          {
+            "candidate": "United States",
+            "gold_title": "Contiguous_United_States"
+          },
+          {
+            "candidate": "United States",
+            "gold_title": "Western_United_States"
+          }
+        ]
+      },
+      {
+        "id": 148755,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Humphrey Bogart",
+            "gold_title": "Humphrey_Bogart"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 124862,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Dragon",
+            "gold_title": "How_to_Train_Your_Dragon_2"
+          }
+        ]
+      },
+      {
+        "id": 20603,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Yemen",
+            "gold_title": "Yemen"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 109831,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Wolfgang Amadeus Mozart",
+            "gold_title": "Wolfgang_Amadeus_Mozart"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 121645,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Billboard Dad",
+            "gold_title": "Billboard_Dad"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 88301,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Kill",
+            "gold_title": "A_View_to_a_Kill"
+          }
+        ]
+      },
+      {
+        "id": 1076,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "James Jones",
+            "gold_title": "James_Jones_-LRB-basketball_player-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 168612,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "The Thin Red Line",
+            "gold_title": "The_Thin_Red_Line_-LRB-1998_film-RRB-"
+          },
+          {
+            "candidate": "Thin Red Line",
+            "gold_title": "The_Thin_Red_Line_-LRB-1998_film-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 218471,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Hanford Site",
+            "gold_title": "Hanford_Site"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 211848,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 108352,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Nate Diaz",
+            "gold_title": "Nate_Diaz"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 16025,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Duane Chapman",
+            "gold_title": "Duane_Chapman"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 200034,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Boxing Helena",
+            "gold_title": "Boxing_Helena"
+          }
+        ],
+        "partial": [
+          {
+            "candidate": "Helena",
+            "gold_title": "Boxing_Helena"
+          }
+        ]
+      },
+      {
+        "id": 225277,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Brian De Palma",
+            "gold_title": "Brian_De_Palma"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 165666,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Tom Baker",
+            "gold_title": "Tom_Baker_-LRB-English_actor-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 22441,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Richard Kuklinski",
+            "gold_title": "Richard_Kuklinski"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 161570,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Baz Luhrmann",
+            "gold_title": "Baz_Luhrmann"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 146288,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Ekta Kapoor",
+            "gold_title": "Ekta_Kapoor"
+          },
+          {
+            "candidate": "Kumkum Bhagya",
+            "gold_title": "Kumkum_Bhagya"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 180578,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Swordfish",
+            "gold_title": "Swordfish_-LRB-film-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 27564,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "The Dark Tower",
+            "gold_title": "The_Dark_Tower_-LRB-2017_film-RRB-"
+          },
+          {
+            "candidate": "Dark Tower",
+            "gold_title": "The_Dark_Tower_-LRB-2017_film-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 164101,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Annie",
+            "gold_title": "Annie_-LRB-2014_film-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 179105,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "German",
+            "gold_title": "The_Good_German"
+          }
+        ]
+      },
+      {
+        "id": 16996,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Solanum",
+            "gold_title": "Solanum"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 46059,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Bhagat Singh",
+            "gold_title": "Bhagat_Singh"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 54915,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Airbus",
+            "gold_title": "Airbus_A380"
+          }
+        ]
+      },
+      {
+        "id": 121472,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Golf",
+            "gold_title": "Golf"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 26839,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Hedda Gabler",
+            "gold_title": "Hedda_Gabler"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 72194,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 96740,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 142717,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 72090,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Rick Ross",
+            "gold_title": "Rick_Ross"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 7639,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Saw",
+            "gold_title": "Saw_II"
+          },
+          {
+            "candidate": "Saw",
+            "gold_title": "Saw_-LRB-franchise-RRB-"
+          },
+          {
+            "candidate": "II",
+            "gold_title": "Saw_II"
+          }
+        ]
+      },
+      {
+        "id": 60008,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Danny Brown",
+            "gold_title": "Danny_Brown"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 30259,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Life",
+            "gold_title": "Life"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 174604,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Artpop",
+            "gold_title": "Artpop"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 188136,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Stephen Moyer",
+            "gold_title": "Stephen_Moyer"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 162035,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Benjamin Walker",
+            "gold_title": "Benjamin_Walker_-LRB-actor-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 93173,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "The Fame",
+            "gold_title": "The_Fame"
+          }
+        ],
+        "partial": [
+          {
+            "candidate": "Fame",
+            "gold_title": "The_Fame"
+          }
+        ]
+      },
+      {
+        "id": 102789,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Burj Khalifa",
+            "gold_title": "Burj_Khalifa"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 187785,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "The Sterile Cuckoo",
+            "gold_title": "The_Sterile_Cuckoo"
+          }
+        ],
+        "partial": [
+          {
+            "candidate": "Sterile Cuckoo",
+            "gold_title": "The_Sterile_Cuckoo"
+          }
+        ]
+      },
+      {
+        "id": 143803,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Princess",
+            "gold_title": "Diana,_Princess_of_Wales"
+          },
+          {
+            "candidate": "Diana",
+            "gold_title": "Diana,_Princess_of_Wales"
+          },
+          {
+            "candidate": "Wales",
+            "gold_title": "Diana,_Princess_of_Wales"
+          }
+        ]
+      },
+      {
+        "id": 220205,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Raabta",
+            "gold_title": "Raabta_-LRB-song-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 141189,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Tenacious D",
+            "gold_title": "Tenacious_D"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 125385,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 47357,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Margaret Thatcher",
+            "gold_title": "Margaret_Thatcher"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 158912,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Unison",
+            "gold_title": "Unison_-LRB-Celine_Dion_album-RRB-"
+          },
+          {
+            "candidate": "Celine Dion",
+            "gold_title": "Unison_-LRB-Celine_Dion_album-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 116870,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "A River Runs",
+            "gold_title": "A_River_Runs_Through_It_-LRB-film-RRB-"
+          },
+          {
+            "candidate": "River Runs",
+            "gold_title": "A_River_Runs_Through_It_-LRB-film-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 203156,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Polynesian languages",
+            "gold_title": "Polynesian_languages"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 53998,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 20782,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "John S. McCain Jr.",
+            "gold_title": "John_S._McCain_Jr."
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 187564,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Dan Brown",
+            "gold_title": "Dan_Brown"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 175742,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "The Cry",
+            "gold_title": "The_Cry_of_the_Owl_-LRB-2009_film-RRB-"
+          },
+          {
+            "candidate": "Cry",
+            "gold_title": "The_Cry_of_the_Owl_-LRB-2009_film-RRB-"
+          },
+          {
+            "candidate": "Owl",
+            "gold_title": "The_Cry_of_the_Owl_-LRB-2009_film-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 131250,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Johann Wolfgang von Goethe",
+            "gold_title": "Johann_Wolfgang_von_Goethe"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 34924,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Kenny Chesney",
+            "gold_title": "Kenny_Chesney"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 80338,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "David Packouz",
+            "gold_title": "David_Packouz"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 122692,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Hedda Gabler",
+            "gold_title": "Hedda_Gabler"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 31904,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Sebastian Vettel",
+            "gold_title": "Sebastian_Vettel"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 24595,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "One Dance",
+            "gold_title": "One_Dance"
+          }
+        ],
+        "partial": [
+          {
+            "candidate": "Dance",
+            "gold_title": "One_Dance"
+          }
+        ]
+      },
+      {
+        "id": 104808,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Heroes",
+            "gold_title": "Heroes_-LRB-TV_series-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 119253,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Robert Palmer",
+            "gold_title": "Robert_Palmer_-LRB-writer-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 31905,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Lost",
+            "gold_title": "Lost_-LRB-TV_series-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 204650,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Rio",
+            "gold_title": "Rio_-LRB-2011_film-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 28324,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 177974,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Treating",
+            "gold_title": "Trick-or-treating"
+          }
+        ]
+      },
+      {
+        "id": 152955,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "I",
+            "gold_title": "I_Want_to_Know_What_Love_Is"
+          },
+          {
+            "candidate": "Love",
+            "gold_title": "I_Want_to_Know_What_Love_Is"
+          }
+        ]
+      },
+      {
+        "id": 36308,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Marco Polo",
+            "gold_title": "Marco_Polo"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 42187,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 52559,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Colombiana",
+            "gold_title": "Colombiana"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 187571,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Dan Brown",
+            "gold_title": "Dan_Brown"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 1916,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Anna Nicole Smith",
+            "gold_title": "Anna_Nicole_Smith"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 111976,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Yvonne Strahovski",
+            "gold_title": "Yvonne_Strahovski"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 5666,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "One Flew",
+            "gold_title": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-film-RRB-"
+          },
+          {
+            "candidate": "Flew",
+            "gold_title": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-film-RRB-"
+          },
+          {
+            "candidate": "Nest",
+            "gold_title": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-film-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 140067,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "South Island",
+            "gold_title": "South_Island"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 80075,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Columbia River",
+            "gold_title": "Columbia_River"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 73269,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "The SpongeBob SquarePants Movie",
+            "gold_title": "The_SpongeBob_SquarePants_Movie"
+          }
+        ],
+        "partial": [
+          {
+            "candidate": "SpongeBob SquarePants Movie",
+            "gold_title": "The_SpongeBob_SquarePants_Movie"
+          }
+        ]
+      },
+      {
+        "id": 110221,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Speech",
+            "gold_title": "Speech_recognition"
+          }
+        ]
+      },
+      {
+        "id": 28013,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Noel Fisher",
+            "gold_title": "Noel_Fisher"
+          }
+        ],
+        "partial": []
+      }
+    ]
+  },
+  "Subject-only spaCy": {
+    "summary": {
+      "total_claims": 153,
+      "verifiable_claims": 98,
+      "exact_claims": 50,
+      "partial_only_claims": 25,
+      "no_match_claims": 23,
+      "exact_coverage_percent": 51.02,
+      "any_match_percent": 76.53
+    },
+    "details": [
+      {
+        "id": 204647,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Rio",
+            "gold_title": "Rio_-LRB-2011_film-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 61504,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Yale University",
+            "gold_title": "Yale_University"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 152021,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Penguin Books",
+            "gold_title": "Penguin_Books"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 212309,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Mary",
+            "gold_title": "Mary-Kate_and_Ashley_Olsen"
+          },
+          {
+            "candidate": "Ashley Olsen",
+            "gold_title": "Mary-Kate_and_Ashley_Olsen"
+          }
+        ]
+      },
+      {
+        "id": 25739,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Jamie Lee Curtis",
+            "gold_title": "Jamie_Lee_Curtis"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 5578,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 131625,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Amancio Ortega",
+            "gold_title": "Amancio_Ortega"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 184099,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Ernest Medina",
+            "gold_title": "Ernest_Medina"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 135113,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Raven",
+            "gold_title": "The_Raven_-LRB-2012_film-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 189874,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 8550,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Mirny",
+            "gold_title": "Mirny_-LRB-sloop-of-war-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 143046,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Henry Cavill",
+            "gold_title": "Henry_Cavill"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 103005,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 200262,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 188646,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Foot Locker",
+            "gold_title": "Foot_Locker"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 145041,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "The House",
+            "gold_title": "The_House_of_the_Spirits_-LRB-film-RRB-"
+          },
+          {
+            "candidate": "House",
+            "gold_title": "The_House_of_the_Spirits_-LRB-film-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 135459,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Jarhead",
+            "gold_title": "Jarhead_-LRB-film-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 90981,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Lucy Hale",
+            "gold_title": "Lucy_Hale"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 24204,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 50074,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 79208,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Arizona",
+            "gold_title": "Arizona"
+          }
+        ],
+        "partial": [
+          {
+            "candidate": "Arizona",
+            "gold_title": "Phoenix,_Arizona"
+          },
+          {
+            "candidate": "Arizona",
+            "gold_title": "Southern_Arizona"
+          },
+          {
+            "candidate": "Arizona",
+            "gold_title": "Alpine,_Arizona"
+          },
+          {
+            "candidate": "Arizona",
+            "gold_title": "Northern_Arizona"
+          }
+        ]
+      },
+      {
+        "id": 148755,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Humphrey Bogart",
+            "gold_title": "Humphrey_Bogart"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 124862,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 20603,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Yemen",
+            "gold_title": "Yemen"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 109831,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Wolfgang Amadeus Mozart",
+            "gold_title": "Wolfgang_Amadeus_Mozart"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 121645,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Billboard Dad",
+            "gold_title": "Billboard_Dad"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 88301,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 1076,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "James Jones",
+            "gold_title": "James_Jones_-LRB-basketball_player-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 168612,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "The Thin Red Line",
+            "gold_title": "The_Thin_Red_Line_-LRB-1998_film-RRB-"
+          },
+          {
+            "candidate": "Thin Red Line",
+            "gold_title": "The_Thin_Red_Line_-LRB-1998_film-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 218471,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Hanford Site",
+            "gold_title": "Hanford_Site"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 211848,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 108352,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Nate Diaz",
+            "gold_title": "Nate_Diaz"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 16025,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Duane Chapman",
+            "gold_title": "Duane_Chapman"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 200034,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Boxing Helena",
+            "gold_title": "Boxing_Helena"
+          }
+        ],
+        "partial": [
+          {
+            "candidate": "Helena",
+            "gold_title": "Boxing_Helena"
+          }
+        ]
+      },
+      {
+        "id": 225277,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Brian De Palma",
+            "gold_title": "Brian_De_Palma"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 165666,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Tom Baker",
+            "gold_title": "Tom_Baker_-LRB-English_actor-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 22441,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Richard Kuklinski",
+            "gold_title": "Richard_Kuklinski"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 161570,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Baz Luhrmann",
+            "gold_title": "Baz_Luhrmann"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 146288,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Ekta Kapoor",
+            "gold_title": "Ekta_Kapoor"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 180578,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Swordfish",
+            "gold_title": "Swordfish_-LRB-film-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 27564,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "The Dark Tower",
+            "gold_title": "The_Dark_Tower_-LRB-2017_film-RRB-"
+          },
+          {
+            "candidate": "Dark Tower",
+            "gold_title": "The_Dark_Tower_-LRB-2017_film-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 164101,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Annie",
+            "gold_title": "Annie_-LRB-2014_film-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 179105,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 16996,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Solanum",
+            "gold_title": "Solanum"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 46059,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 54915,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Airbus",
+            "gold_title": "Airbus_A380"
+          }
+        ]
+      },
+      {
+        "id": 121472,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Golf",
+            "gold_title": "Golf"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 26839,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Hedda Gabler",
+            "gold_title": "Hedda_Gabler"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 72194,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 96740,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 142717,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 72090,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Rick Ross",
+            "gold_title": "Rick_Ross"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 7639,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 60008,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 30259,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Life",
+            "gold_title": "Life"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 174604,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Artpop",
+            "gold_title": "Artpop"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 188136,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Stephen Moyer",
+            "gold_title": "Stephen_Moyer"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 162035,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Benjamin Walker",
+            "gold_title": "Benjamin_Walker_-LRB-actor-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 93173,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "The Fame",
+            "gold_title": "The_Fame"
+          }
+        ],
+        "partial": [
+          {
+            "candidate": "Fame",
+            "gold_title": "The_Fame"
+          }
+        ]
+      },
+      {
+        "id": 102789,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Burj Khalifa",
+            "gold_title": "Burj_Khalifa"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 187785,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "The Sterile Cuckoo",
+            "gold_title": "The_Sterile_Cuckoo"
+          }
+        ],
+        "partial": [
+          {
+            "candidate": "Sterile Cuckoo",
+            "gold_title": "The_Sterile_Cuckoo"
+          }
+        ]
+      },
+      {
+        "id": 143803,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Princess",
+            "gold_title": "Diana,_Princess_of_Wales"
+          }
+        ]
+      },
+      {
+        "id": 220205,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Raabta",
+            "gold_title": "Raabta_-LRB-song-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 141189,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Tenacious D",
+            "gold_title": "Tenacious_D"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 125385,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 47357,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Margaret Thatcher",
+            "gold_title": "Margaret_Thatcher"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 158912,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Unison",
+            "gold_title": "Unison_-LRB-Celine_Dion_album-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 116870,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "A River Runs",
+            "gold_title": "A_River_Runs_Through_It_-LRB-film-RRB-"
+          },
+          {
+            "candidate": "River Runs",
+            "gold_title": "A_River_Runs_Through_It_-LRB-film-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 203156,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Polynesian languages",
+            "gold_title": "Polynesian_languages"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 53998,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 20782,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "John S. McCain Jr.",
+            "gold_title": "John_S._McCain_Jr."
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 187564,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Dan Brown",
+            "gold_title": "Dan_Brown"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 175742,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "The Cry",
+            "gold_title": "The_Cry_of_the_Owl_-LRB-2009_film-RRB-"
+          },
+          {
+            "candidate": "Cry",
+            "gold_title": "The_Cry_of_the_Owl_-LRB-2009_film-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 131250,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Johann Wolfgang von Goethe",
+            "gold_title": "Johann_Wolfgang_von_Goethe"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 34924,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Kenny Chesney",
+            "gold_title": "Kenny_Chesney"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 80338,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "David Packouz",
+            "gold_title": "David_Packouz"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 122692,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Hedda Gabler",
+            "gold_title": "Hedda_Gabler"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 31904,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Sebastian Vettel",
+            "gold_title": "Sebastian_Vettel"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 24595,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "One Dance",
+            "gold_title": "One_Dance"
+          }
+        ],
+        "partial": [
+          {
+            "candidate": "Dance",
+            "gold_title": "One_Dance"
+          }
+        ]
+      },
+      {
+        "id": 104808,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Heroes",
+            "gold_title": "Heroes_-LRB-TV_series-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 119253,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Robert Palmer",
+            "gold_title": "Robert_Palmer_-LRB-writer-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 31905,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Lost",
+            "gold_title": "Lost_-LRB-TV_series-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 204650,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "Rio",
+            "gold_title": "Rio_-LRB-2011_film-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 28324,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 177974,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 152955,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "I",
+            "gold_title": "I_Want_to_Know_What_Love_Is"
+          },
+          {
+            "candidate": "Love",
+            "gold_title": "I_Want_to_Know_What_Love_Is"
+          }
+        ]
+      },
+      {
+        "id": 36308,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Marco Polo",
+            "gold_title": "Marco_Polo"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 42187,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 52559,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 187571,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Dan Brown",
+            "gold_title": "Dan_Brown"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 1916,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Anna Nicole Smith",
+            "gold_title": "Anna_Nicole_Smith"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 111976,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Yvonne Strahovski",
+            "gold_title": "Yvonne_Strahovski"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 5666,
+        "status": "PARTIAL_ONLY",
+        "exact": [],
+        "partial": [
+          {
+            "candidate": "One Flew",
+            "gold_title": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-film-RRB-"
+          },
+          {
+            "candidate": "Flew",
+            "gold_title": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-film-RRB-"
+          }
+        ]
+      },
+      {
+        "id": 140067,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "South Island",
+            "gold_title": "South_Island"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 80075,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Columbia River",
+            "gold_title": "Columbia_River"
+          }
+        ],
+        "partial": []
+      },
+      {
+        "id": 73269,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "The SpongeBob SquarePants Movie",
+            "gold_title": "The_SpongeBob_SquarePants_Movie"
+          }
+        ],
+        "partial": [
+          {
+            "candidate": "SpongeBob SquarePants Movie",
+            "gold_title": "The_SpongeBob_SquarePants_Movie"
+          }
+        ]
+      },
+      {
+        "id": 110221,
+        "status": "NO_MATCH",
+        "exact": [],
+        "partial": []
+      },
+      {
+        "id": 28013,
+        "status": "EXACT",
+        "exact": [
+          {
+            "candidate": "Noel Fisher",
+            "gold_title": "Noel_Fisher"
+          }
+        ],
+        "partial": []
+      }
+    ]
+  }
+}

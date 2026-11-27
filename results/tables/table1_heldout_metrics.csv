@@ -1,0 +1,5 @@
+System,Accuracy_Pct,Macro_F1_Pct,SUPPORTS_F1,REFUTES_F1,NEI_F1
+Rank-1 NLI (ML Only),60.00,59.09,50.00,72.73,54.55
+Shadow v3 (Hard NLI Veto),76.67,77.14,75.00,82.35,74.07
+NLI-Informed GPT Only,76.67,77.38,82.35,77.78,72.00
+TruthGard v5 (Evidence-Gated),76.67,77.38,82.35,77.78,72.00

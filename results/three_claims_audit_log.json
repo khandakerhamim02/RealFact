@@ -1,0 +1,608 @@
+﻿[
+    {
+        "case_type":  "supported_real_world",
+        "claim":  "The James Webb Space Telescope was launched on December 25, 2021.",
+        "final_verdict":  "SUPPORTS",
+        "gpt_verdict":  "SUPPORTS",
+        "gpt_confidence":  0.99,
+        "ml_rank1_diagnostic":  "NOT ENOUGH INFO",
+        "fusion_method":  "gpt_led_evidence_gated_fusion_v5",
+        "fusion_reason":  "GPT-led verdict passed evidence gate",
+        "ml_gpt_conflict":  false,
+        "live_search_status":  "ok",
+        "live_retrieved_at":  "2026-11-19T14:46:50.968Z",
+        "live_web_count":  5,
+        "wikipedia_count":  5,
+        "estimated_cost_usd":  0.0003746,
+        "cumulative_cost_usd":  0.0190074,
+        "gpt_explanation":  "NASA’s snippets state that Webb launched on December 25, 2021, and other supplied snippets corroborate the date.",
+        "evidence_assessments":  [
+                                     {
+                                         "rank":  1,
+                                         "stance":  "IRRELEVANT",
+                                         "reason":  "Identifies the telescope and its collaborators but gives no launch date."
+                                     },
+                                     {
+                                         "rank":  2,
+                                         "stance":  "IRRELEVANT",
+                                         "reason":  "Describes a science capability, not the launch date."
+                                     },
+                                     {
+                                         "rank":  3,
+                                         "stance":  "IRRELEVANT",
+                                         "reason":  "Describes a science goal, not the launch date."
+                                     },
+                                     {
+                                         "rank":  4,
+                                         "stance":  "IRRELEVANT",
+                                         "reason":  "Discusses target observability, not when the telescope launched."
+                                     },
+                                     {
+                                         "rank":  5,
+                                         "stance":  "IRRELEVANT",
+                                         "reason":  "Gives an earlier scheduled launch date, but does not state when the telescope actually launched."
+                                     },
+                                     {
+                                         "rank":  6,
+                                         "stance":  "SUPPORTS",
+                                         "reason":  "NASA snippet explicitly says Webb launched on December 25, 2021."
+                                     },
+                                     {
+                                         "rank":  7,
+                                         "stance":  "SUPPORTS",
+                                         "reason":  "Snippet states Webb was launched on 25 December 2021."
+                                     },
+                                     {
+                                         "rank":  8,
+                                         "stance":  "SUPPORTS",
+                                         "reason":  "Snippet states the mission launched on December 25, 2021."
+                                     },
+                                     {
+                                         "rank":  9,
+                                         "stance":  "SUPPORTS",
+                                         "reason":  "NASA launch-page snippet states Webb was launched on December 25, 2021."
+                                     },
+                                     {
+                                         "rank":  10,
+                                         "stance":  "SUPPORTS",
+                                         "reason":  "Snippet lists the James Webb Space Telescope launch date as Dec. 25, 2021."
+                                     }
+                                 ],
+        "evidence_sources":  [
+                                 {
+                                     "rank":  1,
+                                     "source_type":  "wikipedia_bm25",
+                                     "page_title":  "James Webb Space Telescope",
+                                     "url":  null,
+                                     "retrieved_at":  "2026-11-19T14:46:52.864055+00:00",
+                                     "nli_predicted_label":  "NOT ENOUGH INFO",
+                                     "nli_probabilities":  {
+                                                               "REFUTES":  0.011702442541718483,
+                                                               "SUPPORTS":  0.0011970142368227243,
+                                                               "NOT ENOUGH INFO":  0.9871004819869995
+                                                           }
+                                 },
+                                 {
+                                     "rank":  2,
+                                     "source_type":  "wikipedia_bm25",
+                                     "page_title":  "James Webb Space Telescope",
+                                     "url":  null,
+                                     "retrieved_at":  "2026-11-19T14:46:52.864055+00:00",
+                                     "nli_predicted_label":  "NOT ENOUGH INFO",
+                                     "nli_probabilities":  {
+                                                               "REFUTES":  0.2669667899608612,
+                                                               "SUPPORTS":  0.0011368878185749054,
+                                                               "NOT ENOUGH INFO":  0.7318963408470154
+                                                           }
+                                 },
+                                 {
+                                     "rank":  3,
+                                     "source_type":  "wikipedia_bm25",
+                                     "page_title":  "James Webb Space Telescope",
+                                     "url":  null,
+                                     "retrieved_at":  "2026-11-19T14:46:52.864055+00:00",
+                                     "nli_predicted_label":  "NOT ENOUGH INFO",
+                                     "nli_probabilities":  {
+                                                               "REFUTES":  0.44302234053611755,
+                                                               "SUPPORTS":  0.0010028101969510317,
+                                                               "NOT ENOUGH INFO":  0.5559749007225037
+                                                           }
+                                 },
+                                 {
+                                     "rank":  4,
+                                     "source_type":  "wikipedia_bm25",
+                                     "page_title":  "James Webb Space Telescope",
+                                     "url":  null,
+                                     "retrieved_at":  "2026-11-19T14:46:52.864055+00:00",
+                                     "nli_predicted_label":  "NOT ENOUGH INFO",
+                                     "nli_probabilities":  {
+                                                               "REFUTES":  0.1286444365978241,
+                                                               "SUPPORTS":  0.0010892918799072504,
+                                                               "NOT ENOUGH INFO":  0.8702662587165833
+                                                           }
+                                 },
+                                 {
+                                     "rank":  5,
+                                     "source_type":  "wikipedia_bm25",
+                                     "page_title":  "James Webb Space Telescope",
+                                     "url":  null,
+                                     "retrieved_at":  "2026-11-19T14:46:52.864055+00:00",
+                                     "nli_predicted_label":  "REFUTES",
+                                     "nli_probabilities":  {
+                                                               "REFUTES":  0.986402690410614,
+                                                               "SUPPORTS":  0.000270167482085526,
+                                                               "NOT ENOUGH INFO":  0.013327076099812984
+                                                           }
+                                 },
+                                 {
+                                     "rank":  6,
+                                     "source_type":  "live_web_serper",
+                                     "page_title":  "James Webb Space Telescope",
+                                     "url":  "https://science.nasa.gov/mission/webb",
+                                     "retrieved_at":  "2026-11-19T14:46:50.968Z",
+                                     "nli_predicted_label":  "SUPPORTS",
+                                     "nli_probabilities":  {
+                                                               "REFUTES":  0.004467691294848919,
+                                                               "SUPPORTS":  0.9345136880874634,
+                                                               "NOT ENOUGH INFO":  0.061018601059913635
+                                                           }
+                                 },
+                                 {
+                                     "rank":  7,
+                                     "source_type":  "live_web_serper",
+                                     "page_title":  "James Webb Space Telescope",
+                                     "url":  "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+                                     "retrieved_at":  "2026-11-19T14:46:50.968Z",
+                                     "nli_predicted_label":  "NOT ENOUGH INFO",
+                                     "nli_probabilities":  {
+                                                               "REFUTES":  0.004454188048839569,
+                                                               "SUPPORTS":  0.03520260751247406,
+                                                               "NOT ENOUGH INFO":  0.9603432416915894
+                                                           }
+                                 },
+                                 {
+                                     "rank":  8,
+                                     "source_type":  "live_web_serper",
+                                     "page_title":  "James Webb Space Telescope Launch — Official NASA Broadcast",
+                                     "url":  "https://www.youtube.com/watch?v=7nT7JGZMbtM",
+                                     "retrieved_at":  "2026-11-19T14:46:50.968Z",
+                                     "nli_predicted_label":  "NOT ENOUGH INFO",
+                                     "nli_probabilities":  {
+                                                               "REFUTES":  0.05756046995520592,
+                                                               "SUPPORTS":  0.003876324510201812,
+                                                               "NOT ENOUGH INFO":  0.9385632276535034
+                                                           }
+                                 },
+                                 {
+                                     "rank":  9,
+                                     "source_type":  "live_web_serper",
+                                     "page_title":  "Webb\u0027s Launch",
+                                     "url":  "https://science.nasa.gov/mission/webb/launch",
+                                     "retrieved_at":  "2026-11-19T14:46:50.968Z",
+                                     "nli_predicted_label":  "NOT ENOUGH INFO",
+                                     "nli_probabilities":  {
+                                                               "REFUTES":  0.052405618131160736,
+                                                               "SUPPORTS":  0.033065516501665115,
+                                                               "NOT ENOUGH INFO":  0.9145289063453674
+                                                           }
+                                 },
+                                 {
+                                     "rank":  10,
+                                     "source_type":  "live_web_serper",
+                                     "page_title":  "Science history: James Webb Space Telescope launches — and promptly ...",
+                                     "url":  "https://www.livescience.com/space/science-history-james-webb-space-telescope-launches-and-promptly-cracks-our-view-of-the-universe-dec-25-2021",
+                                     "retrieved_at":  "2026-11-19T14:46:50.968Z",
+                                     "nli_predicted_label":  "SUPPORTS",
+                                     "nli_probabilities":  {
+                                                               "REFUTES":  0.00091942073777318,
+                                                               "SUPPORTS":  0.9941219687461853,
+                                                               "NOT ENOUGH INFO":  0.004958676174283028
+                                                           }
+                                 }
+                             ]
+    },
+    {
+        "case_type":  "refuted_real_world",
+        "claim":  "Mount Everest is located in Switzerland.",
+        "final_verdict":  "REFUTES",
+        "gpt_verdict":  "REFUTES",
+        "gpt_confidence":  0.99,
+        "ml_rank1_diagnostic":  "REFUTES",
+        "fusion_method":  "gpt_led_evidence_gated_fusion_v5",
+        "fusion_reason":  "GPT-led verdict passed evidence gate",
+        "ml_gpt_conflict":  false,
+        "live_search_status":  "ok",
+        "live_retrieved_at":  "2026-11-19T14:47:03.561Z",
+        "live_web_count":  5,
+        "wikipedia_count":  5,
+        "estimated_cost_usd":  0.00038639999999999996,
+        "cumulative_cost_usd":  0.0193938,
+        "gpt_explanation":  "Evidence 6–10 places Mount Everest in the Himalayas on or near the Nepal–China/Tibet border, contradicting the claim that it is located in Switzerland. Evidence 1 names a mountain range but does not specify a country; items 2–5 do not establish its location.",
+        "evidence_assessments":  [
+                                     {
+                                         "rank":  1,
+                                         "stance":  "UNCLEAR",
+                                         "reason":  "Identifies the Mahalangur Range but does not state a country, so it does not by itself establish that Everest is outside Switzerland."
+                                     },
+                                     {
+                                         "rank":  2,
+                                         "stance":  "IRRELEVANT",
+                                         "reason":  "Mentions an Everest webcam, not the mountain’s location."
+                                     },
+                                     {
+                                         "rank":  3,
+                                         "stance":  "IRRELEVANT",
+                                         "reason":  "The excerpt is only “1 .” and provides no location information."
+                                     },
+                                     {
+                                         "rank":  4,
+                                         "stance":  "IRRELEVANT",
+                                         "reason":  "The excerpt is only “2 .” and provides no location information."
+                                     },
+                                     {
+                                         "rank":  5,
+                                         "stance":  "IRRELEVANT",
+                                         "reason":  "The excerpt is only “3 .” and provides no location information."
+                                     },
+                                     {
+                                         "rank":  6,
+                                         "stance":  "REFUTES",
+                                         "reason":  "Places Everest in the Himalayas and says it marks part of the China–Nepal border."
+                                     },
+                                     {
+                                         "rank":  7,
+                                         "stance":  "REFUTES",
+                                         "reason":  "Explicitly places Everest on the border between Nepal and Tibet in China."
+                                     },
+                                     {
+                                         "rank":  8,
+                                         "stance":  "REFUTES",
+                                         "reason":  "Places Everest in the Great Himalayas of southern Asia, on the Nepal–Tibet border."
+                                     },
+                                     {
+                                         "rank":  9,
+                                         "stance":  "REFUTES",
+                                         "reason":  "Places the peak in the Great Himalayas of South Asia, on the Nepal–Tibet border."
+                                     },
+                                     {
+                                         "rank":  10,
+                                         "stance":  "REFUTES",
+                                         "reason":  "Identifies Everest’s location as a village and district in Nepal."
+                                     }
+                                 ],
+        "evidence_sources":  [
+                                 {
+                                     "rank":  1,
+                                     "source_type":  "wikipedia_bm25",
+                                     "page_title":  "Mount Everest",
+                                     "url":  null,
+                                     "retrieved_at":  "2026-11-19T14:47:05.235561+00:00",
+                                     "nli_predicted_label":  "REFUTES",
+                                     "nli_probabilities":  {
+                                                               "REFUTES":  0.9955407977104187,
+                                                               "SUPPORTS":  0.0008489926694892347,
+                                                               "NOT ENOUGH INFO":  0.0036101185251027346
+                                                           }
+                                 },
+                                 {
+                                     "rank":  2,
+                                     "source_type":  "wikipedia_bm25",
+                                     "page_title":  "List of media related to Mount Everest",
+                                     "url":  null,
+                                     "retrieved_at":  "2026-11-19T14:47:05.235561+00:00",
+                                     "nli_predicted_label":  "NOT ENOUGH INFO",
+                                     "nli_probabilities":  {
+                                                               "REFUTES":  0.0061619700863957405,
+                                                               "SUPPORTS":  0.004048770759254694,
+                                                               "NOT ENOUGH INFO":  0.9897891879081726
+                                                           }
+                                 },
+                                 {
+                                     "rank":  3,
+                                     "source_type":  "wikipedia_bm25",
+                                     "page_title":  "Mount Everest Foundation",
+                                     "url":  null,
+                                     "retrieved_at":  "2026-11-19T14:47:05.235561+00:00",
+                                     "nli_predicted_label":  "REFUTES",
+                                     "nli_probabilities":  {
+                                                               "REFUTES":  0.6904768347740173,
+                                                               "SUPPORTS":  0.0013943193480372429,
+                                                               "NOT ENOUGH INFO":  0.30812883377075195
+                                                           }
+                                 },
+                                 {
+                                     "rank":  4,
+                                     "source_type":  "wikipedia_bm25",
+                                     "page_title":  "Mount Everest Foundation",
+                                     "url":  null,
+                                     "retrieved_at":  "2026-11-19T14:47:05.235561+00:00",
+                                     "nli_predicted_label":  "REFUTES",
+                                     "nli_probabilities":  {
+                                                               "REFUTES":  0.7625506520271301,
+                                                               "SUPPORTS":  0.0011731020640581846,
+                                                               "NOT ENOUGH INFO":  0.23627623915672302
+                                                           }
+                                 },
+                                 {
+                                     "rank":  5,
+                                     "source_type":  "wikipedia_bm25",
+                                     "page_title":  "Mount Everest Foundation",
+                                     "url":  null,
+                                     "retrieved_at":  "2026-11-19T14:47:05.235561+00:00",
+                                     "nli_predicted_label":  "REFUTES",
+                                     "nli_probabilities":  {
+                                                               "REFUTES":  0.8171411156654358,
+                                                               "SUPPORTS":  0.0010405112989246845,
+                                                               "NOT ENOUGH INFO":  0.18181830644607544
+                                                           }
+                                 },
+                                 {
+                                     "rank":  6,
+                                     "source_type":  "live_web_serper",
+                                     "page_title":  "Mount Everest",
+                                     "url":  "https://en.wikipedia.org/wiki/Mount_Everest",
+                                     "retrieved_at":  "2026-11-19T14:47:03.561Z",
+                                     "nli_predicted_label":  "REFUTES",
+                                     "nli_probabilities":  {
+                                                               "REFUTES":  0.9916061162948608,
+                                                               "SUPPORTS":  0.0003695909690577537,
+                                                               "NOT ENOUGH INFO":  0.008024253882467747
+                                                           }
+                                 },
+                                 {
+                                     "rank":  7,
+                                     "source_type":  "live_web_serper",
+                                     "page_title":  "Where Is Mount Everest Located? Nepal, China, or Both?",
+                                     "url":  "https://www.acethehimalaya.com/where-is-mount-everest-located",
+                                     "retrieved_at":  "2026-11-19T14:47:03.561Z",
+                                     "nli_predicted_label":  "REFUTES",
+                                     "nli_probabilities":  {
+                                                               "REFUTES":  0.9966160655021667,
+                                                               "SUPPORTS":  0.00032243336318060756,
+                                                               "NOT ENOUGH INFO":  0.0030615264549851418
+                                                           }
+                                 },
+                                 {
+                                     "rank":  8,
+                                     "source_type":  "live_web_serper",
+                                     "page_title":  "Mount Everest | Height, Map, Deaths, Facts, \u0026 Climbers",
+                                     "url":  "https://www.britannica.com/place/Mount-Everest",
+                                     "retrieved_at":  "2026-11-19T14:47:03.561Z",
+                                     "nli_predicted_label":  "REFUTES",
+                                     "nli_probabilities":  {
+                                                               "REFUTES":  0.9973107576370239,
+                                                               "SUPPORTS":  0.0002573333331383765,
+                                                               "NOT ENOUGH INFO":  0.002432016422972083
+                                                           }
+                                 },
+                                 {
+                                     "rank":  9,
+                                     "source_type":  "live_web_serper",
+                                     "page_title":  "Where is Mount Everest Located?",
+                                     "url":  "https://www.ecoholidaysnepal.com/where-is-mount-everest-located",
+                                     "retrieved_at":  "2026-11-19T14:47:03.561Z",
+                                     "nli_predicted_label":  "REFUTES",
+                                     "nli_probabilities":  {
+                                                               "REFUTES":  0.9961642026901245,
+                                                               "SUPPORTS":  0.0003016370756085962,
+                                                               "NOT ENOUGH INFO":  0.0035342371556907892
+                                                           }
+                                 },
+                                 {
+                                     "rank":  10,
+                                     "source_type":  "live_web_serper",
+                                     "page_title":  "Where is Mount Everest Located - China or Nepal on Map",
+                                     "url":  "https://himalayaguidenepal.com/where-is-mount-everest-located-and-also-explore-the-routes-of-mt-everest",
+                                     "retrieved_at":  "2026-11-19T14:47:03.561Z",
+                                     "nli_predicted_label":  "REFUTES",
+                                     "nli_probabilities":  {
+                                                               "REFUTES":  0.9979162812232971,
+                                                               "SUPPORTS":  0.00026913153124041855,
+                                                               "NOT ENOUGH INFO":  0.0018146205693483353
+                                                           }
+                                 }
+                             ]
+    },
+    {
+        "case_type":  "insufficient_or_disputed",
+        "claim":  "OpenAI released GPT-7 for public commercial use in January 2025.",
+        "final_verdict":  "REFUTES",
+        "gpt_verdict":  "REFUTES",
+        "gpt_confidence":  0.78,
+        "ml_rank1_diagnostic":  "NOT ENOUGH INFO",
+        "fusion_method":  "gpt_led_evidence_gated_fusion_v5",
+        "fusion_reason":  "GPT-led verdict passed evidence gate",
+        "ml_gpt_conflict":  false,
+        "live_search_status":  "ok",
+        "live_retrieved_at":  "2026-11-19T14:47:14.676Z",
+        "live_web_count":  5,
+        "wikipedia_count":  5,
+        "estimated_cost_usd":  0.0004178,
+        "cumulative_cost_usd":  0.0198116,
+        "gpt_explanation":  "The GPT-7 release-date snippet says OpenAI had given no release date and discusses its release as future, contradicting a January 2025 public release. The snippet is partial, so the conclusion is not certain.",
+        "evidence_assessments":  [
+                                     {
+                                         "rank":  1,
+                                         "stance":  "IRRELEVANT",
+                                         "reason":  "Describes OpenAI’s openness goals, not a GPT-7 release."
+                                     },
+                                     {
+                                         "rank":  2,
+                                         "stance":  "IRRELEVANT",
+                                         "reason":  "Describes a different software product’s license."
+                                     },
+                                     {
+                                         "rank":  3,
+                                         "stance":  "IRRELEVANT",
+                                         "reason":  "Only says what the term GPT may refer to."
+                                     },
+                                     {
+                                         "rank":  4,
+                                         "stance":  "IRRELEVANT",
+                                         "reason":  "Describes a 1994 release of a video game, not GPT-7."
+                                     },
+                                     {
+                                         "rank":  5,
+                                         "stance":  "IRRELEVANT",
+                                         "reason":  "Describes OpenAI founders’ motivations, not a model release."
+                                     },
+                                     {
+                                         "rank":  6,
+                                         "stance":  "UNCLEAR",
+                                         "reason":  "Mentions model availability to paid users but identifies no model or release date."
+                                     },
+                                     {
+                                         "rank":  7,
+                                         "stance":  "IRRELEVANT",
+                                         "reason":  "Describes ChatGPT features without addressing GPT-7 or its release date."
+                                     },
+                                     {
+                                         "rank":  8,
+                                         "stance":  "UNCLEAR",
+                                         "reason":  "The title mentions GPT-7, but the snippet provides no release information."
+                                     },
+                                     {
+                                         "rank":  9,
+                                         "stance":  "REFUTES",
+                                         "reason":  "Says OpenAI had given no GPT-7 release date and frames release as future, contrary to a past January 2025 release."
+                                     },
+                                     {
+                                         "rank":  10,
+                                         "stance":  "IRRELEVANT",
+                                         "reason":  "Describes ChatGPT Business updates without addressing GPT-7’s release."
+                                     }
+                                 ],
+        "evidence_sources":  [
+                                 {
+                                     "rank":  1,
+                                     "source_type":  "wikipedia_bm25",
+                                     "page_title":  "OpenAI",
+                                     "url":  null,
+                                     "retrieved_at":  "2026-11-19T14:47:16.608719+00:00",
+                                     "nli_predicted_label":  "NOT ENOUGH INFO",
+                                     "nli_probabilities":  {
+                                                               "REFUTES":  0.06738641858100891,
+                                                               "SUPPORTS":  0.0011034480994567275,
+                                                               "NOT ENOUGH INFO":  0.9315100908279419
+                                                           }
+                                 },
+                                 {
+                                     "rank":  2,
+                                     "source_type":  "wikipedia_bm25",
+                                     "page_title":  "SpagoBI",
+                                     "url":  null,
+                                     "retrieved_at":  "2026-11-19T14:47:16.608719+00:00",
+                                     "nli_predicted_label":  "NOT ENOUGH INFO",
+                                     "nli_probabilities":  {
+                                                               "REFUTES":  0.193883016705513,
+                                                               "SUPPORTS":  0.0017287622904404998,
+                                                               "NOT ENOUGH INFO":  0.8043882846832275
+                                                           }
+                                 },
+                                 {
+                                     "rank":  3,
+                                     "source_type":  "wikipedia_bm25",
+                                     "page_title":  "GPT",
+                                     "url":  null,
+                                     "retrieved_at":  "2026-11-19T14:47:16.608719+00:00",
+                                     "nli_predicted_label":  "NOT ENOUGH INFO",
+                                     "nli_probabilities":  {
+                                                               "REFUTES":  0.07712581008672714,
+                                                               "SUPPORTS":  0.00111856940202415,
+                                                               "NOT ENOUGH INFO":  0.9217555522918701
+                                                           }
+                                 },
+                                 {
+                                     "rank":  4,
+                                     "source_type":  "wikipedia_bm25",
+                                     "page_title":  "Impossible Mission 2025",
+                                     "url":  null,
+                                     "retrieved_at":  "2026-11-19T14:47:16.608719+00:00",
+                                     "nli_predicted_label":  "REFUTES",
+                                     "nli_probabilities":  {
+                                                               "REFUTES":  0.9302728772163391,
+                                                               "SUPPORTS":  0.000546524825040251,
+                                                               "NOT ENOUGH INFO":  0.06918063014745712
+                                                           }
+                                 },
+                                 {
+                                     "rank":  5,
+                                     "source_type":  "wikipedia_bm25",
+                                     "page_title":  "OpenAI",
+                                     "url":  null,
+                                     "retrieved_at":  "2026-11-19T14:47:16.608719+00:00",
+                                     "nli_predicted_label":  "NOT ENOUGH INFO",
+                                     "nli_probabilities":  {
+                                                               "REFUTES":  0.030754510313272476,
+                                                               "SUPPORTS":  0.0010823628399521112,
+                                                               "NOT ENOUGH INFO":  0.9681631326675415
+                                                           }
+                                 },
+                                 {
+                                     "rank":  6,
+                                     "source_type":  "live_web_serper",
+                                     "page_title":  "Model Release Notes",
+                                     "url":  "https://help.openai.com/en/articles/9624314-model-release-notes",
+                                     "retrieved_at":  "2026-11-19T14:47:14.676Z",
+                                     "nli_predicted_label":  "NOT ENOUGH INFO",
+                                     "nli_probabilities":  {
+                                                               "REFUTES":  0.03859106823801994,
+                                                               "SUPPORTS":  0.0010878030443564057,
+                                                               "NOT ENOUGH INFO":  0.9603211879730225
+                                                           }
+                                 },
+                                 {
+                                     "rank":  7,
+                                     "source_type":  "live_web_serper",
+                                     "page_title":  "ChatGPT release notes",
+                                     "url":  "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+                                     "retrieved_at":  "2026-11-19T14:47:14.676Z",
+                                     "nli_predicted_label":  "NOT ENOUGH INFO",
+                                     "nli_probabilities":  {
+                                                               "REFUTES":  0.0385279580950737,
+                                                               "SUPPORTS":  0.0010587143478915095,
+                                                               "NOT ENOUGH INFO":  0.9604132771492004
+                                                           }
+                                 },
+                                 {
+                                     "rank":  8,
+                                     "source_type":  "live_web_serper",
+                                     "page_title":  "GPT-7 Is Launching Into a World OpenAI Can\u0027t Control",
+                                     "url":  "https://www.youtube.com/watch?v=7GNpNPxJIvU",
+                                     "retrieved_at":  "2026-11-19T14:47:14.676Z",
+                                     "nli_predicted_label":  "NOT ENOUGH INFO",
+                                     "nli_probabilities":  {
+                                                               "REFUTES":  0.027407612651586533,
+                                                               "SUPPORTS":  0.0011386482510715723,
+                                                               "NOT ENOUGH INFO":  0.9714537262916565
+                                                           }
+                                 },
+                                 {
+                                     "rank":  9,
+                                     "source_type":  "live_web_serper",
+                                     "page_title":  "GPT-7: Release date, confirmed details, and specs",
+                                     "url":  "https://www.pluralsight.com/resources/blog/ai-and-data/gpt-7",
+                                     "retrieved_at":  "2026-11-19T14:47:14.676Z",
+                                     "nli_predicted_label":  "NOT ENOUGH INFO",
+                                     "nli_probabilities":  {
+                                                               "REFUTES":  0.024341154843568802,
+                                                               "SUPPORTS":  0.0011626360937952995,
+                                                               "NOT ENOUGH INFO":  0.9744962453842163
+                                                           }
+                                 },
+                                 {
+                                     "rank":  10,
+                                     "source_type":  "live_web_serper",
+                                     "page_title":  "ChatGPT Business release notes",
+                                     "url":  "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes",
+                                     "retrieved_at":  "2026-11-19T14:47:14.676Z",
+                                     "nli_predicted_label":  "NOT ENOUGH INFO",
+                                     "nli_probabilities":  {
+                                                               "REFUTES":  0.08549300581216812,
+                                                               "SUPPORTS":  0.0011298161698505282,
+                                                               "NOT ENOUGH INFO":  0.9133772253990173
+                                                           }
+                                 }
+                             ]
+    }
+]

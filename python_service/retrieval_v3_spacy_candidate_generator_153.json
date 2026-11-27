@@ -1,0 +1,3151 @@
+[
+  {
+    "id": 204647,
+    "claim": "Rio's sequel was released on April 11, 2012.",
+    "candidates": [
+      "Rio's sequel",
+      "Rio"
+    ],
+    "candidate_sources": {
+      "rio's sequel": [
+        "noun_chunk"
+      ],
+      "rio": [
+        "entity_ORG"
+      ]
+    }
+  },
+  {
+    "id": 149697,
+    "claim": "John DiMaggio did a voice-over role in a series created by Alex Hirsch.",
+    "candidates": [
+      "John DiMaggio",
+      "a voice-over role",
+      "a series",
+      "Alex Hirsch"
+    ],
+    "candidate_sources": {
+      "john dimaggio": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "a voice-over role": [
+        "noun_chunk"
+      ],
+      "a series": [
+        "noun_chunk"
+      ],
+      "alex hirsch": [
+        "noun_chunk",
+        "entity_PERSON"
+      ]
+    }
+  },
+  {
+    "id": 61504,
+    "claim": "Yale University's alumni doesn't include heads of state.",
+    "candidates": [
+      "Yale University's alumni",
+      "heads",
+      "state",
+      "Yale University's"
+    ],
+    "candidate_sources": {
+      "yale university's alumni": [
+        "noun_chunk"
+      ],
+      "heads": [
+        "noun_chunk"
+      ],
+      "state": [
+        "noun_chunk"
+      ],
+      "yale university's": [
+        "entity_ORG"
+      ]
+    }
+  },
+  {
+    "id": 152021,
+    "claim": "Penguin Books had zero impact on publishing in the 1930s.",
+    "candidates": [
+      "Penguin Books",
+      "zero impact",
+      "publishing"
+    ],
+    "candidate_sources": {
+      "penguin books": [
+        "noun_chunk",
+        "entity_ORG"
+      ],
+      "zero impact": [
+        "noun_chunk"
+      ],
+      "publishing": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 202040,
+    "claim": "Tamerlan Tsarnaev had a sister.",
+    "candidates": [
+      "Tamerlan Tsarnaev",
+      "a sister"
+    ],
+    "candidate_sources": {
+      "tamerlan tsarnaev": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "a sister": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 212309,
+    "claim": "Mary-Kate Olsen and Ashley Olsen are also known as the Olsen twins.",
+    "candidates": [
+      "Mary-Kate Olsen and Ashley Olsen",
+      "the Olsen twins",
+      "Mary-Kate Olsen",
+      "Ashley Olsen",
+      "Olsen"
+    ],
+    "candidate_sources": {
+      "mary-kate olsen and ashley olsen": [
+        "noun_chunk"
+      ],
+      "the olsen twins": [
+        "noun_chunk"
+      ],
+      "mary-kate olsen": [
+        "entity_PERSON"
+      ],
+      "ashley olsen": [
+        "entity_PERSON"
+      ],
+      "olsen": [
+        "entity_PERSON"
+      ]
+    }
+  },
+  {
+    "id": 25739,
+    "claim": "Jamie Lee Curtis' father is Tony Curtis.",
+    "candidates": [
+      "Jamie Lee Curtis' father",
+      "Tony Curtis",
+      "Jamie Lee Curtis'"
+    ],
+    "candidate_sources": {
+      "jamie lee curtis' father": [
+        "noun_chunk"
+      ],
+      "tony curtis": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "jamie lee curtis'": [
+        "entity_PERSON"
+      ]
+    }
+  },
+  {
+    "id": 5578,
+    "claim": "Australia (2008 film) production took place in Kununurra.",
+    "candidates": [
+      "2008 film",
+      "place",
+      "Kununurra",
+      "Australia"
+    ],
+    "candidate_sources": {
+      "2008 film": [
+        "noun_chunk"
+      ],
+      "place": [
+        "noun_chunk"
+      ],
+      "kununurra": [
+        "noun_chunk",
+        "entity_GPE"
+      ],
+      "australia": [
+        "entity_GPE"
+      ]
+    }
+  },
+  {
+    "id": 131625,
+    "claim": "Amancio Ortega owns a retail company.",
+    "candidates": [
+      "Amancio Ortega",
+      "a retail company"
+    ],
+    "candidate_sources": {
+      "amancio ortega": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "a retail company": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 20115,
+    "claim": "Simon Cowell burns down charities.",
+    "candidates": [
+      "Simon Cowell",
+      "charities"
+    ],
+    "candidate_sources": {
+      "simon cowell": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "charities": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 89471,
+    "claim": "Personality is affected by the development of thoughts.",
+    "candidates": [
+      "Personality",
+      "the development",
+      "thoughts"
+    ],
+    "candidate_sources": {
+      "personality": [
+        "noun_chunk"
+      ],
+      "the development": [
+        "noun_chunk"
+      ],
+      "thoughts": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 184099,
+    "claim": "Ernest Medina played a role in a Vietnam War mass murder.",
+    "candidates": [
+      "Ernest Medina",
+      "a role",
+      "a Vietnam War mass murder",
+      "a Vietnam War"
+    ],
+    "candidate_sources": {
+      "ernest medina": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "a role": [
+        "noun_chunk"
+      ],
+      "a vietnam war mass murder": [
+        "noun_chunk"
+      ],
+      "a vietnam war": [
+        "entity_EVENT"
+      ]
+    }
+  },
+  {
+    "id": 89493,
+    "claim": "Touchscreens are used in Japan.",
+    "candidates": [
+      "Touchscreens",
+      "Japan"
+    ],
+    "candidate_sources": {
+      "touchscreens": [
+        "noun_chunk",
+        "entity_ORG"
+      ],
+      "japan": [
+        "noun_chunk",
+        "entity_GPE"
+      ]
+    }
+  },
+  {
+    "id": 226859,
+    "claim": "Jenna Jameson only worked as a professional actress.",
+    "candidates": [
+      "Jenna Jameson",
+      "a professional actress"
+    ],
+    "candidate_sources": {
+      "jenna jameson": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "a professional actress": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 135113,
+    "claim": "The Raven (2012 film) was released in the United States on April 27, 2012.",
+    "candidates": [
+      "The Raven (2012 film",
+      "the United States",
+      "Raven"
+    ],
+    "candidate_sources": {
+      "the raven (2012 film": [
+        "noun_chunk"
+      ],
+      "the united states": [
+        "noun_chunk",
+        "entity_GPE"
+      ],
+      "raven": [
+        "entity_PERSON"
+      ]
+    }
+  },
+  {
+    "id": 46873,
+    "claim": "Joni Mitchell released her final album in 2007.",
+    "candidates": [
+      "Joni Mitchell",
+      "her final album"
+    ],
+    "candidate_sources": {
+      "joni mitchell": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "her final album": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 189874,
+    "claim": "Augutus Prew's mother was a clothing designer.",
+    "candidates": [
+      "Augutus Prew's mother",
+      "a clothing designer",
+      "Prew"
+    ],
+    "candidate_sources": {
+      "augutus prew's mother": [
+        "noun_chunk"
+      ],
+      "a clothing designer": [
+        "noun_chunk"
+      ],
+      "prew": [
+        "entity_PERSON"
+      ]
+    }
+  },
+  {
+    "id": 8550,
+    "claim": "The Mirny (sloop-of-war) was commanded by a person.",
+    "candidates": [
+      "The Mirny",
+      "war",
+      "a person"
+    ],
+    "candidate_sources": {
+      "the mirny": [
+        "noun_chunk"
+      ],
+      "war": [
+        "noun_chunk"
+      ],
+      "a person": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 149990,
+    "claim": "Janelle Monáe's full name is Janelle Monáe Sokolowski.",
+    "candidates": [
+      "Janelle Monáe's full name",
+      "Janelle Monáe Sokolowski",
+      "Janelle Monáe's"
+    ],
+    "candidate_sources": {
+      "janelle monáe's full name": [
+        "noun_chunk"
+      ],
+      "janelle monáe sokolowski": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "janelle monáe's": [
+        "entity_PERSON"
+      ]
+    }
+  },
+  {
+    "id": 143046,
+    "claim": "Henry Cavill played Superman.",
+    "candidates": [
+      "Henry Cavill",
+      "Superman"
+    ],
+    "candidate_sources": {
+      "henry cavill": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "superman": [
+        "noun_chunk",
+        "entity_FAC"
+      ]
+    }
+  },
+  {
+    "id": 103005,
+    "claim": "Wish Upon did not star Ryan Phillipe.",
+    "candidates": [
+      "Ryan Phillipe"
+    ],
+    "candidate_sources": {
+      "ryan phillipe": [
+        "noun_chunk",
+        "entity_PERSON"
+      ]
+    }
+  },
+  {
+    "id": 200262,
+    "claim": "Quentin Tarantino's original screenplay was the basis for the film Natural Born Killers.",
+    "candidates": [
+      "Quentin Tarantino's original screenplay",
+      "the basis",
+      "the film",
+      "Natural Born Killers",
+      "Quentin Tarantino's"
+    ],
+    "candidate_sources": {
+      "quentin tarantino's original screenplay": [
+        "noun_chunk"
+      ],
+      "the basis": [
+        "noun_chunk"
+      ],
+      "the film": [
+        "noun_chunk"
+      ],
+      "natural born killers": [
+        "noun_chunk",
+        "entity_WORK_OF_ART"
+      ],
+      "quentin tarantino's": [
+        "entity_PERSON"
+      ]
+    }
+  },
+  {
+    "id": 188646,
+    "claim": "Foot Locker's headquarters are in Mobile, Alabama.",
+    "candidates": [
+      "Foot Locker's headquarters",
+      "Mobile",
+      "Alabama",
+      "Foot Locker's"
+    ],
+    "candidate_sources": {
+      "foot locker's headquarters": [
+        "noun_chunk"
+      ],
+      "mobile": [
+        "noun_chunk",
+        "entity_GPE"
+      ],
+      "alabama": [
+        "noun_chunk",
+        "entity_GPE"
+      ],
+      "foot locker's": [
+        "entity_ORG"
+      ]
+    }
+  },
+  {
+    "id": 145041,
+    "claim": "The House of the Spirits is about the life of a young lady named Clara during the military dictatorship in Algeria.",
+    "candidates": [
+      "The House",
+      "the Spirits",
+      "the life",
+      "a young lady",
+      "Clara",
+      "the military dictatorship",
+      "Algeria",
+      "The House of the Spirits"
+    ],
+    "candidate_sources": {
+      "the house": [
+        "noun_chunk"
+      ],
+      "the spirits": [
+        "noun_chunk"
+      ],
+      "the life": [
+        "noun_chunk"
+      ],
+      "a young lady": [
+        "noun_chunk"
+      ],
+      "clara": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "the military dictatorship": [
+        "noun_chunk"
+      ],
+      "algeria": [
+        "noun_chunk",
+        "entity_GPE"
+      ],
+      "the house of the spirits": [
+        "entity_ORG"
+      ]
+    }
+  },
+  {
+    "id": 79921,
+    "claim": "Exotic Birds opened in America.",
+    "candidates": [
+      "Exotic Birds",
+      "America"
+    ],
+    "candidate_sources": {
+      "exotic birds": [
+        "noun_chunk",
+        "entity_ORG"
+      ],
+      "america": [
+        "noun_chunk",
+        "entity_GPE"
+      ]
+    }
+  },
+  {
+    "id": 205105,
+    "claim": "Gaius Julius Caesar died in May of 85 BC.",
+    "candidates": [
+      "Gaius Julius Caesar",
+      "85 BC",
+      "BC"
+    ],
+    "candidate_sources": {
+      "gaius julius caesar": [
+        "noun_chunk",
+        "entity_ORG"
+      ],
+      "85 bc": [
+        "noun_chunk"
+      ],
+      "bc": [
+        "entity_ORG"
+      ]
+    }
+  },
+  {
+    "id": 171905,
+    "claim": "Research is funded privately or federally.",
+    "candidates": [
+      "Research"
+    ],
+    "candidate_sources": {
+      "research": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 135459,
+    "claim": "Jarhead, a 2005 Grammy-winning R&B album, was produced by Sam Mendes.",
+    "candidates": [
+      "Jarhead",
+      "a 2005 Grammy-winning R&B album",
+      "Sam Mendes",
+      "Grammy",
+      "R&B"
+    ],
+    "candidate_sources": {
+      "jarhead": [
+        "noun_chunk"
+      ],
+      "a 2005 grammy-winning r&b album": [
+        "noun_chunk"
+      ],
+      "sam mendes": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "grammy": [
+        "entity_WORK_OF_ART"
+      ],
+      "r&b": [
+        "entity_PRODUCT"
+      ]
+    }
+  },
+  {
+    "id": 90981,
+    "claim": "Lucy Hale works in the entertainment industry.",
+    "candidates": [
+      "Lucy Hale",
+      "the entertainment industry"
+    ],
+    "candidate_sources": {
+      "lucy hale": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "the entertainment industry": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 24204,
+    "claim": "Pink is an actress.",
+    "candidates": [
+      "an actress"
+    ],
+    "candidate_sources": {
+      "an actress": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 50074,
+    "claim": "The Tenth Doctor travels alone in The End of Time.",
+    "candidates": [
+      "The Tenth Doctor",
+      "The End",
+      "Time",
+      "The End of Time"
+    ],
+    "candidate_sources": {
+      "the tenth doctor": [
+        "noun_chunk"
+      ],
+      "the end": [
+        "noun_chunk"
+      ],
+      "time": [
+        "noun_chunk"
+      ],
+      "the end of time": [
+        "entity_ORG"
+      ]
+    }
+  },
+  {
+    "id": 219172,
+    "claim": "Species distribution can be understood through factors such as continental drift and extinction.",
+    "candidates": [
+      "Species distribution",
+      "factors",
+      "continental drift",
+      "extinction"
+    ],
+    "candidate_sources": {
+      "species distribution": [
+        "noun_chunk"
+      ],
+      "factors": [
+        "noun_chunk"
+      ],
+      "continental drift": [
+        "noun_chunk"
+      ],
+      "extinction": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 79208,
+    "claim": "Arizona is not a part of the United States.",
+    "candidates": [
+      "Arizona",
+      "a part",
+      "the United States"
+    ],
+    "candidate_sources": {
+      "arizona": [
+        "noun_chunk",
+        "entity_GPE"
+      ],
+      "a part": [
+        "noun_chunk"
+      ],
+      "the united states": [
+        "noun_chunk",
+        "entity_GPE"
+      ]
+    }
+  },
+  {
+    "id": 148755,
+    "claim": "Humphrey Bogart received an award nomination.",
+    "candidates": [
+      "Humphrey Bogart",
+      "an award nomination"
+    ],
+    "candidate_sources": {
+      "humphrey bogart": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "an award nomination": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 124862,
+    "claim": "How to Train Your Dragon 2 used old animation software.",
+    "candidates": [
+      "Your Dragon",
+      "old animation software"
+    ],
+    "candidate_sources": {
+      "your dragon": [
+        "noun_chunk"
+      ],
+      "old animation software": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 20603,
+    "claim": "Yemen does not have an area of 203,850 square miles.",
+    "candidates": [
+      "Yemen",
+      "an area",
+      "203,850 square miles"
+    ],
+    "candidate_sources": {
+      "yemen": [
+        "noun_chunk",
+        "entity_GPE"
+      ],
+      "an area": [
+        "noun_chunk"
+      ],
+      "203,850 square miles": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 109831,
+    "claim": "Wolfgang Amadeus Mozart had at least two sons.",
+    "candidates": [
+      "Wolfgang Amadeus Mozart",
+      "at least two sons"
+    ],
+    "candidate_sources": {
+      "wolfgang amadeus mozart": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "at least two sons": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 194734,
+    "claim": "L. Ron Hubbard spent the last years of his life on his ranch.",
+    "candidates": [
+      "L. Ron Hubbard",
+      "his life",
+      "his ranch"
+    ],
+    "candidate_sources": {
+      "l. ron hubbard": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "his life": [
+        "noun_chunk"
+      ],
+      "his ranch": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 121645,
+    "claim": "Billboard Dad stars Ashley and Mary-Kate Olsen.",
+    "candidates": [
+      "Billboard Dad",
+      "Ashley",
+      "Mary-Kate Olsen"
+    ],
+    "candidate_sources": {
+      "billboard dad": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "ashley": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "mary-kate olsen": [
+        "noun_chunk",
+        "entity_PERSON"
+      ]
+    }
+  },
+  {
+    "id": 88301,
+    "claim": "The third James Bond film directed by John Glen is A View to a Kill.",
+    "candidates": [
+      "The third James Bond film",
+      "John Glen",
+      "A View",
+      "a Kill",
+      "James Bond"
+    ],
+    "candidate_sources": {
+      "the third james bond film": [
+        "noun_chunk"
+      ],
+      "john glen": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "a view": [
+        "noun_chunk"
+      ],
+      "a kill": [
+        "noun_chunk"
+      ],
+      "james bond": [
+        "entity_PERSON"
+      ]
+    }
+  },
+  {
+    "id": 1076,
+    "claim": "James Jones missed the finals once.",
+    "candidates": [
+      "James Jones",
+      "the finals"
+    ],
+    "candidate_sources": {
+      "james jones": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "the finals": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 168612,
+    "claim": "The Thin Red Line (1998 film) features a performance by Sean Penn.",
+    "candidates": [
+      "The Thin Red Line",
+      "(1998 film",
+      "a performance",
+      "Sean Penn"
+    ],
+    "candidate_sources": {
+      "the thin red line": [
+        "noun_chunk",
+        "entity_ORG"
+      ],
+      "(1998 film": [
+        "noun_chunk"
+      ],
+      "a performance": [
+        "noun_chunk"
+      ],
+      "sean penn": [
+        "noun_chunk",
+        "entity_PERSON"
+      ]
+    }
+  },
+  {
+    "id": 51247,
+    "claim": "SummerSlam closed in Brooklyn.",
+    "candidates": [
+      "SummerSlam",
+      "Brooklyn"
+    ],
+    "candidate_sources": {
+      "summerslam": [
+        "noun_chunk",
+        "entity_ORG"
+      ],
+      "brooklyn": [
+        "noun_chunk",
+        "entity_GPE"
+      ]
+    }
+  },
+  {
+    "id": 90458,
+    "claim": "Hermit crabs belong to the superfamily the Incredibles.",
+    "candidates": [
+      "Hermit crabs",
+      "the superfamily the Incredibles",
+      "Incredibles"
+    ],
+    "candidate_sources": {
+      "hermit crabs": [
+        "noun_chunk"
+      ],
+      "the superfamily the incredibles": [
+        "noun_chunk"
+      ],
+      "incredibles": [
+        "entity_ORG"
+      ]
+    }
+  },
+  {
+    "id": 218471,
+    "claim": "The Hanford Site contributes to the LIGO Hanford Observatory.",
+    "candidates": [
+      "The Hanford Site",
+      "the LIGO Hanford Observatory",
+      "Hanford Site"
+    ],
+    "candidate_sources": {
+      "the hanford site": [
+        "noun_chunk"
+      ],
+      "the ligo hanford observatory": [
+        "noun_chunk",
+        "entity_ORG"
+      ],
+      "hanford site": [
+        "entity_ORG"
+      ]
+    }
+  },
+  {
+    "id": 211848,
+    "claim": "See.SZA.Run only incorporates archaic urban genres.",
+    "candidates": [
+      "archaic urban genres"
+    ],
+    "candidate_sources": {
+      "archaic urban genres": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 108352,
+    "claim": "Nate Diaz declined to ever compete in World Extreme Cagefighting.",
+    "candidates": [
+      "Nate Diaz",
+      "World Extreme Cagefighting"
+    ],
+    "candidate_sources": {
+      "nate diaz": [
+        "noun_chunk",
+        "entity_ORG"
+      ],
+      "world extreme cagefighting": [
+        "noun_chunk",
+        "entity_ORG"
+      ]
+    }
+  },
+  {
+    "id": 108203,
+    "claim": "Private sexual oppression is a reason for human trafficking.",
+    "candidates": [
+      "Private sexual oppression",
+      "a reason",
+      "human trafficking"
+    ],
+    "candidate_sources": {
+      "private sexual oppression": [
+        "noun_chunk"
+      ],
+      "a reason": [
+        "noun_chunk"
+      ],
+      "human trafficking": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 44075,
+    "claim": "Creatures with backbones have ovaries.",
+    "candidates": [
+      "Creatures",
+      "backbones",
+      "ovaries"
+    ],
+    "candidate_sources": {
+      "creatures": [
+        "noun_chunk"
+      ],
+      "backbones": [
+        "noun_chunk"
+      ],
+      "ovaries": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 16025,
+    "claim": "Duane Chapman's full name is not Duane Lee \"Dog\" Chapman I.",
+    "candidates": [
+      "Duane Chapman's full name",
+      "Duane Lee \"Dog\" Chapman I.",
+      "Duane Chapman's",
+      "Duane Lee",
+      "Chapman I."
+    ],
+    "candidate_sources": {
+      "duane chapman's full name": [
+        "noun_chunk"
+      ],
+      "duane lee \"dog\" chapman i.": [
+        "noun_chunk"
+      ],
+      "duane chapman's": [
+        "entity_PERSON"
+      ],
+      "duane lee": [
+        "entity_PERSON"
+      ],
+      "chapman i.": [
+        "entity_PERSON"
+      ]
+    }
+  },
+  {
+    "id": 200034,
+    "claim": "Boxing Helena received critical praise from American critics.",
+    "candidates": [
+      "Boxing Helena",
+      "critical praise",
+      "American critics",
+      "American"
+    ],
+    "candidate_sources": {
+      "boxing helena": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "critical praise": [
+        "noun_chunk"
+      ],
+      "american critics": [
+        "noun_chunk"
+      ],
+      "american": [
+        "entity_NORP"
+      ]
+    }
+  },
+  {
+    "id": 225277,
+    "claim": "Brian De Palma directs television but has yet to direct film.",
+    "candidates": [
+      "Brian De Palma",
+      "television",
+      "film"
+    ],
+    "candidate_sources": {
+      "brian de palma": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "television": [
+        "noun_chunk"
+      ],
+      "film": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 165666,
+    "claim": "Tom Baker is from Georgia.",
+    "candidates": [
+      "Tom Baker",
+      "Georgia"
+    ],
+    "candidate_sources": {
+      "tom baker": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "georgia": [
+        "noun_chunk",
+        "entity_GPE"
+      ]
+    }
+  },
+  {
+    "id": 22441,
+    "claim": "Richard Kuklinski committed crimes.",
+    "candidates": [
+      "Richard Kuklinski",
+      "crimes"
+    ],
+    "candidate_sources": {
+      "richard kuklinski": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "crimes": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 157131,
+    "claim": "Scream incorporates acting by only five actors.",
+    "candidates": [
+      "Scream",
+      "only five actors"
+    ],
+    "candidate_sources": {
+      "scream": [
+        "noun_chunk"
+      ],
+      "only five actors": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 161570,
+    "claim": "Baz Luhrmann's film Australia is an epic historical romantic drama from 2001.",
+    "candidates": [
+      "Baz Luhrmann's film",
+      "Australia",
+      "an epic historical romantic drama",
+      "Baz Luhrmann's"
+    ],
+    "candidate_sources": {
+      "baz luhrmann's film": [
+        "noun_chunk"
+      ],
+      "australia": [
+        "noun_chunk",
+        "entity_GPE"
+      ],
+      "an epic historical romantic drama": [
+        "noun_chunk"
+      ],
+      "baz luhrmann's": [
+        "entity_ORG"
+      ]
+    }
+  },
+  {
+    "id": 130747,
+    "claim": "Salman Rushdie published a novel in Scotland.",
+    "candidates": [
+      "Salman Rushdie",
+      "a novel",
+      "Scotland"
+    ],
+    "candidate_sources": {
+      "salman rushdie": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "a novel": [
+        "noun_chunk"
+      ],
+      "scotland": [
+        "noun_chunk",
+        "entity_GPE"
+      ]
+    }
+  },
+  {
+    "id": 24298,
+    "claim": "Sabbir Khan directed a film starring Indian actress Dolly Parton.",
+    "candidates": [
+      "Sabbir Khan",
+      "a film",
+      "Indian actress Dolly Parton",
+      "Indian",
+      "Dolly Parton"
+    ],
+    "candidate_sources": {
+      "sabbir khan": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "a film": [
+        "noun_chunk"
+      ],
+      "indian actress dolly parton": [
+        "noun_chunk"
+      ],
+      "indian": [
+        "entity_NORP"
+      ],
+      "dolly parton": [
+        "entity_PERSON"
+      ]
+    }
+  },
+  {
+    "id": 90455,
+    "claim": "Nero's death sparked a brief period of world wars.",
+    "candidates": [
+      "Nero's death",
+      "a brief period",
+      "world wars",
+      "Nero"
+    ],
+    "candidate_sources": {
+      "nero's death": [
+        "noun_chunk"
+      ],
+      "a brief period": [
+        "noun_chunk"
+      ],
+      "world wars": [
+        "noun_chunk"
+      ],
+      "nero": [
+        "entity_ORG"
+      ]
+    }
+  },
+  {
+    "id": 146288,
+    "claim": "Ekta Kapoor directed Kumkum Bhagya.",
+    "candidates": [
+      "Ekta Kapoor",
+      "Kumkum Bhagya"
+    ],
+    "candidate_sources": {
+      "ekta kapoor": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "kumkum bhagya": [
+        "noun_chunk",
+        "entity_PERSON"
+      ]
+    }
+  },
+  {
+    "id": 187778,
+    "claim": "The Sterile Cuckoo was adapted from a novel written by an American father.",
+    "candidates": [
+      "The Sterile Cuckoo",
+      "a novel",
+      "an American father",
+      "American"
+    ],
+    "candidate_sources": {
+      "the sterile cuckoo": [
+        "noun_chunk"
+      ],
+      "a novel": [
+        "noun_chunk"
+      ],
+      "an american father": [
+        "noun_chunk"
+      ],
+      "american": [
+        "entity_NORP"
+      ]
+    }
+  },
+  {
+    "id": 133748,
+    "claim": "The Bassoon King has a subtitle.",
+    "candidates": [
+      "The Bassoon King",
+      "a subtitle"
+    ],
+    "candidate_sources": {
+      "the bassoon king": [
+        "noun_chunk",
+        "entity_ORG"
+      ],
+      "a subtitle": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 132818,
+    "claim": "Pharrell Williams makes drums.",
+    "candidates": [
+      "Pharrell Williams",
+      "drums"
+    ],
+    "candidate_sources": {
+      "pharrell williams": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "drums": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 55157,
+    "claim": "Ekta Kapoor worked on an Indian soap opera that was canceled before airing.",
+    "candidates": [
+      "Ekta Kapoor",
+      "an Indian soap opera",
+      "that",
+      "Indian"
+    ],
+    "candidate_sources": {
+      "ekta kapoor": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "an indian soap opera": [
+        "noun_chunk"
+      ],
+      "that": [
+        "noun_chunk"
+      ],
+      "indian": [
+        "entity_NORP"
+      ]
+    }
+  },
+  {
+    "id": 180578,
+    "claim": "Swordfish (film) is a film that is about a type of person.",
+    "candidates": [
+      "Swordfish",
+      "(film",
+      "a film",
+      "that",
+      "a type",
+      "person"
+    ],
+    "candidate_sources": {
+      "swordfish": [
+        "noun_chunk",
+        "entity_NORP"
+      ],
+      "(film": [
+        "noun_chunk"
+      ],
+      "a film": [
+        "noun_chunk"
+      ],
+      "that": [
+        "noun_chunk"
+      ],
+      "a type": [
+        "noun_chunk"
+      ],
+      "person": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 27564,
+    "claim": "The Dark Tower has remained unadapted to film.",
+    "candidates": [
+      "The Dark Tower"
+    ],
+    "candidate_sources": {
+      "the dark tower": [
+        "noun_chunk",
+        "entity_FAC"
+      ]
+    }
+  },
+  {
+    "id": 107554,
+    "claim": "Five major windstorms have hit Stanley Park in the past 100 years.",
+    "candidates": [
+      "Five major windstorms",
+      "Stanley Park"
+    ],
+    "candidate_sources": {
+      "five major windstorms": [
+        "noun_chunk"
+      ],
+      "stanley park": [
+        "noun_chunk",
+        "entity_FAC"
+      ]
+    }
+  },
+  {
+    "id": 164101,
+    "claim": "Annie is a movie.",
+    "candidates": [
+      "Annie",
+      "a movie"
+    ],
+    "candidate_sources": {
+      "annie": [
+        "noun_chunk",
+        "entity_ORG"
+      ],
+      "a movie": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 179105,
+    "claim": "Fritz Lang directed the film The Good German.",
+    "candidates": [
+      "Fritz Lang",
+      "the film",
+      "The Good German"
+    ],
+    "candidate_sources": {
+      "fritz lang": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "the film": [
+        "noun_chunk"
+      ],
+      "the good german": [
+        "noun_chunk",
+        "entity_WORK_OF_ART"
+      ]
+    }
+  },
+  {
+    "id": 16996,
+    "claim": "Solanum contains the horse nettles.",
+    "candidates": [
+      "Solanum",
+      "the horse nettles"
+    ],
+    "candidate_sources": {
+      "solanum": [
+        "noun_chunk"
+      ],
+      "the horse nettles": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 46059,
+    "claim": "An exampled of a folk hero was Bhagat Singh.",
+    "candidates": [
+      "a folk hero",
+      "Bhagat Singh"
+    ],
+    "candidate_sources": {
+      "a folk hero": [
+        "noun_chunk"
+      ],
+      "bhagat singh": [
+        "noun_chunk",
+        "entity_PERSON"
+      ]
+    }
+  },
+  {
+    "id": 100757,
+    "claim": "Janet Leigh sang \"I'm Not Sorry.\"",
+    "candidates": [
+      "Janet Leigh",
+      "I"
+    ],
+    "candidate_sources": {
+      "janet leigh": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "i": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 54915,
+    "claim": "The Airbus A380 entered commercial service on October 25, 2017.",
+    "candidates": [
+      "The Airbus A380",
+      "commercial service",
+      "Airbus",
+      "A380"
+    ],
+    "candidate_sources": {
+      "the airbus a380": [
+        "noun_chunk"
+      ],
+      "commercial service": [
+        "noun_chunk"
+      ],
+      "airbus": [
+        "entity_ORG"
+      ],
+      "a380": [
+        "entity_PRODUCT"
+      ]
+    }
+  },
+  {
+    "id": 121472,
+    "claim": "Golf is played in a place.",
+    "candidates": [
+      "Golf",
+      "a place"
+    ],
+    "candidate_sources": {
+      "golf": [
+        "noun_chunk"
+      ],
+      "a place": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 26839,
+    "claim": "Hedda Gabler's world premiere took place at the Battle of Hastings.",
+    "candidates": [
+      "Hedda Gabler's world premiere",
+      "place",
+      "the Battle",
+      "Hastings",
+      "Hedda Gabler's",
+      "the Battle of Hastings"
+    ],
+    "candidate_sources": {
+      "hedda gabler's world premiere": [
+        "noun_chunk"
+      ],
+      "place": [
+        "noun_chunk"
+      ],
+      "the battle": [
+        "noun_chunk"
+      ],
+      "hastings": [
+        "noun_chunk"
+      ],
+      "hedda gabler's": [
+        "entity_PERSON"
+      ],
+      "the battle of hastings": [
+        "entity_FAC"
+      ]
+    }
+  },
+  {
+    "id": 111474,
+    "claim": "Nate Diaz competed in New York.",
+    "candidates": [
+      "Nate Diaz",
+      "New York"
+    ],
+    "candidate_sources": {
+      "nate diaz": [
+        "noun_chunk"
+      ],
+      "new york": [
+        "noun_chunk",
+        "entity_GPE"
+      ]
+    }
+  },
+  {
+    "id": 72194,
+    "claim": "Mellila is a city.",
+    "candidates": [
+      "Mellila",
+      "a city"
+    ],
+    "candidate_sources": {
+      "mellila": [
+        "noun_chunk"
+      ],
+      "a city": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 96740,
+    "claim": "Cleopatre is rarely one of three operas.",
+    "candidates": [
+      "Cleopatre",
+      "three operas"
+    ],
+    "candidate_sources": {
+      "cleopatre": [
+        "noun_chunk"
+      ],
+      "three operas": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 142717,
+    "claim": "A person who was born in August discovered Uranium-235.",
+    "candidates": [
+      "A person",
+      "who"
+    ],
+    "candidate_sources": {
+      "a person": [
+        "noun_chunk"
+      ],
+      "who": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 72090,
+    "claim": "Rick Ross had nothing to do with the creation of Hood Billionaire.",
+    "candidates": [
+      "Rick Ross",
+      "nothing",
+      "the creation",
+      "Hood Billionaire"
+    ],
+    "candidate_sources": {
+      "rick ross": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "nothing": [
+        "noun_chunk"
+      ],
+      "the creation": [
+        "noun_chunk"
+      ],
+      "hood billionaire": [
+        "noun_chunk",
+        "entity_PERSON"
+      ]
+    }
+  },
+  {
+    "id": 209089,
+    "claim": "Stadium Arcadium featured Ryan Ross.",
+    "candidates": [
+      "Stadium Arcadium",
+      "Ryan Ross"
+    ],
+    "candidate_sources": {
+      "stadium arcadium": [
+        "noun_chunk"
+      ],
+      "ryan ross": [
+        "noun_chunk",
+        "entity_PERSON"
+      ]
+    }
+  },
+  {
+    "id": 7639,
+    "claim": "A part of Saw (franchise) is Saw II.",
+    "candidates": [
+      "A part",
+      "Saw (franchise",
+      "II"
+    ],
+    "candidate_sources": {
+      "a part": [
+        "noun_chunk"
+      ],
+      "saw (franchise": [
+        "noun_chunk"
+      ],
+      "ii": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 60008,
+    "claim": "\"Artist of the Year\" was a name given to Danny Brown by Metro Times.",
+    "candidates": [
+      "Artist",
+      "the Year",
+      "a name",
+      "Danny Brown",
+      "Metro Times",
+      "Artist of the Year"
+    ],
+    "candidate_sources": {
+      "artist": [
+        "noun_chunk"
+      ],
+      "the year": [
+        "noun_chunk"
+      ],
+      "a name": [
+        "noun_chunk"
+      ],
+      "danny brown": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "metro times": [
+        "noun_chunk",
+        "entity_ORG"
+      ],
+      "artist of the year": [
+        "entity_WORK_OF_ART"
+      ]
+    }
+  },
+  {
+    "id": 30259,
+    "claim": "Life is only applicable to inanimate objects.",
+    "candidates": [
+      "Life",
+      "objects"
+    ],
+    "candidate_sources": {
+      "life": [
+        "noun_chunk"
+      ],
+      "objects": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 174604,
+    "claim": "Artpop had first-week sales of about 500,000 copies.",
+    "candidates": [
+      "Artpop",
+      "first-week sales",
+      "about 500,000 copies"
+    ],
+    "candidate_sources": {
+      "artpop": [
+        "noun_chunk",
+        "entity_ORG"
+      ],
+      "first-week sales": [
+        "noun_chunk"
+      ],
+      "about 500,000 copies": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 188136,
+    "claim": "Stephen Moyer worked with Ron Perlman.",
+    "candidates": [
+      "Stephen Moyer",
+      "Ron Perlman"
+    ],
+    "candidate_sources": {
+      "stephen moyer": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "ron perlman": [
+        "noun_chunk",
+        "entity_PERSON"
+      ]
+    }
+  },
+  {
+    "id": 162035,
+    "claim": "Benjamin Walker (actor) is a thespian.",
+    "candidates": [
+      "Benjamin Walker",
+      "actor",
+      "a thespian"
+    ],
+    "candidate_sources": {
+      "benjamin walker": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "actor": [
+        "noun_chunk"
+      ],
+      "a thespian": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 93173,
+    "claim": "The Fame was released in February 2016.",
+    "candidates": [
+      "The Fame"
+    ],
+    "candidate_sources": {
+      "the fame": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 102789,
+    "claim": "The Burj Khalifa contains 65 escalators.",
+    "candidates": [
+      "The Burj Khalifa",
+      "65 escalators"
+    ],
+    "candidate_sources": {
+      "the burj khalifa": [
+        "noun_chunk"
+      ],
+      "65 escalators": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 187785,
+    "claim": "The Sterile Cuckoo was adapted from a commercial.",
+    "candidates": [
+      "The Sterile Cuckoo",
+      "a commercial"
+    ],
+    "candidate_sources": {
+      "the sterile cuckoo": [
+        "noun_chunk"
+      ],
+      "a commercial": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 143803,
+    "claim": "Diana, Princess of Wales became known as Lady Diana Thatcher.",
+    "candidates": [
+      "Princess",
+      "Wales",
+      "Lady Diana Thatcher",
+      "Diana"
+    ],
+    "candidate_sources": {
+      "princess": [
+        "noun_chunk"
+      ],
+      "wales": [
+        "noun_chunk"
+      ],
+      "lady diana thatcher": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "diana": [
+        "entity_PERSON"
+      ]
+    }
+  },
+  {
+    "id": 220205,
+    "claim": "Raabta (song) is a romantic Hindi song from a movie.",
+    "candidates": [
+      "Raabta",
+      "(song",
+      "a romantic Hindi song",
+      "a movie",
+      "Hindi"
+    ],
+    "candidate_sources": {
+      "raabta": [
+        "noun_chunk"
+      ],
+      "(song": [
+        "noun_chunk"
+      ],
+      "a romantic hindi song": [
+        "noun_chunk"
+      ],
+      "a movie": [
+        "noun_chunk"
+      ],
+      "hindi": [
+        "entity_PERSON"
+      ]
+    }
+  },
+  {
+    "id": 141189,
+    "claim": "Tenacious D ended in 1987.",
+    "candidates": [
+      "Tenacious D"
+    ],
+    "candidate_sources": {
+      "tenacious d": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 125385,
+    "claim": "Cleopatre is one of three corpses.",
+    "candidates": [
+      "Cleopatre",
+      "three corpses"
+    ],
+    "candidate_sources": {
+      "cleopatre": [
+        "noun_chunk"
+      ],
+      "three corpses": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 155531,
+    "claim": "Elizabeth I's mother was 6 feet tall.",
+    "candidates": [
+      "Elizabeth I's mother",
+      "Elizabeth"
+    ],
+    "candidate_sources": {
+      "elizabeth i's mother": [
+        "noun_chunk"
+      ],
+      "elizabeth": [
+        "entity_PERSON"
+      ]
+    }
+  },
+  {
+    "id": 47357,
+    "claim": "Margaret Thatcher implemented policies.",
+    "candidates": [
+      "Margaret Thatcher",
+      "policies"
+    ],
+    "candidate_sources": {
+      "margaret thatcher": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "policies": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 45336,
+    "claim": "Yves Saint Laurent closed in 1961.",
+    "candidates": [
+      "Yves Saint Laurent"
+    ],
+    "candidate_sources": {
+      "yves saint laurent": [
+        "noun_chunk",
+        "entity_ORG"
+      ]
+    }
+  },
+  {
+    "id": 158912,
+    "claim": "Unison (Celine Dion album) was originally released by a Russian record label.",
+    "candidates": [
+      "Unison",
+      "(Celine Dion album",
+      "a Russian record label",
+      "Dion",
+      "Russian"
+    ],
+    "candidate_sources": {
+      "unison": [
+        "noun_chunk",
+        "entity_ORG"
+      ],
+      "(celine dion album": [
+        "noun_chunk"
+      ],
+      "a russian record label": [
+        "noun_chunk"
+      ],
+      "dion": [
+        "entity_PERSON"
+      ],
+      "russian": [
+        "entity_NORP"
+      ]
+    }
+  },
+  {
+    "id": 133434,
+    "claim": "In America, Warcraft was released by a distribution company.",
+    "candidates": [
+      "America",
+      "Warcraft",
+      "a distribution company"
+    ],
+    "candidate_sources": {
+      "america": [
+        "noun_chunk",
+        "entity_GPE"
+      ],
+      "warcraft": [
+        "noun_chunk",
+        "entity_ORG"
+      ],
+      "a distribution company": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 206452,
+    "claim": "Uta Hagan is an American farmer.",
+    "candidates": [
+      "Uta Hagan",
+      "an American farmer",
+      "American"
+    ],
+    "candidate_sources": {
+      "uta hagan": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "an american farmer": [
+        "noun_chunk"
+      ],
+      "american": [
+        "entity_NORP"
+      ]
+    }
+  },
+  {
+    "id": 116870,
+    "claim": "A River Runs Through It has been nominated for an Oscar.",
+    "candidates": [
+      "A River Runs",
+      "It",
+      "an Oscar",
+      "Oscar"
+    ],
+    "candidate_sources": {
+      "a river runs": [
+        "noun_chunk"
+      ],
+      "it": [
+        "noun_chunk"
+      ],
+      "an oscar": [
+        "noun_chunk"
+      ],
+      "oscar": [
+        "entity_WORK_OF_ART"
+      ]
+    }
+  },
+  {
+    "id": 203156,
+    "claim": "Polynesian languages include Tahitian.",
+    "candidates": [
+      "Polynesian languages",
+      "Tahitian",
+      "Polynesian"
+    ],
+    "candidate_sources": {
+      "polynesian languages": [
+        "noun_chunk"
+      ],
+      "tahitian": [
+        "noun_chunk",
+        "entity_NORP"
+      ],
+      "polynesian": [
+        "entity_NORP"
+      ]
+    }
+  },
+  {
+    "id": 186331,
+    "claim": "The Hunchback of Notre Dame kills Quasimodo.",
+    "candidates": [
+      "The Hunchback",
+      "Notre Dame",
+      "Quasimodo"
+    ],
+    "candidate_sources": {
+      "the hunchback": [
+        "noun_chunk"
+      ],
+      "notre dame": [
+        "noun_chunk",
+        "entity_FAC"
+      ],
+      "quasimodo": [
+        "noun_chunk",
+        "entity_PRODUCT"
+      ]
+    }
+  },
+  {
+    "id": 53998,
+    "claim": "The Visigoths converted from Arianism to Nicene Christianity in 589 under Reccared I.",
+    "candidates": [
+      "The Visigoths",
+      "Arianism",
+      "Nicene Christianity",
+      "Reccared I.",
+      "Visigoths",
+      "Arianism to Nicene Christianity"
+    ],
+    "candidate_sources": {
+      "the visigoths": [
+        "noun_chunk"
+      ],
+      "arianism": [
+        "noun_chunk"
+      ],
+      "nicene christianity": [
+        "noun_chunk"
+      ],
+      "reccared i.": [
+        "noun_chunk"
+      ],
+      "visigoths": [
+        "entity_LOC"
+      ],
+      "arianism to nicene christianity": [
+        "entity_ORG"
+      ]
+    }
+  },
+  {
+    "id": 20782,
+    "claim": "John S. McCain Jr. graduated from the U.S. Naval Academy.",
+    "candidates": [
+      "John S. McCain Jr.",
+      "the U.S. Naval Academy"
+    ],
+    "candidate_sources": {
+      "john s. mccain jr.": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "the u.s. naval academy": [
+        "noun_chunk",
+        "entity_ORG"
+      ]
+    }
+  },
+  {
+    "id": 187564,
+    "claim": "Dan Brown wrote a 2003 bestselling novel.",
+    "candidates": [
+      "Dan Brown",
+      "a 2003 bestselling novel"
+    ],
+    "candidate_sources": {
+      "dan brown": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "a 2003 bestselling novel": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 175742,
+    "claim": "The Cry of the Owl is based on a song.",
+    "candidates": [
+      "The Cry",
+      "the Owl",
+      "a song",
+      "The Cry of the Owl"
+    ],
+    "candidate_sources": {
+      "the cry": [
+        "noun_chunk"
+      ],
+      "the owl": [
+        "noun_chunk"
+      ],
+      "a song": [
+        "noun_chunk"
+      ],
+      "the cry of the owl": [
+        "entity_WORK_OF_ART"
+      ]
+    }
+  },
+  {
+    "id": 131250,
+    "claim": "Johann Wolfgang von Goethe failed to publish Hermann and Dorothea.",
+    "candidates": [
+      "Johann Wolfgang von Goethe",
+      "Hermann",
+      "Dorothea"
+    ],
+    "candidate_sources": {
+      "johann wolfgang von goethe": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "hermann": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "dorothea": [
+        "noun_chunk",
+        "entity_PERSON"
+      ]
+    }
+  },
+  {
+    "id": 80478,
+    "claim": "Life applies only to physical entities with integrity.",
+    "candidates": [
+      "Life",
+      "physical entities",
+      "integrity"
+    ],
+    "candidate_sources": {
+      "life": [
+        "noun_chunk"
+      ],
+      "physical entities": [
+        "noun_chunk"
+      ],
+      "integrity": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 12520,
+    "claim": "Bryan Howard died before the first ever Golden Globe ceremony.",
+    "candidates": [
+      "Bryan Howard",
+      "the first ever Golden Globe ceremony",
+      "Golden Globe"
+    ],
+    "candidate_sources": {
+      "bryan howard": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "the first ever golden globe ceremony": [
+        "noun_chunk"
+      ],
+      "golden globe": [
+        "entity_FAC"
+      ]
+    }
+  },
+  {
+    "id": 34924,
+    "claim": "Kenny Chesney's full name is Kenny Clark Chesney.",
+    "candidates": [
+      "Kenny Chesney's full name",
+      "Kenny Clark Chesney",
+      "Kenny Chesney's"
+    ],
+    "candidate_sources": {
+      "kenny chesney's full name": [
+        "noun_chunk"
+      ],
+      "kenny clark chesney": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "kenny chesney's": [
+        "entity_PERSON"
+      ]
+    }
+  },
+  {
+    "id": 55975,
+    "claim": "Derek Hough starred in an American film.",
+    "candidates": [
+      "Derek Hough",
+      "an American film",
+      "American"
+    ],
+    "candidate_sources": {
+      "derek hough": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "an american film": [
+        "noun_chunk"
+      ],
+      "american": [
+        "entity_NORP"
+      ]
+    }
+  },
+  {
+    "id": 80338,
+    "claim": "David Packouz refused to ever be an arms dealer.",
+    "candidates": [
+      "David Packouz",
+      "an arms dealer"
+    ],
+    "candidate_sources": {
+      "david packouz": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "an arms dealer": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 93957,
+    "claim": "San Francisco is where Blue Jasmine took place.",
+    "candidates": [
+      "San Francisco",
+      "Blue Jasmine",
+      "place"
+    ],
+    "candidate_sources": {
+      "san francisco": [
+        "noun_chunk",
+        "entity_GPE"
+      ],
+      "blue jasmine": [
+        "noun_chunk",
+        "entity_ORG"
+      ],
+      "place": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 188642,
+    "claim": "Foot Locker operates in 28 cities worldwide.",
+    "candidates": [
+      "Foot Locker",
+      "28 cities"
+    ],
+    "candidate_sources": {
+      "foot locker": [
+        "noun_chunk",
+        "entity_ORG"
+      ],
+      "28 cities": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 122692,
+    "claim": "The Residenztheater is where Hedda Gabler's world premiere took place.",
+    "candidates": [
+      "The Residenztheater",
+      "Hedda Gabler's world premiere",
+      "place",
+      "Hedda Gabler's"
+    ],
+    "candidate_sources": {
+      "the residenztheater": [
+        "noun_chunk"
+      ],
+      "hedda gabler's world premiere": [
+        "noun_chunk"
+      ],
+      "place": [
+        "noun_chunk"
+      ],
+      "hedda gabler's": [
+        "entity_PERSON"
+      ]
+    }
+  },
+  {
+    "id": 31904,
+    "claim": "Sebastian Vettel works for Red Bull as a race car driver.",
+    "candidates": [
+      "Sebastian Vettel",
+      "Red Bull",
+      "a race car driver"
+    ],
+    "candidate_sources": {
+      "sebastian vettel": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "red bull": [
+        "noun_chunk",
+        "entity_ORG"
+      ],
+      "a race car driver": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 24595,
+    "claim": "One Dance reached number one in the Netherlands.",
+    "candidates": [
+      "One Dance",
+      "number",
+      "the Netherlands",
+      "Dance",
+      "Netherlands"
+    ],
+    "candidate_sources": {
+      "one dance": [
+        "noun_chunk"
+      ],
+      "number": [
+        "noun_chunk"
+      ],
+      "the netherlands": [
+        "noun_chunk"
+      ],
+      "dance": [
+        "entity_ORG"
+      ],
+      "netherlands": [
+        "entity_GPE"
+      ]
+    }
+  },
+  {
+    "id": 132834,
+    "claim": "Gamal Abdel Nasser's business was in the capital of Egypt.",
+    "candidates": [
+      "Gamal Abdel Nasser's business",
+      "the capital",
+      "Egypt",
+      "Gamal Abdel Nasser's"
+    ],
+    "candidate_sources": {
+      "gamal abdel nasser's business": [
+        "noun_chunk"
+      ],
+      "the capital": [
+        "noun_chunk"
+      ],
+      "egypt": [
+        "noun_chunk",
+        "entity_GPE"
+      ],
+      "gamal abdel nasser's": [
+        "entity_PERSON"
+      ]
+    }
+  },
+  {
+    "id": 104808,
+    "claim": "Heroes has had 7 seasons.",
+    "candidates": [
+      "Heroes"
+    ],
+    "candidate_sources": {
+      "heroes": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 119253,
+    "claim": "Robert Palmer (writer) has yet to write anything.",
+    "candidates": [
+      "Robert Palmer",
+      "(writer",
+      "anything"
+    ],
+    "candidate_sources": {
+      "robert palmer": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "(writer": [
+        "noun_chunk"
+      ],
+      "anything": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 26499,
+    "claim": "The Gifted was created by the dark lord.",
+    "candidates": [
+      "The Gifted",
+      "the dark lord",
+      "Gifted"
+    ],
+    "candidate_sources": {
+      "the gifted": [
+        "noun_chunk"
+      ],
+      "the dark lord": [
+        "noun_chunk"
+      ],
+      "gifted": [
+        "entity_ORG"
+      ]
+    }
+  },
+  {
+    "id": 31905,
+    "claim": "Lost lasted from September 22, 2004 to May 23, 2010.",
+    "candidates": [
+      "Lost"
+    ],
+    "candidate_sources": {
+      "lost": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 223283,
+    "claim": "The Baja 1000 had Jeff Gordon as a participant.",
+    "candidates": [
+      "The Baja",
+      "Jeff Gordon",
+      "a participant"
+    ],
+    "candidate_sources": {
+      "the baja": [
+        "noun_chunk"
+      ],
+      "jeff gordon": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "a participant": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 63669,
+    "claim": "Global warming threatens traveling from the increase in floods.",
+    "candidates": [
+      "Global warming",
+      "the increase",
+      "floods"
+    ],
+    "candidate_sources": {
+      "global warming": [
+        "noun_chunk"
+      ],
+      "the increase": [
+        "noun_chunk"
+      ],
+      "floods": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 187780,
+    "claim": "The Sterile Cuckoo was Alan J. Pakula's directorial debut.",
+    "candidates": [
+      "The Sterile Cuckoo",
+      "Alan J. Pakula's directorial debut",
+      "Alan J. Pakula's"
+    ],
+    "candidate_sources": {
+      "the sterile cuckoo": [
+        "noun_chunk"
+      ],
+      "alan j. pakula's directorial debut": [
+        "noun_chunk"
+      ],
+      "alan j. pakula's": [
+        "entity_PERSON"
+      ]
+    }
+  },
+  {
+    "id": 204650,
+    "claim": "Rio's sequel is only called Tiny Mike.",
+    "candidates": [
+      "Rio's sequel",
+      "Tiny Mike",
+      "Rio"
+    ],
+    "candidate_sources": {
+      "rio's sequel": [
+        "noun_chunk"
+      ],
+      "tiny mike": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "rio": [
+        "entity_ORG"
+      ]
+    }
+  },
+  {
+    "id": 28324,
+    "claim": "Muscarinic acetylcholine receptors are actylcholine receptors.",
+    "candidates": [
+      "Muscarinic acetylcholine receptors",
+      "actylcholine receptors"
+    ],
+    "candidate_sources": {
+      "muscarinic acetylcholine receptors": [
+        "noun_chunk"
+      ],
+      "actylcholine receptors": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 177974,
+    "claim": "In some cultures, money is given away instead of candy when Trick-or-Treating.",
+    "candidates": [
+      "some cultures",
+      "money",
+      "candy"
+    ],
+    "candidate_sources": {
+      "some cultures": [
+        "noun_chunk"
+      ],
+      "money": [
+        "noun_chunk"
+      ],
+      "candy": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 152955,
+    "claim": "I Want to Know What Love Is is a single.",
+    "candidates": [
+      "I",
+      "What",
+      "Love"
+    ],
+    "candidate_sources": {
+      "i": [
+        "noun_chunk"
+      ],
+      "what": [
+        "noun_chunk"
+      ],
+      "love": [
+        "noun_chunk",
+        "entity_WORK_OF_ART"
+      ]
+    }
+  },
+  {
+    "id": 140846,
+    "claim": "Shooter is about an expert marksman who tries to stop the assassination of the president.",
+    "candidates": [
+      "Shooter",
+      "an expert marksman",
+      "who",
+      "the assassination",
+      "the president"
+    ],
+    "candidate_sources": {
+      "shooter": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "an expert marksman": [
+        "noun_chunk"
+      ],
+      "who": [
+        "noun_chunk"
+      ],
+      "the assassination": [
+        "noun_chunk"
+      ],
+      "the president": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 173609,
+    "claim": "After its revival in 2009 Hair (musical) won a Tony.",
+    "candidates": [
+      "its revival",
+      "a Tony",
+      "Tony"
+    ],
+    "candidate_sources": {
+      "its revival": [
+        "noun_chunk"
+      ],
+      "a tony": [
+        "noun_chunk"
+      ],
+      "tony": [
+        "entity_PERSON"
+      ]
+    }
+  },
+  {
+    "id": 162427,
+    "claim": "The Suite Life of Zack & Cody was created by John Wayne.",
+    "candidates": [
+      "The Suite Life",
+      "Zack",
+      "Cody",
+      "John Wayne",
+      "The Suite Life of Zack & Cody"
+    ],
+    "candidate_sources": {
+      "the suite life": [
+        "noun_chunk"
+      ],
+      "zack": [
+        "noun_chunk"
+      ],
+      "cody": [
+        "noun_chunk"
+      ],
+      "john wayne": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "the suite life of zack & cody": [
+        "entity_ORG"
+      ]
+    }
+  },
+  {
+    "id": 36308,
+    "claim": "Marco Polo left a chronicle.",
+    "candidates": [
+      "Marco Polo",
+      "a chronicle"
+    ],
+    "candidate_sources": {
+      "marco polo": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "a chronicle": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 42187,
+    "claim": "The horse has grown in size as it evolved.",
+    "candidates": [
+      "The horse",
+      "size",
+      "it"
+    ],
+    "candidate_sources": {
+      "the horse": [
+        "noun_chunk"
+      ],
+      "size": [
+        "noun_chunk"
+      ],
+      "it": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 125095,
+    "claim": "Raven-Symoné appears in Deadwood.",
+    "candidates": [
+      "Raven-Symoné",
+      "Deadwood"
+    ],
+    "candidate_sources": {
+      "raven-symoné": [
+        "noun_chunk",
+        "entity_ORG"
+      ],
+      "deadwood": [
+        "noun_chunk",
+        "entity_GPE"
+      ]
+    }
+  },
+  {
+    "id": 52559,
+    "claim": "The genre of Colombiana is action.",
+    "candidates": [
+      "The genre",
+      "Colombiana",
+      "action"
+    ],
+    "candidate_sources": {
+      "the genre": [
+        "noun_chunk"
+      ],
+      "colombiana": [
+        "noun_chunk",
+        "entity_GPE"
+      ],
+      "action": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 58861,
+    "claim": "Oscar Isaac acted as the superhero Apocalypse.",
+    "candidates": [
+      "Oscar Isaac",
+      "the superhero",
+      "Apocalypse"
+    ],
+    "candidate_sources": {
+      "oscar isaac": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "the superhero": [
+        "noun_chunk"
+      ],
+      "apocalypse": [
+        "noun_chunk",
+        "entity_PRODUCT"
+      ]
+    }
+  },
+  {
+    "id": 153086,
+    "claim": "Macklemore plays chess with Ryan Lewis.",
+    "candidates": [
+      "Macklemore",
+      "chess",
+      "Ryan Lewis"
+    ],
+    "candidate_sources": {
+      "macklemore": [
+        "noun_chunk"
+      ],
+      "chess": [
+        "noun_chunk"
+      ],
+      "ryan lewis": [
+        "noun_chunk",
+        "entity_PERSON"
+      ]
+    }
+  },
+  {
+    "id": 64906,
+    "claim": "Paul Nicholls played Superman.",
+    "candidates": [
+      "Paul Nicholls",
+      "Superman"
+    ],
+    "candidate_sources": {
+      "paul nicholls": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "superman": [
+        "noun_chunk",
+        "entity_FAC"
+      ]
+    }
+  },
+  {
+    "id": 187571,
+    "claim": "Dan Brown published a 2003 bestselling novel.",
+    "candidates": [
+      "Dan Brown",
+      "a 2003 bestselling novel"
+    ],
+    "candidate_sources": {
+      "dan brown": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "a 2003 bestselling novel": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 1916,
+    "claim": "Anna Nicole Smith had a modelling career.",
+    "candidates": [
+      "Anna Nicole Smith",
+      "a modelling career"
+    ],
+    "candidate_sources": {
+      "anna nicole smith": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "a modelling career": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 41745,
+    "claim": "Luke Cage became a \"hero for fire.\"",
+    "candidates": [
+      "Luke Cage",
+      "a \"hero",
+      "fire"
+    ],
+    "candidate_sources": {
+      "luke cage": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "a \"hero": [
+        "noun_chunk"
+      ],
+      "fire": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 111976,
+    "claim": "Yvonne Strahovski worked on an ABC show.",
+    "candidates": [
+      "Yvonne Strahovski",
+      "an ABC show",
+      "ABC"
+    ],
+    "candidate_sources": {
+      "yvonne strahovski": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "an abc show": [
+        "noun_chunk"
+      ],
+      "abc": [
+        "entity_ORG"
+      ]
+    }
+  },
+  {
+    "id": 217104,
+    "claim": "Innovation is often also viewed as the application of better solutions that meet new people.",
+    "candidates": [
+      "Innovation",
+      "the application",
+      "better solutions",
+      "that",
+      "new people"
+    ],
+    "candidate_sources": {
+      "innovation": [
+        "noun_chunk"
+      ],
+      "the application": [
+        "noun_chunk"
+      ],
+      "better solutions": [
+        "noun_chunk"
+      ],
+      "that": [
+        "noun_chunk"
+      ],
+      "new people": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 203618,
+    "claim": "The 1974 crime film The Sugarland Express was scored by Steven Spielberg.",
+    "candidates": [
+      "The 1974 crime film",
+      "The Sugarland Express",
+      "Steven Spielberg"
+    ],
+    "candidate_sources": {
+      "the 1974 crime film": [
+        "noun_chunk"
+      ],
+      "the sugarland express": [
+        "noun_chunk",
+        "entity_ORG"
+      ],
+      "steven spielberg": [
+        "noun_chunk",
+        "entity_PERSON"
+      ]
+    }
+  },
+  {
+    "id": 5666,
+    "claim": "One Flew Over the Cuckoo's Nest won an Academy Award.",
+    "candidates": [
+      "One Flew",
+      "the Cuckoo's Nest",
+      "an Academy Award"
+    ],
+    "candidate_sources": {
+      "one flew": [
+        "noun_chunk"
+      ],
+      "the cuckoo's nest": [
+        "noun_chunk"
+      ],
+      "an academy award": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 140067,
+    "claim": "South Island lacks 23 percent of New Zealand's million inhabitants.",
+    "candidates": [
+      "South Island",
+      "23 percent",
+      "New Zealand's million inhabitants",
+      "New Zealand's"
+    ],
+    "candidate_sources": {
+      "south island": [
+        "noun_chunk",
+        "entity_LOC"
+      ],
+      "23 percent": [
+        "noun_chunk"
+      ],
+      "new zealand's million inhabitants": [
+        "noun_chunk"
+      ],
+      "new zealand's": [
+        "entity_GPE"
+      ]
+    }
+  },
+  {
+    "id": 80075,
+    "claim": "The Columbia River undergoes drainage.",
+    "candidates": [
+      "The Columbia River",
+      "Columbia River"
+    ],
+    "candidate_sources": {
+      "the columbia river": [
+        "noun_chunk"
+      ],
+      "columbia river": [
+        "entity_LOC"
+      ]
+    }
+  },
+  {
+    "id": 73269,
+    "claim": "The SpongeBob SquarePants Movie stars a dog.",
+    "candidates": [
+      "The SpongeBob SquarePants Movie",
+      "a dog"
+    ],
+    "candidate_sources": {
+      "the spongebob squarepants movie": [
+        "noun_chunk"
+      ],
+      "a dog": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 5743,
+    "claim": "Louie (season 1) is an award-winning TV series.",
+    "candidates": [
+      "Louie",
+      "an award-winning TV series"
+    ],
+    "candidate_sources": {
+      "louie": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "an award-winning tv series": [
+        "noun_chunk"
+      ]
+    }
+  },
+  {
+    "id": 110221,
+    "claim": "Knowledge and research in multiple fields is incorporated with Speech recognition.",
+    "candidates": [
+      "Knowledge",
+      "research",
+      "multiple fields",
+      "Speech recognition",
+      "Speech"
+    ],
+    "candidate_sources": {
+      "knowledge": [
+        "noun_chunk"
+      ],
+      "research": [
+        "noun_chunk"
+      ],
+      "multiple fields": [
+        "noun_chunk"
+      ],
+      "speech recognition": [
+        "noun_chunk"
+      ],
+      "speech": [
+        "entity_ORG"
+      ]
+    }
+  },
+  {
+    "id": 28013,
+    "claim": "Noel Fisher acted in Shameless.",
+    "candidates": [
+      "Noel Fisher",
+      "Shameless"
+    ],
+    "candidate_sources": {
+      "noel fisher": [
+        "noun_chunk",
+        "entity_PERSON"
+      ],
+      "shameless": [
+        "noun_chunk",
+        "entity_PERSON"
+      ]
+    }
+  }
+]

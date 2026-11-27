@@ -1,0 +1,1389 @@
+{
+  "method": "Isolated title, context, and combined FTS5 matching",
+  "summary": {
+    "claims_checked": 13,
+    "candidate_tests": 69,
+    "title_matches": 35,
+    "context_matches": 44,
+    "combined_matches": 15
+  },
+  "results": [
+    {
+      "id": 5666,
+      "claim": "One Flew Over the Cuckoo's Nest won an Academy Award.",
+      "results": [
+        {
+          "gold_title": "One Flew Over the Cuckoo's Nest (film)",
+          "gold_page_id": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-film-RRB-",
+          "gold_sentence_id": "5",
+          "gold_sentence": "The film was the second to win all five major Academy Awards -LRB- Best Picture , Actor in Lead Role , Actress in Lead Role , Director , and Screenplay -RRB- following It Happened One Night in 1934 , an accomplishment not repeated until 1991 by The Silence of the Lambs .",
+          "candidate": "One Flew",
+          "phrase_tokens": [
+            "one",
+            "flew"
+          ],
+          "context_terms": [
+            "over",
+            "cuckoo",
+            "nest",
+            "won",
+            "academy",
+            "award"
+          ],
+          "title_match": true,
+          "context_match": true,
+          "combined_match": true
+        },
+        {
+          "gold_title": "One Flew Over the Cuckoo's Nest (film)",
+          "gold_page_id": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-film-RRB-",
+          "gold_sentence_id": "5",
+          "gold_sentence": "The film was the second to win all five major Academy Awards -LRB- Best Picture , Actor in Lead Role , Actress in Lead Role , Director , and Screenplay -RRB- following It Happened One Night in 1934 , an accomplishment not repeated until 1991 by The Silence of the Lambs .",
+          "candidate": "Flew",
+          "phrase_tokens": [
+            "flew"
+          ],
+          "context_terms": [
+            "one",
+            "over",
+            "cuckoo",
+            "nest",
+            "won",
+            "academy",
+            "award"
+          ],
+          "title_match": true,
+          "context_match": true,
+          "combined_match": true
+        },
+        {
+          "gold_title": "One Flew Over the Cuckoo's Nest (film)",
+          "gold_page_id": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-film-RRB-",
+          "gold_sentence_id": "5",
+          "gold_sentence": "The film was the second to win all five major Academy Awards -LRB- Best Picture , Actor in Lead Role , Actress in Lead Role , Director , and Screenplay -RRB- following It Happened One Night in 1934 , an accomplishment not repeated until 1991 by The Silence of the Lambs .",
+          "candidate": "Nest",
+          "phrase_tokens": [
+            "nest"
+          ],
+          "context_terms": [
+            "one",
+            "flew",
+            "over",
+            "cuckoo",
+            "won",
+            "academy",
+            "award"
+          ],
+          "title_match": true,
+          "context_match": true,
+          "combined_match": true
+        },
+        {
+          "gold_title": "One Flew Over the Cuckoo's Nest (film)",
+          "gold_page_id": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-film-RRB-",
+          "gold_sentence_id": "5",
+          "gold_sentence": "The film was the second to win all five major Academy Awards -LRB- Best Picture , Actor in Lead Role , Actress in Lead Role , Director , and Screenplay -RRB- following It Happened One Night in 1934 , an accomplishment not repeated until 1991 by The Silence of the Lambs .",
+          "candidate": "Academy Award",
+          "phrase_tokens": [
+            "academy",
+            "award"
+          ],
+          "context_terms": [
+            "one",
+            "flew",
+            "over",
+            "cuckoo",
+            "nest",
+            "won"
+          ],
+          "title_match": false,
+          "context_match": true,
+          "combined_match": false
+        }
+      ]
+    },
+    {
+      "id": 30259,
+      "claim": "Life is only applicable to inanimate objects.",
+      "results": [
+        {
+          "gold_title": "Life",
+          "gold_page_id": "Life",
+          "gold_sentence_id": "0",
+          "gold_sentence": "Life is a characteristic distinguishing physical entities having biological processes , such as signaling and self-sustaining processes , from those that do not , either because such functions have ceased , or because they never had such functions and are classified as inanimate .",
+          "candidate": "Life",
+          "phrase_tokens": [
+            "life"
+          ],
+          "context_terms": [
+            "only",
+            "applicable",
+            "inanimate",
+            "objects"
+          ],
+          "title_match": true,
+          "context_match": true,
+          "combined_match": true
+        }
+      ]
+    },
+    {
+      "id": 42187,
+      "claim": "The horse has grown in size as it evolved.",
+      "results": [
+        {
+          "gold_title": "Horse",
+          "gold_page_id": "Horse",
+          "gold_sentence_id": "2",
+          "gold_sentence": "The horse has evolved over the past 45 to 55 million years from a small multi-toed creature , Eohippus , into the large , single-toed animal of today .",
+          "candidate": "The horse",
+          "phrase_tokens": [
+            "horse"
+          ],
+          "context_terms": [
+            "grown",
+            "size",
+            "evolved"
+          ],
+          "title_match": false,
+          "context_match": true,
+          "combined_match": false
+        }
+      ]
+    },
+    {
+      "id": 72194,
+      "claim": "Mellila is a city.",
+      "results": [
+        {
+          "gold_title": "Melilla",
+          "gold_page_id": "Melilla",
+          "gold_sentence_id": "0",
+          "gold_sentence": "Melilla -LRB- -LSB- məˈliːjə -RSB- ; -LSB- meˈliʎa -RSB- , -LSB- meˈliʝa -RSB- ; Mřič -LSB- , Maliliyyah -RRB- is a Spanish autonomous city located on the north coast of Africa , sharing a border with Morocco with an area of 12.3 km2 .",
+          "candidate": "Mellila",
+          "phrase_tokens": [
+            "mellila"
+          ],
+          "context_terms": [
+            "city"
+          ],
+          "title_match": false,
+          "context_match": true,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Melilla",
+          "gold_page_id": "Melilla",
+          "gold_sentence_id": "1",
+          "gold_sentence": "Melilla , along with Ceuta , is one of two permanently inhabited Spanish cities in mainland Africa .",
+          "candidate": "Mellila",
+          "phrase_tokens": [
+            "mellila"
+          ],
+          "context_terms": [
+            "city"
+          ],
+          "title_match": false,
+          "context_match": false,
+          "combined_match": false
+        }
+      ]
+    },
+    {
+      "id": 73269,
+      "claim": "The SpongeBob SquarePants Movie stars a dog.",
+      "results": [
+        {
+          "gold_title": "The SpongeBob SquarePants Movie",
+          "gold_page_id": "The_SpongeBob_SquarePants_Movie",
+          "gold_sentence_id": "1",
+          "gold_sentence": "The film was directed by series creator Stephen Hillenburg and starred the series ' cast of Tom Kenny , Bill Fagerbakke , Clancy Brown , Rodger Bumpass and Mr. Lawrence , with guest performances by Scarlett Johansson , Jeffrey Tambor , Alec Baldwin and David Hasselhoff .",
+          "candidate": "The SpongeBob SquarePants Movie",
+          "phrase_tokens": [
+            "spongebob",
+            "squarepants",
+            "movie"
+          ],
+          "context_terms": [
+            "stars",
+            "dog"
+          ],
+          "title_match": true,
+          "context_match": false,
+          "combined_match": false
+        },
+        {
+          "gold_title": "The SpongeBob SquarePants Movie",
+          "gold_page_id": "The_SpongeBob_SquarePants_Movie",
+          "gold_sentence_id": "1",
+          "gold_sentence": "The film was directed by series creator Stephen Hillenburg and starred the series ' cast of Tom Kenny , Bill Fagerbakke , Clancy Brown , Rodger Bumpass and Mr. Lawrence , with guest performances by Scarlett Johansson , Jeffrey Tambor , Alec Baldwin and David Hasselhoff .",
+          "candidate": "SpongeBob SquarePants Movie",
+          "phrase_tokens": [
+            "spongebob",
+            "squarepants",
+            "movie"
+          ],
+          "context_terms": [
+            "stars",
+            "dog"
+          ],
+          "title_match": true,
+          "context_match": false,
+          "combined_match": false
+        }
+      ]
+    },
+    {
+      "id": 79208,
+      "claim": "Arizona is not a part of the United States.",
+      "results": [
+        {
+          "gold_title": "Arizona",
+          "gold_page_id": "Arizona",
+          "gold_sentence_id": "0",
+          "gold_sentence": "Arizona -LRB- -LSB- ɛərᵻˈzoʊnə , _ ærᵻ - -RSB- -RRB- -LRB- Hoozdo Hahoodzo -LSB- xòːztò xɑ̀xòːtsò -RSB- O'odham : Alĭ ṣonak -LSB- ˡaɺi ˡʃonak -RSB- -RRB- is a state in the southwestern region of the United States .",
+          "candidate": "Arizona",
+          "phrase_tokens": [
+            "arizona"
+          ],
+          "context_terms": [
+            "not",
+            "part",
+            "united",
+            "states"
+          ],
+          "title_match": true,
+          "context_match": true,
+          "combined_match": true
+        },
+        {
+          "gold_title": "Arizona",
+          "gold_page_id": "Arizona",
+          "gold_sentence_id": "0",
+          "gold_sentence": "Arizona -LRB- -LSB- ɛərᵻˈzoʊnə , _ ærᵻ - -RSB- -RRB- -LRB- Hoozdo Hahoodzo -LSB- xòːztò xɑ̀xòːtsò -RSB- O'odham : Alĭ ṣonak -LSB- ˡaɺi ˡʃonak -RSB- -RRB- is a state in the southwestern region of the United States .",
+          "candidate": "United States",
+          "phrase_tokens": [
+            "united",
+            "states"
+          ],
+          "context_terms": [
+            "arizona",
+            "not",
+            "part"
+          ],
+          "title_match": false,
+          "context_match": true,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Arizona",
+          "gold_page_id": "Arizona",
+          "gold_sentence_id": "1",
+          "gold_sentence": "It is also part of the Western and the Mountain states .",
+          "candidate": "Arizona",
+          "phrase_tokens": [
+            "arizona"
+          ],
+          "context_terms": [
+            "not",
+            "part",
+            "united",
+            "states"
+          ],
+          "title_match": true,
+          "context_match": true,
+          "combined_match": true
+        },
+        {
+          "gold_title": "Arizona",
+          "gold_page_id": "Arizona",
+          "gold_sentence_id": "1",
+          "gold_sentence": "It is also part of the Western and the Mountain states .",
+          "candidate": "United States",
+          "phrase_tokens": [
+            "united",
+            "states"
+          ],
+          "context_terms": [
+            "arizona",
+            "not",
+            "part"
+          ],
+          "title_match": false,
+          "context_match": true,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Arizona",
+          "gold_page_id": "Arizona",
+          "gold_sentence_id": "15",
+          "gold_sentence": "Southern Arizona is known for its desert climate , with very hot summers and mild winters .",
+          "candidate": "Arizona",
+          "phrase_tokens": [
+            "arizona"
+          ],
+          "context_terms": [
+            "not",
+            "part",
+            "united",
+            "states"
+          ],
+          "title_match": true,
+          "context_match": false,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Arizona",
+          "gold_page_id": "Arizona",
+          "gold_sentence_id": "15",
+          "gold_sentence": "Southern Arizona is known for its desert climate , with very hot summers and mild winters .",
+          "candidate": "United States",
+          "phrase_tokens": [
+            "united",
+            "states"
+          ],
+          "context_terms": [
+            "arizona",
+            "not",
+            "part"
+          ],
+          "title_match": false,
+          "context_match": true,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Arizona",
+          "gold_page_id": "Arizona",
+          "gold_sentence_id": "16",
+          "gold_sentence": "Northern Arizona features forests of pine , Douglas fir , and spruce trees ; the Colorado Plateau ; some mountain ranges -LRB- such as the San Francisco Mountains -RRB- ; as well as large , deep canyons , with much more moderate summer temperatures and significant winter snowfalls .",
+          "candidate": "Arizona",
+          "phrase_tokens": [
+            "arizona"
+          ],
+          "context_terms": [
+            "not",
+            "part",
+            "united",
+            "states"
+          ],
+          "title_match": true,
+          "context_match": false,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Arizona",
+          "gold_page_id": "Arizona",
+          "gold_sentence_id": "16",
+          "gold_sentence": "Northern Arizona features forests of pine , Douglas fir , and spruce trees ; the Colorado Plateau ; some mountain ranges -LRB- such as the San Francisco Mountains -RRB- ; as well as large , deep canyons , with much more moderate summer temperatures and significant winter snowfalls .",
+          "candidate": "United States",
+          "phrase_tokens": [
+            "united",
+            "states"
+          ],
+          "context_terms": [
+            "arizona",
+            "not",
+            "part"
+          ],
+          "title_match": false,
+          "context_match": true,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Arizona",
+          "gold_page_id": "Arizona",
+          "gold_sentence_id": "17",
+          "gold_sentence": "There are ski resorts in the areas of Flagstaff , Alpine , and Tucson .",
+          "candidate": "Arizona",
+          "phrase_tokens": [
+            "arizona"
+          ],
+          "context_terms": [
+            "not",
+            "part",
+            "united",
+            "states"
+          ],
+          "title_match": true,
+          "context_match": false,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Arizona",
+          "gold_page_id": "Arizona",
+          "gold_sentence_id": "17",
+          "gold_sentence": "There are ski resorts in the areas of Flagstaff , Alpine , and Tucson .",
+          "candidate": "United States",
+          "phrase_tokens": [
+            "united",
+            "states"
+          ],
+          "context_terms": [
+            "arizona",
+            "not",
+            "part"
+          ],
+          "title_match": false,
+          "context_match": true,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Arizona",
+          "gold_page_id": "Arizona",
+          "gold_sentence_id": "18",
+          "gold_sentence": "In addition to the Grand Canyon National Park , there are several national forests , national parks , and national monuments .",
+          "candidate": "Arizona",
+          "phrase_tokens": [
+            "arizona"
+          ],
+          "context_terms": [
+            "not",
+            "part",
+            "united",
+            "states"
+          ],
+          "title_match": true,
+          "context_match": false,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Arizona",
+          "gold_page_id": "Arizona",
+          "gold_sentence_id": "18",
+          "gold_sentence": "In addition to the Grand Canyon National Park , there are several national forests , national parks , and national monuments .",
+          "candidate": "United States",
+          "phrase_tokens": [
+            "united",
+            "states"
+          ],
+          "context_terms": [
+            "arizona",
+            "not",
+            "part"
+          ],
+          "title_match": false,
+          "context_match": true,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Arizona",
+          "gold_page_id": "Arizona",
+          "gold_sentence_id": "2",
+          "gold_sentence": "It is the sixth largest and the 14th most populous of the 50 states .",
+          "candidate": "Arizona",
+          "phrase_tokens": [
+            "arizona"
+          ],
+          "context_terms": [
+            "not",
+            "part",
+            "united",
+            "states"
+          ],
+          "title_match": true,
+          "context_match": true,
+          "combined_match": true
+        },
+        {
+          "gold_title": "Arizona",
+          "gold_page_id": "Arizona",
+          "gold_sentence_id": "2",
+          "gold_sentence": "It is the sixth largest and the 14th most populous of the 50 states .",
+          "candidate": "United States",
+          "phrase_tokens": [
+            "united",
+            "states"
+          ],
+          "context_terms": [
+            "arizona",
+            "not",
+            "part"
+          ],
+          "title_match": false,
+          "context_match": true,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Arizona",
+          "gold_page_id": "Arizona",
+          "gold_sentence_id": "21",
+          "gold_sentence": "About one-quarter of the state is made up of Indian reservations that serve as the home of 27 federally recognized Native American tribes , including the Navajo Nation , the largest in the state and the United States , with more than 300,000 citizens .",
+          "candidate": "Arizona",
+          "phrase_tokens": [
+            "arizona"
+          ],
+          "context_terms": [
+            "not",
+            "part",
+            "united",
+            "states"
+          ],
+          "title_match": true,
+          "context_match": true,
+          "combined_match": true
+        },
+        {
+          "gold_title": "Arizona",
+          "gold_page_id": "Arizona",
+          "gold_sentence_id": "21",
+          "gold_sentence": "About one-quarter of the state is made up of Indian reservations that serve as the home of 27 federally recognized Native American tribes , including the Navajo Nation , the largest in the state and the United States , with more than 300,000 citizens .",
+          "candidate": "United States",
+          "phrase_tokens": [
+            "united",
+            "states"
+          ],
+          "context_terms": [
+            "arizona",
+            "not",
+            "part"
+          ],
+          "title_match": false,
+          "context_match": true,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Arizona",
+          "gold_page_id": "Arizona",
+          "gold_sentence_id": "22",
+          "gold_sentence": "Although federal law gave all Native Americans the right to vote in 1924 , Arizona excluded those living on reservations from voting until its state Supreme Court ruled in 1948 in favor of Native American plaintiffs .",
+          "candidate": "Arizona",
+          "phrase_tokens": [
+            "arizona"
+          ],
+          "context_terms": [
+            "not",
+            "part",
+            "united",
+            "states"
+          ],
+          "title_match": true,
+          "context_match": false,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Arizona",
+          "gold_page_id": "Arizona",
+          "gold_sentence_id": "22",
+          "gold_sentence": "Although federal law gave all Native Americans the right to vote in 1924 , Arizona excluded those living on reservations from voting until its state Supreme Court ruled in 1948 in favor of Native American plaintiffs .",
+          "candidate": "United States",
+          "phrase_tokens": [
+            "united",
+            "states"
+          ],
+          "context_terms": [
+            "arizona",
+            "not",
+            "part"
+          ],
+          "title_match": false,
+          "context_match": true,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Arizona",
+          "gold_page_id": "Arizona",
+          "gold_sentence_id": "3",
+          "gold_sentence": "Its capital and largest city is Phoenix .",
+          "candidate": "Arizona",
+          "phrase_tokens": [
+            "arizona"
+          ],
+          "context_terms": [
+            "not",
+            "part",
+            "united",
+            "states"
+          ],
+          "title_match": true,
+          "context_match": false,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Arizona",
+          "gold_page_id": "Arizona",
+          "gold_sentence_id": "3",
+          "gold_sentence": "Its capital and largest city is Phoenix .",
+          "candidate": "United States",
+          "phrase_tokens": [
+            "united",
+            "states"
+          ],
+          "context_terms": [
+            "arizona",
+            "not",
+            "part"
+          ],
+          "title_match": false,
+          "context_match": true,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Arizona",
+          "gold_page_id": "Arizona",
+          "gold_sentence_id": "4",
+          "gold_sentence": "Arizona is one of the Four Corners states .",
+          "candidate": "Arizona",
+          "phrase_tokens": [
+            "arizona"
+          ],
+          "context_terms": [
+            "not",
+            "part",
+            "united",
+            "states"
+          ],
+          "title_match": true,
+          "context_match": true,
+          "combined_match": true
+        },
+        {
+          "gold_title": "Arizona",
+          "gold_page_id": "Arizona",
+          "gold_sentence_id": "4",
+          "gold_sentence": "Arizona is one of the Four Corners states .",
+          "candidate": "United States",
+          "phrase_tokens": [
+            "united",
+            "states"
+          ],
+          "context_terms": [
+            "arizona",
+            "not",
+            "part"
+          ],
+          "title_match": false,
+          "context_match": true,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Arizona",
+          "gold_page_id": "Arizona",
+          "gold_sentence_id": "9",
+          "gold_sentence": "Arizona is the 48th state and last of the contiguous states to be admitted to the Union , achieving statehood on February 14 , 1912 .",
+          "candidate": "Arizona",
+          "phrase_tokens": [
+            "arizona"
+          ],
+          "context_terms": [
+            "not",
+            "part",
+            "united",
+            "states"
+          ],
+          "title_match": true,
+          "context_match": true,
+          "combined_match": true
+        },
+        {
+          "gold_title": "Arizona",
+          "gold_page_id": "Arizona",
+          "gold_sentence_id": "9",
+          "gold_sentence": "Arizona is the 48th state and last of the contiguous states to be admitted to the Union , achieving statehood on February 14 , 1912 .",
+          "candidate": "United States",
+          "phrase_tokens": [
+            "united",
+            "states"
+          ],
+          "context_terms": [
+            "arizona",
+            "not",
+            "part"
+          ],
+          "title_match": false,
+          "context_match": true,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Western United States",
+          "gold_page_id": "Western_United_States",
+          "gold_sentence_id": "0",
+          "gold_sentence": "The Western United States , commonly referred to as the American West , the Far West , or simply the West , traditionally refers to the region comprising the westernmost states of the United States .",
+          "candidate": "Arizona",
+          "phrase_tokens": [
+            "arizona"
+          ],
+          "context_terms": [
+            "not",
+            "part",
+            "united",
+            "states"
+          ],
+          "title_match": false,
+          "context_match": true,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Western United States",
+          "gold_page_id": "Western_United_States",
+          "gold_sentence_id": "0",
+          "gold_sentence": "The Western United States , commonly referred to as the American West , the Far West , or simply the West , traditionally refers to the region comprising the westernmost states of the United States .",
+          "candidate": "United States",
+          "phrase_tokens": [
+            "united",
+            "states"
+          ],
+          "context_terms": [
+            "arizona",
+            "not",
+            "part"
+          ],
+          "title_match": true,
+          "context_match": false,
+          "combined_match": false
+        },
+        {
+          "gold_title": "List of U.S. states and territories by area",
+          "gold_page_id": "List_of_U.S._states_and_territories_by_area",
+          "gold_sentence_id": "0",
+          "gold_sentence": "This is a complete list of the states of the United States and its major territories ordered by total area , land area , and water area .",
+          "candidate": "Arizona",
+          "phrase_tokens": [
+            "arizona"
+          ],
+          "context_terms": [
+            "not",
+            "part",
+            "united",
+            "states"
+          ],
+          "title_match": false,
+          "context_match": true,
+          "combined_match": false
+        },
+        {
+          "gold_title": "List of U.S. states and territories by area",
+          "gold_page_id": "List_of_U.S._states_and_territories_by_area",
+          "gold_sentence_id": "0",
+          "gold_sentence": "This is a complete list of the states of the United States and its major territories ordered by total area , land area , and water area .",
+          "candidate": "United States",
+          "phrase_tokens": [
+            "united",
+            "states"
+          ],
+          "context_terms": [
+            "arizona",
+            "not",
+            "part"
+          ],
+          "title_match": false,
+          "context_match": false,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Phoenix, Arizona",
+          "gold_page_id": "Phoenix,_Arizona",
+          "gold_sentence_id": "0",
+          "gold_sentence": "Phoenix -LRB- -LSB- ˈfiːnᵻks -RSB- -RRB- is the capital and most populous city of the U.S. state of Arizona .",
+          "candidate": "Arizona",
+          "phrase_tokens": [
+            "arizona"
+          ],
+          "context_terms": [
+            "not",
+            "part",
+            "united",
+            "states"
+          ],
+          "title_match": true,
+          "context_match": false,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Phoenix, Arizona",
+          "gold_page_id": "Phoenix,_Arizona",
+          "gold_sentence_id": "0",
+          "gold_sentence": "Phoenix -LRB- -LSB- ˈfiːnᵻks -RSB- -RRB- is the capital and most populous city of the U.S. state of Arizona .",
+          "candidate": "United States",
+          "phrase_tokens": [
+            "united",
+            "states"
+          ],
+          "context_terms": [
+            "arizona",
+            "not",
+            "part"
+          ],
+          "title_match": false,
+          "context_match": true,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Four Corners",
+          "gold_page_id": "Four_Corners",
+          "gold_sentence_id": "0",
+          "gold_sentence": "The Four Corners is a region of the United States consisting of the southwestern corner of Colorado , southeastern corner of Utah , northeastern corner of Arizona , and northwestern corner of New Mexico .",
+          "candidate": "Arizona",
+          "phrase_tokens": [
+            "arizona"
+          ],
+          "context_terms": [
+            "not",
+            "part",
+            "united",
+            "states"
+          ],
+          "title_match": false,
+          "context_match": true,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Four Corners",
+          "gold_page_id": "Four_Corners",
+          "gold_sentence_id": "0",
+          "gold_sentence": "The Four Corners is a region of the United States consisting of the southwestern corner of Colorado , southeastern corner of Utah , northeastern corner of Arizona , and northwestern corner of New Mexico .",
+          "candidate": "United States",
+          "phrase_tokens": [
+            "united",
+            "states"
+          ],
+          "context_terms": [
+            "arizona",
+            "not",
+            "part"
+          ],
+          "title_match": false,
+          "context_match": true,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Contiguous United States",
+          "gold_page_id": "Contiguous_United_States",
+          "gold_sentence_id": "0",
+          "gold_sentence": "The contiguous United States consists of the 48 adjoining U.S. states plus Washington , D.C. -LRB- federal district -RRB- , on the continent of North America .",
+          "candidate": "Arizona",
+          "phrase_tokens": [
+            "arizona"
+          ],
+          "context_terms": [
+            "not",
+            "part",
+            "united",
+            "states"
+          ],
+          "title_match": false,
+          "context_match": true,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Contiguous United States",
+          "gold_page_id": "Contiguous_United_States",
+          "gold_sentence_id": "0",
+          "gold_sentence": "The contiguous United States consists of the 48 adjoining U.S. states plus Washington , D.C. -LRB- federal district -RRB- , on the continent of North America .",
+          "candidate": "United States",
+          "phrase_tokens": [
+            "united",
+            "states"
+          ],
+          "context_terms": [
+            "arizona",
+            "not",
+            "part"
+          ],
+          "title_match": true,
+          "context_match": false,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Southern Arizona",
+          "gold_page_id": "Southern_Arizona",
+          "gold_sentence_id": "0",
+          "gold_sentence": "Southern Arizona is a region of the United States comprising the southernmost portion of the State of Arizona .",
+          "candidate": "Arizona",
+          "phrase_tokens": [
+            "arizona"
+          ],
+          "context_terms": [
+            "not",
+            "part",
+            "united",
+            "states"
+          ],
+          "title_match": true,
+          "context_match": true,
+          "combined_match": true
+        },
+        {
+          "gold_title": "Southern Arizona",
+          "gold_page_id": "Southern_Arizona",
+          "gold_sentence_id": "0",
+          "gold_sentence": "Southern Arizona is a region of the United States comprising the southernmost portion of the State of Arizona .",
+          "candidate": "United States",
+          "phrase_tokens": [
+            "united",
+            "states"
+          ],
+          "context_terms": [
+            "arizona",
+            "not",
+            "part"
+          ],
+          "title_match": false,
+          "context_match": true,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Northern Arizona",
+          "gold_page_id": "Northern_Arizona",
+          "gold_sentence_id": "0",
+          "gold_sentence": "Northern Arizona is an unofficial , colloquially-defined region of the U.S. state of Arizona .",
+          "candidate": "Arizona",
+          "phrase_tokens": [
+            "arizona"
+          ],
+          "context_terms": [
+            "not",
+            "part",
+            "united",
+            "states"
+          ],
+          "title_match": true,
+          "context_match": false,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Northern Arizona",
+          "gold_page_id": "Northern_Arizona",
+          "gold_sentence_id": "0",
+          "gold_sentence": "Northern Arizona is an unofficial , colloquially-defined region of the U.S. state of Arizona .",
+          "candidate": "United States",
+          "phrase_tokens": [
+            "united",
+            "states"
+          ],
+          "context_terms": [
+            "arizona",
+            "not",
+            "part"
+          ],
+          "title_match": false,
+          "context_match": true,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Alpine, Arizona",
+          "gold_page_id": "Alpine,_Arizona",
+          "gold_sentence_id": "0",
+          "gold_sentence": "Alpine is an unincorporated community and census-designated place in Apache County , Arizona , United States , in Bush Valley in the east central part of the state .",
+          "candidate": "Arizona",
+          "phrase_tokens": [
+            "arizona"
+          ],
+          "context_terms": [
+            "not",
+            "part",
+            "united",
+            "states"
+          ],
+          "title_match": true,
+          "context_match": true,
+          "combined_match": true
+        },
+        {
+          "gold_title": "Alpine, Arizona",
+          "gold_page_id": "Alpine,_Arizona",
+          "gold_sentence_id": "0",
+          "gold_sentence": "Alpine is an unincorporated community and census-designated place in Apache County , Arizona , United States , in Bush Valley in the east central part of the state .",
+          "candidate": "United States",
+          "phrase_tokens": [
+            "united",
+            "states"
+          ],
+          "context_terms": [
+            "arizona",
+            "not",
+            "part"
+          ],
+          "title_match": false,
+          "context_match": true,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Grand Canyon",
+          "gold_page_id": "Grand_Canyon",
+          "gold_sentence_id": "0",
+          "gold_sentence": "The Grand Canyon -LRB- Hopi : Ongtupqa ; Wi : kaʼi : la , Navajo : Tsékooh Hatsoh , Spanish : Gran Cañón -RRB- is a steep-sided canyon carved by the Colorado River in the U.S. state of Arizona in North America .",
+          "candidate": "Arizona",
+          "phrase_tokens": [
+            "arizona"
+          ],
+          "context_terms": [
+            "not",
+            "part",
+            "united",
+            "states"
+          ],
+          "title_match": false,
+          "context_match": false,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Grand Canyon",
+          "gold_page_id": "Grand_Canyon",
+          "gold_sentence_id": "0",
+          "gold_sentence": "The Grand Canyon -LRB- Hopi : Ongtupqa ; Wi : kaʼi : la , Navajo : Tsékooh Hatsoh , Spanish : Gran Cañón -RRB- is a steep-sided canyon carved by the Colorado River in the U.S. state of Arizona in North America .",
+          "candidate": "United States",
+          "phrase_tokens": [
+            "united",
+            "states"
+          ],
+          "context_terms": [
+            "arizona",
+            "not",
+            "part"
+          ],
+          "title_match": false,
+          "context_match": true,
+          "combined_match": false
+        },
+        {
+          "gold_title": "U.S. state",
+          "gold_page_id": "U.S._state",
+          "gold_sentence_id": "0",
+          "gold_sentence": "A U.S. state is a constituent political entity of the United States of America .",
+          "candidate": "Arizona",
+          "phrase_tokens": [
+            "arizona"
+          ],
+          "context_terms": [
+            "not",
+            "part",
+            "united",
+            "states"
+          ],
+          "title_match": false,
+          "context_match": true,
+          "combined_match": false
+        },
+        {
+          "gold_title": "U.S. state",
+          "gold_page_id": "U.S._state",
+          "gold_sentence_id": "0",
+          "gold_sentence": "A U.S. state is a constituent political entity of the United States of America .",
+          "candidate": "United States",
+          "phrase_tokens": [
+            "united",
+            "states"
+          ],
+          "context_terms": [
+            "arizona",
+            "not",
+            "part"
+          ],
+          "title_match": false,
+          "context_match": false,
+          "combined_match": false
+        }
+      ]
+    },
+    {
+      "id": 96740,
+      "claim": "Cleopatre is rarely one of three operas.",
+      "results": [
+        {
+          "gold_title": "Cléopâtre",
+          "gold_page_id": "Cléopâtre",
+          "gold_sentence_id": "4",
+          "gold_sentence": "Cléopâtre is one of three operas by Massenet to be premiered posthumously ; the others are Panurge -LRB- 1913 -RRB- and Amadis -LRB- 1922 -RRB- .",
+          "candidate": "Cleopatre",
+          "phrase_tokens": [
+            "cleopatre"
+          ],
+          "context_terms": [
+            "rarely",
+            "one",
+            "three",
+            "operas"
+          ],
+          "title_match": true,
+          "context_match": true,
+          "combined_match": true
+        }
+      ]
+    },
+    {
+      "id": 111976,
+      "claim": "Yvonne Strahovski worked on an ABC show.",
+      "results": [
+        {
+          "gold_title": "Yvonne Strahovski",
+          "gold_page_id": "Yvonne_Strahovski",
+          "gold_sentence_id": "4",
+          "gold_sentence": "Strahovski 's other notable works include Lego : The Adventures of Clutch Powers -LRB- 2010 -RRB- , Killer Elite -LRB- 2011 -RRB- , I , Frankenstein -LRB- 2014 -RRB- , The Astronaut Wives Club -LRB- 2015 -RRB- , and Manhattan Night -LRB- 2016 -RRB- .",
+          "candidate": "Yvonne Strahovski",
+          "phrase_tokens": [
+            "yvonne",
+            "strahovski"
+          ],
+          "context_terms": [
+            "worked",
+            "abc",
+            "show"
+          ],
+          "title_match": true,
+          "context_match": false,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Yvonne Strahovski",
+          "gold_page_id": "Yvonne_Strahovski",
+          "gold_sentence_id": "4",
+          "gold_sentence": "Strahovski 's other notable works include Lego : The Adventures of Clutch Powers -LRB- 2010 -RRB- , Killer Elite -LRB- 2011 -RRB- , I , Frankenstein -LRB- 2014 -RRB- , The Astronaut Wives Club -LRB- 2015 -RRB- , and Manhattan Night -LRB- 2016 -RRB- .",
+          "candidate": "ABC",
+          "phrase_tokens": [
+            "abc"
+          ],
+          "context_terms": [
+            "yvonne",
+            "strahovski",
+            "worked",
+            "show"
+          ],
+          "title_match": false,
+          "context_match": true,
+          "combined_match": false
+        },
+        {
+          "gold_title": "The Astronaut Wives Club",
+          "gold_page_id": "The_Astronaut_Wives_Club",
+          "gold_sentence_id": "0",
+          "gold_sentence": "The Astronaut Wives Club is an American period drama television series developed by Stephanie Savage for ABC .",
+          "candidate": "Yvonne Strahovski",
+          "phrase_tokens": [
+            "yvonne",
+            "strahovski"
+          ],
+          "context_terms": [
+            "worked",
+            "abc",
+            "show"
+          ],
+          "title_match": false,
+          "context_match": true,
+          "combined_match": false
+        },
+        {
+          "gold_title": "The Astronaut Wives Club",
+          "gold_page_id": "The_Astronaut_Wives_Club",
+          "gold_sentence_id": "0",
+          "gold_sentence": "The Astronaut Wives Club is an American period drama television series developed by Stephanie Savage for ABC .",
+          "candidate": "ABC",
+          "phrase_tokens": [
+            "abc"
+          ],
+          "context_terms": [
+            "yvonne",
+            "strahovski",
+            "worked",
+            "show"
+          ],
+          "title_match": false,
+          "context_match": false,
+          "combined_match": false
+        }
+      ]
+    },
+    {
+      "id": 121472,
+      "claim": "Golf is played in a place.",
+      "results": [
+        {
+          "gold_title": "Golf",
+          "gold_page_id": "Golf",
+          "gold_sentence_id": "4",
+          "gold_sentence": "The game is played on a course with an arranged progression of 18 holes .",
+          "candidate": "Golf",
+          "phrase_tokens": [
+            "golf"
+          ],
+          "context_terms": [
+            "played",
+            "place"
+          ],
+          "title_match": true,
+          "context_match": true,
+          "combined_match": true
+        }
+      ]
+    },
+    {
+      "id": 125385,
+      "claim": "Cleopatre is one of three corpses.",
+      "results": [
+        {
+          "gold_title": "Cléopâtre",
+          "gold_page_id": "Cléopâtre",
+          "gold_sentence_id": "0",
+          "gold_sentence": "Cléopâtre is an opera in four acts by Jules Massenet to a French libretto by Louis Payen .",
+          "candidate": "Cleopatre",
+          "phrase_tokens": [
+            "cleopatre"
+          ],
+          "context_terms": [
+            "one",
+            "three",
+            "corpses"
+          ],
+          "title_match": true,
+          "context_match": false,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Cléopâtre",
+          "gold_page_id": "Cléopâtre",
+          "gold_sentence_id": "1",
+          "gold_sentence": "It was first performed at the Opéra de Monte-Carlo on 23 February 1914 , nearly two years after Massenet 's death .",
+          "candidate": "Cleopatre",
+          "phrase_tokens": [
+            "cleopatre"
+          ],
+          "context_terms": [
+            "one",
+            "three",
+            "corpses"
+          ],
+          "title_match": true,
+          "context_match": false,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Cléopâtre",
+          "gold_page_id": "Cléopâtre",
+          "gold_sentence_id": "4",
+          "gold_sentence": "Cléopâtre is one of three operas by Massenet to be premiered posthumously ; the others are Panurge -LRB- 1913 -RRB- and Amadis -LRB- 1922 -RRB- .",
+          "candidate": "Cleopatre",
+          "phrase_tokens": [
+            "cleopatre"
+          ],
+          "context_terms": [
+            "one",
+            "three",
+            "corpses"
+          ],
+          "title_match": true,
+          "context_match": true,
+          "combined_match": true
+        },
+        {
+          "gold_title": "Cléopâtre",
+          "gold_page_id": "Cléopâtre",
+          "gold_sentence_id": "5",
+          "gold_sentence": "The piece has seen limited revival since its premiere and has a modest modern recording history .",
+          "candidate": "Cleopatre",
+          "phrase_tokens": [
+            "cleopatre"
+          ],
+          "context_terms": [
+            "one",
+            "three",
+            "corpses"
+          ],
+          "title_match": true,
+          "context_match": false,
+          "combined_match": false
+        }
+      ]
+    },
+    {
+      "id": 141189,
+      "claim": "Tenacious D ended in 1987.",
+      "results": [
+        {
+          "gold_title": "Tenacious D",
+          "gold_page_id": "Tenacious_D",
+          "gold_sentence_id": "0",
+          "gold_sentence": "Tenacious D is an American comedy rock duo that was formed in Los Angeles , California in 1994 .",
+          "candidate": "Tenacious D",
+          "phrase_tokens": [
+            "tenacious"
+          ],
+          "context_terms": [
+            "ended",
+            "1987"
+          ],
+          "title_match": true,
+          "context_match": false,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Tenacious D",
+          "gold_page_id": "Tenacious_D",
+          "gold_sentence_id": "1",
+          "gold_sentence": "Composed of lead vocalist and guitarist Jack Black and lead guitarist and vocalist Kyle Gass , the band has released three albums -- Tenacious D -LRB- 2001 -RRB- , The Pick of Destiny -LRB- 2006 -RRB- and Rize of the Fenix -LRB- 2012 -RRB- .",
+          "candidate": "Tenacious D",
+          "phrase_tokens": [
+            "tenacious"
+          ],
+          "context_terms": [
+            "ended",
+            "1987"
+          ],
+          "title_match": true,
+          "context_match": false,
+          "combined_match": false
+        }
+      ]
+    },
+    {
+      "id": 164101,
+      "claim": "Annie is a movie.",
+      "results": [
+        {
+          "gold_title": "Annie (2014 film)",
+          "gold_page_id": "Annie_-LRB-2014_film-RRB-",
+          "gold_sentence_id": "0",
+          "gold_sentence": "Annie is a 2014 American musical comedy-drama film directed by Will Gluck and produced by Village Roadshow Pictures and Will Smith 's Overbrook Entertainment for Sony Pictures ' Columbia Pictures .",
+          "candidate": "Annie",
+          "phrase_tokens": [
+            "annie"
+          ],
+          "context_terms": [
+            "movie"
+          ],
+          "title_match": true,
+          "context_match": false,
+          "combined_match": false
+        }
+      ]
+    },
+    {
+      "id": 165666,
+      "claim": "Tom Baker is from Georgia.",
+      "results": [
+        {
+          "gold_title": "Tom Baker (English actor)",
+          "gold_page_id": "Tom_Baker_-LRB-English_actor-RRB-",
+          "gold_sentence_id": "0",
+          "gold_sentence": "Thomas Stewart `` Tom '' Baker -LRB- born 20 January 1934 -RRB- is an English actor .",
+          "candidate": "Tom Baker",
+          "phrase_tokens": [
+            "tom",
+            "baker"
+          ],
+          "context_terms": [
+            "georgia"
+          ],
+          "title_match": true,
+          "context_match": false,
+          "combined_match": false
+        },
+        {
+          "gold_title": "Tom Baker (English actor)",
+          "gold_page_id": "Tom_Baker_-LRB-English_actor-RRB-",
+          "gold_sentence_id": "0",
+          "gold_sentence": "Thomas Stewart `` Tom '' Baker -LRB- born 20 January 1934 -RRB- is an English actor .",
+          "candidate": "Georgia",
+          "phrase_tokens": [
+            "georgia"
+          ],
+          "context_terms": [
+            "tom",
+            "baker"
+          ],
+          "title_match": false,
+          "context_match": true,
+          "combined_match": false
+        }
+      ]
+    }
+  ]
+}

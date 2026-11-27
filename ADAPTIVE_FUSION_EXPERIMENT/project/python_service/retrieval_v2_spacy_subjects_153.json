@@ -1,0 +1,2659 @@
+[
+  {
+    "id": 204647,
+    "claim": "Rio's sequel was released on April 11, 2012.",
+    "old_phrases": [
+      "rio's sequel"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Rio's sequel",
+        "root": "sequel",
+        "root_pos": "NOUN",
+        "proper_nouns": [
+          "Rio"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 149697,
+    "claim": "John DiMaggio did a voice-over role in a series created by Alex Hirsch.",
+    "old_phrases": [
+      "john dimaggio did a voice-over role in a series created by alex hirsch"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "John DiMaggio",
+        "root": "DiMaggio",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "John",
+          "DiMaggio"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 61504,
+    "claim": "Yale University's alumni doesn't include heads of state.",
+    "old_phrases": [
+      "yale university's alumni doesn't include heads of state"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Yale University's alumni",
+        "root": "alumni",
+        "root_pos": "NOUN",
+        "proper_nouns": [
+          "Yale",
+          "University"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 152021,
+    "claim": "Penguin Books had zero impact on publishing in the 1930s.",
+    "old_phrases": [
+      "penguin books had zero impact on publishing in the 1930s"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Penguin Books",
+        "root": "Books",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Penguin",
+          "Books"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 202040,
+    "claim": "Tamerlan Tsarnaev had a sister.",
+    "old_phrases": [
+      "tamerlan tsarnaev had a sister"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Tamerlan Tsarnaev",
+        "root": "Tsarnaev",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Tamerlan",
+          "Tsarnaev"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 212309,
+    "claim": "Mary-Kate Olsen and Ashley Olsen are also known as the Olsen twins.",
+    "old_phrases": [
+      "mary-kate olsen and ashley olsen"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Mary-Kate Olsen and Ashley Olsen",
+        "root": "Olsen",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Mary",
+          "Kate",
+          "Olsen",
+          "Ashley",
+          "Olsen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 25739,
+    "claim": "Jamie Lee Curtis' father is Tony Curtis.",
+    "old_phrases": [
+      "jamie lee curtis' father"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Jamie Lee Curtis' father",
+        "root": "father",
+        "root_pos": "NOUN",
+        "proper_nouns": [
+          "Jamie",
+          "Lee",
+          "Curtis"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5578,
+    "claim": "Australia (2008 film) production took place in Kununurra.",
+    "old_phrases": [
+      "australia (2008 film) production took place in kununurra"
+    ],
+    "subjects": []
+  },
+  {
+    "id": 131625,
+    "claim": "Amancio Ortega owns a retail company.",
+    "old_phrases": [
+      "amancio ortega owns a retail company"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Amancio Ortega",
+        "root": "Ortega",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Amancio",
+          "Ortega"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 20115,
+    "claim": "Simon Cowell burns down charities.",
+    "old_phrases": [
+      "simon cowell burns down charities"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Simon Cowell",
+        "root": "Cowell",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Simon",
+          "Cowell"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 89471,
+    "claim": "Personality is affected by the development of thoughts.",
+    "old_phrases": [
+      "Personality"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Personality",
+        "root": "Personality",
+        "root_pos": "NOUN",
+        "proper_nouns": []
+      }
+    ]
+  },
+  {
+    "id": 184099,
+    "claim": "Ernest Medina played a role in a Vietnam War mass murder.",
+    "old_phrases": [
+      "ernest medina played a role in a vietnam war mass murder"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Ernest Medina",
+        "root": "Medina",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Ernest",
+          "Medina"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 89493,
+    "claim": "Touchscreens are used in Japan.",
+    "old_phrases": [
+      "Touchscreens"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Touchscreens",
+        "root": "Touchscreens",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Touchscreens"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 226859,
+    "claim": "Jenna Jameson only worked as a professional actress.",
+    "old_phrases": [
+      "jenna jameson only worked as a professional actress"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Jenna Jameson",
+        "root": "Jameson",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Jenna",
+          "Jameson"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 135113,
+    "claim": "The Raven (2012 film) was released in the United States on April 27, 2012.",
+    "old_phrases": [
+      "raven (2012 film)"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "The Raven (2012 film",
+        "root": "film",
+        "root_pos": "NOUN",
+        "proper_nouns": [
+          "Raven"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 46873,
+    "claim": "Joni Mitchell released her final album in 2007.",
+    "old_phrases": [
+      "joni mitchell released her final album in 2007"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Joni Mitchell",
+        "root": "Mitchell",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Joni",
+          "Mitchell"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 189874,
+    "claim": "Augutus Prew's mother was a clothing designer.",
+    "old_phrases": [
+      "augutus prew's mother"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Augutus Prew's mother",
+        "root": "mother",
+        "root_pos": "NOUN",
+        "proper_nouns": [
+          "Augutus",
+          "Prew"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 8550,
+    "claim": "The Mirny (sloop-of-war) was commanded by a person.",
+    "old_phrases": [
+      "mirny (sloop-of-war)"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "The Mirny",
+        "root": "Mirny",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Mirny"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 149990,
+    "claim": "Janelle Monáe's full name is Janelle Monáe Sokolowski.",
+    "old_phrases": [
+      "janelle monáe's full name"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Janelle Monáe's full name",
+        "root": "name",
+        "root_pos": "NOUN",
+        "proper_nouns": [
+          "Janelle",
+          "Monáe"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 143046,
+    "claim": "Henry Cavill played Superman.",
+    "old_phrases": [
+      "henry cavill played superman"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Henry Cavill",
+        "root": "Cavill",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Henry",
+          "Cavill"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 103005,
+    "claim": "Wish Upon did not star Ryan Phillipe.",
+    "old_phrases": [
+      "wish upon did not star ryan phillipe"
+    ],
+    "subjects": []
+  },
+  {
+    "id": 200262,
+    "claim": "Quentin Tarantino's original screenplay was the basis for the film Natural Born Killers.",
+    "old_phrases": [
+      "quentin tarantino's original screenplay"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Quentin Tarantino's original screenplay",
+        "root": "screenplay",
+        "root_pos": "NOUN",
+        "proper_nouns": [
+          "Quentin",
+          "Tarantino"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 188646,
+    "claim": "Foot Locker's headquarters are in Mobile, Alabama.",
+    "old_phrases": [
+      "foot locker's headquarters"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Foot Locker's headquarters",
+        "root": "headquarters",
+        "root_pos": "NOUN",
+        "proper_nouns": [
+          "Foot",
+          "Locker"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 145041,
+    "claim": "The House of the Spirits is about the life of a young lady named Clara during the military dictatorship in Algeria.",
+    "old_phrases": [
+      "house of the spirits"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "The House",
+        "root": "House",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "House"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 79921,
+    "claim": "Exotic Birds opened in America.",
+    "old_phrases": [
+      "exotic birds opened in america"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Exotic Birds",
+        "root": "Birds",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Exotic",
+          "Birds"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 205105,
+    "claim": "Gaius Julius Caesar died in May of 85 BC.",
+    "old_phrases": [
+      "gaius julius caesar died in may of 85 bc"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Gaius Julius Caesar",
+        "root": "Caesar",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Gaius",
+          "Julius",
+          "Caesar"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 171905,
+    "claim": "Research is funded privately or federally.",
+    "old_phrases": [
+      "Research"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Research",
+        "root": "Research",
+        "root_pos": "NOUN",
+        "proper_nouns": []
+      }
+    ]
+  },
+  {
+    "id": 135459,
+    "claim": "Jarhead, a 2005 Grammy-winning R&B album, was produced by Sam Mendes.",
+    "old_phrases": [
+      "jarhead, a 2005 grammy-winning r&b album,"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Jarhead",
+        "root": "Jarhead",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Jarhead"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 90981,
+    "claim": "Lucy Hale works in the entertainment industry.",
+    "old_phrases": [
+      "lucy hale works in the entertainment industry"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Lucy Hale",
+        "root": "Hale",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Lucy",
+          "Hale"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 24204,
+    "claim": "Pink is an actress.",
+    "old_phrases": [
+      "Pink"
+    ],
+    "subjects": []
+  },
+  {
+    "id": 50074,
+    "claim": "The Tenth Doctor travels alone in The End of Time.",
+    "old_phrases": [
+      "tenth doctor travels alone in the end of time"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "The Tenth Doctor",
+        "root": "Doctor",
+        "root_pos": "NOUN",
+        "proper_nouns": []
+      }
+    ]
+  },
+  {
+    "id": 219172,
+    "claim": "Species distribution can be understood through factors such as continental drift and extinction.",
+    "old_phrases": [
+      "species distribution can be understood through factors such as continental drift and extinction"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Species distribution",
+        "root": "distribution",
+        "root_pos": "NOUN",
+        "proper_nouns": []
+      }
+    ]
+  },
+  {
+    "id": 79208,
+    "claim": "Arizona is not a part of the United States.",
+    "old_phrases": [
+      "Arizona"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Arizona",
+        "root": "Arizona",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Arizona"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 148755,
+    "claim": "Humphrey Bogart received an award nomination.",
+    "old_phrases": [
+      "humphrey bogart received an award nomination"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Humphrey Bogart",
+        "root": "Bogart",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Humphrey",
+          "Bogart"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 124862,
+    "claim": "How to Train Your Dragon 2 used old animation software.",
+    "old_phrases": [
+      "how to train your dragon 2 used old animation software"
+    ],
+    "subjects": []
+  },
+  {
+    "id": 20603,
+    "claim": "Yemen does not have an area of 203,850 square miles.",
+    "old_phrases": [
+      "Yemen"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Yemen",
+        "root": "Yemen",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Yemen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 109831,
+    "claim": "Wolfgang Amadeus Mozart had at least two sons.",
+    "old_phrases": [
+      "wolfgang amadeus mozart had at least two sons"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Wolfgang Amadeus Mozart",
+        "root": "Mozart",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Wolfgang",
+          "Amadeus",
+          "Mozart"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 194734,
+    "claim": "L. Ron Hubbard spent the last years of his life on his ranch.",
+    "old_phrases": [
+      "l. ron hubbard spent the last years of his life on his ranch"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "L. Ron Hubbard",
+        "root": "Hubbard",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "L.",
+          "Ron",
+          "Hubbard"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 121645,
+    "claim": "Billboard Dad stars Ashley and Mary-Kate Olsen.",
+    "old_phrases": [
+      "billboard dad stars ashley and mary-kate olsen"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Billboard Dad",
+        "root": "Dad",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Billboard",
+          "Dad"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 88301,
+    "claim": "The third James Bond film directed by John Glen is A View to a Kill.",
+    "old_phrases": [
+      "third james bond film directed by john glen"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "The third James Bond film",
+        "root": "film",
+        "root_pos": "NOUN",
+        "proper_nouns": [
+          "James",
+          "Bond"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1076,
+    "claim": "James Jones missed the finals once.",
+    "old_phrases": [
+      "james jones missed the finals once"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "James Jones",
+        "root": "Jones",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "James",
+          "Jones"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 168612,
+    "claim": "The Thin Red Line (1998 film) features a performance by Sean Penn.",
+    "old_phrases": [
+      "thin red line (1998 film) features a performance by sean penn"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "The Thin Red Line",
+        "root": "Line",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Thin",
+          "Red",
+          "Line"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 51247,
+    "claim": "SummerSlam closed in Brooklyn.",
+    "old_phrases": [
+      "summerslam closed in brooklyn"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "SummerSlam",
+        "root": "SummerSlam",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "SummerSlam"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 90458,
+    "claim": "Hermit crabs belong to the superfamily the Incredibles.",
+    "old_phrases": [
+      "hermit crabs belong to the superfamily the incredibles"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Hermit crabs",
+        "root": "crabs",
+        "root_pos": "NOUN",
+        "proper_nouns": [
+          "Hermit"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 218471,
+    "claim": "The Hanford Site contributes to the LIGO Hanford Observatory.",
+    "old_phrases": [
+      "hanford site contributes to the ligo hanford observatory"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "The Hanford Site",
+        "root": "Site",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Hanford",
+          "Site"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 211848,
+    "claim": "See.SZA.Run only incorporates archaic urban genres.",
+    "old_phrases": [
+      "see.sza.run only incorporates archaic urban genres"
+    ],
+    "subjects": []
+  },
+  {
+    "id": 108352,
+    "claim": "Nate Diaz declined to ever compete in World Extreme Cagefighting.",
+    "old_phrases": [
+      "nate diaz declined to ever compete in world extreme cagefighting"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Nate Diaz",
+        "root": "Diaz",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Nate",
+          "Diaz"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 108203,
+    "claim": "Private sexual oppression is a reason for human trafficking.",
+    "old_phrases": [
+      "private sexual oppression"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Private sexual oppression",
+        "root": "oppression",
+        "root_pos": "NOUN",
+        "proper_nouns": []
+      }
+    ]
+  },
+  {
+    "id": 44075,
+    "claim": "Creatures with backbones have ovaries.",
+    "old_phrases": [
+      "creatures with backbones"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Creatures",
+        "root": "Creatures",
+        "root_pos": "NOUN",
+        "proper_nouns": []
+      }
+    ]
+  },
+  {
+    "id": 16025,
+    "claim": "Duane Chapman's full name is not Duane Lee \"Dog\" Chapman I.",
+    "old_phrases": [
+      "duane chapman's full name"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Duane Chapman's full name",
+        "root": "name",
+        "root_pos": "NOUN",
+        "proper_nouns": [
+          "Duane",
+          "Chapman"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 200034,
+    "claim": "Boxing Helena received critical praise from American critics.",
+    "old_phrases": [
+      "boxing helena received critical praise from american critics"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Boxing Helena",
+        "root": "Helena",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Helena"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 225277,
+    "claim": "Brian De Palma directs television but has yet to direct film.",
+    "old_phrases": [
+      "brian de palma directs television but"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Brian De Palma",
+        "root": "Palma",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Brian",
+          "De",
+          "Palma"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 165666,
+    "claim": "Tom Baker is from Georgia.",
+    "old_phrases": [
+      "tom baker"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Tom Baker",
+        "root": "Baker",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Tom",
+          "Baker"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 22441,
+    "claim": "Richard Kuklinski committed crimes.",
+    "old_phrases": [
+      "richard kuklinski committed crimes"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Richard Kuklinski",
+        "root": "Kuklinski",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Richard",
+          "Kuklinski"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 157131,
+    "claim": "Scream incorporates acting by only five actors.",
+    "old_phrases": [
+      "scream incorporates acting by only five actors"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Scream",
+        "root": "Scream",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Scream"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 161570,
+    "claim": "Baz Luhrmann's film Australia is an epic historical romantic drama from 2001.",
+    "old_phrases": [
+      "baz luhrmann's film australia"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Baz Luhrmann's film",
+        "root": "film",
+        "root_pos": "NOUN",
+        "proper_nouns": [
+          "Baz",
+          "Luhrmann"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 130747,
+    "claim": "Salman Rushdie published a novel in Scotland.",
+    "old_phrases": [
+      "salman rushdie published a novel in scotland"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Salman Rushdie",
+        "root": "Rushdie",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Salman",
+          "Rushdie"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 24298,
+    "claim": "Sabbir Khan directed a film starring Indian actress Dolly Parton.",
+    "old_phrases": [
+      "sabbir khan directed a film starring indian actress dolly parton"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Sabbir Khan",
+        "root": "Khan",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Sabbir",
+          "Khan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 90455,
+    "claim": "Nero's death sparked a brief period of world wars.",
+    "old_phrases": [
+      "nero's death sparked a brief period of world wars"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Nero's death",
+        "root": "death",
+        "root_pos": "NOUN",
+        "proper_nouns": [
+          "Nero"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 146288,
+    "claim": "Ekta Kapoor directed Kumkum Bhagya.",
+    "old_phrases": [
+      "ekta kapoor directed kumkum bhagya"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Ekta Kapoor",
+        "root": "Kapoor",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Ekta",
+          "Kapoor"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 187778,
+    "claim": "The Sterile Cuckoo was adapted from a novel written by an American father.",
+    "old_phrases": [
+      "sterile cuckoo"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "The Sterile Cuckoo",
+        "root": "Cuckoo",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Sterile",
+          "Cuckoo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 133748,
+    "claim": "The Bassoon King has a subtitle.",
+    "old_phrases": [
+      "bassoon king"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "The Bassoon King",
+        "root": "King",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Bassoon",
+          "King"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 132818,
+    "claim": "Pharrell Williams makes drums.",
+    "old_phrases": [
+      "pharrell williams makes drums"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Pharrell Williams",
+        "root": "Williams",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Pharrell",
+          "Williams"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 55157,
+    "claim": "Ekta Kapoor worked on an Indian soap opera that was canceled before airing.",
+    "old_phrases": [
+      "ekta kapoor worked on an indian soap opera that"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Ekta Kapoor",
+        "root": "Kapoor",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Ekta",
+          "Kapoor"
+        ]
+      },
+      {
+        "full_chunk": "that",
+        "root": "that",
+        "root_pos": "PRON",
+        "proper_nouns": []
+      }
+    ]
+  },
+  {
+    "id": 180578,
+    "claim": "Swordfish (film) is a film that is about a type of person.",
+    "old_phrases": [
+      "swordfish (film)"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Swordfish",
+        "root": "Swordfish",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Swordfish"
+        ]
+      },
+      {
+        "full_chunk": "that",
+        "root": "that",
+        "root_pos": "PRON",
+        "proper_nouns": []
+      }
+    ]
+  },
+  {
+    "id": 27564,
+    "claim": "The Dark Tower has remained unadapted to film.",
+    "old_phrases": [
+      "dark tower"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "The Dark Tower",
+        "root": "Tower",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Dark",
+          "Tower"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 107554,
+    "claim": "Five major windstorms have hit Stanley Park in the past 100 years.",
+    "old_phrases": [
+      "five major windstorms"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Five major windstorms",
+        "root": "windstorms",
+        "root_pos": "NOUN",
+        "proper_nouns": []
+      }
+    ]
+  },
+  {
+    "id": 164101,
+    "claim": "Annie is a movie.",
+    "old_phrases": [
+      "Annie"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Annie",
+        "root": "Annie",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Annie"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 179105,
+    "claim": "Fritz Lang directed the film The Good German.",
+    "old_phrases": [
+      "fritz lang directed the film the good german"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Fritz Lang",
+        "root": "Lang",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Fritz",
+          "Lang"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 16996,
+    "claim": "Solanum contains the horse nettles.",
+    "old_phrases": [
+      "solanum contains the horse nettles"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Solanum",
+        "root": "Solanum",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Solanum"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 46059,
+    "claim": "An exampled of a folk hero was Bhagat Singh.",
+    "old_phrases": [
+      "exampled of a folk hero"
+    ],
+    "subjects": []
+  },
+  {
+    "id": 100757,
+    "claim": "Janet Leigh sang \"I'm Not Sorry.\"",
+    "old_phrases": [
+      "janet leigh sang \"i'm not sorry.\""
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Janet Leigh",
+        "root": "Leigh",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Janet",
+          "Leigh"
+        ]
+      },
+      {
+        "full_chunk": "I",
+        "root": "I",
+        "root_pos": "PRON",
+        "proper_nouns": []
+      }
+    ]
+  },
+  {
+    "id": 54915,
+    "claim": "The Airbus A380 entered commercial service on October 25, 2017.",
+    "old_phrases": [
+      "airbus a380 entered commercial service on october 25, 2017"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "The Airbus A380",
+        "root": "A380",
+        "root_pos": "NOUN",
+        "proper_nouns": [
+          "Airbus"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 121472,
+    "claim": "Golf is played in a place.",
+    "old_phrases": [
+      "Golf"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Golf",
+        "root": "Golf",
+        "root_pos": "NOUN",
+        "proper_nouns": []
+      }
+    ]
+  },
+  {
+    "id": 26839,
+    "claim": "Hedda Gabler's world premiere took place at the Battle of Hastings.",
+    "old_phrases": [
+      "hedda gabler's world premiere took place at the battle of hastings"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Hedda Gabler's world premiere",
+        "root": "premiere",
+        "root_pos": "NOUN",
+        "proper_nouns": [
+          "Hedda",
+          "Gabler"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 111474,
+    "claim": "Nate Diaz competed in New York.",
+    "old_phrases": [
+      "nate diaz competed in new york"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Nate Diaz",
+        "root": "Diaz",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Nate",
+          "Diaz"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 72194,
+    "claim": "Mellila is a city.",
+    "old_phrases": [
+      "Mellila"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Mellila",
+        "root": "Mellila",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Mellila"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 96740,
+    "claim": "Cleopatre is rarely one of three operas.",
+    "old_phrases": [
+      "Cleopatre"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Cleopatre",
+        "root": "Cleopatre",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Cleopatre"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 142717,
+    "claim": "A person who was born in August discovered Uranium-235.",
+    "old_phrases": [
+      "person who"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "A person",
+        "root": "person",
+        "root_pos": "NOUN",
+        "proper_nouns": []
+      },
+      {
+        "full_chunk": "who",
+        "root": "who",
+        "root_pos": "PRON",
+        "proper_nouns": []
+      }
+    ]
+  },
+  {
+    "id": 72090,
+    "claim": "Rick Ross had nothing to do with the creation of Hood Billionaire.",
+    "old_phrases": [
+      "rick ross had nothing to"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Rick Ross",
+        "root": "Ross",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Rick",
+          "Ross"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 209089,
+    "claim": "Stadium Arcadium featured Ryan Ross.",
+    "old_phrases": [
+      "stadium arcadium featured ryan ross"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Stadium Arcadium",
+        "root": "Arcadium",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Stadium",
+          "Arcadium"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 7639,
+    "claim": "A part of Saw (franchise) is Saw II.",
+    "old_phrases": [
+      "part of saw (franchise)"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "A part",
+        "root": "part",
+        "root_pos": "NOUN",
+        "proper_nouns": []
+      }
+    ]
+  },
+  {
+    "id": 60008,
+    "claim": "\"Artist of the Year\" was a name given to Danny Brown by Metro Times.",
+    "old_phrases": [
+      "\"artist of the year\""
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Artist",
+        "root": "Artist",
+        "root_pos": "NOUN",
+        "proper_nouns": []
+      }
+    ]
+  },
+  {
+    "id": 30259,
+    "claim": "Life is only applicable to inanimate objects.",
+    "old_phrases": [
+      "Life"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Life",
+        "root": "Life",
+        "root_pos": "NOUN",
+        "proper_nouns": []
+      }
+    ]
+  },
+  {
+    "id": 174604,
+    "claim": "Artpop had first-week sales of about 500,000 copies.",
+    "old_phrases": [
+      "artpop had first-week sales of about 500,000 copies"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Artpop",
+        "root": "Artpop",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Artpop"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 188136,
+    "claim": "Stephen Moyer worked with Ron Perlman.",
+    "old_phrases": [
+      "stephen moyer worked with ron perlman"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Stephen Moyer",
+        "root": "Moyer",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Stephen",
+          "Moyer"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 162035,
+    "claim": "Benjamin Walker (actor) is a thespian.",
+    "old_phrases": [
+      "benjamin walker (actor)"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Benjamin Walker",
+        "root": "Walker",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Benjamin",
+          "Walker"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 93173,
+    "claim": "The Fame was released in February 2016.",
+    "old_phrases": [
+      "Fame"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "The Fame",
+        "root": "Fame",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Fame"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 102789,
+    "claim": "The Burj Khalifa contains 65 escalators.",
+    "old_phrases": [
+      "burj khalifa contains 65 escalators"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "The Burj Khalifa",
+        "root": "Khalifa",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Burj",
+          "Khalifa"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 187785,
+    "claim": "The Sterile Cuckoo was adapted from a commercial.",
+    "old_phrases": [
+      "sterile cuckoo"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "The Sterile Cuckoo",
+        "root": "Cuckoo",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Sterile",
+          "Cuckoo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 143803,
+    "claim": "Diana, Princess of Wales became known as Lady Diana Thatcher.",
+    "old_phrases": [
+      "diana, princess of wales became known as lady diana thatcher"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Princess",
+        "root": "Princess",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Princess"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 220205,
+    "claim": "Raabta (song) is a romantic Hindi song from a movie.",
+    "old_phrases": [
+      "raabta (song)"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Raabta",
+        "root": "Raabta",
+        "root_pos": "NOUN",
+        "proper_nouns": []
+      }
+    ]
+  },
+  {
+    "id": 141189,
+    "claim": "Tenacious D ended in 1987.",
+    "old_phrases": [
+      "tenacious d ended in 1987"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Tenacious D",
+        "root": "D",
+        "root_pos": "NOUN",
+        "proper_nouns": []
+      }
+    ]
+  },
+  {
+    "id": 125385,
+    "claim": "Cleopatre is one of three corpses.",
+    "old_phrases": [
+      "Cleopatre"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Cleopatre",
+        "root": "Cleopatre",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Cleopatre"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 155531,
+    "claim": "Elizabeth I's mother was 6 feet tall.",
+    "old_phrases": [
+      "elizabeth i's mother"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Elizabeth I's mother",
+        "root": "mother",
+        "root_pos": "NOUN",
+        "proper_nouns": [
+          "Elizabeth",
+          "I"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 47357,
+    "claim": "Margaret Thatcher implemented policies.",
+    "old_phrases": [
+      "margaret thatcher implemented policies"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Margaret Thatcher",
+        "root": "Thatcher",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Margaret",
+          "Thatcher"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 45336,
+    "claim": "Yves Saint Laurent closed in 1961.",
+    "old_phrases": [
+      "yves saint laurent closed in 1961"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Yves Saint Laurent",
+        "root": "Laurent",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Yves",
+          "Saint",
+          "Laurent"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 158912,
+    "claim": "Unison (Celine Dion album) was originally released by a Russian record label.",
+    "old_phrases": [
+      "unison (celine dion album)"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Unison",
+        "root": "Unison",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Unison"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 133434,
+    "claim": "In America, Warcraft was released by a distribution company.",
+    "old_phrases": [
+      "in america, warcraft"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Warcraft",
+        "root": "Warcraft",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Warcraft"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 206452,
+    "claim": "Uta Hagan is an American farmer.",
+    "old_phrases": [
+      "uta hagan"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Uta Hagan",
+        "root": "Hagan",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Uta",
+          "Hagan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 116870,
+    "claim": "A River Runs Through It has been nominated for an Oscar.",
+    "old_phrases": [
+      "river runs through it"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "A River Runs",
+        "root": "Runs",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "River",
+          "Runs"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 203156,
+    "claim": "Polynesian languages include Tahitian.",
+    "old_phrases": [
+      "polynesian languages include tahitian"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Polynesian languages",
+        "root": "languages",
+        "root_pos": "NOUN",
+        "proper_nouns": []
+      }
+    ]
+  },
+  {
+    "id": 186331,
+    "claim": "The Hunchback of Notre Dame kills Quasimodo.",
+    "old_phrases": [
+      "hunchback of notre dame kills quasimodo"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "The Hunchback",
+        "root": "Hunchback",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Hunchback"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 53998,
+    "claim": "The Visigoths converted from Arianism to Nicene Christianity in 589 under Reccared I.",
+    "old_phrases": [
+      "visigoths converted from arianism to nicene christianity in 589 under reccared i"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "The Visigoths",
+        "root": "Visigoths",
+        "root_pos": "NOUN",
+        "proper_nouns": []
+      }
+    ]
+  },
+  {
+    "id": 20782,
+    "claim": "John S. McCain Jr. graduated from the U.S. Naval Academy.",
+    "old_phrases": [
+      "john s. mccain jr. graduated from the u.s. naval academy"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "John S. McCain Jr.",
+        "root": "Jr.",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "John",
+          "S.",
+          "McCain",
+          "Jr."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 187564,
+    "claim": "Dan Brown wrote a 2003 bestselling novel.",
+    "old_phrases": [
+      "dan brown wrote a 2003 bestselling novel"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Dan Brown",
+        "root": "Brown",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Dan",
+          "Brown"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 175742,
+    "claim": "The Cry of the Owl is based on a song.",
+    "old_phrases": [
+      "cry of the owl"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "The Cry",
+        "root": "Cry",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Cry"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 131250,
+    "claim": "Johann Wolfgang von Goethe failed to publish Hermann and Dorothea.",
+    "old_phrases": [
+      "johann wolfgang von goethe failed to publish hermann and dorothea"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Johann Wolfgang von Goethe",
+        "root": "Goethe",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Johann",
+          "Wolfgang",
+          "von",
+          "Goethe"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 80478,
+    "claim": "Life applies only to physical entities with integrity.",
+    "old_phrases": [
+      "life applies only to physical entities with integrity"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Life",
+        "root": "Life",
+        "root_pos": "NOUN",
+        "proper_nouns": []
+      }
+    ]
+  },
+  {
+    "id": 12520,
+    "claim": "Bryan Howard died before the first ever Golden Globe ceremony.",
+    "old_phrases": [
+      "bryan howard died before the first ever golden globe ceremony"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Bryan Howard",
+        "root": "Howard",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Bryan",
+          "Howard"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 34924,
+    "claim": "Kenny Chesney's full name is Kenny Clark Chesney.",
+    "old_phrases": [
+      "kenny chesney's full name"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Kenny Chesney's full name",
+        "root": "name",
+        "root_pos": "NOUN",
+        "proper_nouns": [
+          "Kenny",
+          "Chesney"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 55975,
+    "claim": "Derek Hough starred in an American film.",
+    "old_phrases": [
+      "derek hough starred in an american film"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Derek Hough",
+        "root": "Hough",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Derek",
+          "Hough"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 80338,
+    "claim": "David Packouz refused to ever be an arms dealer.",
+    "old_phrases": [
+      "david packouz refused to ever be an arms dealer"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "David Packouz",
+        "root": "Packouz",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "David",
+          "Packouz"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 93957,
+    "claim": "San Francisco is where Blue Jasmine took place.",
+    "old_phrases": [
+      "san francisco"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "San Francisco",
+        "root": "Francisco",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "San",
+          "Francisco"
+        ]
+      },
+      {
+        "full_chunk": "Blue Jasmine",
+        "root": "Jasmine",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Blue",
+          "Jasmine"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 188642,
+    "claim": "Foot Locker operates in 28 cities worldwide.",
+    "old_phrases": [
+      "foot locker operates in 28 cities worldwide"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Foot Locker",
+        "root": "Locker",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Foot",
+          "Locker"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 122692,
+    "claim": "The Residenztheater is where Hedda Gabler's world premiere took place.",
+    "old_phrases": [
+      "Residenztheater"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "The Residenztheater",
+        "root": "Residenztheater",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Residenztheater"
+        ]
+      },
+      {
+        "full_chunk": "Hedda Gabler's world premiere",
+        "root": "premiere",
+        "root_pos": "NOUN",
+        "proper_nouns": [
+          "Hedda",
+          "Gabler"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 31904,
+    "claim": "Sebastian Vettel works for Red Bull as a race car driver.",
+    "old_phrases": [
+      "sebastian vettel works for red bull as a race car driver"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Sebastian Vettel",
+        "root": "Vettel",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Sebastian",
+          "Vettel"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 24595,
+    "claim": "One Dance reached number one in the Netherlands.",
+    "old_phrases": [
+      "one dance reached number one in the netherlands"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "One Dance",
+        "root": "Dance",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Dance"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 132834,
+    "claim": "Gamal Abdel Nasser's business was in the capital of Egypt.",
+    "old_phrases": [
+      "gamal abdel nasser's business"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Gamal Abdel Nasser's business",
+        "root": "business",
+        "root_pos": "NOUN",
+        "proper_nouns": [
+          "Gamal",
+          "Abdel",
+          "Nasser"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 104808,
+    "claim": "Heroes has had 7 seasons.",
+    "old_phrases": [
+      "Heroes"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Heroes",
+        "root": "Heroes",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Heroes"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 119253,
+    "claim": "Robert Palmer (writer) has yet to write anything.",
+    "old_phrases": [
+      "robert palmer (writer)"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Robert Palmer",
+        "root": "Palmer",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Robert",
+          "Palmer"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 26499,
+    "claim": "The Gifted was created by the dark lord.",
+    "old_phrases": [
+      "Gifted"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "The Gifted",
+        "root": "Gifted",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Gifted"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 31905,
+    "claim": "Lost lasted from September 22, 2004 to May 23, 2010.",
+    "old_phrases": [
+      "lost lasted from september 22, 2004 to may 23, 2010"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Lost",
+        "root": "Lost",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Lost"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 223283,
+    "claim": "The Baja 1000 had Jeff Gordon as a participant.",
+    "old_phrases": [
+      "baja 1000 had jeff gordon as a participant"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "The Baja",
+        "root": "Baja",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Baja"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 63669,
+    "claim": "Global warming threatens traveling from the increase in floods.",
+    "old_phrases": [
+      "global warming threatens traveling from the increase in floods"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Global warming",
+        "root": "warming",
+        "root_pos": "NOUN",
+        "proper_nouns": []
+      }
+    ]
+  },
+  {
+    "id": 187780,
+    "claim": "The Sterile Cuckoo was Alan J. Pakula's directorial debut.",
+    "old_phrases": [
+      "sterile cuckoo"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "The Sterile Cuckoo",
+        "root": "Cuckoo",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Sterile",
+          "Cuckoo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 204650,
+    "claim": "Rio's sequel is only called Tiny Mike.",
+    "old_phrases": [
+      "rio's sequel"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Rio's sequel",
+        "root": "sequel",
+        "root_pos": "NOUN",
+        "proper_nouns": [
+          "Rio"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 28324,
+    "claim": "Muscarinic acetylcholine receptors are actylcholine receptors.",
+    "old_phrases": [
+      "muscarinic acetylcholine receptors"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Muscarinic acetylcholine receptors",
+        "root": "receptors",
+        "root_pos": "NOUN",
+        "proper_nouns": []
+      }
+    ]
+  },
+  {
+    "id": 177974,
+    "claim": "In some cultures, money is given away instead of candy when Trick-or-Treating.",
+    "old_phrases": [
+      "in some cultures, money"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "money",
+        "root": "money",
+        "root_pos": "NOUN",
+        "proper_nouns": []
+      }
+    ]
+  },
+  {
+    "id": 152955,
+    "claim": "I Want to Know What Love Is is a single.",
+    "old_phrases": [
+      "i want to know what love"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "I",
+        "root": "I",
+        "root_pos": "PRON",
+        "proper_nouns": []
+      },
+      {
+        "full_chunk": "Love",
+        "root": "Love",
+        "root_pos": "NOUN",
+        "proper_nouns": []
+      }
+    ]
+  },
+  {
+    "id": 140846,
+    "claim": "Shooter is about an expert marksman who tries to stop the assassination of the president.",
+    "old_phrases": [
+      "Shooter"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Shooter",
+        "root": "Shooter",
+        "root_pos": "NOUN",
+        "proper_nouns": []
+      },
+      {
+        "full_chunk": "who",
+        "root": "who",
+        "root_pos": "PRON",
+        "proper_nouns": []
+      }
+    ]
+  },
+  {
+    "id": 173609,
+    "claim": "After its revival in 2009 Hair (musical) won a Tony.",
+    "old_phrases": [
+      "after its revival in 2009 hair (musical) won a tony"
+    ],
+    "subjects": []
+  },
+  {
+    "id": 162427,
+    "claim": "The Suite Life of Zack & Cody was created by John Wayne.",
+    "old_phrases": [
+      "suite life of zack & cody"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "The Suite Life",
+        "root": "Life",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Suite",
+          "Life"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 36308,
+    "claim": "Marco Polo left a chronicle.",
+    "old_phrases": [
+      "marco polo left a chronicle"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Marco Polo",
+        "root": "Polo",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Marco",
+          "Polo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 42187,
+    "claim": "The horse has grown in size as it evolved.",
+    "old_phrases": [
+      "horse"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "The horse",
+        "root": "horse",
+        "root_pos": "NOUN",
+        "proper_nouns": []
+      },
+      {
+        "full_chunk": "it",
+        "root": "it",
+        "root_pos": "PRON",
+        "proper_nouns": []
+      }
+    ]
+  },
+  {
+    "id": 125095,
+    "claim": "Raven-Symoné appears in Deadwood.",
+    "old_phrases": [
+      "raven-symoné appears in deadwood"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Raven-Symoné",
+        "root": "Symoné",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Symoné"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 52559,
+    "claim": "The genre of Colombiana is action.",
+    "old_phrases": [
+      "genre of colombiana"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "The genre",
+        "root": "genre",
+        "root_pos": "NOUN",
+        "proper_nouns": []
+      }
+    ]
+  },
+  {
+    "id": 58861,
+    "claim": "Oscar Isaac acted as the superhero Apocalypse.",
+    "old_phrases": [
+      "oscar isaac acted as the superhero apocalypse"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Oscar Isaac",
+        "root": "Isaac",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Oscar",
+          "Isaac"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 153086,
+    "claim": "Macklemore plays chess with Ryan Lewis.",
+    "old_phrases": [
+      "macklemore plays chess with ryan lewis"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Macklemore",
+        "root": "Macklemore",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Macklemore"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 64906,
+    "claim": "Paul Nicholls played Superman.",
+    "old_phrases": [
+      "paul nicholls played superman"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Paul Nicholls",
+        "root": "Nicholls",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Paul",
+          "Nicholls"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 187571,
+    "claim": "Dan Brown published a 2003 bestselling novel.",
+    "old_phrases": [
+      "dan brown published a 2003 bestselling novel"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Dan Brown",
+        "root": "Brown",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Dan",
+          "Brown"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1916,
+    "claim": "Anna Nicole Smith had a modelling career.",
+    "old_phrases": [
+      "anna nicole smith had a modelling career"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Anna Nicole Smith",
+        "root": "Smith",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Anna",
+          "Nicole",
+          "Smith"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 41745,
+    "claim": "Luke Cage became a \"hero for fire.\"",
+    "old_phrases": [
+      "luke cage became a \"hero for fire.\""
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Luke Cage",
+        "root": "Cage",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Luke",
+          "Cage"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 111976,
+    "claim": "Yvonne Strahovski worked on an ABC show.",
+    "old_phrases": [
+      "yvonne strahovski worked on an abc show"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Yvonne Strahovski",
+        "root": "Strahovski",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Yvonne",
+          "Strahovski"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 217104,
+    "claim": "Innovation is often also viewed as the application of better solutions that meet new people.",
+    "old_phrases": [
+      "Innovation"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Innovation",
+        "root": "Innovation",
+        "root_pos": "NOUN",
+        "proper_nouns": []
+      },
+      {
+        "full_chunk": "that",
+        "root": "that",
+        "root_pos": "PRON",
+        "proper_nouns": []
+      }
+    ]
+  },
+  {
+    "id": 203618,
+    "claim": "The 1974 crime film The Sugarland Express was scored by Steven Spielberg.",
+    "old_phrases": [
+      "1974 crime film the sugarland express"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "The 1974 crime film",
+        "root": "film",
+        "root_pos": "NOUN",
+        "proper_nouns": []
+      },
+      {
+        "full_chunk": "The Sugarland Express",
+        "root": "Express",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Sugarland",
+          "Express"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5666,
+    "claim": "One Flew Over the Cuckoo's Nest won an Academy Award.",
+    "old_phrases": [
+      "one flew over the cuckoo's nest won an academy award"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "One Flew",
+        "root": "Flew",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Flew"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 140067,
+    "claim": "South Island lacks 23 percent of New Zealand's million inhabitants.",
+    "old_phrases": [
+      "south island lacks 23 percent of new zealand's million inhabitants"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "South Island",
+        "root": "Island",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "South",
+          "Island"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 80075,
+    "claim": "The Columbia River undergoes drainage.",
+    "old_phrases": [
+      "columbia river undergoes drainage"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "The Columbia River",
+        "root": "River",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Columbia",
+          "River"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 73269,
+    "claim": "The SpongeBob SquarePants Movie stars a dog.",
+    "old_phrases": [
+      "spongebob squarepants movie stars a dog"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "The SpongeBob SquarePants Movie",
+        "root": "Movie",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "SpongeBob",
+          "SquarePants",
+          "Movie"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5743,
+    "claim": "Louie (season 1) is an award-winning TV series.",
+    "old_phrases": [
+      "louie (season 1)"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Louie",
+        "root": "Louie",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Louie"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 110221,
+    "claim": "Knowledge and research in multiple fields is incorporated with Speech recognition.",
+    "old_phrases": [
+      "knowledge and research in multiple fields"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Knowledge",
+        "root": "Knowledge",
+        "root_pos": "NOUN",
+        "proper_nouns": []
+      }
+    ]
+  },
+  {
+    "id": 28013,
+    "claim": "Noel Fisher acted in Shameless.",
+    "old_phrases": [
+      "noel fisher acted in shameless"
+    ],
+    "subjects": [
+      {
+        "full_chunk": "Noel Fisher",
+        "root": "Fisher",
+        "root_pos": "PROPN",
+        "proper_nouns": [
+          "Noel",
+          "Fisher"
+        ]
+      }
+    ]
+  }
+]

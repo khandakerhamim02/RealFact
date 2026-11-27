@@ -1,0 +1,92 @@
+﻿[
+    {
+        "rank":  1,
+        "page_title":  "Eiffel Tower",
+        "page_id":  "Eiffel_Tower",
+        "sentence_id":  "1",
+        "bm25_score":  -32.03499985263532,
+        "retrieval_score":  213.3333,
+        "title_match_score":  100.0,
+        "sentence_overlap":  0.6667,
+        "retrieval_source":  "sentence_bm25+title_match",
+        "evidence":  "It is named after the engineer Gustave Eiffel , whose company designed and built the tower .",
+        "nli_predicted_label":  "NOT ENOUGH INFO",
+        "nli_probabilities":  {
+                                  "REFUTES":  0.0038810535334050655,
+                                  "SUPPORTS":  0.010903005488216877,
+                                  "NOT ENOUGH INFO":  0.9852159023284912
+                              }
+    },
+    {
+        "rank":  2,
+        "page_title":  "Eiffel Tower",
+        "page_id":  "Eiffel_Tower",
+        "sentence_id":  "5",
+        "bm25_score":  -31.10921815155264,
+        "retrieval_score":  213.3333,
+        "title_match_score":  100.0,
+        "sentence_overlap":  0.6667,
+        "retrieval_source":  "sentence_bm25+title_match",
+        "evidence":  "The Eiffel Tower is the most-visited paid monument in the world ; 6.91 million people ascended it in 2015 .",
+        "nli_predicted_label":  "NOT ENOUGH INFO",
+        "nli_probabilities":  {
+                                  "REFUTES":  0.0067123956978321075,
+                                  "SUPPORTS":  0.03239449858665466,
+                                  "NOT ENOUGH INFO":  0.9608930945396423
+                              }
+    },
+    {
+        "rank":  3,
+        "page_title":  "Eiffel Tower",
+        "page_id":  "Eiffel_Tower",
+        "sentence_id":  "0",
+        "bm25_score":  -30.484759441163767,
+        "retrieval_score":  213.3333,
+        "title_match_score":  100.0,
+        "sentence_overlap":  0.6667,
+        "retrieval_source":  "sentence_bm25+title_match",
+        "evidence":  "The Eiffel Tower -LRB- -LSB- ËaÉªfÉl_ËtaÊr -RSB- ; tour Eiffel , -LSB- tuÊ â¿ ÉfÉl -RSB- -RRB- is a wrought iron lattice tower on the Champ de Mars in Paris , France .",
+        "nli_predicted_label":  "REFUTES",
+        "nli_probabilities":  {
+                                  "REFUTES":  0.936625599861145,
+                                  "SUPPORTS":  0.01167643629014492,
+                                  "NOT ENOUGH INFO":  0.051697954535484314
+                              }
+    },
+    {
+        "rank":  4,
+        "page_title":  "Eiffel Tower",
+        "page_id":  "Eiffel_Tower",
+        "sentence_id":  "10",
+        "bm25_score":  -20.529170070260978,
+        "retrieval_score":  213.3333,
+        "title_match_score":  100.0,
+        "sentence_overlap":  0.6667,
+        "retrieval_source":  "title_match",
+        "evidence":  "During its construction , the Eiffel Tower surpassed the Washington Monument to become the tallest man-made structure in the world , a title it held for 41 years until the Chrysler Building in New York City was finished in 1930 .",
+        "nli_predicted_label":  "REFUTES",
+        "nli_probabilities":  {
+                                  "REFUTES":  0.8949421048164368,
+                                  "SUPPORTS":  0.007912302389740944,
+                                  "NOT ENOUGH INFO":  0.09714563935995102
+                              }
+    },
+    {
+        "rank":  5,
+        "page_title":  "Eiffel Tower",
+        "page_id":  "Eiffel_Tower",
+        "sentence_id":  "11",
+        "bm25_score":  -20.051872837521127,
+        "retrieval_score":  213.3333,
+        "title_match_score":  100.0,
+        "sentence_overlap":  0.6667,
+        "retrieval_source":  "title_match",
+        "evidence":  "Due to the addition of a broadcasting aerial at the top of the tower in 1957 , it is now taller than the Chrysler Building by 17 ft. Excluding transmitters , the Eiffel Tower is the second-tallest structure in France after the Millau Viaduct .",
+        "nli_predicted_label":  "REFUTES",
+        "nli_probabilities":  {
+                                  "REFUTES":  0.9803223013877869,
+                                  "SUPPORTS":  0.0007145294803194702,
+                                  "NOT ENOUGH INFO":  0.018963180482387543
+                              }
+    }
+]

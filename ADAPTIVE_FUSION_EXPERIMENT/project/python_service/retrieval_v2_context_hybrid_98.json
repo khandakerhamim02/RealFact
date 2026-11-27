@@ -1,0 +1,4419 @@
+{
+  "method": "spaCy candidate + title filter + claim context BM25",
+  "evaluated": 98,
+  "hit_at_5": 55,
+  "hit_at_5_percent": 56.12,
+  "complete_set_at_5": 51,
+  "complete_set_at_5_percent": 52.04,
+  "macro_gold_sentence_recall": 0.540816,
+  "results": [
+    {
+      "id": 26839,
+      "claim": "Hedda Gabler's world premiere took place at the Battle of Hastings.",
+      "context_terms": [
+        "took",
+        "place"
+      ],
+      "candidate_count": 4,
+      "retrieved_count": 147,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Hedda Gabler",
+          "page_id": "Hedda_Gabler",
+          "sentence_id": "1",
+          "sentence": "Ibsen was present at the world premiere , which took place on 31 January 1891 at the Residenztheater in Munich .",
+          "score": -33.43851185930449,
+          "candidate": "Hedda Gabler"
+        },
+        {
+          "page_title": "Hastings Borough Council election, 2014",
+          "page_id": "Hastings_Borough_Council_election,_2014",
+          "sentence_id": "2",
+          "sentence": "The election took place on the same day as elections to the European Parliament .",
+          "score": -26.869377864576016,
+          "candidate": "Hastings"
+        },
+        {
+          "page_title": "Hastings 2006",
+          "page_id": "Hastings_2006",
+          "sentence_id": "0",
+          "sentence": "Hastings 2006 was a major reenactment of the Battle of Hastings which took place on October 14-15 , 2006 .",
+          "score": -26.24925291384784,
+          "candidate": "Hastings"
+        },
+        {
+          "page_title": "Hastings 2000",
+          "page_id": "Hastings_2000",
+          "sentence_id": "9",
+          "sentence": "The next major re-enactment of the event , Hastings 2006 , took place on the 14 and 15 October 2006 .",
+          "score": -26.24925291384784,
+          "candidate": "Hastings"
+        },
+        {
+          "page_title": "Hastings 2000",
+          "page_id": "Hastings_2000",
+          "sentence_id": "0",
+          "sentence": "Hastings 2000 was a major re-enactment of the Battle of Hastings which took place on the 14 and 15 October 2000 .",
+          "score": -25.384123817295553,
+          "candidate": "Hastings"
+        }
+      ]
+    },
+    {
+      "id": 204647,
+      "claim": "Rio's sequel was released on April 11, 2012.",
+      "context_terms": [
+        "released",
+        "april",
+        "11",
+        "2012"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 100,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Rio -LRB-2011 film-RRB-",
+          "page_id": "Rio_-LRB-2011_film-RRB-",
+          "sentence_id": "20",
+          "sentence": "A sequel , Rio 2 , was released on April 11 , 2014 .",
+          "score": -30.48762620231308,
+          "candidate": "Rio"
+        },
+        {
+          "page_title": "2012 collapse of Rio de Janeiro buildings",
+          "page_id": "2012_collapse_of_Rio_de_Janeiro_buildings",
+          "sentence_id": "4",
+          "sentence": "Alm .",
+          "score": -24.860359768192723,
+          "candidate": "Rio"
+        },
+        {
+          "page_title": "2012 collapse of Rio de Janeiro buildings",
+          "page_id": "2012_collapse_of_Rio_de_Janeiro_buildings",
+          "sentence_id": "6",
+          "sentence": "Alm .",
+          "score": -24.860359768192723,
+          "candidate": "Rio"
+        },
+        {
+          "page_title": "Rio de Janeiro Stock Exchange",
+          "page_id": "Rio_de_Janeiro_Stock_Exchange",
+          "sentence_id": "10",
+          "sentence": "It was sold on April 11 , 2002 to BM&F , which merged with Bovespa .",
+          "score": -24.501897653074572,
+          "candidate": "Rio"
+        },
+        {
+          "page_title": "Twilight on the Rio Grande",
+          "page_id": "Twilight_on_the_Rio_Grande",
+          "sentence_id": "2",
+          "sentence": "The film was released on April 1 , 1947 , by Republic Pictures .",
+          "score": -24.49637057200275,
+          "candidate": "Rio"
+        }
+      ]
+    },
+    {
+      "id": 116870,
+      "claim": "A River Runs Through It has been nominated for an Oscar.",
+      "context_terms": [
+        "through",
+        "nominated"
+      ],
+      "candidate_count": 3,
+      "retrieved_count": 76,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "A River Runs Through It -LRB-novel-RRB-",
+          "page_id": "A_River_Runs_Through_It_-LRB-novel-RRB-",
+          "sentence_id": "3",
+          "sentence": "It contains :",
+          "score": -35.810500673421934,
+          "candidate": "A River Runs"
+        },
+        {
+          "page_title": "A River Runs Through It -LRB-film-RRB-",
+          "page_id": "A_River_Runs_Through_It_-LRB-film-RRB-",
+          "sentence_id": "5",
+          "sentence": "The film won an Academy Award for Best Cinematography in 1993 and was nominated for two other Oscars , for Best Music , Original Score and Best Adapted Screenplay .",
+          "score": -35.46604593021603,
+          "candidate": "A River Runs"
+        },
+        {
+          "page_title": "A River Runs Through It -LRB-novel-RRB-",
+          "page_id": "A_River_Runs_Through_It_-LRB-novel-RRB-",
+          "sentence_id": "5",
+          "sentence": "`` A River Runs Through It ''",
+          "score": -35.25376636806462,
+          "candidate": "A River Runs"
+        },
+        {
+          "page_title": "A River Runs Through It",
+          "page_id": "A_River_Runs_Through_It",
+          "sentence_id": "0",
+          "sentence": "A River Runs Through It can refer to :",
+          "score": -35.25376636806462,
+          "candidate": "A River Runs"
+        },
+        {
+          "page_title": "A River Runs Through It -LRB-novel-RRB-",
+          "page_id": "A_River_Runs_Through_It_-LRB-novel-RRB-",
+          "sentence_id": "7",
+          "sentence": "`` Logging and Pimping and ` Your pal , Jim ' ''",
+          "score": -34.5499684638923,
+          "candidate": "A River Runs"
+        }
+      ]
+    },
+    {
+      "id": 200262,
+      "claim": "Quentin Tarantino's original screenplay was the basis for the film Natural Born Killers.",
+      "context_terms": [
+        "basis",
+        "film"
+      ],
+      "candidate_count": 3,
+      "retrieved_count": 41,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": [
+        {
+          "page_title": "Natural Born Killers",
+          "page_id": "Natural_Born_Killers",
+          "sentence_id": "1",
+          "sentence": "The film was released in the United States on August 26 , 1994 .",
+          "score": -30.77331138181468,
+          "candidate": "Natural Born Killers"
+        },
+        {
+          "page_title": "Quentin Tarantino Film Festival",
+          "page_id": "Quentin_Tarantino_Film_Festival",
+          "sentence_id": "1",
+          "sentence": "Most recently , the Alamo Drafthouse theater in downtown Austin , Texas has been the selected venue .",
+          "score": -30.583496172137004,
+          "candidate": "Quentin Tarantino"
+        },
+        {
+          "page_title": "Quentin Tarantino Film Festival",
+          "page_id": "Quentin_Tarantino_Film_Festival",
+          "sentence_id": "10",
+          "sentence": "So far there have been six festivals , plus a `` best of '' featuring films shown in previous festivals .",
+          "score": -30.170331763114966,
+          "candidate": "Quentin Tarantino"
+        },
+        {
+          "page_title": "List of Natural Born Killers characters",
+          "page_id": "List_of_Natural_Born_Killers_characters",
+          "sentence_id": "0",
+          "sentence": "This lists the major characters in the 1994 film Natural Born Killers .",
+          "score": -29.961832090917,
+          "candidate": "Natural Born Killers"
+        },
+        {
+          "page_title": "Quentin Tarantino Film Festival",
+          "page_id": "Quentin_Tarantino_Film_Festival",
+          "sentence_id": "5",
+          "sentence": "Usually he programs films to a theme such as 80s horror night or Italian crime films of the 70 's .",
+          "score": -29.571100424635418,
+          "candidate": "Quentin Tarantino"
+        }
+      ]
+    },
+    {
+      "id": 80338,
+      "claim": "David Packouz refused to ever be an arms dealer.",
+      "context_terms": [
+        "refused",
+        "ever",
+        "arms",
+        "dealer"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 3,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "David Packouz",
+          "page_id": "David_Packouz",
+          "sentence_id": "0",
+          "sentence": "David Mordechai Packouz -LRB- -LSB- pækhaʊs -RSB- born February 16 , 1982 -RRB- is an American former arms dealer , musician , inventor and entrepreneur .",
+          "score": -40.35092469965846,
+          "candidate": "David Packouz"
+        },
+        {
+          "page_title": "David Packouz",
+          "page_id": "David_Packouz",
+          "sentence_id": "3",
+          "sentence": "In 2005 , Packouz -LRB- 23 years old at the time -RRB- joined Efraim Diveroli -LRB- 19 years old at the time -RRB- in Diveroli 's arms company AEY Inc. .",
+          "score": -30.25970320905572,
+          "candidate": "David Packouz"
+        },
+        {
+          "page_title": "David Packouz",
+          "page_id": "David_Packouz",
+          "sentence_id": "8",
+          "sentence": "As a result of the publicity surrounding the contract and the age of the arms dealers -- Packouz was 25 and Diveroli was 21 when AEY landed the ammunition deal -- the United States Army began a review of its contracting procedures .",
+          "score": -27.787663886616432,
+          "candidate": "David Packouz"
+        }
+      ]
+    },
+    {
+      "id": 165666,
+      "claim": "Tom Baker is from Georgia.",
+      "context_terms": [
+        "tom",
+        "baker",
+        "georgia"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 161,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": [
+        {
+          "page_title": "Tom Baker -LRB-priest-RRB-",
+          "page_id": "Tom_Baker_-LRB-priest-RRB-",
+          "sentence_id": "3",
+          "sentence": "Baker was born in Southampton .",
+          "score": -50.95352357452799,
+          "candidate": "Tom Baker"
+        },
+        {
+          "page_title": "Tom Baker -LRB-bowler-RRB-",
+          "page_id": "Tom_Baker_-LRB-bowler-RRB-",
+          "sentence_id": "2",
+          "sentence": "He currently resides in King , North Carolina .",
+          "score": -49.926849027619966,
+          "candidate": "Tom Baker"
+        },
+        {
+          "page_title": "Tom Baker -LRB-Nebraska politician-RRB-",
+          "page_id": "Tom_Baker_-LRB-Nebraska_politician-RRB-",
+          "sentence_id": "9",
+          "sentence": "In 2002 , he ran unopposed for re-election .",
+          "score": -49.218893534355786,
+          "candidate": "Tom Baker"
+        },
+        {
+          "page_title": "Tom Baker -LRB-Nebraska politician-RRB-",
+          "page_id": "Tom_Baker_-LRB-Nebraska_politician-RRB-",
+          "sentence_id": "4",
+          "sentence": "Baker was born on August 24 , 1948 , in McCook , Nebraska .",
+          "score": -48.902112261031824,
+          "candidate": "Tom Baker"
+        },
+        {
+          "page_title": "Tom Baker -LRB-bowler-RRB-",
+          "page_id": "Tom_Baker_-LRB-bowler-RRB-",
+          "sentence_id": "17",
+          "sentence": "Baker also owns 14 PBA Regional titles and 19 PBA50 Regional titles .",
+          "score": -48.576233590327334,
+          "candidate": "Tom Baker"
+        }
+      ]
+    },
+    {
+      "id": 152021,
+      "claim": "Penguin Books had zero impact on publishing in the 1930s.",
+      "context_terms": [
+        "zero",
+        "impact",
+        "publishing",
+        "1930s"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 4,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Penguin Books",
+          "page_id": "Penguin_Books",
+          "sentence_id": "0",
+          "sentence": "Penguin Books is a British publishing house .",
+          "score": -35.944240910648055,
+          "candidate": "Penguin Books"
+        },
+        {
+          "page_title": "Penguin Books",
+          "page_id": "Penguin_Books",
+          "sentence_id": "2",
+          "sentence": "Penguin revolutionised publishing in the 1930s through its inexpensive paperbacks , sold through Woolworths and other high street stores for sixpence , bringing high-quality paperback fiction and non-fiction to the mass market .",
+          "score": -33.96792912694548,
+          "candidate": "Penguin Books"
+        },
+        {
+          "page_title": "Penguin Books",
+          "page_id": "Penguin_Books",
+          "sentence_id": "4",
+          "sentence": "Penguin also had a significant impact on public debate in Britain , through its books on British culture , politics , the arts , and science .",
+          "score": -31.096565764569036,
+          "candidate": "Penguin Books"
+        },
+        {
+          "page_title": "R v Penguin Books Ltd",
+          "page_id": "R_v_Penguin_Books_Ltd",
+          "sentence_id": "5",
+          "sentence": "The jury found for the defendant in a result that ushered in the liberalisation of publishing , and which some saw as the beginning of the permissive society in Britain .",
+          "score": -28.341496832748028,
+          "candidate": "Penguin Books"
+        }
+      ]
+    },
+    {
+      "id": 142717,
+      "claim": "A person who was born in August discovered Uranium-235.",
+      "context_terms": [
+        "born",
+        "august",
+        "discovered",
+        "uranium",
+        "235"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 101,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": [
+        {
+          "page_title": "Think of Me First as a Person",
+          "page_id": "Think_of_Me_First_as_a_Person",
+          "sentence_id": "2",
+          "sentence": "The footage was later discovered and completed by the filmmaker 's grandson , George Ingmire .",
+          "score": -31.185623196386956,
+          "candidate": "A person"
+        },
+        {
+          "page_title": "List of French prime ministers who were born in Paris",
+          "page_id": "List_of_French_prime_ministers_who_were_born_in_Paris",
+          "sentence_id": "51",
+          "sentence": "*",
+          "score": -20.15934562024765,
+          "candidate": "who"
+        },
+        {
+          "page_title": "List of French prime ministers who were born in Paris",
+          "page_id": "List_of_French_prime_ministers_who_were_born_in_Paris",
+          "sentence_id": "2",
+          "sentence": "Jacques Chirac",
+          "score": -19.869377308332965,
+          "candidate": "who"
+        },
+        {
+          "page_title": "List of French prime ministers who were born in Paris",
+          "page_id": "List_of_French_prime_ministers_who_were_born_in_Paris",
+          "sentence_id": "4",
+          "sentence": "Laurent Fabius ,",
+          "score": -19.869377308332965,
+          "candidate": "who"
+        },
+        {
+          "page_title": "List of French prime ministers who were born in Paris",
+          "page_id": "List_of_French_prime_ministers_who_were_born_in_Paris",
+          "sentence_id": "8",
+          "sentence": "Michel Debré ,",
+          "score": -19.869377308332965,
+          "candidate": "who"
+        }
+      ]
+    },
+    {
+      "id": 203156,
+      "claim": "Polynesian languages include Tahitian.",
+      "context_terms": [
+        "polynesian",
+        "languages",
+        "tahitian"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 141,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Polynesian languages",
+          "page_id": "Polynesian_languages",
+          "sentence_id": "6",
+          "sentence": "The most prominent of these are Tahitian , Sāmoan , Tongan , Māori and Hawaiian .",
+          "score": -67.39898311976887,
+          "candidate": "Polynesian languages"
+        },
+        {
+          "page_title": "Tahitian language",
+          "page_id": "Tahitian_language",
+          "sentence_id": "1",
+          "sentence": "It belongs to the Eastern Polynesian group .",
+          "score": -58.16506937824005,
+          "candidate": "Tahitian"
+        },
+        {
+          "page_title": "Polynesian languages",
+          "page_id": "Polynesian_languages",
+          "sentence_id": "5",
+          "sentence": "There are approximately forty Polynesian languages .",
+          "score": -57.66062266721134,
+          "candidate": "Polynesian languages"
+        },
+        {
+          "page_title": "Polynesian languages",
+          "page_id": "Polynesian_languages",
+          "sentence_id": "11",
+          "sentence": "All Polynesian languages show strong similarity , particularly in vocabulary .",
+          "score": -56.51030316805469,
+          "candidate": "Polynesian languages"
+        },
+        {
+          "page_title": "Nuclear Malayo-Polynesian languages",
+          "page_id": "Nuclear_Malayo-Polynesian_languages",
+          "sentence_id": "7",
+          "sentence": "Nuclear Malayo-Polynesian excludes the Borneo -- Philippine languages .",
+          "score": -56.137059527260874,
+          "candidate": "Polynesian languages"
+        }
+      ]
+    },
+    {
+      "id": 121645,
+      "claim": "Billboard Dad stars Ashley and Mary-Kate Olsen.",
+      "context_terms": [
+        "stars"
+      ],
+      "candidate_count": 4,
+      "retrieved_count": 65,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": [
+        {
+          "page_title": "Ashley Johnson",
+          "page_id": "Ashley_Johnson",
+          "sentence_id": "3",
+          "sentence": "She currently stars in the NBC drama Blindspot as FBI forensic specialist Patterson .",
+          "score": -23.2186750690136,
+          "candidate": "Ashley"
+        },
+        {
+          "page_title": "Ashley Diana Morris",
+          "page_id": "Ashley_Diana_Morris",
+          "sentence_id": "9",
+          "sentence": "Magazine to represent one of the 50 Most Beautiful Stars in 2013 .",
+          "score": -23.2186750690136,
+          "candidate": "Ashley"
+        },
+        {
+          "page_title": "Ashley Cooper -LRB-singer-RRB-",
+          "page_id": "Ashley_Cooper_-LRB-singer-RRB-",
+          "sentence_id": "6",
+          "sentence": "They were named both New Zealand 's Rising Stars and Horizon Winners in 2009 .",
+          "score": -22.223561641603368,
+          "candidate": "Ashley"
+        },
+        {
+          "page_title": "Ashley Roberts discography",
+          "page_id": "Ashley_Roberts_discography",
+          "sentence_id": "5",
+          "sentence": "Roberts also made an appearance in ex-bandmate Wyatt 's music video for the single , `` Stars in Your Eyes '' .",
+          "score": -21.5470356250177,
+          "candidate": "Ashley"
+        },
+        {
+          "page_title": "Ashley Wallen",
+          "page_id": "Ashley_Wallen",
+          "sentence_id": "0",
+          "sentence": "Ashley Wallen is an Australian choreographer and has worked with stars such as the Sugababes , Kylie Minogue , Will Young and Mariah Carey .",
+          "score": -21.12461532069542,
+          "candidate": "Ashley"
+        }
+      ]
+    },
+    {
+      "id": 31905,
+      "claim": "Lost lasted from September 22, 2004 to May 23, 2010.",
+      "context_terms": [
+        "lasted",
+        "september",
+        "22",
+        "2004",
+        "may",
+        "23",
+        "2010"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 100,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "List of Lost episodes",
+          "page_id": "List_of_Lost_episodes",
+          "sentence_id": "0",
+          "sentence": "One-hundred-twenty-one Lost episodes aired between September 22 , 2004 , and May 23 , 2010 .",
+          "score": -44.00750041341112,
+          "candidate": "Lost"
+        },
+        {
+          "page_title": "List of awards and nominations received by Lost",
+          "page_id": "List_of_awards_and_nominations_received_by_Lost",
+          "sentence_id": "0",
+          "sentence": "Lost is an American drama series that has aired on ABC from September 22 , 2004 until May 23 , 2010 .",
+          "score": -39.18176594806229,
+          "candidate": "Lost"
+        },
+        {
+          "page_title": "Lost -LRB-TV series-RRB-",
+          "page_id": "Lost_-LRB-TV_series-RRB-",
+          "sentence_id": "0",
+          "sentence": "Lost is an American television drama series that originally aired on the American Broadcasting Company -LRB- ABC -RRB- from September 22 , 2004 , to May 23 , 2010 , over six seasons , comprising a total of 121 episodes .",
+          "score": -33.4491500208687,
+          "candidate": "Lost"
+        },
+        {
+          "page_title": "Lost -LRB-season 6-RRB-",
+          "page_id": "Lost_-LRB-season_6-RRB-",
+          "sentence_id": "3",
+          "sentence": "The series finale aired on Sunday , May 23 , 2010 .",
+          "score": -30.502089032996352,
+          "candidate": "Lost"
+        },
+        {
+          "page_title": "Lost Man Booker Prize",
+          "page_id": "Lost_Man_Booker_Prize",
+          "sentence_id": "7",
+          "sentence": "Voting closed on 23 April 2010 .",
+          "score": -27.913678793065515,
+          "candidate": "Lost"
+        }
+      ]
+    },
+    {
+      "id": 218471,
+      "claim": "The Hanford Site contributes to the LIGO Hanford Observatory.",
+      "context_terms": [
+        "contributes"
+      ],
+      "candidate_count": 3,
+      "retrieved_count": 0,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": []
+    },
+    {
+      "id": 46059,
+      "claim": "An exampled of a folk hero was Bhagat Singh.",
+      "context_terms": [
+        "exampled",
+        "folk",
+        "hero"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 2,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Bhagat Singh",
+          "page_id": "Bhagat_Singh",
+          "sentence_id": "19",
+          "sentence": "Bhagat Singh became a popular folk hero after his death .",
+          "score": -41.037355603768404,
+          "candidate": "Bhagat Singh"
+        },
+        {
+          "page_title": "Bhagat Singh",
+          "page_id": "Bhagat_Singh",
+          "sentence_id": "0",
+          "sentence": "Bhagat Singh -LRB- -LSB- pə̀ɡət̪ sɪ́ŋɡ -RSB- -- 23 March 1931 -RRB- was a charismatic Indian socialist revolutionary whose two acts of dramatic violence against the British in India and execution at age 23 made him a folk hero of the Indian independence movement .",
+          "score": -29.035158223984194,
+          "candidate": "Bhagat Singh"
+        }
+      ]
+    },
+    {
+      "id": 79208,
+      "claim": "Arizona is not a part of the United States.",
+      "context_terms": [
+        "part"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 200,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": [
+        {
+          "page_title": "Central, Arizona",
+          "page_id": "Central,_Arizona",
+          "sentence_id": "2",
+          "sentence": "It is part of the Safford micropolitan area .",
+          "score": -19.88654252593259,
+          "candidate": "Arizona"
+        },
+        {
+          "page_title": "Maricopa, Arizona",
+          "page_id": "Maricopa,_Arizona",
+          "sentence_id": "2",
+          "sentence": "Maricopa forms part of the Phoenix metropolitan area .",
+          "score": -19.88654252593259,
+          "candidate": "Arizona"
+        },
+        {
+          "page_title": "Arizona City -LRB-Yuma, Arizona-RRB-",
+          "page_id": "Arizona_City_-LRB-Yuma,_Arizona-RRB-",
+          "sentence_id": "9",
+          "sentence": "Originally part of Doña Ana County , New Mexico Territory , on February 1 , 1860 , Arizona City became part of Arizona County , New Mexico Territory .",
+          "score": -19.678564251319234,
+          "candidate": "Arizona"
+        },
+        {
+          "page_title": "Blackwater, Arizona",
+          "page_id": "Blackwater,_Arizona",
+          "sentence_id": "1",
+          "sentence": "It is part of the Gila River Indian Community .",
+          "score": -19.656929040865847,
+          "candidate": "Arizona"
+        },
+        {
+          "page_title": "Eden, Arizona",
+          "page_id": "Eden,_Arizona",
+          "sentence_id": "1",
+          "sentence": "It is part of the Safford Micropolitan Statistical Area .",
+          "score": -19.656929040865847,
+          "candidate": "Arizona"
+        }
+      ]
+    },
+    {
+      "id": 28324,
+      "claim": "Muscarinic acetylcholine receptors are actylcholine receptors.",
+      "context_terms": [
+        "actylcholine"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 0,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": []
+    },
+    {
+      "id": 174604,
+      "claim": "Artpop had first-week sales of about 500,000 copies.",
+      "context_terms": [
+        "first",
+        "week",
+        "sales",
+        "about",
+        "500",
+        "000",
+        "copies"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 5,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Artpop",
+          "page_id": "Artpop",
+          "sentence_id": "13",
+          "sentence": "The album received generally mixed reviews from music critics , but was commercially successful , debuting at number one on the United States Billboard 200 with first-week sales of 258,000 copies , becoming Gaga 's second consecutive number-one record in the United States and selling 757,000 copies .",
+          "score": -42.681005397760806,
+          "candidate": "Artpop"
+        },
+        {
+          "page_title": "Artpop",
+          "page_id": "Artpop",
+          "sentence_id": "15",
+          "sentence": "Artpop was the ninth best seller album of 2013 with 2.3 million copies worldwide .",
+          "score": -31.945556218311594,
+          "candidate": "Artpop"
+        },
+        {
+          "page_title": "ArtRave-COLON- The Artpop Ball",
+          "page_id": "ArtRave-COLON-_The_Artpop_Ball",
+          "sentence_id": "16",
+          "sentence": "Negative reports about the tour 's commercial performance were dismissed by Live Nation chairman Arthur Fogel .",
+          "score": -27.913198267821144,
+          "candidate": "Artpop"
+        },
+        {
+          "page_title": "Artpop -LRB-song-RRB-",
+          "page_id": "Artpop_-LRB-song-RRB-",
+          "sentence_id": "2",
+          "sentence": "`` Artpop '' was the first song developed for the album and led the composers to pursue other avenues of musical production .",
+          "score": -26.087802749844883,
+          "candidate": "Artpop"
+        },
+        {
+          "page_title": "Artpop -LRB-song-RRB-",
+          "page_id": "Artpop_-LRB-song-RRB-",
+          "sentence_id": "7",
+          "sentence": "The lyrics have been interpreted in different ways , about a love relationship , Gaga 's bonding with her fans , the merging of art and pop , as well as using them to portray her brand value and generate further interest in her .",
+          "score": -23.39945578776414,
+          "candidate": "Artpop"
+        }
+      ]
+    },
+    {
+      "id": 61504,
+      "claim": "Yale University's alumni doesn't include heads of state.",
+      "context_terms": [
+        "doesn",
+        "heads",
+        "state"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 2,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Yale University",
+          "page_id": "Yale_University",
+          "sentence_id": "23",
+          "sentence": "Yale has graduated many notable alumni , including five U.S. Presidents , 19 U.S. Supreme Court Justices , 20 living billionaires , and many heads of state .",
+          "score": -31.231286875811378,
+          "candidate": "Yale University"
+        },
+        {
+          "page_title": "List of Presidents of Yale University",
+          "page_id": "List_of_Presidents_of_Yale_University",
+          "sentence_id": "8",
+          "sentence": "The Corporation 's bylaws state that the President is `` chief executive officer of the University and as such is responsible for the general direction of all its affairs . ''",
+          "score": -23.10770237673185,
+          "candidate": "Yale University"
+        }
+      ]
+    },
+    {
+      "id": 30259,
+      "claim": "Life is only applicable to inanimate objects.",
+      "context_terms": [
+        "only",
+        "applicable",
+        "inanimate",
+        "objects"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 100,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": [
+        {
+          "page_title": "Still life photography",
+          "page_id": "Still_life_photography",
+          "sentence_id": "0",
+          "sentence": "Still life photography is a genre of photography used for the depiction of inanimate subject matter , typically a small group of objects .",
+          "score": -29.13271269100355,
+          "candidate": "Life"
+        },
+        {
+          "page_title": "Still Life with Profile of Laval",
+          "page_id": "Still_Life_with_Profile_of_Laval",
+          "sentence_id": "1",
+          "sentence": "It depicts Gauguin 's friend Charles Laval in profile with an assortment of inanimate objects , including a ceramic pot Gauguin made himself .",
+          "score": -28.020308923144736,
+          "candidate": "Life"
+        },
+        {
+          "page_title": "Life imprisonment in England and Wales",
+          "page_id": "Life_imprisonment_in_England_and_Wales",
+          "sentence_id": "10",
+          "sentence": "Life imprisonment is only applicable to defendants aged 21 or over .",
+          "score": -26.920862769217113,
+          "candidate": "Life"
+        },
+        {
+          "page_title": "School of Chemical and Life Sciences, Nanyang Polytechnic",
+          "page_id": "School_of_Chemical_and_Life_Sciences,_Nanyang_Polytechnic",
+          "sentence_id": "22",
+          "sentence": "Such career prospects are only applicable to the Dip .",
+          "score": -26.920862769217113,
+          "candidate": "Life"
+        },
+        {
+          "page_title": "Still life",
+          "page_id": "Still_life",
+          "sentence_id": "14",
+          "sentence": "The trompe-l'œil painting , which intends to deceive the viewer into thinking the scene is real , is a specialized type of still life , usually showing inanimate and relatively flat objects .",
+          "score": -26.36944022201644,
+          "candidate": "Life"
+        }
+      ]
+    },
+    {
+      "id": 1076,
+      "claim": "James Jones missed the finals once.",
+      "context_terms": [
+        "missed",
+        "finals",
+        "once"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 4,
+      "hit_at_5": true,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.5,
+      "top5": [
+        {
+          "page_title": "James Jones -LRB-basketball player-RRB-",
+          "page_id": "James_Jones_-LRB-basketball_player-RRB-",
+          "sentence_id": "15",
+          "sentence": "Jones has never been on an NBA team with a losing record and has only missed the playoffs once -- with the Trail Blazers in 2007 -- 08 .",
+          "score": -31.823334924425247,
+          "candidate": "James Jones"
+        },
+        {
+          "page_title": "James Jones -LRB-defensive lineman-RRB-",
+          "page_id": "James_Jones_-LRB-defensive_lineman-RRB-",
+          "sentence_id": "2",
+          "sentence": "Jones never missed a game in his 10-year career .",
+          "score": -31.430378575435277,
+          "candidate": "James Jones"
+        },
+        {
+          "page_title": "James Jones -LRB-basketball player-RRB-",
+          "page_id": "James_Jones_-LRB-basketball_player-RRB-",
+          "sentence_id": "14",
+          "sentence": "In 2017 , he and teammate LeBron James reached the NBA Finals for the seventh consecutive year .",
+          "score": -28.10853799892902,
+          "candidate": "James Jones"
+        },
+        {
+          "page_title": "T. James Jones",
+          "page_id": "T._James_Jones",
+          "sentence_id": "10",
+          "sentence": "Like all Archdruids , he is a former winner of a major prize at the Eisteddfod , having won the crown on two occasions and the chair once .",
+          "score": -25.50767101647603,
+          "candidate": "James Jones"
+        }
+      ]
+    },
+    {
+      "id": 143803,
+      "claim": "Diana, Princess of Wales became known as Lady Diana Thatcher.",
+      "context_terms": [
+        "became",
+        "known"
+      ],
+      "candidate_count": 4,
+      "retrieved_count": 297,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Princess Sophie of France",
+          "page_id": "Princess_Sophie_of_France",
+          "sentence_id": "2",
+          "sentence": "First known as Madame Cinquième , she later became Madame Sophie .",
+          "score": -24.259943618129313,
+          "candidate": "Princess"
+        },
+        {
+          "page_title": "Diana, Princess of Wales",
+          "page_id": "Diana,_Princess_of_Wales",
+          "sentence_id": "5",
+          "sentence": "In 1975 , after her father inherited the title of Earl Spencer , she became known as Lady Diana Spencer .",
+          "score": -23.68976053733173,
+          "candidate": "Diana"
+        },
+        {
+          "page_title": "Princess Anne, Virginia",
+          "page_id": "Princess_Anne,_Virginia",
+          "sentence_id": "10",
+          "sentence": "The western half became Norfolk County , while the eastern half became Princess Anne Shire , later known as Princess Anne County .",
+          "score": -23.485231293202002,
+          "candidate": "Princess"
+        },
+        {
+          "page_title": "Diana Janošťáková",
+          "page_id": "Diana_Janošťáková",
+          "sentence_id": "3",
+          "sentence": "They became the 2005 Czech national champions .",
+          "score": -23.10755487587523,
+          "candidate": "Diana"
+        },
+        {
+          "page_title": "Princess Marina of Greece and Denmark",
+          "page_id": "Princess_Marina_of_Greece_and_Denmark",
+          "sentence_id": "4",
+          "sentence": "From then on she also became known as the Duchess of Kent .",
+          "score": -23.089569760735458,
+          "candidate": "Princess"
+        }
+      ]
+    },
+    {
+      "id": 8550,
+      "claim": "The Mirny (sloop-of-war) was commanded by a person.",
+      "context_terms": [
+        "sloop",
+        "war",
+        "commanded",
+        "person"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 2,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Mirny",
+          "page_id": "Mirny",
+          "sentence_id": "36",
+          "sentence": "Mirny -LRB- sloop-of-war -RRB- , a ship of the First Russian Antarctic Expedition in 1819 -- 1821",
+          "score": -37.62308066646758,
+          "candidate": "Mirny"
+        },
+        {
+          "page_title": "Mirny -LRB-sloop-of-war-RRB-",
+          "page_id": "Mirny_-LRB-sloop-of-war-RRB-",
+          "sentence_id": "0",
+          "sentence": "Mirny was a 20-gun sloop-of-war of the Imperial Russian Navy , the second ship of the First Russian Antarctic Expedition in 1819 -- 1821 , during which Faddey Bellingshausen -LRB- commander of the lead ship Vostok -RRB- and Mikhail Lazarev -LRB- commanding Mirny -RRB- circumnavigated the globe , discovered the continent of Antarctica and twice circumnavigated it , and discovered a number of islands and archipelagos in the Southern Ocean and the Pacific .",
+          "score": -35.01094562064261,
+          "candidate": "Mirny"
+        }
+      ]
+    },
+    {
+      "id": 161570,
+      "claim": "Baz Luhrmann's film Australia is an epic historical romantic drama from 2001.",
+      "context_terms": [
+        "epic",
+        "historical",
+        "romantic",
+        "drama",
+        "2001"
+      ],
+      "candidate_count": 3,
+      "retrieved_count": 107,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Baz Luhrmann",
+          "page_id": "Baz_Luhrmann",
+          "sentence_id": "2",
+          "sentence": "His 2008 film Australia is an epic historical romantic drama film starring Hugh Jackman and Nicole Kidman .",
+          "score": -52.81784949170972,
+          "candidate": "Baz Luhrmann"
+        },
+        {
+          "page_title": "Baz Luhrmann",
+          "page_id": "Baz_Luhrmann",
+          "sentence_id": "1",
+          "sentence": "-LRB- 2001 -RRB- .",
+          "score": -34.66397919222411,
+          "candidate": "Baz Luhrmann"
+        },
+        {
+          "page_title": "Moulin Rouge! Music from Baz Luhrmann's Film",
+          "page_id": "Moulin_Rouge!_Music_from_Baz_Luhrmann's_Film",
+          "sentence_id": "3",
+          "sentence": "It was released on May 8 , 2001 .",
+          "score": -31.687127208363314,
+          "candidate": "Baz Luhrmann's film"
+        },
+        {
+          "page_title": "Baz Luhrmann",
+          "page_id": "Baz_Luhrmann",
+          "sentence_id": "0",
+          "sentence": "Mark Anthony `` Baz '' Luhrmann -LRB- -LSB- ˈbæz_ˈlʊərmən -RSB- born 17 September 1962 -RRB- is an Australian film director , screenwriter and producer best known for Red Curtain Trilogy , comprising his romantic comedy film Strictly Ballroom -LRB- 1992 -RRB- , the romantic drama Romeo + Juliet -LRB- 1996 -RRB- , and the pastiche-jukebox musical Moulin Rouge !",
+          "score": -30.274582408619295,
+          "candidate": "Baz Luhrmann"
+        },
+        {
+          "page_title": "Moulin Rouge! Music from Baz Luhrmann's Film, Vol. 2",
+          "page_id": "Moulin_Rouge!_Music_from_Baz_Luhrmann's_Film,_Vol._2",
+          "sentence_id": "2",
+          "sentence": "2 is a soundtrack album to Baz Luhrmann 's 2001 film Moulin Rouge !",
+          "score": -29.432695727447822,
+          "candidate": "Baz Luhrmann's film"
+        }
+      ]
+    },
+    {
+      "id": 52559,
+      "claim": "The genre of Colombiana is action.",
+      "context_terms": [
+        "action"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 3,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Colombiana -LRB-disambiguation-RRB-",
+          "page_id": "Colombiana_-LRB-disambiguation-RRB-",
+          "sentence_id": "0",
+          "sentence": "Colombiana is a 2011 French-American action film .",
+          "score": -30.338905864841383,
+          "candidate": "Colombiana"
+        },
+        {
+          "page_title": "Colombiana",
+          "page_id": "Colombiana",
+          "sentence_id": "0",
+          "sentence": "Colombiana is a 2011 French action film co-written and produced by Luc Besson and directed by Olivier Megaton .",
+          "score": -27.947132712703382,
+          "candidate": "Colombiana"
+        },
+        {
+          "page_title": "Colombiana",
+          "page_id": "Colombiana",
+          "sentence_id": "7",
+          "sentence": "While the film received a mixed reception from critics , with more negative reviews than positive reviews , Saldana 's action sequences were praised and the movie earned $ 61 million against a $ 35 million budget .",
+          "score": -24.733163024536537,
+          "candidate": "Colombiana"
+        }
+      ]
+    },
+    {
+      "id": 47357,
+      "claim": "Margaret Thatcher implemented policies.",
+      "context_terms": [
+        "implemented",
+        "policies"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 3,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Margaret Thatcher",
+          "page_id": "Margaret_Thatcher",
+          "sentence_id": "3",
+          "sentence": "As Prime Minister , she implemented policies that have come to be known as Thatcherism .",
+          "score": -40.67931988044839,
+          "candidate": "Margaret Thatcher"
+        },
+        {
+          "page_title": "Premiership of Margaret Thatcher",
+          "page_id": "Premiership_of_Margaret_Thatcher",
+          "sentence_id": "2",
+          "sentence": "Domestically , she is best known for her sweeping policies concerning the affairs of the economy , including the privatisation of most nationalised industries .",
+          "score": -28.629285809256597,
+          "candidate": "Margaret Thatcher"
+        },
+        {
+          "page_title": "Margaret Thatcher",
+          "page_id": "Margaret_Thatcher",
+          "sentence_id": "13",
+          "sentence": "Her political philosophy and economic policies emphasised deregulation -LRB- particularly of the financial sector -RRB- , flexible labour markets , the privatisation of state-owned companies , and reducing the power and influence of trade unions .",
+          "score": -26.470644067816263,
+          "candidate": "Margaret Thatcher"
+        }
+      ]
+    },
+    {
+      "id": 119253,
+      "claim": "Robert Palmer (writer) has yet to write anything.",
+      "context_terms": [
+        "writer",
+        "yet",
+        "write",
+        "anything"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 4,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Robert Palmer -LRB-writer-RRB-",
+          "page_id": "Robert_Palmer_-LRB-writer-RRB-",
+          "sentence_id": "0",
+          "sentence": "Robert Franklin Palmer Jr. -LRB- June 19 , 1945 -- November 20 , 1997 -RRB- was an American writer , musicologist , clarinetist , saxophonist , and blues producer .",
+          "score": -30.517429325040958,
+          "candidate": "Robert Palmer"
+        },
+        {
+          "page_title": "Robert Palmer -LRB-writer-RRB-",
+          "page_id": "Robert_Palmer_-LRB-writer-RRB-",
+          "sentence_id": "2",
+          "sentence": "A collection of his writings , Blues & Chaos : The Music Writing of Robert Palmer , edited by Anthony DeCurtis , was published by Simon & Schuster on November 10 , 2009 .",
+          "score": -29.405150583886712,
+          "candidate": "Robert Palmer"
+        },
+        {
+          "page_title": "Robert Palmer -LRB-writer-RRB-",
+          "page_id": "Robert_Palmer_-LRB-writer-RRB-",
+          "sentence_id": "1",
+          "sentence": "He is best known for his books , including Deep Blues ; his music journalism for the New York Times and Rolling Stone magazine ; his work producing blues recordings and the soundtrack of the film Deep Blues ; and his clarinet playing in the 1960s band the Insect Trust .",
+          "score": -26.102039164007152,
+          "candidate": "Robert Palmer"
+        },
+        {
+          "page_title": "Clues -LRB-Robert Palmer album-RRB-",
+          "page_id": "Clues_-LRB-Robert_Palmer_album-RRB-",
+          "sentence_id": "9",
+          "sentence": "New Wave musician Gary Numan co-wrote a song with Palmer -LRB- another co-writer appeared on Maybe It 's Live -RRB- and played keyboards on a remake of his own song `` I Dream of Wires '' .",
+          "score": -23.041882188015606,
+          "candidate": "Robert Palmer"
+        }
+      ]
+    },
+    {
+      "id": 180578,
+      "claim": "Swordfish (film) is a film that is about a type of person.",
+      "context_terms": [
+        "film",
+        "about",
+        "type",
+        "person"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 109,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": [
+        {
+          "page_title": "Swordfish -LRB-disambiguation-RRB-",
+          "page_id": "Swordfish_-LRB-disambiguation-RRB-",
+          "sentence_id": "0",
+          "sentence": "A swordfish is a type of large fish .",
+          "score": -31.044183319545937,
+          "candidate": "Swordfish"
+        },
+        {
+          "page_title": "Swordfish -LRB-film-RRB-",
+          "page_id": "Swordfish_-LRB-film-RRB-",
+          "sentence_id": "2",
+          "sentence": "The film was a slight box office success and was negatively received by critics upon release .",
+          "score": -29.907728008416342,
+          "candidate": "Swordfish"
+        },
+        {
+          "page_title": "That Strange Person",
+          "page_id": "That_Strange_Person",
+          "sentence_id": "0",
+          "sentence": "That Strange Person is a hand-painted , 35mm , cel-animated film by Eileen O'Meara .",
+          "score": -29.299172630189595,
+          "candidate": "that"
+        },
+        {
+          "page_title": "Swordfish -LRB-film-RRB-",
+          "page_id": "Swordfish_-LRB-film-RRB-",
+          "sentence_id": "0",
+          "sentence": "Swordfish is a 2001 American action crime thriller film directed by Dominic Sena and starring John Travolta , Hugh Jackman , Halle Berry , Don Cheadle and Vinnie Jones .",
+          "score": -28.06256553025619,
+          "candidate": "Swordfish"
+        },
+        {
+          "page_title": "Wrestling Swordfish",
+          "page_id": "Wrestling_Swordfish",
+          "sentence_id": "0",
+          "sentence": "Wrestling Swordfish is a 1931 American short adventure film produced by Mack Sennett .",
+          "score": -28.02556127751552,
+          "candidate": "Swordfish"
+        }
+      ]
+    },
+    {
+      "id": 110221,
+      "claim": "Knowledge and research in multiple fields is incorporated with Speech recognition.",
+      "context_terms": [
+        "research",
+        "multiple",
+        "fields",
+        "incorporated",
+        "recognition"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 200,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Speech recognition",
+          "page_id": "Speech_recognition",
+          "sentence_id": "2",
+          "sentence": "It incorporates knowledge and research in the linguistics , computer science , and electrical engineering fields .",
+          "score": -43.35203920844952,
+          "candidate": "Speech"
+        },
+        {
+          "page_title": "Prior knowledge for pattern recognition",
+          "page_id": "Prior_knowledge_for_pattern_recognition",
+          "sentence_id": "0",
+          "sentence": "Pattern recognition is a very active field of research intimately bound to machine learning .",
+          "score": -35.01529827768161,
+          "candidate": "Knowledge"
+        },
+        {
+          "page_title": "Semantic Interpretation for Speech Recognition",
+          "page_id": "Semantic_Interpretation_for_Speech_Recognition",
+          "sentence_id": "36",
+          "sentence": "< !",
+          "score": -32.63387422110815,
+          "candidate": "Speech"
+        },
+        {
+          "page_title": "Semantic Interpretation for Speech Recognition",
+          "page_id": "Semantic_Interpretation_for_Speech_Recognition",
+          "sentence_id": "9",
+          "sentence": "-LCB-",
+          "score": -32.38859003755137,
+          "candidate": "Speech"
+        },
+        {
+          "page_title": "Semantic Interpretation for Speech Recognition",
+          "page_id": "Semantic_Interpretation_for_Speech_Recognition",
+          "sentence_id": "17",
+          "sentence": "-RCB- ,",
+          "score": -32.38859003755137,
+          "candidate": "Speech"
+        }
+      ]
+    },
+    {
+      "id": 122692,
+      "claim": "The Residenztheater is where Hedda Gabler's world premiere took place.",
+      "context_terms": [
+        "took",
+        "place"
+      ],
+      "candidate_count": 4,
+      "retrieved_count": 1,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Hedda Gabler",
+          "page_id": "Hedda_Gabler",
+          "sentence_id": "1",
+          "sentence": "Ibsen was present at the world premiere , which took place on 31 January 1891 at the Residenztheater in Munich .",
+          "score": -33.43851185930449,
+          "candidate": "Hedda Gabler"
+        }
+      ]
+    },
+    {
+      "id": 27564,
+      "claim": "The Dark Tower has remained unadapted to film.",
+      "context_terms": [
+        "remained",
+        "unadapted",
+        "film"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 10,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "The Dark Tower -LRB-1943 film-RRB-",
+          "page_id": "The_Dark_Tower_-LRB-1943_film-RRB-",
+          "sentence_id": "1",
+          "sentence": "The film marked Herbert Lom 's first major film role .",
+          "score": -29.79167971894784,
+          "candidate": "The Dark Tower"
+        },
+        {
+          "page_title": "The Dark Tower -LRB-2017 film-RRB-",
+          "page_id": "The_Dark_Tower_-LRB-2017_film-RRB-",
+          "sentence_id": "6",
+          "sentence": "The film is set to be released on August 4 , 2017 in 3D and 2D by Columbia Pictures .",
+          "score": -28.133128557689545,
+          "candidate": "The Dark Tower"
+        },
+        {
+          "page_title": "The Dark Tower -LRB-1943 film-RRB-",
+          "page_id": "The_Dark_Tower_-LRB-1943_film-RRB-",
+          "sentence_id": "0",
+          "sentence": "The Dark Tower is a 1943 British thriller film starring Ben Lyon , Anne Crawford , David Farrar and Herbert Lom .",
+          "score": -27.955345827292973,
+          "candidate": "The Dark Tower"
+        },
+        {
+          "page_title": "The Dark Tower -LRB-2017 film-RRB-",
+          "page_id": "The_Dark_Tower_-LRB-2017_film-RRB-",
+          "sentence_id": "0",
+          "sentence": "The Dark Tower is an upcoming American science fantasy western action horror film directed and co-written by Nikolaj Arcel .",
+          "score": -27.779803871769023,
+          "candidate": "The Dark Tower"
+        },
+        {
+          "page_title": "Dark Tower -LRB-1987 film-RRB-",
+          "page_id": "Dark_Tower_-LRB-1987_film-RRB-",
+          "sentence_id": "0",
+          "sentence": "Dark Tower is a 1989 film directed by Freddie Francis and Ken Wiederhorn and starring Michael Moriarty , Jenny Agutter , Theodore Bikel , Carol Lynley , Kevin McCarthy and Anne Lockhart .",
+          "score": -26.541528986700676,
+          "candidate": "Dark Tower"
+        }
+      ]
+    },
+    {
+      "id": 5578,
+      "claim": "Australia (2008 film) production took place in Kununurra.",
+      "context_terms": [
+        "2008",
+        "film",
+        "production",
+        "took",
+        "place"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 100,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Australia -LRB-2008 film-RRB-",
+          "page_id": "Australia_-LRB-2008_film-RRB-",
+          "sentence_id": "4",
+          "sentence": "Production took place in Sydney , Darwin , Kununurra , and Bowen .",
+          "score": -45.83876869077124,
+          "candidate": "Australia"
+        },
+        {
+          "page_title": "Liberal Party of Australia leadership spill, 2008",
+          "page_id": "Liberal_Party_of_Australia_leadership_spill,_2008",
+          "sentence_id": "0",
+          "sentence": "A spill of the leadership of the Liberal Party of Australia took place on 15 September 2008 .",
+          "score": -29.110973623728448,
+          "candidate": "Australia"
+        },
+        {
+          "page_title": "Official film and television co-production in Australia",
+          "page_id": "Official_film_and_television_co-production_in_Australia",
+          "sentence_id": "0",
+          "sentence": "An international film or television co-production is a production made by production companies in different countries .",
+          "score": -28.338015410203084,
+          "candidate": "Australia"
+        },
+        {
+          "page_title": "Official film and television co-production in Australia",
+          "page_id": "Official_film_and_television_co-production_in_Australia",
+          "sentence_id": "2",
+          "sentence": "It looks at trends in production , the potential impact of recent changes to film funding , and what lies ahead for Australia 's involvement in co-production .",
+          "score": -26.7366897565175,
+          "candidate": "Australia"
+        },
+        {
+          "page_title": "Australia -LRB-2008 film-RRB-",
+          "page_id": "Australia_-LRB-2008_film-RRB-",
+          "sentence_id": "2",
+          "sentence": "The screenplay was written by Luhrmann and screenwriter Stuart Beattie , with Ronald Harwood and Richard Flanagan .",
+          "score": -26.5572083071121,
+          "candidate": "Australia"
+        }
+      ]
+    },
+    {
+      "id": 204650,
+      "claim": "Rio's sequel is only called Tiny Mike.",
+      "context_terms": [
+        "only",
+        "called"
+      ],
+      "candidate_count": 3,
+      "retrieved_count": 100,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": [
+        {
+          "page_title": "Pinar del Río",
+          "page_id": "Pinar_del_Río",
+          "sentence_id": "2",
+          "sentence": "Inhabitants of the area are called Pinareños .",
+          "score": -21.463166561821893,
+          "candidate": "Rio"
+        },
+        {
+          "page_title": "Rio Bonito",
+          "page_id": "Rio_Bonito",
+          "sentence_id": "3",
+          "sentence": "East Biggs , California , community formerly called Rio Bonito",
+          "score": -21.463166561821893,
+          "candidate": "Rio"
+        },
+        {
+          "page_title": "Río de Oro",
+          "page_id": "Río_de_Oro",
+          "sentence_id": "19",
+          "sentence": "Its provincial capital was already called Dakhla .",
+          "score": -21.463166561821893,
+          "candidate": "Rio"
+        },
+        {
+          "page_title": "Santa Isabel do Rio Negro",
+          "page_id": "Santa_Isabel_do_Rio_Negro",
+          "sentence_id": "2",
+          "sentence": "The Municipality was formerly called Tapuruquara .",
+          "score": -21.20833473288272,
+          "candidate": "Rio"
+        },
+        {
+          "page_title": "Romance in Rio",
+          "page_id": "Romance_in_Rio",
+          "sentence_id": "7",
+          "sentence": "It was only available at Target .",
+          "score": -21.138646857392665,
+          "candidate": "Rio"
+        }
+      ]
+    },
+    {
+      "id": 187785,
+      "claim": "The Sterile Cuckoo was adapted from a commercial.",
+      "context_terms": [
+        "adapted",
+        "commercial"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 2,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "The Sterile Cuckoo -LRB-novel-RRB-",
+          "page_id": "The_Sterile_Cuckoo_-LRB-novel-RRB-",
+          "sentence_id": "4",
+          "sentence": "A 1969 film version of the novel was adapted by Alvin Sargent and directed by Alan J. Pakula .",
+          "score": -32.56971000249432,
+          "candidate": "The Sterile Cuckoo"
+        },
+        {
+          "page_title": "The Sterile Cuckoo",
+          "page_id": "The_Sterile_Cuckoo",
+          "sentence_id": "3",
+          "sentence": "The movie was adapted by Alvin Sargent from the 1965 novel by John Nichols , and directed by Alan J. Pakula , in his directing debut .",
+          "score": -31.713239679171874,
+          "candidate": "The Sterile Cuckoo"
+        }
+      ]
+    },
+    {
+      "id": 141189,
+      "claim": "Tenacious D ended in 1987.",
+      "context_terms": [
+        "ended",
+        "1987"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 0,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": []
+    },
+    {
+      "id": 80075,
+      "claim": "The Columbia River undergoes drainage.",
+      "context_terms": [
+        "undergoes",
+        "drainage"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 2,
+      "hit_at_5": true,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.5,
+      "top5": [
+        {
+          "page_title": "Columbia River",
+          "page_id": "Columbia_River",
+          "sentence_id": "4",
+          "sentence": "Its drainage basin is roughly the size of France and extends into seven US states and a Canadian province .",
+          "score": -28.377474172796912,
+          "candidate": "Columbia River"
+        },
+        {
+          "page_title": "Kettle River -LRB-Columbia River-RRB-",
+          "page_id": "Kettle_River_-LRB-Columbia_River-RRB-",
+          "sentence_id": "1",
+          "sentence": "Its drainage basin is 4200 sqmi large , of which 3177 sqmi are in Canada and 1023 sqmi in the United States .",
+          "score": -26.731167378434286,
+          "candidate": "Columbia River"
+        }
+      ]
+    },
+    {
+      "id": 124862,
+      "claim": "How to Train Your Dragon 2 used old animation software.",
+      "context_terms": [
+        "how",
+        "train",
+        "your",
+        "used",
+        "old",
+        "animation",
+        "software"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 100,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "How to Train Your Dragon 2",
+          "page_id": "How_to_Train_Your_Dragon_2",
+          "sentence_id": "11",
+          "sentence": "How to Train Your Dragon 2 benefited from advances in animation technology and was DreamWorks ' first film to use scalable multicore processing and the studio 's new animation and lighting software .",
+          "score": -58.734972715676044,
+          "candidate": "Dragon"
+        },
+        {
+          "page_title": "How to Train Your Dragon -LRB-film-RRB-",
+          "page_id": "How_to_Train_Your_Dragon_-LRB-film-RRB-",
+          "sentence_id": "0",
+          "sentence": "How to Train Your Dragon is a 2010 American 3D computer-animated action-fantasy film produced by DreamWorks Animation and distributed by Paramount Pictures .",
+          "score": -53.01016584378312,
+          "candidate": "Dragon"
+        },
+        {
+          "page_title": "How to Train Your Dragon 2",
+          "page_id": "How_to_Train_Your_Dragon_2",
+          "sentence_id": "15",
+          "sentence": "Critics praised the film for its animation , voice acting , action scenes , musical score , emotional depth , and darker , more serious tone compared to its predecessor .",
+          "score": -52.43261895514847,
+          "candidate": "Dragon"
+        },
+        {
+          "page_title": "How to Train Your Dragon 2",
+          "page_id": "How_to_Train_Your_Dragon_2",
+          "sentence_id": "10",
+          "sentence": "Composer John Powell returned to score the film .",
+          "score": -51.16598157719872,
+          "candidate": "Dragon"
+        },
+        {
+          "page_title": "How to Train Your Dragon",
+          "page_id": "How_to_Train_Your_Dragon",
+          "sentence_id": "7",
+          "sentence": "A third movie is due to be released around 2019 .",
+          "score": -50.80577232797073,
+          "candidate": "Dragon"
+        }
+      ]
+    },
+    {
+      "id": 16025,
+      "claim": "Duane Chapman's full name is not Duane Lee \"Dog\" Chapman I.",
+      "context_terms": [
+        "duane",
+        "chapman",
+        "full",
+        "name",
+        "duane",
+        "lee",
+        "dog",
+        "chapman"
+      ],
+      "candidate_count": 5,
+      "retrieved_count": 103,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Duane Chapman",
+          "page_id": "Duane_Chapman",
+          "sentence_id": "0",
+          "sentence": "Duane Lee `` Dog '' Chapman I. -LRB- born February 2 , 1953 -RRB- is an American bounty hunter and a former bail bondsman .",
+          "score": -104.7827029721383,
+          "candidate": "Duane Chapman"
+        },
+        {
+          "page_title": "Duane Chapman",
+          "page_id": "Duane_Chapman",
+          "sentence_id": "1",
+          "sentence": "He starred in a weekly reality television program called Dog the Bounty Hunter , which ran for 8 seasons until 2012 .",
+          "score": -97.41593510719339,
+          "candidate": "Duane Chapman"
+        },
+        {
+          "page_title": "Duane Chapman",
+          "page_id": "Duane_Chapman",
+          "sentence_id": "2",
+          "sentence": "He then starred in the reality television program Dog and Beth : On the Hunt which aired from April 21 , 2013 to August 22 , 2015 .",
+          "score": -94.5610876143129,
+          "candidate": "Duane Chapman"
+        },
+        {
+          "page_title": "Dog the Bounty Hunter",
+          "page_id": "Dog_the_Bounty_Hunter",
+          "sentence_id": "0",
+          "sentence": "Dog the Bounty Hunter was an American reality television series on A&E which chronicled Duane `` Dog '' Chapman 's experiences as a bounty hunter .",
+          "score": -57.95949702517451,
+          "candidate": "Dog"
+        },
+        {
+          "page_title": "Jean Lee and the Yellow Dog",
+          "page_id": "Jean_Lee_and_the_Yellow_Dog",
+          "sentence_id": "2",
+          "sentence": "It was Kuepper 's first album in seven years .",
+          "score": -39.350537893197135,
+          "candidate": "Dog"
+        }
+      ]
+    },
+    {
+      "id": 184099,
+      "claim": "Ernest Medina played a role in a Vietnam War mass murder.",
+      "context_terms": [
+        "played",
+        "role",
+        "mass",
+        "murder"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 16,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Ernest Medina",
+          "page_id": "Ernest_Medina",
+          "sentence_id": "3",
+          "sentence": "He was court martialed in 1971 for his role in the My Lai Massacre , but acquitted the same year .",
+          "score": -33.18392241081093,
+          "candidate": "Ernest Medina"
+        },
+        {
+          "page_title": "United States news media and the Vietnam War",
+          "page_id": "United_States_news_media_and_the_Vietnam_War",
+          "sentence_id": "0",
+          "sentence": "The role of media in outbreaks of news played a vital role in dramatic shifts of opinion during the Vietnam War .",
+          "score": -28.46821776736646,
+          "candidate": "Vietnam War"
+        },
+        {
+          "page_title": "Vietnam War POW/MIA issue",
+          "page_id": "Vietnam_War_POW/MIA_issue",
+          "sentence_id": "6",
+          "sentence": "POW/MIA activists played a role in pushing the U.S. government to improve its efforts in resolving the fates of the missing .",
+          "score": -26.67276552282455,
+          "candidate": "Vietnam War"
+        },
+        {
+          "page_title": "Role of the United States in the Vietnam War",
+          "page_id": "Role_of_the_United_States_in_the_Vietnam_War",
+          "sentence_id": "0",
+          "sentence": "The role of the United States in the Vietnam War began after World War II and escalated into full commitment during the Vietnam War from 1955 to 1975 .",
+          "score": -26.31550988633046,
+          "candidate": "Vietnam War"
+        },
+        {
+          "page_title": "1947–50 in the Vietnam War",
+          "page_id": "1947–50_in_the_Vietnam_War",
+          "sentence_id": "13",
+          "sentence": "Vietnam played an increasingly important role in the worldwide competition between the communist world , headed by the Soviet Union , and the `` Free World '' led by the United States .",
+          "score": -25.21158523400585,
+          "candidate": "Vietnam War"
+        }
+      ]
+    },
+    {
+      "id": 212309,
+      "claim": "Mary-Kate Olsen and Ashley Olsen are also known as the Olsen twins.",
+      "context_terms": [
+        "also",
+        "known",
+        "twins"
+      ],
+      "candidate_count": 5,
+      "retrieved_count": 198,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Mary-Kate and Ashley Olsen",
+          "page_id": "Mary-Kate_and_Ashley_Olsen",
+          "sentence_id": "0",
+          "sentence": "Mary-Kate Olsen and Ashley Olsen -LRB- born June 13 , 1986 -RRB- , also known as the Olsen twins collectively , are American fashion designers and former child actresses .",
+          "score": -37.267814455053006,
+          "candidate": "Ashley Olsen"
+        },
+        {
+          "page_title": "Mary-Kate and Ashley Olsen",
+          "page_id": "Mary-Kate_and_Ashley_Olsen",
+          "sentence_id": "1",
+          "sentence": "The fraternal twins made their acting debut as infants playing Michelle Tanner on the television series Full House .",
+          "score": -34.4897990703534,
+          "candidate": "Ashley Olsen"
+        },
+        {
+          "page_title": "John Olsen Hammerstad",
+          "page_id": "John_Olsen_Hammerstad",
+          "sentence_id": "17",
+          "sentence": "He was primarily known as a landscape painter , but also occasionally depicted such subjects as buffalo and boats .",
+          "score": -23.082330937125054,
+          "candidate": "Olsen"
+        },
+        {
+          "page_title": "The Adventures of Mary-Kate & Ashley",
+          "page_id": "The_Adventures_of_Mary-Kate_&_Ashley",
+          "sentence_id": "1",
+          "sentence": "The series was also written as children 's books , showing the twins on the cover .",
+          "score": -23.069168081920377,
+          "candidate": "Mary"
+        },
+        {
+          "page_title": "Jeanette Olsen",
+          "page_id": "Jeanette_Olsen",
+          "sentence_id": "24",
+          "sentence": "She also worked as a seamstress .",
+          "score": -22.081048577436498,
+          "candidate": "Olsen"
+        }
+      ]
+    },
+    {
+      "id": 220205,
+      "claim": "Raabta (song) is a romantic Hindi song from a movie.",
+      "context_terms": [
+        "song",
+        "romantic",
+        "movie"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 24,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Raabta -LRB-song-RRB-",
+          "page_id": "Raabta_-LRB-song-RRB-",
+          "sentence_id": "0",
+          "sentence": "`` Raabta '' -LRB- English : Relation -RRB- is a romantic Hindi song from the 2012 Bollywood film , Agent Vinod .",
+          "score": -41.60747902231219,
+          "candidate": "Raabta"
+        },
+        {
+          "page_title": "Raabta -LRB-song-RRB-",
+          "page_id": "Raabta_-LRB-song-RRB-",
+          "sentence_id": "1",
+          "sentence": "Composed by Pritam Chakraborty , the song is sung by Arijit Singh , with lyrics penned by Amitabh Bhattacharya .",
+          "score": -34.13039723969585,
+          "candidate": "Raabta"
+        },
+        {
+          "page_title": "Raabta",
+          "page_id": "Raabta",
+          "sentence_id": "5",
+          "sentence": "`` Raabta '' -LRB- song -RRB- , from the film , Agent Vinod",
+          "score": -33.81459943390683,
+          "candidate": "Raabta"
+        },
+        {
+          "page_title": "Raabta -LRB-song-RRB-",
+          "page_id": "Raabta_-LRB-song-RRB-",
+          "sentence_id": "2",
+          "sentence": "The music video of the track features actors Saif Ali Khan and Kareena Kapoor Khan , and the remix video of the song stars Deepika Padukone , Sushant Singh Rajput , Kriti Sanon and Jim Sarbh from the film Raabta .",
+          "score": -30.18663316438083,
+          "candidate": "Raabta"
+        },
+        {
+          "page_title": "Raabta -LRB-film-RRB-",
+          "page_id": "Raabta_-LRB-film-RRB-",
+          "sentence_id": "1",
+          "sentence": "Deepika Padukone will be seen doing a cameo in the title song of the film while Rajkummar Rao will also make a cameo appearance in the film .",
+          "score": -28.185057515234142,
+          "candidate": "Raabta"
+        }
+      ]
+    },
+    {
+      "id": 42187,
+      "claim": "The horse has grown in size as it evolved.",
+      "context_terms": [
+        "grown",
+        "size",
+        "evolved"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 22,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": [
+        {
+          "page_title": "The Chronicle of the Horse",
+          "page_id": "The_Chronicle_of_the_Horse",
+          "sentence_id": "6",
+          "sentence": "In 1953 , it changed from tabloid to magazine size .",
+          "score": -28.60111778694744,
+          "candidate": "The horse"
+        },
+        {
+          "page_title": "Limbs of the horse",
+          "page_id": "Limbs_of_the_horse",
+          "sentence_id": "9",
+          "sentence": "Large differences in bone structure and size can be found in horses used for different activities , but correct conformation remains relatively similar across the spectrum .",
+          "score": -24.684307038630347,
+          "candidate": "The horse"
+        },
+        {
+          "page_title": "Limbs of the horse",
+          "page_id": "Limbs_of_the_horse",
+          "sentence_id": "5",
+          "sentence": "As the horse developed as a cursorial animal , with a primary defense mechanism of running over hard ground , its legs evolved to the long , sturdy , light-weight , one-toed form seen today .",
+          "score": -24.35869335904269,
+          "candidate": "The horse"
+        },
+        {
+          "page_title": "What's Love Got to Do with It?",
+          "page_id": "What's_Love_Got_to_Do_with_It?",
+          "sentence_id": "16",
+          "sentence": ", an episode of All Grown Up !",
+          "score": -21.356727376225273,
+          "candidate": "it"
+        },
+        {
+          "page_title": "Let's Do It! World",
+          "page_id": "Let's_Do_It!_World",
+          "sentence_id": "14",
+          "sentence": "Today , the movement has grown into a network of 113 countries .",
+          "score": -20.808888877164865,
+          "candidate": "it"
+        }
+      ]
+    },
+    {
+      "id": 60008,
+      "claim": "\"Artist of the Year\" was a name given to Danny Brown by Metro Times.",
+      "context_terms": [
+        "name",
+        "given"
+      ],
+      "candidate_count": 4,
+      "retrieved_count": 200,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": [
+        {
+          "page_title": "Danny Brown",
+          "page_id": "Danny_Brown",
+          "sentence_id": "0",
+          "sentence": "Daniel Dewan Sewell -LRB- born March 16 , 1981 -RRB- , better known by his stage name Danny Brown , is an American rapper from Detroit , Michigan .",
+          "score": -27.057167407739914,
+          "candidate": "Danny Brown"
+        },
+        {
+          "page_title": "Museum of the Year",
+          "page_id": "Museum_of_the_Year",
+          "sentence_id": "7",
+          "sentence": "It was given its current name in late 2012 , and the first award under the new name was given in 2013 .",
+          "score": -25.235516862222493,
+          "candidate": "Year"
+        },
+        {
+          "page_title": "Gaussian year",
+          "page_id": "Gaussian_year",
+          "sentence_id": "5",
+          "sentence": "and the value accepted by Gauss is given a special name .",
+          "score": -25.212277616624682,
+          "candidate": "Year"
+        },
+        {
+          "page_title": "Danish Sports Name of the Year",
+          "page_id": "Danish_Sports_Name_of_the_Year",
+          "sentence_id": "0",
+          "sentence": "Sports Name of the Year of Denmark -LRB- Årets Sportsnavn -RRB- is an award given to the best Danish sportsperson or team of the given year by the National Olympic Committee and Sports Confederation of Denmark and daily newspaper Jyllands-Posten .",
+          "score": -23.21602846072299,
+          "candidate": "Year"
+        },
+        {
+          "page_title": "The Record of the Year",
+          "page_id": "The_Record_of_the_Year",
+          "sentence_id": "1",
+          "sentence": "For many years it was given in conjunction with television programmes of the same name .",
+          "score": -23.020591420089975,
+          "candidate": "Year"
+        }
+      ]
+    },
+    {
+      "id": 148755,
+      "claim": "Humphrey Bogart received an award nomination.",
+      "context_terms": [
+        "received",
+        "award",
+        "nomination"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 3,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Humphrey Bogart",
+          "page_id": "Humphrey_Bogart",
+          "sentence_id": "17",
+          "sentence": "Over his career , he received three Academy Award nominations for Best Actor , winning one -LRB- for The African Queen -RRB- .",
+          "score": -35.12687755639804,
+          "candidate": "Humphrey Bogart"
+        },
+        {
+          "page_title": "Humphrey Bogart",
+          "page_id": "Humphrey_Bogart",
+          "sentence_id": "10",
+          "sentence": "The next year , his performance in Casablanca -LRB- 1943 ; Oscar nomination -RRB- raised him to the peak of his profession and , at the same time , cemented his trademark film persona , that of the hard-boiled cynic who ultimately shows his noble side .",
+          "score": -27.18990090275739,
+          "candidate": "Humphrey Bogart"
+        },
+        {
+          "page_title": "Humphrey Bogart",
+          "page_id": "Humphrey_Bogart",
+          "sentence_id": "11",
+          "sentence": "Other successes followed , including To Have and Have Not -LRB- 1944 -RRB- , The Big Sleep -LRB- 1946 -RRB- , Dark Passage -LRB- 1947 -RRB- , and Key Largo -LRB- 1948 -RRB- , all four with his wife Lauren Bacall ; The Treasure of the Sierra Madre -LRB- 1948 -RRB- ; In a Lonely Place -LRB- 1950 -RRB- ; The African Queen -LRB- 1951 ; Oscar winner -RRB- ; Sabrina -LRB- 1954 -RRB- ; The Caine Mutiny -LRB- 1954 ; Oscar nomination -RRB- ; and We 're No Angels -LRB- 1955 -RRB- .",
+          "score": -21.42683980784382,
+          "candidate": "Humphrey Bogart"
+        }
+      ]
+    },
+    {
+      "id": 36308,
+      "claim": "Marco Polo left a chronicle.",
+      "context_terms": [
+        "left",
+        "chronicle"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 3,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Marco Polo",
+          "page_id": "Marco_Polo",
+          "sentence_id": "11",
+          "sentence": "Marco Polo was not the first European to reach China -LRB- see Europeans in Medieval China -RRB- , but he was the first to leave a detailed chronicle of his experience .",
+          "score": -26.232934798955323,
+          "candidate": "Marco Polo"
+        },
+        {
+          "page_title": "Marco Polo Del Nero",
+          "page_id": "Marco_Polo_Del_Nero",
+          "sentence_id": "12",
+          "sentence": "In May 2015 , Del Nero suddenly left Zurich for Brazil , in the wake of the arrests of several FIFA executives .",
+          "score": -25.575491285038247,
+          "candidate": "Marco Polo"
+        },
+        {
+          "page_title": "Marco Polo Del Nero",
+          "page_id": "Marco_Polo_Del_Nero",
+          "sentence_id": "14",
+          "sentence": "In December 2015 , Del Nero left the Brazilian Football Confederation presidency for a period of 180 days , which can be extended for 180 more days .",
+          "score": -24.495950667538843,
+          "candidate": "Marco Polo"
+        }
+      ]
+    },
+    {
+      "id": 7639,
+      "claim": "A part of Saw (franchise) is Saw II.",
+      "context_terms": [
+        "franchise"
+      ],
+      "candidate_count": 3,
+      "retrieved_count": 85,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": [
+        {
+          "page_title": "Saw -LRB-franchise-RRB-",
+          "page_id": "Saw_-LRB-franchise-RRB-",
+          "sentence_id": "3",
+          "sentence": "It was released theatrically that October .",
+          "score": -31.672628116524482,
+          "candidate": "Saw"
+        },
+        {
+          "page_title": "Saw -LRB-franchise-RRB-",
+          "page_id": "Saw_-LRB-franchise-RRB-",
+          "sentence_id": "5",
+          "sentence": "Both of the creators remained with the franchise as executive producers .",
+          "score": -30.903666096830477,
+          "candidate": "Saw"
+        },
+        {
+          "page_title": "Saw -LRB-franchise-RRB-",
+          "page_id": "Saw_-LRB-franchise-RRB-",
+          "sentence_id": "22",
+          "sentence": "He called him a kind of a '' -LRB- deranged -RRB- philanthropist '' .",
+          "score": -30.55774931978752,
+          "candidate": "Saw"
+        },
+        {
+          "page_title": "Saw -LRB-franchise-RRB-",
+          "page_id": "Saw_-LRB-franchise-RRB-",
+          "sentence_id": "9",
+          "sentence": "Lionsgate reportedly expressed interest in continuing the franchise in 2012 with a reboot .",
+          "score": -30.500899755514695,
+          "candidate": "Saw"
+        },
+        {
+          "page_title": "Saw -LRB-franchise-RRB-",
+          "page_id": "Saw_-LRB-franchise-RRB-",
+          "sentence_id": "8",
+          "sentence": "The films collectively grossed over $ 873 million at the box office worldwide .",
+          "score": -30.344126232886786,
+          "candidate": "Saw"
+        }
+      ]
+    },
+    {
+      "id": 88301,
+      "claim": "The third James Bond film directed by John Glen is A View to a Kill.",
+      "context_terms": [
+        "directed",
+        "view"
+      ],
+      "candidate_count": 4,
+      "retrieved_count": 110,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": [
+        {
+          "page_title": "A View to a Kill",
+          "page_id": "A_View_to_a_Kill",
+          "sentence_id": "6",
+          "sentence": "It was the third James Bond film to be directed by John Glen , and the last to feature Lois Maxwell as Miss Moneypenny .",
+          "score": -30.965868220803735,
+          "candidate": "Kill"
+        },
+        {
+          "page_title": "A View to a Kill -LRB-song-RRB-",
+          "page_id": "A_View_to_a_Kill_-LRB-song-RRB-",
+          "sentence_id": "10",
+          "sentence": "This is for him . ''",
+          "score": -29.481003460328672,
+          "candidate": "Kill"
+        },
+        {
+          "page_title": "A View to a Kill -LRB-disambiguation-RRB-",
+          "page_id": "A_View_to_a_Kill_-LRB-disambiguation-RRB-",
+          "sentence_id": "3",
+          "sentence": "A View to a Kill may also refer to :",
+          "score": -28.806796639108327,
+          "candidate": "Kill"
+        },
+        {
+          "page_title": "A View to a Kill",
+          "page_id": "A_View_to_a_Kill",
+          "sentence_id": "10",
+          "sentence": "Christopher Walken was also praised for portraying a `` classic Bond villain '' .",
+          "score": -28.656620368731208,
+          "candidate": "Kill"
+        },
+        {
+          "page_title": "A View to a Kill -LRB-disambiguation-RRB-",
+          "page_id": "A_View_to_a_Kill_-LRB-disambiguation-RRB-",
+          "sentence_id": "0",
+          "sentence": "A View to a Kill is a 1985 James Bond film .",
+          "score": -28.43638741737324,
+          "candidate": "Kill"
+        }
+      ]
+    },
+    {
+      "id": 28013,
+      "claim": "Noel Fisher acted in Shameless.",
+      "context_terms": [
+        "acted"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 0,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": []
+    },
+    {
+      "id": 175742,
+      "claim": "The Cry of the Owl is based on a song.",
+      "context_terms": [
+        "based",
+        "song"
+      ],
+      "candidate_count": 3,
+      "retrieved_count": 181,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": [
+        {
+          "page_title": "Gertrude – The Cry",
+          "page_id": "Gertrude_–_The_Cry",
+          "sentence_id": "10",
+          "sentence": "Category : Plays and musicals based on Hamlet",
+          "score": -29.47198201195898,
+          "candidate": "The Cry"
+        },
+        {
+          "page_title": "The Cry of the Wild Goose",
+          "page_id": "The_Cry_of_the_Wild_Goose",
+          "sentence_id": "8",
+          "sentence": "The song was later covered by Tennessee Ernie Ford .",
+          "score": -28.02591281971032,
+          "candidate": "The Cry"
+        },
+        {
+          "page_title": "Cry -LRB-Mandy Moore song-RRB-",
+          "page_id": "Cry_-LRB-Mandy_Moore_song-RRB-",
+          "sentence_id": "9",
+          "sentence": "The musical structure of the song is created based on the melody of a guitar as a ballad .",
+          "score": -27.88694423149006,
+          "candidate": "Cry"
+        },
+        {
+          "page_title": "I Cry -LRB-Flo Rida song-RRB-",
+          "page_id": "I_Cry_-LRB-Flo_Rida_song-RRB-",
+          "sentence_id": "2",
+          "sentence": "The song is based on Bingo Players ' `` Cry -LRB- Just a Little -RRB- '' which samples `` Piano in the Dark '' by Brenda Russell .",
+          "score": -26.81534762849276,
+          "candidate": "Cry"
+        },
+        {
+          "page_title": "The Cry of the Wild Goose",
+          "page_id": "The_Cry_of_the_Wild_Goose",
+          "sentence_id": "0",
+          "sentence": "`` The Cry of the Wild Goose '' is a 1950 song written by Terry Gilkyson .",
+          "score": -26.757854754935988,
+          "candidate": "The Cry"
+        }
+      ]
+    },
+    {
+      "id": 103005,
+      "claim": "Wish Upon did not star Ryan Phillipe.",
+      "context_terms": [
+        "wish",
+        "star"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 76,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": [
+        {
+          "page_title": "When You Wish upon a Star",
+          "page_id": "When_You_Wish_upon_a_Star",
+          "sentence_id": "9",
+          "sentence": "It won the 1940 Academy Award for Best Original Song .",
+          "score": -42.3194834958201,
+          "candidate": "Upon"
+        },
+        {
+          "page_title": "When You Wish upon a Star",
+          "page_id": "When_You_Wish_upon_a_Star",
+          "sentence_id": "10",
+          "sentence": "It was also the first Disney song to win an Oscar .",
+          "score": -42.02569033700548,
+          "candidate": "Upon"
+        },
+        {
+          "page_title": "When You Wish upon a Star",
+          "page_id": "When_You_Wish_upon_a_Star",
+          "sentence_id": "2",
+          "sentence": "The song has since become the representative song of The Walt Disney Company .",
+          "score": -41.45017397715358,
+          "candidate": "Upon"
+        },
+        {
+          "page_title": "Wish Upon a Star",
+          "page_id": "Wish_Upon_a_Star",
+          "sentence_id": "1",
+          "sentence": "It focuses on two teenage sisters that magically swap bodies because of a wish made on a shooting star .",
+          "score": -41.193799550755806,
+          "candidate": "Upon"
+        },
+        {
+          "page_title": "Wish Upon a Star",
+          "page_id": "Wish_Upon_a_Star",
+          "sentence_id": "3",
+          "sentence": "The tagline to this movie is `` I Wish I May , I Wish I Might , Become My Sister For A Night ! ''",
+          "score": -40.9902607434592,
+          "candidate": "Upon"
+        }
+      ]
+    },
+    {
+      "id": 152955,
+      "claim": "I Want to Know What Love Is is a single.",
+      "context_terms": [
+        "want",
+        "know",
+        "single"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 191,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "I Don't Want to Know",
+          "page_id": "I_Don't_Want_to_Know",
+          "sentence_id": "1",
+          "sentence": "It was also released as a single in Japan with `` Oh Daddy . ''",
+          "score": -41.99808064128216,
+          "candidate": "I"
+        },
+        {
+          "page_title": "I Want to Know What Love Is",
+          "page_id": "I_Want_to_Know_What_Love_Is",
+          "sentence_id": "1",
+          "sentence": "It was released in November 1984 as the lead single from their fifth album , Agent Provocateur .",
+          "score": -41.96816662449564,
+          "candidate": "Love"
+        },
+        {
+          "page_title": "I Want to Know You Before We Make Love",
+          "page_id": "I_Want_to_Know_You_Before_We_Make_Love",
+          "sentence_id": "1",
+          "sentence": "It was released in July 1987 as the second single from the album Borderline .",
+          "score": -41.96816662449564,
+          "candidate": "Love"
+        },
+        {
+          "page_title": "I Don't Know Why You Don't Want Me",
+          "page_id": "I_Don't_Know_Why_You_Don't_Want_Me",
+          "sentence_id": "3",
+          "sentence": "The single stayed at number one for a single week and spent a total of 15 weeks on the chart .",
+          "score": -39.96750735656035,
+          "candidate": "I"
+        },
+        {
+          "page_title": "I Know You Want Me -LRB-Young Buck song-RRB-",
+          "page_id": "I_Know_You_Want_Me_-LRB-Young_Buck_song-RRB-",
+          "sentence_id": "0",
+          "sentence": "`` I Know You Want Me '' was the first single from Young Buck 's second album , Buck the World .",
+          "score": -39.75477022599598,
+          "candidate": "I"
+        }
+      ]
+    },
+    {
+      "id": 121472,
+      "claim": "Golf is played in a place.",
+      "context_terms": [
+        "played",
+        "place"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 100,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": [
+        {
+          "page_title": "Australian Open -LRB-golf-RRB-",
+          "page_id": "Australian_Open_-LRB-golf-RRB-",
+          "sentence_id": "1",
+          "sentence": "The Open was first played in 1904 and takes place toward the end of each year .",
+          "score": -22.904683283862397,
+          "candidate": "Golf"
+        },
+        {
+          "page_title": "1932 U.S. Open -LRB-golf-RRB-",
+          "page_id": "1932_U.S._Open_-LRB-golf-RRB-",
+          "sentence_id": "17",
+          "sentence": "Four-time major champion Jim Barnes played his final major and finished in 55th place .",
+          "score": -22.642485405797228,
+          "candidate": "Golf"
+        },
+        {
+          "page_title": "Hassan II Golf Trophy",
+          "page_id": "Hassan_II_Golf_Trophy",
+          "sentence_id": "8",
+          "sentence": "The tournament has been played since 1971 , but did not take place from 1986 to 1990 , 2004 , and 2009 .",
+          "score": -22.38776304054188,
+          "candidate": "Golf"
+        },
+        {
+          "page_title": "1921 U.S. Open -LRB-golf-RRB-",
+          "page_id": "1921_U.S._Open_-LRB-golf-RRB-",
+          "sentence_id": "11",
+          "sentence": "Two-time champion Alex Smith played in his last major and finished in a tie for fifth place .",
+          "score": -21.899315515943705,
+          "candidate": "Golf"
+        },
+        {
+          "page_title": "1912 U.S. Open -LRB-golf-RRB-",
+          "page_id": "1912_U.S._Open_-LRB-golf-RRB-",
+          "sentence_id": "18",
+          "sentence": "Future U.S. Open champion Jim Barnes played in his first U.S. Open here , finishing in 18th place .",
+          "score": -21.664935507330373,
+          "candidate": "Golf"
+        }
+      ]
+    },
+    {
+      "id": 187571,
+      "claim": "Dan Brown published a 2003 bestselling novel.",
+      "context_terms": [
+        "published",
+        "2003",
+        "bestselling",
+        "novel"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 6,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Dan Brown",
+          "page_id": "Dan_Brown",
+          "sentence_id": "0",
+          "sentence": "Daniel Gerhard `` Dan '' Brown -LRB- born June 22 , 1964 -RRB- is an American author of thriller fiction who wrote the 2003 bestselling novel The Da Vinci Code .",
+          "score": -41.31087154270841,
+          "candidate": "Dan Brown"
+        },
+        {
+          "page_title": "Inferno -LRB-Dan Brown novel-RRB-",
+          "page_id": "Inferno_-LRB-Dan_Brown_novel-RRB-",
+          "sentence_id": "1",
+          "sentence": "The book was released on May 14 , 2013 by Doubleday .",
+          "score": -35.83921704839703,
+          "candidate": "Dan Brown"
+        },
+        {
+          "page_title": "Inferno -LRB-Dan Brown novel-RRB-",
+          "page_id": "Inferno_-LRB-Dan_Brown_novel-RRB-",
+          "sentence_id": "3",
+          "sentence": "A film adaptation was released in the United States on October 28 , 2016 .",
+          "score": -35.10302251226087,
+          "candidate": "Dan Brown"
+        },
+        {
+          "page_title": "Inferno -LRB-Dan Brown novel-RRB-",
+          "page_id": "Inferno_-LRB-Dan_Brown_novel-RRB-",
+          "sentence_id": "0",
+          "sentence": "Inferno is a 2013 mystery thriller novel by American author Dan Brown and the fourth book in his Robert Langdon series , following Angels & Demons , The Da Vinci Code and The Lost Symbol .",
+          "score": -31.475929686525333,
+          "candidate": "Dan Brown"
+        },
+        {
+          "page_title": "Dan Brown",
+          "page_id": "Dan_Brown",
+          "sentence_id": "3",
+          "sentence": "Three of them , Angels & Demons -LRB- 2000 -RRB- , The Da Vinci Code -LRB- 2003 -RRB- , and Inferno -LRB- 2013 -RRB- , have been adapted into films .",
+          "score": -28.700944267959038,
+          "candidate": "Dan Brown"
+        }
+      ]
+    },
+    {
+      "id": 145041,
+      "claim": "The House of the Spirits is about the life of a young lady named Clara during the military dictatorship in Algeria.",
+      "context_terms": [
+        "about",
+        "life",
+        "young",
+        "lady",
+        "named",
+        "during",
+        "military",
+        "dictatorship"
+      ],
+      "candidate_count": 5,
+      "retrieved_count": 437,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "The House of the Spirits -LRB-film-RRB-",
+          "page_id": "The_House_of_the_Spirits_-LRB-film-RRB-",
+          "sentence_id": "4",
+          "sentence": "Based on the 1982 novel La Casa de los Espíritus by Isabel Allende , the film is about the life of a young lady named Clara during the military dictatorship in Chile , and her recollection of her family history , mainly the rise of her husband , Esteban Trueba .",
+          "score": -42.60598104700897,
+          "candidate": "Spirits"
+        },
+        {
+          "page_title": "1st Military Region -LRB-Algeria-RRB-",
+          "page_id": "1st_Military_Region_-LRB-Algeria-RRB-",
+          "sentence_id": "9",
+          "sentence": "He appeared to be holding command during the 1965 Algerian coup d'état .",
+          "score": -30.952857524136668,
+          "candidate": "Algeria"
+        },
+        {
+          "page_title": "Lady Clara Vere de Vere",
+          "page_id": "Lady_Clara_Vere_de_Vere",
+          "sentence_id": "1",
+          "sentence": "The poem is about a lady in a family of aristocrats , and includes numerous references to nobility , such as to earls or coats of arms .",
+          "score": -30.23449634976405,
+          "candidate": "Clara"
+        },
+        {
+          "page_title": "Clara Young -LRB-Yiddish theater-RRB-",
+          "page_id": "Clara_Young_-LRB-Yiddish_theater-RRB-",
+          "sentence_id": "27",
+          "sentence": "Subsequently , Clara Young returned alone to the Soviet Union , became a Soviet citizen , and spent the rest of her life there .",
+          "score": -29.719862130437313,
+          "candidate": "Clara"
+        },
+        {
+          "page_title": "Lady of the House",
+          "page_id": "Lady_of_the_House",
+          "sentence_id": "0",
+          "sentence": "Lady of the House may refer to :",
+          "score": -29.644814111559903,
+          "candidate": "The House"
+        }
+      ]
+    },
+    {
+      "id": 164101,
+      "claim": "Annie is a movie.",
+      "context_terms": [
+        "movie"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 24,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": [
+        {
+          "page_title": "Justice for Annie-COLON- A Moment of Truth Movie",
+          "page_id": "Justice_for_Annie-COLON-_A_Moment_of_Truth_Movie",
+          "sentence_id": "2",
+          "sentence": "Filming took place in Toronto .",
+          "score": -28.406330279204678,
+          "candidate": "Annie"
+        },
+        {
+          "page_title": "Justice for Annie-COLON- A Moment of Truth Movie",
+          "page_id": "Justice_for_Annie-COLON-_A_Moment_of_Truth_Movie",
+          "sentence_id": "0",
+          "sentence": "Justice for Annie : A Moment of Truth Movie is a 1996 television film directed by Noel Nosseck .",
+          "score": -26.58165290723383,
+          "candidate": "Annie"
+        },
+        {
+          "page_title": "28th Annie Awards",
+          "page_id": "28th_Annie_Awards",
+          "sentence_id": "22",
+          "sentence": "An Extremely Goofy Movie",
+          "score": -26.243096481101983,
+          "candidate": "Annie"
+        },
+        {
+          "page_title": "Tugboat Annie Sails Again",
+          "page_id": "Tugboat_Annie_Sails_Again",
+          "sentence_id": "2",
+          "sentence": "The movie was directed by Lewis Seiler .",
+          "score": -24.9152302511134,
+          "candidate": "Annie"
+        },
+        {
+          "page_title": "Justice for Annie-COLON- A Moment of Truth Movie",
+          "page_id": "Justice_for_Annie-COLON-_A_Moment_of_Truth_Movie",
+          "sentence_id": "1",
+          "sentence": "The film , based on actual events , is a part of the Moment of Truth franchise and was also made as Death Benefit -LRB- 1996 -RRB- .",
+          "score": -24.878583189832348,
+          "candidate": "Annie"
+        }
+      ]
+    },
+    {
+      "id": 131625,
+      "claim": "Amancio Ortega owns a retail company.",
+      "context_terms": [
+        "owns",
+        "retail",
+        "company"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 1,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Amancio Ortega",
+          "page_id": "Amancio_Ortega",
+          "sentence_id": "1",
+          "sentence": "He is the founder and former chairman of Inditex fashion group , best known for its chain of Zara clothing and accessories retail shops .",
+          "score": -33.93926528361739,
+          "candidate": "Amancio Ortega"
+        }
+      ]
+    },
+    {
+      "id": 211848,
+      "claim": "See.SZA.Run only incorporates archaic urban genres.",
+      "context_terms": [
+        "see",
+        "sza",
+        "run",
+        "only",
+        "incorporates",
+        "archaic",
+        "urban",
+        "genres"
+      ],
+      "candidate_count": 0,
+      "retrieved_count": 0,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": []
+    },
+    {
+      "id": 189874,
+      "claim": "Augutus Prew's mother was a clothing designer.",
+      "context_terms": [
+        "clothing",
+        "designer"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 0,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": []
+    },
+    {
+      "id": 188646,
+      "claim": "Foot Locker's headquarters are in Mobile, Alabama.",
+      "context_terms": [
+        "foot",
+        "locker",
+        "headquarters",
+        "mobile",
+        "alabama"
+      ],
+      "candidate_count": 4,
+      "retrieved_count": 125,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Foot Locker",
+          "page_id": "Foot_Locker",
+          "sentence_id": "0",
+          "sentence": "Foot Locker Retail , Inc. is an American sportswear and footwear retailer , with its headquarters in Midtown Manhattan , New York City , and operating in 28 countries worldwide .",
+          "score": -60.026326437551134,
+          "candidate": "Foot Locker"
+        },
+        {
+          "page_title": "Foot Locker",
+          "page_id": "Foot_Locker",
+          "sentence_id": "5",
+          "sentence": "com , which owns the rights to Final Score .",
+          "score": -60.01267719665623,
+          "candidate": "Foot Locker"
+        },
+        {
+          "page_title": "Foot Locker Elite Classic – High Stakes Hoops",
+          "page_id": "Foot_Locker_Elite_Classic_–_High_Stakes_Hoops",
+          "sentence_id": "11",
+          "sentence": "The team 's backboard was lit in green during this time .",
+          "score": -56.70266390752606,
+          "candidate": "Foot Locker"
+        },
+        {
+          "page_title": "Foot Locker",
+          "page_id": "Foot_Locker",
+          "sentence_id": "6",
+          "sentence": "The company is also famous for its employees ' uniforms at its flagship Foot Locker chain , resembling those of referees .",
+          "score": -56.55862714525665,
+          "candidate": "Foot Locker"
+        },
+        {
+          "page_title": "Foot Locker Elite Classic – High Stakes Hoops",
+          "page_id": "Foot_Locker_Elite_Classic_–_High_Stakes_Hoops",
+          "sentence_id": "9",
+          "sentence": "A new concept used throughout the tournament was the ` Game Breaker ' play .",
+          "score": -56.31440959850368,
+          "candidate": "Foot Locker"
+        }
+      ]
+    },
+    {
+      "id": 34924,
+      "claim": "Kenny Chesney's full name is Kenny Clark Chesney.",
+      "context_terms": [
+        "kenny",
+        "chesney",
+        "full",
+        "name",
+        "kenny",
+        "clark",
+        "chesney"
+      ],
+      "candidate_count": 3,
+      "retrieved_count": 84,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": [
+        {
+          "page_title": "Kenny Chesney",
+          "page_id": "Kenny_Chesney",
+          "sentence_id": "4",
+          "sentence": "He has sold over 30 million albums worldwide .",
+          "score": -95.6890191819783,
+          "candidate": "Kenny Chesney"
+        },
+        {
+          "page_title": "Me and You -LRB-Kenny Chesney album-RRB-",
+          "page_id": "Me_and_You_-LRB-Kenny_Chesney_album-RRB-",
+          "sentence_id": "1",
+          "sentence": "It was released in 1996 .",
+          "score": -93.63920145836003,
+          "candidate": "Kenny Chesney"
+        },
+        {
+          "page_title": "Kenny Chesney",
+          "page_id": "Kenny_Chesney",
+          "sentence_id": "7",
+          "sentence": "Chesney co-directed and produced a film for ESPN entitled The Boys of Fall .",
+          "score": -92.75516694012856,
+          "candidate": "Kenny Chesney"
+        },
+        {
+          "page_title": "Super Hits -LRB-Kenny Chesney album-RRB-",
+          "page_id": "Super_Hits_-LRB-Kenny_Chesney_album-RRB-",
+          "sentence_id": "0",
+          "sentence": "Super Hits is a compilation album by country music artist Kenny Chesney .",
+          "score": -91.8574166145173,
+          "candidate": "Kenny Chesney"
+        },
+        {
+          "page_title": "Kenny Chesney discography",
+          "page_id": "Kenny_Chesney_discography",
+          "sentence_id": "1",
+          "sentence": "Ten of his albums consecutively reached number 1 on Top Country Albums chart .",
+          "score": -91.67536291831073,
+          "candidate": "Kenny Chesney"
+        }
+      ]
+    },
+    {
+      "id": 104808,
+      "claim": "Heroes has had 7 seasons.",
+      "context_terms": [
+        "seasons"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 18,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Heroes of the City",
+          "page_id": "Heroes_of_the_City",
+          "sentence_id": "6",
+          "sentence": "Seasons 2 is mainly written by American screenwriters .",
+          "score": -23.140496636232335,
+          "candidate": "Heroes"
+        },
+        {
+          "page_title": "Heroes -LRB-TV series-RRB-",
+          "page_id": "Heroes_-LRB-TV_series-RRB-",
+          "sentence_id": "7",
+          "sentence": "Four complete seasons aired , ending on February 8 , 2010 .",
+          "score": -22.593276234451626,
+          "candidate": "Heroes"
+        },
+        {
+          "page_title": "List of Heroes episodes",
+          "page_id": "List_of_Heroes_episodes",
+          "sentence_id": "9",
+          "sentence": "Within the seasons of Heroes are `` volumes '' , which focus on shorter story arcs .",
+          "score": -21.834345077205104,
+          "candidate": "Heroes"
+        },
+        {
+          "page_title": "List of Hogan's Heroes episodes",
+          "page_id": "List_of_Hogan's_Heroes_episodes",
+          "sentence_id": "2",
+          "sentence": "It ran for six seasons , with 168 episodes being produced in total .",
+          "score": -21.59611196770818,
+          "candidate": "Heroes"
+        },
+        {
+          "page_title": "Heroes -LRB-season 2-RRB-",
+          "page_id": "Heroes_-LRB-season_2-RRB-",
+          "sentence_id": "4",
+          "sentence": "Within the seasons of Heroes are `` volumes '' , which allow the writers to focus on shorter story arcs .",
+          "score": -20.707254834407806,
+          "candidate": "Heroes"
+        }
+      ]
+    },
+    {
+      "id": 135113,
+      "claim": "The Raven (2012 film) was released in the United States on April 27, 2012.",
+      "context_terms": [
+        "released",
+        "april",
+        "27"
+      ],
+      "candidate_count": 3,
+      "retrieved_count": 199,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "The Raven -LRB-2012 film-RRB-",
+          "page_id": "The_Raven_-LRB-2012_film-RRB-",
+          "sentence_id": "10",
+          "sentence": "It was released in Canada , Ireland , and the United Kingdom on March 9 , 2012 and in the United States on April 27 , 2012 .",
+          "score": -28.655928015867953,
+          "candidate": "Raven"
+        },
+        {
+          "page_title": "The Raven and the Reaping",
+          "page_id": "The_Raven_and_the_Reaping",
+          "sentence_id": "1",
+          "sentence": "It was released on May 27 , 2008 on Solid State Records .",
+          "score": -28.445346123159805,
+          "candidate": "Raven"
+        },
+        {
+          "page_title": "Raven-Symoné discography",
+          "page_id": "Raven-Symoné_discography",
+          "sentence_id": "22",
+          "sentence": "Symoné released her fourth studio album Raven-Symoné on April 29 , 2008 .",
+          "score": -27.805650886872222,
+          "candidate": "Raven"
+        },
+        {
+          "page_title": "Detective Conan-COLON- The Raven Chaser",
+          "page_id": "Detective_Conan-COLON-_The_Raven_Chaser",
+          "sentence_id": "1",
+          "sentence": "The movie was released in Japan on April 18 , 2009 .",
+          "score": -27.470252360282043,
+          "candidate": "Raven"
+        },
+        {
+          "page_title": "Raven-Symoné -LRB-album-RRB-",
+          "page_id": "Raven-Symoné_-LRB-album-RRB-",
+          "sentence_id": "1",
+          "sentence": "The album was released on April 29 , 2008 in the United States .",
+          "score": -27.14532588401771,
+          "candidate": "Raven"
+        }
+      ]
+    },
+    {
+      "id": 162035,
+      "claim": "Benjamin Walker (actor) is a thespian.",
+      "context_terms": [
+        "actor",
+        "thespian"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 4,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Benjamin Walker -LRB-actor-RRB-",
+          "page_id": "Benjamin_Walker_-LRB-actor-RRB-",
+          "sentence_id": "2",
+          "sentence": "In 2016 , he starred as Patrick Bateman in the Broadway musical adaptation of the film American Psycho .",
+          "score": -33.81351137379846,
+          "candidate": "Benjamin Walker"
+        },
+        {
+          "page_title": "Benjamin Walker -LRB-actor-RRB-",
+          "page_id": "Benjamin_Walker_-LRB-actor-RRB-",
+          "sentence_id": "0",
+          "sentence": "Benjamin Walker Davis -LRB- born June 21 , 1982 -RRB- , known professionally as Benjamin Walker , is an American actor and stand-up comedian .",
+          "score": -33.069945161173024,
+          "candidate": "Benjamin Walker"
+        },
+        {
+          "page_title": "Benjamin Walker",
+          "page_id": "Benjamin_Walker",
+          "sentence_id": "3",
+          "sentence": "Benjamin Walker -LRB- actor -RRB- -LRB- born 1982 -RRB- , American actor , star of Abraham Lincoln : Vampire Hunter",
+          "score": -32.44785548778562,
+          "candidate": "Benjamin Walker"
+        },
+        {
+          "page_title": "Benjamin Walker -LRB-actor-RRB-",
+          "page_id": "Benjamin_Walker_-LRB-actor-RRB-",
+          "sentence_id": "1",
+          "sentence": "He may be best known for his title role in the 2012 film Abraham Lincoln : Vampire Hunter , as well as his appearances in the films Kinsey and Flags of Our Fathers , and his critically acclaimed role as Andrew Jackson in the musical Bloody Bloody Andrew Jackson .",
+          "score": -28.30596591480581,
+          "candidate": "Benjamin Walker"
+        }
+      ]
+    },
+    {
+      "id": 96740,
+      "claim": "Cleopatre is rarely one of three operas.",
+      "context_terms": [
+        "rarely",
+        "one",
+        "three",
+        "operas"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 3,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": [
+        {
+          "page_title": "Cléopâtre",
+          "page_id": "Cléopâtre",
+          "sentence_id": "4",
+          "sentence": "Cléopâtre is one of three operas by Massenet to be premiered posthumously ; the others are Panurge -LRB- 1913 -RRB- and Amadis -LRB- 1922 -RRB- .",
+          "score": -38.432909028496454,
+          "candidate": "Cleopatre"
+        },
+        {
+          "page_title": "Prix Cléopâtre",
+          "page_id": "Prix_Cléopâtre",
+          "sentence_id": "0",
+          "sentence": "The Prix Cléopâtre is a Group 3 flat horse race in France open to three-year-old thoroughbred fillies .",
+          "score": -28.365705673981836,
+          "candidate": "Cleopatre"
+        },
+        {
+          "page_title": "Cléopâtre -LRB-ballet-RRB-",
+          "page_id": "Cléopâtre_-LRB-ballet-RRB-",
+          "sentence_id": "0",
+          "sentence": "Cléopâtre is a ballet in one act with choreogaphy by Mikhail Fokine and music by Arensky .",
+          "score": -27.683612055124527,
+          "candidate": "Cleopatre"
+        }
+      ]
+    },
+    {
+      "id": 158912,
+      "claim": "Unison (Celine Dion album) was originally released by a Russian record label.",
+      "context_terms": [
+        "album",
+        "originally",
+        "released",
+        "russian",
+        "record",
+        "label"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 118,
+      "hit_at_5": true,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.5,
+      "top5": [
+        {
+          "page_title": "Unison -LRB-Celine Dion album-RRB-",
+          "page_id": "Unison_-LRB-Celine_Dion_album-RRB-",
+          "sentence_id": "1",
+          "sentence": "The album was originally released on 2 April 1990 by Columbia Records .",
+          "score": -39.11024983951289,
+          "candidate": "Unison"
+        },
+        {
+          "page_title": "Unison -LRB-Celine Dion album-RRB-",
+          "page_id": "Unison_-LRB-Celine_Dion_album-RRB-",
+          "sentence_id": "12",
+          "sentence": "Up to five singles were released from Unison , depending on the country .",
+          "score": -33.24531071576678,
+          "candidate": "Unison"
+        },
+        {
+          "page_title": "Unison -LRB-Shin Terai album-RRB-",
+          "page_id": "Unison_-LRB-Shin_Terai_album-RRB-",
+          "sentence_id": "0",
+          "sentence": "Unison is the first album of Japanese composer Shin Terai , released in 2001 .",
+          "score": -33.174372749070265,
+          "candidate": "Unison"
+        },
+        {
+          "page_title": "Celine Dion -LRB-album-RRB-",
+          "page_id": "Celine_Dion_-LRB-album-RRB-",
+          "sentence_id": "0",
+          "sentence": "Celine Dion is an album by Canadian singer Celine Dion , released on 31 March 1992 .",
+          "score": -31.47918718695561,
+          "candidate": "Celine Dion"
+        },
+        {
+          "page_title": "Gold Vol. 1 -LRB-Celine Dion album-RRB-",
+          "page_id": "Gold_Vol._1_-LRB-Celine_Dion_album-RRB-",
+          "sentence_id": "3",
+          "sentence": "Later , the album was also released in other countries around the world .",
+          "score": -31.47918718695561,
+          "candidate": "Celine Dion"
+        }
+      ]
+    },
+    {
+      "id": 188136,
+      "claim": "Stephen Moyer worked with Ron Perlman.",
+      "context_terms": [
+        "worked"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 0,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": []
+    },
+    {
+      "id": 20782,
+      "claim": "John S. McCain Jr. graduated from the U.S. Naval Academy.",
+      "context_terms": [
+        "graduated"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 1,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "John S. McCain Jr.",
+          "page_id": "John_S._McCain_Jr.",
+          "sentence_id": "3",
+          "sentence": "McCain grew up in Washington , D.C. , and graduated from the U.S. Naval Academy in 1931 , after which he entered the submarine service .",
+          "score": -30.20864206813744,
+          "candidate": "John S. McCain Jr."
+        }
+      ]
+    },
+    {
+      "id": 22441,
+      "claim": "Richard Kuklinski committed crimes.",
+      "context_terms": [
+        "committed",
+        "crimes"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 2,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Richard Kuklinski",
+          "page_id": "Richard_Kuklinski",
+          "sentence_id": "15",
+          "sentence": "Law enforcement began to suspect Kuklinski and started an investigation , gathering evidence about the various crimes he had committed .",
+          "score": -41.16755005824084,
+          "candidate": "Richard Kuklinski"
+        },
+        {
+          "page_title": "Richard Kuklinski",
+          "page_id": "Richard_Kuklinski",
+          "sentence_id": "6",
+          "sentence": "His family was apparently unaware of Kuklinski 's double life and crimes .",
+          "score": -35.92313915273851,
+          "candidate": "Richard Kuklinski"
+        }
+      ]
+    },
+    {
+      "id": 50074,
+      "claim": "The Tenth Doctor travels alone in The End of Time.",
+      "context_terms": [
+        "travels",
+        "alone",
+        "end"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 100,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": [
+        {
+          "page_title": "Lego Time Travels",
+          "page_id": "Lego_Time_Travels",
+          "sentence_id": "3",
+          "sentence": "The Time Cruisers are the protagonists of Lego Time Travels .",
+          "score": -28.253374501804153,
+          "candidate": "Time"
+        },
+        {
+          "page_title": "Lego Time Travels",
+          "page_id": "Lego_Time_Travels",
+          "sentence_id": "0",
+          "sentence": "Time Cruisers and Time Twisters compose the Lego System Time Travel theme .",
+          "score": -27.485884770591028,
+          "candidate": "Time"
+        },
+        {
+          "page_title": "Lego Time Travels",
+          "page_id": "Lego_Time_Travels",
+          "sentence_id": "5",
+          "sentence": "Their primary objective is to remain undercover and meddle as little as possible with history .",
+          "score": -26.917388362182017,
+          "candidate": "Time"
+        },
+        {
+          "page_title": "Putt Putt Travels Through Time",
+          "page_id": "Putt_Putt_Travels_Through_Time",
+          "sentence_id": "1",
+          "sentence": "In 2014 Night Dive Studios re-released the iOS , Linux and Steam versions .",
+          "score": -26.917388362182017,
+          "candidate": "Time"
+        },
+        {
+          "page_title": "Time to Get Alone",
+          "page_id": "Time_to_Get_Alone",
+          "sentence_id": "2",
+          "sentence": "It is a waltz in the style of baroque pop .",
+          "score": -26.37696309560451,
+          "candidate": "Time"
+        }
+      ]
+    },
+    {
+      "id": 187564,
+      "claim": "Dan Brown wrote a 2003 bestselling novel.",
+      "context_terms": [
+        "wrote",
+        "2003",
+        "bestselling",
+        "novel"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 6,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Dan Brown",
+          "page_id": "Dan_Brown",
+          "sentence_id": "0",
+          "sentence": "Daniel Gerhard `` Dan '' Brown -LRB- born June 22 , 1964 -RRB- is an American author of thriller fiction who wrote the 2003 bestselling novel The Da Vinci Code .",
+          "score": -46.460165405802236,
+          "candidate": "Dan Brown"
+        },
+        {
+          "page_title": "Inferno -LRB-Dan Brown novel-RRB-",
+          "page_id": "Inferno_-LRB-Dan_Brown_novel-RRB-",
+          "sentence_id": "1",
+          "sentence": "The book was released on May 14 , 2013 by Doubleday .",
+          "score": -35.83921704839703,
+          "candidate": "Dan Brown"
+        },
+        {
+          "page_title": "Inferno -LRB-Dan Brown novel-RRB-",
+          "page_id": "Inferno_-LRB-Dan_Brown_novel-RRB-",
+          "sentence_id": "3",
+          "sentence": "A film adaptation was released in the United States on October 28 , 2016 .",
+          "score": -35.10302251226087,
+          "candidate": "Dan Brown"
+        },
+        {
+          "page_title": "Inferno -LRB-Dan Brown novel-RRB-",
+          "page_id": "Inferno_-LRB-Dan_Brown_novel-RRB-",
+          "sentence_id": "0",
+          "sentence": "Inferno is a 2013 mystery thriller novel by American author Dan Brown and the fourth book in his Robert Langdon series , following Angels & Demons , The Da Vinci Code and The Lost Symbol .",
+          "score": -31.475929686525333,
+          "candidate": "Dan Brown"
+        },
+        {
+          "page_title": "Dan Brown",
+          "page_id": "Dan_Brown",
+          "sentence_id": "3",
+          "sentence": "Three of them , Angels & Demons -LRB- 2000 -RRB- , The Da Vinci Code -LRB- 2003 -RRB- , and Inferno -LRB- 2013 -RRB- , have been adapted into films .",
+          "score": -28.700944267959038,
+          "candidate": "Dan Brown"
+        }
+      ]
+    },
+    {
+      "id": 5666,
+      "claim": "One Flew Over the Cuckoo's Nest won an Academy Award.",
+      "context_terms": [
+        "over",
+        "cuckoo",
+        "won"
+      ],
+      "candidate_count": 4,
+      "retrieved_count": 196,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": [
+        {
+          "page_title": "One Flew Over the Cuckoo's Nest -LRB-film-RRB-",
+          "page_id": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-film-RRB-",
+          "sentence_id": "6",
+          "sentence": "It also won numerous Golden Globe and BAFTA Awards .",
+          "score": -53.93905742552215,
+          "candidate": "One Flew"
+        },
+        {
+          "page_title": "One Flew Over the Cuckoo's Nest",
+          "page_id": "One_Flew_Over_the_Cuckoo's_Nest",
+          "sentence_id": "0",
+          "sentence": "One Flew Over the Cuckoo 's Nest may refer to :",
+          "score": -50.741864187013164,
+          "candidate": "One Flew"
+        },
+        {
+          "page_title": "One Flew Over the Cuckoo's Nest -LRB-novel-RRB-",
+          "page_id": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-novel-RRB-",
+          "sentence_id": "3",
+          "sentence": "Bo Goldman adapted the novel into a 1975 film directed by Miloš Forman , which won five Academy Awards .",
+          "score": -50.373885126311585,
+          "candidate": "One Flew"
+        },
+        {
+          "page_title": "One Flew Over the Cuckoo's Nest -LRB-play-RRB-",
+          "page_id": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-play-RRB-",
+          "sentence_id": "6",
+          "sentence": "DeVito reprised his stage role in the film .",
+          "score": -49.66439678823372,
+          "candidate": "One Flew"
+        },
+        {
+          "page_title": "One Flew Over the Cuckoo Clock",
+          "page_id": "One_Flew_Over_the_Cuckoo_Clock",
+          "sentence_id": "1",
+          "sentence": "It was first screened on 25 December 2005 , as the 2005 Christmas Special .",
+          "score": -49.32433488056963,
+          "candidate": "One Flew"
+        }
+      ]
+    },
+    {
+      "id": 177974,
+      "claim": "In some cultures, money is given away instead of candy when Trick-or-Treating.",
+      "context_terms": [
+        "some",
+        "cultures",
+        "given",
+        "away",
+        "instead",
+        "candy",
+        "trick"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 117,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Trick-or-treating",
+          "page_id": "Trick-or-treating",
+          "sentence_id": "1",
+          "sentence": "Children in costumes travel from house to house asking for treats such as candy -LRB- or , in some cultures , money -RRB- with the phrase `` Trick or treat '' .",
+          "score": -55.1038655405025,
+          "candidate": "Treating"
+        },
+        {
+          "page_title": "Trick-or-treating",
+          "page_id": "Trick-or-treating",
+          "sentence_id": "15",
+          "sentence": "In the latter , this practice is called calaverita -LRB- Spanish for `` little skull '' -RRB- , and instead of `` trick or treat '' , the children ask ¿ me da mi calaverita ?",
+          "score": -42.63966803930015,
+          "candidate": "Treating"
+        },
+        {
+          "page_title": "Trick-or-treating",
+          "page_id": "Trick-or-treating",
+          "sentence_id": "2",
+          "sentence": "The `` trick '' is a -LRB- usually idle -RRB- threat to perform mischief on the homeowners or their property if no treat is given to them .",
+          "score": -42.23884735712716,
+          "candidate": "Treating"
+        },
+        {
+          "page_title": "Trick-or-treating",
+          "page_id": "Trick-or-treating",
+          "sentence_id": "5",
+          "sentence": "Some homeowners signal that they are willing to hand out treats , for example by putting up Halloween decorations outside their door .",
+          "score": -42.18228070546665,
+          "candidate": "Treating"
+        },
+        {
+          "page_title": "Trick-or-treating",
+          "page_id": "Trick-or-treating",
+          "sentence_id": "6",
+          "sentence": "Others might simply leave treats on their porch .",
+          "score": -41.47506148972067,
+          "candidate": "Treating"
+        }
+      ]
+    },
+    {
+      "id": 72194,
+      "claim": "Mellila is a city.",
+      "context_terms": [
+        "city"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 0,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": []
+    },
+    {
+      "id": 225277,
+      "claim": "Brian De Palma directs television but has yet to direct film.",
+      "context_terms": [
+        "directs",
+        "television",
+        "yet",
+        "direct",
+        "film"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 2,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Brian De Palma",
+          "page_id": "Brian_De_Palma",
+          "sentence_id": "0",
+          "sentence": "Brian Russell De Palma -LRB- born September 11 , 1940 -RRB- is an American film director and screenwriter .",
+          "score": -31.780337831515954,
+          "candidate": "Brian De Palma"
+        },
+        {
+          "page_title": "Brian De Palma",
+          "page_id": "Brian_De_Palma",
+          "sentence_id": "5",
+          "sentence": "He directed successful and popular films such as the supernatural horror Carrie , the erotic crime thriller Dressed to Kill , the thriller Blow Out , the crime dramas Scarface , The Untouchables , and Carlito 's Way , and the action spy film Mission : Impossible .",
+          "score": -26.797339845730825,
+          "candidate": "Brian De Palma"
+        }
+      ]
+    },
+    {
+      "id": 31904,
+      "claim": "Sebastian Vettel works for Red Bull as a race car driver.",
+      "context_terms": [
+        "works",
+        "race",
+        "car",
+        "driver"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 107,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": [
+        {
+          "page_title": "Red Bull RB7",
+          "page_id": "Red_Bull_RB7",
+          "sentence_id": "3",
+          "sentence": "Sebastian Vettel was the first driver to test the car .",
+          "score": -35.36322698513628,
+          "candidate": "Red Bull"
+        },
+        {
+          "page_title": "Sebastian Vettel",
+          "page_id": "Sebastian_Vettel",
+          "sentence_id": "22",
+          "sentence": "He is also currently in fourth place among all time race winners .",
+          "score": -33.12689823492207,
+          "candidate": "Sebastian Vettel"
+        },
+        {
+          "page_title": "Sebastian Vettel",
+          "page_id": "Sebastian_Vettel",
+          "sentence_id": "3",
+          "sentence": "He is contracted to remain as a Formula One driver with Scuderia Ferrari until at least the end of 2017 .",
+          "score": -31.890642781901775,
+          "candidate": "Sebastian Vettel"
+        },
+        {
+          "page_title": "Sebastian Vettel",
+          "page_id": "Sebastian_Vettel",
+          "sentence_id": "10",
+          "sentence": "The following year he went on to become the youngest driver ever to win the World Drivers ' Championship , aged 23 .",
+          "score": -31.890642781901775,
+          "candidate": "Sebastian Vettel"
+        },
+        {
+          "page_title": "Red Bull RB8",
+          "page_id": "Red_Bull_RB8",
+          "sentence_id": "1",
+          "sentence": "The car was driven by reigning World Drivers ' Champion Sebastian Vettel , and Mark Webber , with former Scuderia Toro Rosso driver Sébastien Buemi filling the role of test driver .",
+          "score": -31.20382561724249,
+          "candidate": "Red Bull"
+        }
+      ]
+    },
+    {
+      "id": 140067,
+      "claim": "South Island lacks 23 percent of New Zealand's million inhabitants.",
+      "context_terms": [
+        "lacks",
+        "23",
+        "percent",
+        "million",
+        "inhabitants"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 103,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "South Island",
+          "page_id": "South_Island",
+          "sentence_id": "5",
+          "sentence": "It has a 32 percent larger landmass than the North Island so is sometimes referred to as the `` mainland '' of New Zealand , especially by South Island residents , but only 23 percent of New Zealand 's million inhabitants live there .",
+          "score": -40.158595206910405,
+          "candidate": "South Island"
+        },
+        {
+          "page_title": "South Island",
+          "page_id": "South_Island",
+          "sentence_id": "7",
+          "sentence": "The North Island population overtook the South in the early 20th century , with 56 percent of the population living in the North in 1911 , and the drift north of people and businesses continued throughout the century .",
+          "score": -25.06333899213479,
+          "candidate": "South Island"
+        },
+        {
+          "page_title": "Demographics of New Zealand",
+          "page_id": "Demographics_of_New_Zealand",
+          "sentence_id": "14",
+          "sentence": "The ethnicity of the population aged under 18 years is more diverse -LRB- 72 percent European , 24 percent Māori , 12 percent Pacific and 10 percent Asian -RRB- than the population aged 65 years or older -LRB- 91 percent European , 5 percent Māori , 4 percent Asian and 2 percent Pacific -RRB- .",
+          "score": -22.566306991093576,
+          "candidate": "New Zealand"
+        },
+        {
+          "page_title": "Marriage in New Zealand",
+          "page_id": "Marriage_in_New_Zealand",
+          "sentence_id": "6",
+          "sentence": "Teenage brides made up 32 percent of all brides in 1971 , compared with just 3 percent in 1999 .",
+          "score": -22.46951904002563,
+          "candidate": "New Zealand"
+        },
+        {
+          "page_title": "Demographics of New Zealand",
+          "page_id": "Demographics_of_New_Zealand",
+          "sentence_id": "13",
+          "sentence": "Auckland is the most ethnically diverse region in New Zealand with 56.5 percent identifying as Europeans , 18.9 percent as Asian , 11.1 percent as Māori and 14.4 percent as other Pacific Islanders .",
+          "score": -22.100245779659268,
+          "candidate": "New Zealand"
+        }
+      ]
+    },
+    {
+      "id": 25739,
+      "claim": "Jamie Lee Curtis' father is Tony Curtis.",
+      "context_terms": [
+        "jamie",
+        "lee",
+        "curtis",
+        "father",
+        "tony",
+        "curtis"
+      ],
+      "candidate_count": 3,
+      "retrieved_count": 50,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Jamie Lee Curtis",
+          "page_id": "Jamie_Lee_Curtis",
+          "sentence_id": "12",
+          "sentence": "Curtis is the daughter of the actress Janet Leigh and actor Tony Curtis .",
+          "score": -90.51731739069268,
+          "candidate": "Jamie Lee Curtis"
+        },
+        {
+          "page_title": "Tony Curtis",
+          "page_id": "Tony_Curtis",
+          "sentence_id": "27",
+          "sentence": "Curtis was the father of actresses Jamie Lee Curtis and Kelly Curtis by his first wife , actress Janet Leigh .",
+          "score": -85.68581849307556,
+          "candidate": "Tony Curtis"
+        },
+        {
+          "page_title": "Jamie Lee Curtis",
+          "page_id": "Jamie_Lee_Curtis",
+          "sentence_id": "9",
+          "sentence": "Curtis also starred in the comedy horror series Scream Queens on FOX .",
+          "score": -83.03251442982527,
+          "candidate": "Jamie Lee Curtis"
+        },
+        {
+          "page_title": "Jamie Lee Curtis",
+          "page_id": "Jamie_Lee_Curtis",
+          "sentence_id": "15",
+          "sentence": "She has appeared in advertisements and is a blogger for The Huffington Post .",
+          "score": -81.67798355766803,
+          "candidate": "Jamie Lee Curtis"
+        },
+        {
+          "page_title": "Jamie Lee Curtis",
+          "page_id": "Jamie_Lee_Curtis",
+          "sentence_id": "13",
+          "sentence": "She is married to actor , screenwriter , and director Christopher Guest , 5th Baron Haden-Guest .",
+          "score": -81.11095317797574,
+          "candidate": "Jamie Lee Curtis"
+        }
+      ]
+    },
+    {
+      "id": 24204,
+      "claim": "Pink is an actress.",
+      "context_terms": [
+        "pink",
+        "actress"
+      ],
+      "candidate_count": 0,
+      "retrieved_count": 0,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": []
+    },
+    {
+      "id": 102789,
+      "claim": "The Burj Khalifa contains 65 escalators.",
+      "context_terms": [
+        "contains",
+        "65",
+        "escalators"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 1,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Burj Khalifa",
+          "page_id": "Burj_Khalifa",
+          "sentence_id": "20",
+          "sentence": "It contains a total of 57 elevators and 8 escalators .",
+          "score": -47.22569040699709,
+          "candidate": "Burj Khalifa"
+        }
+      ]
+    },
+    {
+      "id": 73269,
+      "claim": "The SpongeBob SquarePants Movie stars a dog.",
+      "context_terms": [
+        "stars",
+        "dog"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 0,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": []
+    },
+    {
+      "id": 1916,
+      "claim": "Anna Nicole Smith had a modelling career.",
+      "context_terms": [
+        "modelling",
+        "career"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 0,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": []
+    },
+    {
+      "id": 179105,
+      "claim": "Fritz Lang directed the film The Good German.",
+      "context_terms": [
+        "directed",
+        "film",
+        "good"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 107,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Fritz Lang filmography",
+          "page_id": "Fritz_Lang_filmography",
+          "sentence_id": "0",
+          "sentence": "Fritz Lang was an Austrian film director , producer and screenwriter .",
+          "score": -30.68145385229017,
+          "candidate": "Fritz Lang"
+        },
+        {
+          "page_title": "Fritz Lang filmography",
+          "page_id": "Fritz_Lang_filmography",
+          "sentence_id": "3",
+          "sentence": "Lang 's final film work was an acting role as himself in Jean-Luc Godard 's Contempt .",
+          "score": -28.816345783021905,
+          "candidate": "Fritz Lang"
+        },
+        {
+          "page_title": "Fritz Lang filmography",
+          "page_id": "Fritz_Lang_filmography",
+          "sentence_id": "1",
+          "sentence": "In Lang 's early career he worked primarily as a screenwriter , finishing film scripts in four to five days .",
+          "score": -28.334940536291068,
+          "candidate": "Fritz Lang"
+        },
+        {
+          "page_title": "The Good German",
+          "page_id": "The_Good_German",
+          "sentence_id": "1",
+          "sentence": "It was directed by Steven Soderbergh , and stars George Clooney , Cate Blanchett , and Tobey Maguire .",
+          "score": -28.287078155734385,
+          "candidate": "German"
+        },
+        {
+          "page_title": "Fritz Lang",
+          "page_id": "Fritz_Lang",
+          "sentence_id": "1",
+          "sentence": "One of the best-known émigrés from Germany 's school of Expressionism , he was dubbed the `` Master of Darkness '' by the British Film Institute .",
+          "score": -27.429242201750082,
+          "candidate": "Fritz Lang"
+        }
+      ]
+    },
+    {
+      "id": 131250,
+      "claim": "Johann Wolfgang von Goethe failed to publish Hermann and Dorothea.",
+      "context_terms": [
+        "failed",
+        "publish"
+      ],
+      "candidate_count": 3,
+      "retrieved_count": 12,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": [
+        {
+          "page_title": "Hermann Knoblauch",
+          "page_id": "Hermann_Knoblauch",
+          "sentence_id": "18",
+          "sentence": "During his first few years at Halle he did not publish anything .",
+          "score": -25.598393927882814,
+          "candidate": "Hermann"
+        },
+        {
+          "page_title": "Binger Hermann",
+          "page_id": "Binger_Hermann",
+          "sentence_id": "6",
+          "sentence": "The jury failed to agree and Hermann was never retried .",
+          "score": -24.227262559311036,
+          "candidate": "Hermann"
+        },
+        {
+          "page_title": "Dorothea Elisabeth Christiansdatter",
+          "page_id": "Dorothea_Elisabeth_Christiansdatter",
+          "sentence_id": "5",
+          "sentence": "Marsvin tried to have her recognized , but failed , and in 1637 , she was sent to Hamburg and then to a convent school in Cologne .",
+          "score": -24.01438008441143,
+          "candidate": "Dorothea"
+        },
+        {
+          "page_title": "Hermann Ehrhardt",
+          "page_id": "Hermann_Ehrhardt",
+          "sentence_id": "15",
+          "sentence": "After the failed Putsch , Ehrhardt fled Germany , returning at a later time .",
+          "score": -23.634345645420687,
+          "candidate": "Hermann"
+        },
+        {
+          "page_title": "Hermann Fegelein",
+          "page_id": "Hermann_Fegelein",
+          "sentence_id": "18",
+          "sentence": "Fegelein was present at the failed attempt on Hitler 's life on 20 July 1944 .",
+          "score": -22.813867093807787,
+          "candidate": "Hermann"
+        }
+      ]
+    },
+    {
+      "id": 24595,
+      "claim": "One Dance reached number one in the Netherlands.",
+      "context_terms": [
+        "reached",
+        "number"
+      ],
+      "candidate_count": 3,
+      "retrieved_count": 280,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": [
+        {
+          "page_title": "List of number-one dance singles of 2010 -LRB-U.S.-RRB-",
+          "page_id": "List_of_number-one_dance_singles_of_2010_-LRB-U.S.-RRB-",
+          "sentence_id": "10",
+          "sentence": "As well as `` Bad Romance '' , `` Telephone '' and `` Videophone '' , Gaga also reached number one with `` Alejandro '' .",
+          "score": -33.177436741817445,
+          "candidate": "One Dance"
+        },
+        {
+          "page_title": "List of artists who reached number one on the U.S. dance airplay chart",
+          "page_id": "List_of_artists_who_reached_number_one_on_the_U.S._dance_airplay_chart",
+          "sentence_id": "4",
+          "sentence": "All acts are listed alphabetically .",
+          "score": -32.90968581477151,
+          "candidate": "Dance"
+        },
+        {
+          "page_title": "List of artists who reached number one on the U.S. Dance Club Songs chart",
+          "page_id": "List_of_artists_who_reached_number_one_on_the_U.S._Dance_Club_Songs_chart",
+          "sentence_id": "4",
+          "sentence": "All acts are listed alphabetically .",
+          "score": -32.685879161711696,
+          "candidate": "Dance"
+        },
+        {
+          "page_title": "List of number-one dance singles -LRB-Ireland-RRB-",
+          "page_id": "List_of_number-one_dance_singles_-LRB-Ireland-RRB-",
+          "sentence_id": "0",
+          "sentence": "This is a list of the songs which reached number one on the Irish Recorded Music Association 's Top 10 Dance Singles chart from 2000 to 2009 .",
+          "score": -30.9704212898523,
+          "candidate": "One Dance"
+        },
+        {
+          "page_title": "List of number-one dance hits -LRB-Canada-RRB-",
+          "page_id": "List_of_number-one_dance_hits_-LRB-Canada-RRB-",
+          "sentence_id": "7",
+          "sentence": "__ NOTOC __",
+          "score": -30.7639085642015,
+          "candidate": "One Dance"
+        }
+      ]
+    },
+    {
+      "id": 90981,
+      "claim": "Lucy Hale works in the entertainment industry.",
+      "context_terms": [
+        "works",
+        "entertainment",
+        "industry"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 0,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": []
+    },
+    {
+      "id": 111976,
+      "claim": "Yvonne Strahovski worked on an ABC show.",
+      "context_terms": [
+        "worked",
+        "show"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 41,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": [
+        {
+          "page_title": "Think Fast -LRB-ABC game show-RRB-",
+          "page_id": "Think_Fast_-LRB-ABC_game_show-RRB-",
+          "sentence_id": "8",
+          "sentence": "The moderator was Mason Gross for the first episodes , then Gypsy Rose Lee afterward .",
+          "score": -25.895969908292308,
+          "candidate": "ABC"
+        },
+        {
+          "page_title": "Think Fast -LRB-ABC game show-RRB-",
+          "page_id": "Think_Fast_-LRB-ABC_game_show-RRB-",
+          "sentence_id": "0",
+          "sentence": "Think Fast was an American quiz show that ran on ABC from March 26 , 1949 to October 8 , 1950 .",
+          "score": -25.376222010882884,
+          "candidate": "ABC"
+        },
+        {
+          "page_title": "Think Fast -LRB-ABC game show-RRB-",
+          "page_id": "Think_Fast_-LRB-ABC_game_show-RRB-",
+          "sentence_id": "7",
+          "sentence": "The regular panelists were Leon Janney , David Broekman , who was also the show 's musical director , and Eloise McElhone .",
+          "score": -25.376222010882884,
+          "candidate": "ABC"
+        },
+        {
+          "page_title": "ABC Radio -LRB-Bangladesh-RRB-",
+          "page_id": "ABC_Radio_-LRB-Bangladesh-RRB-",
+          "sentence_id": "25",
+          "sentence": "Talks show with celebrities ,",
+          "score": -25.023438376885192,
+          "candidate": "ABC"
+        },
+        {
+          "page_title": "ABC Show",
+          "page_id": "ABC_Show",
+          "sentence_id": "0",
+          "sentence": "ABC Show -LRB- Advertising Best Collection -RRB- is an advertising festival which demonstrates the collection of most awarded commercials and prints of the leading international advertising awards .",
+          "score": -24.911467635673837,
+          "candidate": "ABC"
+        }
+      ]
+    },
+    {
+      "id": 72090,
+      "claim": "Rick Ross had nothing to do with the creation of Hood Billionaire.",
+      "context_terms": [
+        "nothing",
+        "creation"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 0,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": []
+    },
+    {
+      "id": 93173,
+      "claim": "The Fame was released in February 2016.",
+      "context_terms": [
+        "released",
+        "february",
+        "2016"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 103,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "The Fame",
+          "page_id": "The_Fame",
+          "sentence_id": "1",
+          "sentence": "It was released on August 19 , 2008 through Interscope Records .",
+          "score": -29.77692486197602,
+          "candidate": "The Fame"
+        },
+        {
+          "page_title": "Southern California Pro-Wrestling Hall of Fame",
+          "page_id": "Southern_California_Pro-Wrestling_Hall_of_Fame",
+          "sentence_id": "94",
+          "sentence": "Voting for the 2016 inductions took place in February 2016 .",
+          "score": -27.231561481350944,
+          "candidate": "Fame"
+        },
+        {
+          "page_title": "The Fame",
+          "page_id": "The_Fame",
+          "sentence_id": "13",
+          "sentence": "It has sold 4.7 million copies in the United States as of April 2016 and is the seventh best-selling digital album in history .",
+          "score": -26.772367750168158,
+          "candidate": "The Fame"
+        },
+        {
+          "page_title": "The Fame Monster",
+          "page_id": "The_Fame_Monster",
+          "sentence_id": "3",
+          "sentence": "A super deluxe edition of The Fame Monster including The Fame and additional merchandise , including a lock of her wig , was released on December 15 , 2009 .",
+          "score": -25.65838428957041,
+          "candidate": "The Fame"
+        },
+        {
+          "page_title": "The Fame Monster",
+          "page_id": "The_Fame_Monster",
+          "sentence_id": "21",
+          "sentence": "`` Dance in the Dark '' was only released as a single in select territories , achieving moderate chart success and a nomination for Grammy Award for Best Dance Recording .",
+          "score": -25.458928812056214,
+          "candidate": "The Fame"
+        }
+      ]
+    },
+    {
+      "id": 200034,
+      "claim": "Boxing Helena received critical praise from American critics.",
+      "context_terms": [
+        "received",
+        "critical",
+        "praise",
+        "american",
+        "critics"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 100,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Boxing Helena",
+          "page_id": "Boxing_Helena",
+          "sentence_id": "5",
+          "sentence": "It debuted at the Sundance Film Festival in January 1993 , where it received critical praise .",
+          "score": -50.24569282435001,
+          "candidate": "Boxing Helena"
+        },
+        {
+          "page_title": "Boxing Helena",
+          "page_id": "Boxing_Helena",
+          "sentence_id": "6",
+          "sentence": "After receiving an NC-17 rating by the MPAA , the film was given an R-rating on appeal and released in the United States in September 1993 , but received critical backlash and was a financial failure .",
+          "score": -33.61805542325534,
+          "candidate": "Boxing Helena"
+        },
+        {
+          "page_title": "Boxing Helena",
+          "page_id": "Boxing_Helena",
+          "sentence_id": "0",
+          "sentence": "Boxing Helena is a 1993 American romantic mystery thriller film with horror elements directed by Jennifer Lynch , and starring Sherilyn Fenn , Julian Sands , and Bill Paxton .",
+          "score": -29.110635732577684,
+          "candidate": "Boxing Helena"
+        },
+        {
+          "page_title": "Helena -LRB-Waugh novel-RRB-",
+          "page_id": "Helena_-LRB-Waugh_novel-RRB-",
+          "sentence_id": "17",
+          "sentence": "Since his death it has received little critical attention and is usually regarded even by admirers as a minor work .",
+          "score": -26.8283661235823,
+          "candidate": "Helena"
+        },
+        {
+          "page_title": "List of awards and nominations received by Helena Bonham Carter",
+          "page_id": "List_of_awards_and_nominations_received_by_Helena_Bonham_Carter",
+          "sentence_id": "0",
+          "sentence": "The following is a list of awards and nominations received by British actress Helena Bonham Carter .",
+          "score": -24.65717785811549,
+          "candidate": "Helena"
+        }
+      ]
+    },
+    {
+      "id": 168612,
+      "claim": "The Thin Red Line (1998 film) features a performance by Sean Penn.",
+      "context_terms": [
+        "1998",
+        "film",
+        "features",
+        "performance"
+      ],
+      "candidate_count": 3,
+      "retrieved_count": 34,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": [
+        {
+          "page_title": "The Thin Red Line -LRB-1998 film-RRB-",
+          "page_id": "The_Thin_Red_Line_-LRB-1998_film-RRB-",
+          "sentence_id": "14",
+          "sentence": "The film grossed $ 98 million against its $ 52 million budget .",
+          "score": -40.486357579653614,
+          "candidate": "The Thin Red Line"
+        },
+        {
+          "page_title": "The Thin Red Line -LRB-1998 film-RRB-",
+          "page_id": "The_Thin_Red_Line_-LRB-1998_film-RRB-",
+          "sentence_id": "21",
+          "sentence": "A previous film adaptation of the novel was released in 1964 .",
+          "score": -40.216002172663565,
+          "candidate": "The Thin Red Line"
+        },
+        {
+          "page_title": "The Thin Red Line -LRB-1998 film-RRB-",
+          "page_id": "The_Thin_Red_Line_-LRB-1998_film-RRB-",
+          "sentence_id": "10",
+          "sentence": "The film was scored by Hans Zimmer , and shot by John Toll .",
+          "score": -39.949244229060874,
+          "candidate": "The Thin Red Line"
+        },
+        {
+          "page_title": "The Thin Red Line -LRB-1998 film-RRB-",
+          "page_id": "The_Thin_Red_Line_-LRB-1998_film-RRB-",
+          "sentence_id": "16",
+          "sentence": "It won the Golden Bear at the 1999 Berlin International Film Festival .",
+          "score": -39.949244229060874,
+          "candidate": "The Thin Red Line"
+        },
+        {
+          "page_title": "The Thin Red Line -LRB-1998 film-RRB-",
+          "page_id": "The_Thin_Red_Line_-LRB-1998_film-RRB-",
+          "sentence_id": "18",
+          "sentence": "Gene Siskel called it `` the greatest contemporary war film I 've seen '' .",
+          "score": -39.949244229060874,
+          "candidate": "The Thin Red Line"
+        }
+      ]
+    },
+    {
+      "id": 20603,
+      "claim": "Yemen does not have an area of 203,850 square miles.",
+      "context_terms": [
+        "area",
+        "203",
+        "850",
+        "square",
+        "miles"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 27,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Yemen",
+          "page_id": "Yemen",
+          "sentence_id": "1",
+          "sentence": "Yemen is the second-largest country in the peninsula , occupying 527,970 km2 -LRB- 203,850 sq mi -RRB- .",
+          "score": -36.026348338047974,
+          "candidate": "Yemen"
+        },
+        {
+          "page_title": "Al Bayda, Yemen",
+          "page_id": "Al_Bayda,_Yemen",
+          "sentence_id": "3",
+          "sentence": "It is located 130 miles SE of Sanaa , at .",
+          "score": -25.54579251662709,
+          "candidate": "Yemen"
+        },
+        {
+          "page_title": "Geography of Yemen",
+          "page_id": "Geography_of_Yemen",
+          "sentence_id": "24",
+          "sentence": "| Area",
+          "score": -25.48971674990851,
+          "candidate": "Yemen"
+        },
+        {
+          "page_title": "List of protected areas of Yemen",
+          "page_id": "List_of_protected_areas_of_Yemen",
+          "sentence_id": "3",
+          "sentence": "Bura Community Protected Area",
+          "score": -23.723558343640203,
+          "candidate": "Yemen"
+        },
+        {
+          "page_title": "List of protected areas of Yemen",
+          "page_id": "List_of_protected_areas_of_Yemen",
+          "sentence_id": "11",
+          "sentence": "Socotra Island Protected Area",
+          "score": -23.723558343640203,
+          "candidate": "Yemen"
+        }
+      ]
+    },
+    {
+      "id": 135459,
+      "claim": "Jarhead, a 2005 Grammy-winning R&B album, was produced by Sam Mendes.",
+      "context_terms": [
+        "2005",
+        "winning",
+        "album",
+        "produced"
+      ],
+      "candidate_count": 4,
+      "retrieved_count": 204,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": [
+        {
+          "page_title": "Jarhead",
+          "page_id": "Jarhead",
+          "sentence_id": "8",
+          "sentence": "Jarhead -LRB- film -RRB- , the 2005 film adaptation of Swofford 's book",
+          "score": -32.87512195384287,
+          "candidate": "Jarhead"
+        },
+        {
+          "page_title": "Sam Mendes",
+          "page_id": "Sam_Mendes",
+          "sentence_id": "10",
+          "sentence": "In 2005 , he received a lifetime achievement award from the Directors Guild of Great Britain .",
+          "score": -32.7333109911473,
+          "candidate": "Sam Mendes"
+        },
+        {
+          "page_title": "Jarhead",
+          "page_id": "Jarhead",
+          "sentence_id": "10",
+          "sentence": "Jarhead 2 : Field of Fire -LRB- 2014 -RRB- , the sequel to the 2005 film",
+          "score": -32.238389814149166,
+          "candidate": "Jarhead"
+        },
+        {
+          "page_title": "Latin Grammy Award for Album of the Year",
+          "page_id": "Latin_Grammy_Award_for_Album_of_the_Year",
+          "sentence_id": "8",
+          "sentence": "They are followed by Calle 13 with two winning albums .",
+          "score": -29.87876336475858,
+          "candidate": "Grammy"
+        },
+        {
+          "page_title": "Grammy Award for Best Historical Album",
+          "page_id": "Grammy_Award_for_Best_Historical_Album",
+          "sentence_id": "14",
+          "sentence": "The award is presented to individuals responsible for compiling and engineering the winning album .",
+          "score": -29.534327716945597,
+          "candidate": "Grammy"
+        }
+      ]
+    },
+    {
+      "id": 108352,
+      "claim": "Nate Diaz declined to ever compete in World Extreme Cagefighting.",
+      "context_terms": [
+        "declined",
+        "ever",
+        "compete"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 0,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": []
+    },
+    {
+      "id": 146288,
+      "claim": "Ekta Kapoor directed Kumkum Bhagya.",
+      "context_terms": [
+        "directed"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 1,
+      "hit_at_5": true,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.5,
+      "top5": [
+        {
+          "page_title": "Kumkum Bhagya",
+          "page_id": "Kumkum_Bhagya",
+          "sentence_id": "9",
+          "sentence": "The show is directed by Sameer Kulkarni and developed by Ekta Kapoor .",
+          "score": -33.398397224215756,
+          "candidate": "Kumkum Bhagya"
+        }
+      ]
+    },
+    {
+      "id": 16996,
+      "claim": "Solanum contains the horse nettles.",
+      "context_terms": [
+        "contains",
+        "horse",
+        "nettles"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 12,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Solanum",
+          "page_id": "Solanum",
+          "sentence_id": "1",
+          "sentence": "It also contains the nightshades and horse nettles , as well as numerous plants cultivated for their ornamental flowers and fruit .",
+          "score": -41.81904368137539,
+          "candidate": "Solanum"
+        },
+        {
+          "page_title": "Solanum carolinense",
+          "page_id": "Solanum_carolinense",
+          "sentence_id": "6",
+          "sentence": "`` Horsenettle '' is also written `` horse nettle '' or `` horse-nettle '' , though USDA publications usually use the one-word form .",
+          "score": -27.161866960389553,
+          "candidate": "Solanum"
+        },
+        {
+          "page_title": "Solanum mammosum",
+          "page_id": "Solanum_mammosum",
+          "sentence_id": "9",
+          "sentence": "The inflorescence contains five to eight purple elongating buds .",
+          "score": -26.723409368912556,
+          "candidate": "Solanum"
+        },
+        {
+          "page_title": "Solanum",
+          "page_id": "Solanum",
+          "sentence_id": "6",
+          "sentence": "Thus , the genus today contains roughly 1,500 -- 2,000 species .",
+          "score": -26.414107714110784,
+          "candidate": "Solanum"
+        },
+        {
+          "page_title": "Solanum umbelliferum",
+          "page_id": "Solanum_umbelliferum",
+          "sentence_id": "9",
+          "sentence": "Like most other members of genus Solanum , S. umbelliferum contains toxic alkaloids .",
+          "score": -25.823999907266046,
+          "candidate": "Solanum"
+        }
+      ]
+    },
+    {
+      "id": 125385,
+      "claim": "Cleopatre is one of three corpses.",
+      "context_terms": [
+        "one",
+        "three",
+        "corpses"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 3,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": [
+        {
+          "page_title": "Cléopâtre",
+          "page_id": "Cléopâtre",
+          "sentence_id": "4",
+          "sentence": "Cléopâtre is one of three operas by Massenet to be premiered posthumously ; the others are Panurge -LRB- 1913 -RRB- and Amadis -LRB- 1922 -RRB- .",
+          "score": -30.540767741613067,
+          "candidate": "Cleopatre"
+        },
+        {
+          "page_title": "Prix Cléopâtre",
+          "page_id": "Prix_Cléopâtre",
+          "sentence_id": "0",
+          "sentence": "The Prix Cléopâtre is a Group 3 flat horse race in France open to three-year-old thoroughbred fillies .",
+          "score": -28.365705673981836,
+          "candidate": "Cleopatre"
+        },
+        {
+          "page_title": "Cléopâtre -LRB-ballet-RRB-",
+          "page_id": "Cléopâtre_-LRB-ballet-RRB-",
+          "sentence_id": "0",
+          "sentence": "Cléopâtre is a ballet in one act with choreogaphy by Mikhail Fokine and music by Arensky .",
+          "score": -27.683612055124527,
+          "candidate": "Cleopatre"
+        }
+      ]
+    },
+    {
+      "id": 53998,
+      "claim": "The Visigoths converted from Arianism to Nicene Christianity in 589 under Reccared I.",
+      "context_terms": [
+        "converted",
+        "589",
+        "under"
+      ],
+      "candidate_count": 4,
+      "retrieved_count": 1,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": [
+        {
+          "page_title": "Reccared I",
+          "page_id": "Reccared_I",
+          "sentence_id": "26",
+          "sentence": "The Third Council of Toledo , organized by St. Leander but convened in the king 's name in May 589 , set the tone for the new Catholic kingdom .",
+          "score": -31.782939923448488,
+          "candidate": "Reccared I."
+        }
+      ]
+    },
+    {
+      "id": 54915,
+      "claim": "The Airbus A380 entered commercial service on October 25, 2017.",
+      "context_terms": [
+        "entered",
+        "commercial",
+        "service",
+        "october",
+        "25",
+        "2017"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 59,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Airbus A380",
+          "page_id": "Airbus_A380",
+          "sentence_id": "3",
+          "sentence": "The A380 made its first flight on 27 April 2005 and entered commercial service on 25 October 2007 with Singapore Airlines .",
+          "score": -45.66995724889766,
+          "candidate": "Airbus"
+        },
+        {
+          "page_title": "Airbus A320 family",
+          "page_id": "Airbus_A320_family",
+          "sentence_id": "26",
+          "sentence": "The first A320neo was delivered to Lufthansa on 20 January 2016 and it entered service on 25 January 2016 .",
+          "score": -35.90325511681525,
+          "candidate": "Airbus"
+        },
+        {
+          "page_title": "Airbus A318",
+          "page_id": "Airbus_A318",
+          "sentence_id": "11",
+          "sentence": "The A318 entered service in July 2003 with Frontier Airlines .",
+          "score": -34.837427405766675,
+          "candidate": "Airbus"
+        },
+        {
+          "page_title": "Airbus A340",
+          "page_id": "Airbus_A340",
+          "sentence_id": "8",
+          "sentence": "The initial variant , A340-300 , which entered service in 1993 , measured 63.69 m .",
+          "score": -33.06539844863442,
+          "candidate": "Airbus"
+        },
+        {
+          "page_title": "Airbus A350 XWB",
+          "page_id": "Airbus_A350_XWB",
+          "sentence_id": "12",
+          "sentence": "On 15 January 2015 , the A350 entered service with Qatar Airways , the type 's launch customer .",
+          "score": -31.881866955964732,
+          "candidate": "Airbus"
+        }
+      ]
+    },
+    {
+      "id": 143046,
+      "claim": "Henry Cavill played Superman.",
+      "context_terms": [
+        "played"
+      ],
+      "candidate_count": 2,
+      "retrieved_count": 15,
+      "hit_at_5": false,
+      "complete_set_at_5": false,
+      "gold_sentence_recall": 0.0,
+      "top5": [
+        {
+          "page_title": "Superman-COLON- Brainiac Attacks",
+          "page_id": "Superman-COLON-_Brainiac_Attacks",
+          "sentence_id": "12",
+          "sentence": "Powers Boothe and Lance Henriksen instead played Lex Luthor and Brainiac , respectively .",
+          "score": -22.901663353147054,
+          "candidate": "Superman"
+        },
+        {
+          "page_title": "List of Adventures of Superman episodes",
+          "page_id": "List_of_Adventures_of_Superman_episodes",
+          "sentence_id": "16",
+          "sentence": "The villains were often caricatured , Runyonesque gangsters played with tongue in cheek .",
+          "score": -22.461989093041566,
+          "candidate": "Superman"
+        },
+        {
+          "page_title": "Lois & Clark-COLON- The New Adventures of Superman -LRB-season 2-RRB-",
+          "page_id": "Lois_&_Clark-COLON-_The_New_Adventures_of_Superman_-LRB-season_2-RRB-",
+          "sentence_id": "16",
+          "sentence": "Wells ' younger self was played by Terry Kiser , and the older Wells was played by Hamilton Camp .",
+          "score": -21.935543512916603,
+          "candidate": "Superman"
+        },
+        {
+          "page_title": "Man and Superman",
+          "page_id": "Man_and_Superman",
+          "sentence_id": "4",
+          "sentence": "The play was not performed in its entirety until 1915 , when the Travelling Repertory Company played it at the Lyceum Theatre , Edinburgh .",
+          "score": -21.080505512170628,
+          "candidate": "Superman"
+        },
+        {
+          "page_title": "List of Adventures of Superman episodes",
+          "page_id": "List_of_Adventures_of_Superman_episodes",
+          "sentence_id": "22",
+          "sentence": "By then very popular to viewers , Jimmy Olsen was now being played as the show 's comic foil to Superman .",
+          "score": -20.900366310966405,
+          "candidate": "Superman"
+        }
+      ]
+    },
+    {
+      "id": 109831,
+      "claim": "Wolfgang Amadeus Mozart had at least two sons.",
+      "context_terms": [
+        "least",
+        "two",
+        "sons"
+      ],
+      "candidate_count": 1,
+      "retrieved_count": 2,
+      "hit_at_5": true,
+      "complete_set_at_5": true,
+      "gold_sentence_recall": 1.0,
+      "top5": [
+        {
+          "page_title": "Wolfgang Amadeus Mozart",
+          "page_id": "Wolfgang_Amadeus_Mozart",
+          "sentence_id": "12",
+          "sentence": "He was survived by his wife Constanze and two sons .",
+          "score": -36.512588447050156,
+          "candidate": "Wolfgang Amadeus Mozart"
+        },
+        {
+          "page_title": "Wolfgang Amadeus Mozart and Prague",
+          "page_id": "Wolfgang_Amadeus_Mozart_and_Prague",
+          "sentence_id": "4",
+          "sentence": "The pieces which were admired least of all in other countries were regarded by those people as things divine ; and , more wonderful still , the great beauties which other nations discovered in the music of that rare genius only after many , many performances , were perfectly appreciated by the Bohemians on the very first evening .",
+          "score": -21.873181331617037,
+          "candidate": "Wolfgang Amadeus Mozart"
+        }
+      ]
+    }
+  ]
+}

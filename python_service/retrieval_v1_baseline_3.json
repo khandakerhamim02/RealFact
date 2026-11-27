@@ -1,0 +1,200 @@
+[
+  {
+    "claim": "The Earth orbits the Sun.",
+    "method": "Retrieval V1",
+    "evidence": [
+      {
+        "rank": 1,
+        "page_title": "Claimed moons of Earth",
+        "page_id": "Claimed_moons_of_Earth",
+        "sentence_id": "10",
+        "bm25_score": -29.5669010901099,
+        "retrieval_score": 28.0,
+        "title_match_score": 0.0,
+        "sentence_overlap": 1.0,
+        "retrieval_source": "sentence_bm25",
+        "evidence": "As it orbits the Sun , appears to circle around Earth as well ."
+      },
+      {
+        "rank": 2,
+        "page_title": "Epsilon Tauri b",
+        "page_id": "Epsilon_Tauri_b",
+        "sentence_id": "1",
+        "bm25_score": -29.05397398531919,
+        "retrieval_score": 27.0,
+        "title_match_score": 0.0,
+        "sentence_overlap": 1.0,
+        "retrieval_source": "sentence_bm25",
+        "evidence": "It orbits the star further out than Earth orbits the Sun ."
+      },
+      {
+        "rank": 3,
+        "page_title": "HD 114783 b",
+        "page_id": "HD_114783_b",
+        "sentence_id": "2",
+        "bm25_score": -29.05397398531919,
+        "retrieval_score": 26.0,
+        "title_match_score": 0.0,
+        "sentence_overlap": 1.0,
+        "retrieval_source": "sentence_bm25",
+        "evidence": "It orbits the star 20 % further than Earth orbits the Sun ."
+      },
+      {
+        "rank": 4,
+        "page_title": "WASP-6b",
+        "page_id": "WASP-6b",
+        "sentence_id": "2",
+        "bm25_score": -26.924029365612043,
+        "retrieval_score": 24.0,
+        "title_match_score": 0.0,
+        "sentence_overlap": 1.0,
+        "retrieval_source": "sentence_bm25",
+        "evidence": "This planet orbits only 4 % that of Earth-Sun distance ."
+      },
+      {
+        "rank": 5,
+        "page_title": "Earth observation satellite",
+        "page_id": "Earth_observation_satellite",
+        "sentence_id": "12",
+        "bm25_score": -32.9018731852678,
+        "retrieval_score": 22.3333,
+        "title_match_score": 0.0,
+        "sentence_overlap": 0.6667,
+        "retrieval_source": "sentence_bm25",
+        "evidence": "Most are in sun-synchronous orbits ."
+      }
+    ]
+  },
+  {
+    "claim": "Paris is the capital of France.",
+    "method": "Retrieval V1",
+    "evidence": [
+      {
+        "rank": 1,
+        "page_title": "City of Paris",
+        "page_id": "City_of_Paris",
+        "sentence_id": "2",
+        "bm25_score": -26.12878718357677,
+        "retrieval_score": 29.0,
+        "title_match_score": 0.0,
+        "sentence_overlap": 1.0,
+        "retrieval_source": "sentence_bm25",
+        "evidence": "Paris , capital of France"
+      },
+      {
+        "rank": 2,
+        "page_title": "Administration of Paris",
+        "page_id": "Administration_of_Paris",
+        "sentence_id": "0",
+        "bm25_score": -24.297083598727475,
+        "retrieval_score": 27.0,
+        "title_match_score": 0.0,
+        "sentence_overlap": 1.0,
+        "retrieval_source": "sentence_bm25",
+        "evidence": "As the capital of France , Paris is the seat of France 's national government ."
+      },
+      {
+        "rank": 3,
+        "page_title": "Paris -LRB-disambiguation-RRB-",
+        "page_id": "Paris_-LRB-disambiguation-RRB-",
+        "sentence_id": "0",
+        "bm25_score": -23.75028533289497,
+        "retrieval_score": 26.0,
+        "title_match_score": 0.0,
+        "sentence_overlap": 1.0,
+        "retrieval_source": "sentence_bm25",
+        "evidence": "Paris is the largest city and capital of France ."
+      },
+      {
+        "rank": 4,
+        "page_title": "Libraries in Paris",
+        "page_id": "Libraries_in_Paris",
+        "sentence_id": "0",
+        "bm25_score": -22.45123260852125,
+        "retrieval_score": 24.0,
+        "title_match_score": 0.0,
+        "sentence_overlap": 1.0,
+        "retrieval_source": "sentence_bm25",
+        "evidence": "Paris , the capital of France , has many of the country 's most important libraries ."
+      },
+      {
+        "rank": 5,
+        "page_title": "Lutetia -LRB-disambiguation-RRB-",
+        "page_id": "Lutetia_-LRB-disambiguation-RRB-",
+        "sentence_id": "4",
+        "bm25_score": -21.898503358056733,
+        "retrieval_score": 23.0,
+        "title_match_score": 0.0,
+        "sentence_overlap": 1.0,
+        "retrieval_source": "sentence_bm25",
+        "evidence": "Paris , capital of France"
+      }
+    ]
+  },
+  {
+    "claim": "Water freezes at zero degrees Celsius.",
+    "method": "Retrieval V1",
+    "evidence": [
+      {
+        "rank": 1,
+        "page_title": "Orda Cave",
+        "page_id": "Orda_Cave",
+        "sentence_id": "19",
+        "bm25_score": -31.099465703573674,
+        "retrieval_score": 21.0,
+        "title_match_score": 0.0,
+        "sentence_overlap": 0.6,
+        "retrieval_source": "sentence_bm25",
+        "evidence": "It is 3 degrees to 20 degrees Celsius below zero just on the surface ."
+      },
+      {
+        "rank": 2,
+        "page_title": "Eriksdalsbadet",
+        "page_id": "Eriksdalsbadet",
+        "sentence_id": "24",
+        "bm25_score": -30.52041767582525,
+        "retrieval_score": 19.0,
+        "title_match_score": 0.0,
+        "sentence_overlap": 0.6,
+        "retrieval_source": "sentence_bm25",
+        "evidence": "The water temperature is usually 27 degrees Celsius ."
+      },
+      {
+        "rank": 3,
+        "page_title": "Celsius",
+        "page_id": "Celsius",
+        "sentence_id": "9",
+        "bm25_score": -30.09125267482083,
+        "retrieval_score": 18.0,
+        "title_match_score": 0.0,
+        "sentence_overlap": 0.6,
+        "retrieval_source": "sentence_bm25",
+        "evidence": "By international agreement the unit `` degree Celsius '' and the Celsius scale are currently defined by two different temperatures : absolute zero , and the triple point of Vienna Standard Mean Ocean Water -LRB- VSMOW -RRB- , a specially purified water ."
+      },
+      {
+        "rank": 4,
+        "page_title": "Celsius",
+        "page_id": "Celsius",
+        "sentence_id": "7",
+        "bm25_score": -29.732824703680883,
+        "retrieval_score": 17.0,
+        "title_match_score": 0.0,
+        "sentence_overlap": 0.6,
+        "retrieval_source": "sentence_bm25",
+        "evidence": "The current scale is based on 0 ° for the freezing point of water and 100 ° for the boiling point of water at 1 atm pressure following a change introduced by Jean-Pierre Christin to reverse the Celsius thermometer scale -LRB- from water boiling at 0 degrees and ice melting at 100 degrees -RRB- ."
+      },
+      {
+        "rank": 5,
+        "page_title": "Badiraguato",
+        "page_id": "Badiraguato",
+        "sentence_id": "13",
+        "bm25_score": -29.45000219739118,
+        "retrieval_score": 16.0,
+        "title_match_score": 0.0,
+        "sentence_overlap": 0.6,
+        "retrieval_source": "sentence_bm25",
+        "evidence": "from the hottest -LRB- 44.5 celsius degrees -RRB- to the coldest -LRB- 9 degrees below zero -RRB- ."
+      }
+    ]
+  }
+]

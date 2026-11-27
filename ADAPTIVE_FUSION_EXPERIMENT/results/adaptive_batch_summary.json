@@ -1,0 +1,2800 @@
+{
+  "generatedAt": "2026-11-18T20:46:50.026Z",
+  "note": "Exploratory pilot. Labels are treated as SUPPORTS=REAL and REFUTES=FALSE. NEI counts as not correct. The source URLs in the CSV are not fetched by this Wikipedia-only retrieval pipeline.",
+  "totalCsvRows": 20,
+  "runnableClaims": 15,
+  "skippedClaimIds": [
+    "REAL-006",
+    "REAL-007",
+    "REAL-008",
+    "REAL-009",
+    "REAL-010"
+  ],
+  "v3": {
+    "evaluated": 15,
+    "accuracy": 0,
+    "macroF1": 0,
+    "notEnoughInfoRate": 1,
+    "errors": 0,
+    "confusionMatrix": {
+      "SUPPORTS": {
+        "SUPPORTS": 0,
+        "REFUTES": 0,
+        "NOT ENOUGH INFO": 5,
+        "ERROR": 0
+      },
+      "REFUTES": {
+        "SUPPORTS": 0,
+        "REFUTES": 0,
+        "NOT ENOUGH INFO": 10,
+        "ERROR": 0
+      }
+    },
+    "perClass": {
+      "SUPPORTS": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 5
+      },
+      "REFUTES": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 10
+      }
+    }
+  },
+  "adaptive": {
+    "evaluated": 15,
+    "accuracy": 0,
+    "macroF1": 0,
+    "notEnoughInfoRate": 1,
+    "errors": 0,
+    "confusionMatrix": {
+      "SUPPORTS": {
+        "SUPPORTS": 0,
+        "REFUTES": 0,
+        "NOT ENOUGH INFO": 5,
+        "ERROR": 0
+      },
+      "REFUTES": {
+        "SUPPORTS": 0,
+        "REFUTES": 0,
+        "NOT ENOUGH INFO": 10,
+        "ERROR": 0
+      }
+    },
+    "perClass": {
+      "SUPPORTS": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 5
+      },
+      "REFUTES": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "support": 10
+      }
+    }
+  },
+  "results": [
+    {
+      "claim_id": "REAL-001",
+      "claim": "The United Nations Secretary-General appointed Bangladesh's Major General Mohammad Asadullah Minhazul Alam as Force Commander of UNFICYP in Cyprus.",
+      "expected_label": "REAL",
+      "expectedVerdict": "SUPPORTS",
+      "source_url": "https://www.un.org/sg/en/content/sg/personnel-appointments/2026-04-08/major-general-mohammad-asadullah-minhazul-alam-of-bangladesh-force-commander-of-the-united-nations-peacekeeping-force-cyprus-%28unficyp%29",
+      "status": "completed",
+      "evidenceCount": 5,
+      "ml": {
+        "aggregation": "rank1_only",
+        "predictedLabel": "NOT ENOUGH INFO",
+        "probabilities": {
+          "REFUTES": 0.1130409985780716,
+          "SUPPORTS": 0.0030109595973044634,
+          "NOT ENOUGH INFO": 0.8839480876922607
+        },
+        "used_evidence_ranks": [
+          1
+        ],
+        "note": "Rank-1 evidence prediction; Top-K fallback disabled."
+      },
+      "evidence": [
+        {
+          "rank": 1,
+          "page_title": "Mohammad Humayun Kabir",
+          "page_id": "Mohammad_Humayun_Kabir",
+          "sentence_id": "1",
+          "bm25_score": -67.28495087679568,
+          "retrieval_score": 19.6667,
+          "title_match_score": 0,
+          "sentence_overlap": 0.5333,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "A Major General and the present Force Commander of United Nations Peacekeeping Force in Cyprus -LRB- UNFICYP -RRB- .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.1130409985780716,
+            "SUPPORTS": 0.0030109595973044634,
+            "NOT ENOUGH INFO": 0.8839480876922607
+          }
+        },
+        {
+          "rank": 2,
+          "page_title": "United Nations Interim Security Force for Abyei",
+          "page_id": "United_Nations_Interim_Security_Force_for_Abyei",
+          "sentence_id": "5",
+          "bm25_score": -45.31981723659723,
+          "retrieval_score": 16.3333,
+          "title_match_score": 0,
+          "sentence_overlap": 0.4667,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "On 15 January 2016 , Major General Hassen Ebrahim Mussa was appointed the United Nations Force Commander of the United Nations Interim Security Force for Abyei .",
+          "nli_predicted_label": "REFUTES",
+          "nli_probabilities": {
+            "REFUTES": 0.9157605171203613,
+            "SUPPORTS": 0.0016715022502467036,
+            "NOT ENOUGH INFO": 0.08256804943084717
+          }
+        },
+        {
+          "rank": 3,
+          "page_title": "United Nations Secretary-General selection",
+          "page_id": "United_Nations_Secretary-General_selection",
+          "sentence_id": "2",
+          "bm25_score": -43.46794569569653,
+          "retrieval_score": 10.6667,
+          "title_match_score": 0,
+          "sentence_overlap": 0.3333,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "The Secretary-General is then appointed by a majority vote of the United Nations General Assembly .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.0883348286151886,
+            "SUPPORTS": 0.0015256197657436132,
+            "NOT ENOUGH INFO": 0.9101395606994629
+          }
+        },
+        {
+          "rank": 4,
+          "page_title": "United Nations Peacekeeping Force in Cyprus",
+          "page_id": "United_Nations_Peacekeeping_Force_in_Cyprus",
+          "sentence_id": "7",
+          "bm25_score": -49.455376359665166,
+          "retrieval_score": 10.6667,
+          "title_match_score": 0,
+          "sentence_overlap": 0.1333,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "Initially , UNFICYP consisted of military and civilian contingents drawn from Australia , Austria , Denmark , Finland , Canada , Sweden , Ireland , New Zealand , and the United Kingdom .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.21673476696014404,
+            "SUPPORTS": 0.0010747603373602033,
+            "NOT ENOUGH INFO": 0.7821905016899109
+          }
+        },
+        {
+          "rank": 5,
+          "page_title": "United Nations Peacekeeping Force in Cyprus",
+          "page_id": "United_Nations_Peacekeeping_Force_in_Cyprus",
+          "sentence_id": "4",
+          "bm25_score": -45.16119635339399,
+          "retrieval_score": 10.3333,
+          "title_match_score": 0,
+          "sentence_overlap": 0.2667,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "Since its establishment , the force has also worked in concert with the Special Representative of the Secretary-General and representatives of the two communities to seek an amicable diplomatic solution to the Cyprus dispute .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.09828578680753708,
+            "SUPPORTS": 0.002873541321605444,
+            "NOT ENOUGH INFO": 0.8988407254219055
+          }
+        }
+      ],
+      "gpt": {
+        "verdict": "NOT ENOUGH INFO",
+        "confidence": 0.98,
+        "explanation": "The evidence does not establish that Minhazul Alam was appointed Force Commander of UNFICYP.",
+        "evidence_assessments": [
+          {
+            "rank": 1,
+            "stance": "UNCLEAR",
+            "reason": "Names another present commander, not appointment history."
+          },
+          {
+            "rank": 2,
+            "stance": "IRRELEVANT",
+            "reason": "Concerns another force and another commander."
+          },
+          {
+            "rank": 3,
+            "stance": "IRRELEVANT",
+            "reason": "Describes how the Secretary-General is appointed."
+          },
+          {
+            "rank": 4,
+            "stance": "IRRELEVANT",
+            "reason": "Lists UNFICYP's initial contingents."
+          },
+          {
+            "rank": 5,
+            "stance": "IRRELEVANT",
+            "reason": "Describes UNFICYP's diplomatic work."
+          }
+        ],
+        "model": "openai/gpt-6-luna",
+        "usage": {
+          "promptTokens": 417,
+          "completionTokens": 269,
+          "estimatedCostUsd": 0.0001762,
+          "cumulativeEstimatedCostUsd": 0.0234401
+        }
+      },
+      "v3": {
+        "verdict": "NOT ENOUGH INFO",
+        "method": "gpt_led_evidence_aware_fusion_v3",
+        "requiresReview": true,
+        "reason": "GPT found insufficient evidence",
+        "diagnostics": {
+          "mlVerdict": "NOT ENOUGH INFO",
+          "gptVerdict": "NOT ENOUGH INFO",
+          "validAssessments": 5,
+          "evidenceCount": 5,
+          "matchingAssessments": 0,
+          "relevantAssessments": 0,
+          "assessmentCoverage": 1
+        },
+        "warning": "Experimental fusion rule. Requires validation; not a calibrated probability."
+      },
+      "adaptive": {
+        "verdict": "NOT ENOUGH INFO",
+        "method": "adaptive_evidence_nli_gate_v1",
+        "requiresReview": true,
+        "reason": "No usable evidence or GPT returned insufficient information",
+        "diagnostics": {
+          "evidenceCount": 5,
+          "assessmentCoverage": 1
+        }
+      },
+      "v3Verdict": "NOT ENOUGH INFO",
+      "adaptiveVerdict": "NOT ENOUGH INFO"
+    },
+    {
+      "claim_id": "REAL-002",
+      "claim": "Bangladesh may see three low-pressure systems over the Bay of Bengal during November 2026, according to the Bangladesh Meteorological Department forecast reported by bdnews24.com.",
+      "expected_label": "REAL",
+      "expectedVerdict": "SUPPORTS",
+      "source_url": "https://bdnews24.com/bangladesh/hagrizbsu0",
+      "status": "completed",
+      "evidenceCount": 5,
+      "ml": {
+        "aggregation": "rank1_only",
+        "predictedLabel": "NOT ENOUGH INFO",
+        "probabilities": {
+          "REFUTES": 0.07471740990877151,
+          "SUPPORTS": 0.0011574268573895097,
+          "NOT ENOUGH INFO": 0.9241251349449158
+        },
+        "used_evidence_ranks": [
+          1
+        ],
+        "note": "Rank-1 evidence prediction; Top-K fallback disabled."
+      },
+      "evidence": [
+        {
+          "rank": 1,
+          "page_title": "Bdnews24.com",
+          "page_id": "Bdnews24.com",
+          "sentence_id": "0",
+          "bm25_score": -50.46715266278449,
+          "retrieval_score": 12,
+          "title_match_score": 0,
+          "sentence_overlap": 0.15,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "bdnews24.com is one of Bangladesh 's leading newspaper/media groups .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.07471740990877151,
+            "SUPPORTS": 0.0011574268573895097,
+            "NOT ENOUGH INFO": 0.9241251349449158
+          }
+        },
+        {
+          "rank": 2,
+          "page_title": "Bdnews24.com",
+          "page_id": "Bdnews24.com",
+          "sentence_id": "3",
+          "bm25_score": -41.452867402056036,
+          "retrieval_score": 10,
+          "title_match_score": 0,
+          "sentence_overlap": 0.1,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "bdnews24.com ranks among the top 10 of all websites consulted by Bangladeshis .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.07481413334608078,
+            "SUPPORTS": 0.0011461499379947782,
+            "NOT ENOUGH INFO": 0.9240397214889526
+          }
+        },
+        {
+          "rank": 3,
+          "page_title": "Bangladesh Meteorological Department",
+          "page_id": "Bangladesh_Meteorological_Department",
+          "sentence_id": "0",
+          "bm25_score": -37.392149536199355,
+          "retrieval_score": 8,
+          "title_match_score": 0,
+          "sentence_overlap": 0.15,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "Bangladesh Meteorological Department -LRB- BMD -RRB- also known as Abohawa Office -LRB- Weather Office -RRB- is the national meteorological organization of Bangladesh , working under Ministry of Defense of the Government of Bangladesh .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.010528064332902431,
+            "SUPPORTS": 0.0012522056931629777,
+            "NOT ENOUGH INFO": 0.9882197380065918
+          }
+        },
+        {
+          "rank": 4,
+          "page_title": "Bdnews24.com",
+          "page_id": "Bdnews24.com",
+          "sentence_id": "1",
+          "bm25_score": -40.3735271785438,
+          "retrieval_score": 7,
+          "title_match_score": 0,
+          "sentence_overlap": 0,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "With an Alexa ranking placing it consistently among the world 's top websites .",
+          "nli_predicted_label": "REFUTES",
+          "nli_probabilities": {
+            "REFUTES": 0.8495742678642273,
+            "SUPPORTS": 0.0005588920321315527,
+            "NOT ENOUGH INFO": 0.14986690878868103
+          }
+        },
+        {
+          "rank": 5,
+          "page_title": "Cyclone Viyaru",
+          "page_id": "Cyclone_Viyaru",
+          "sentence_id": "1",
+          "bm25_score": -31.718935013343312,
+          "retrieval_score": 6,
+          "title_match_score": 0,
+          "sentence_overlap": 0.3,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "Originating from an area of low pressure over the southern Bay of Bengal in early May 2013 , Viyaru slowly consolidated into a depression on May 10 .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.013513760641217232,
+            "SUPPORTS": 0.0013273991644382477,
+            "NOT ENOUGH INFO": 0.9851588606834412
+          }
+        }
+      ],
+      "gpt": {
+        "verdict": "NOT ENOUGH INFO",
+        "confidence": 0.99,
+        "explanation": "The evidence does not report a November 2026 forecast or three expected low-pressure systems.",
+        "evidence_assessments": [
+          {
+            "rank": 1,
+            "stance": "IRRELEVANT",
+            "reason": "Describes bdnews24.com, not the forecast."
+          },
+          {
+            "rank": 2,
+            "stance": "IRRELEVANT",
+            "reason": "Website ranking does not address the forecast."
+          },
+          {
+            "rank": 3,
+            "stance": "IRRELEVANT",
+            "reason": "Identifies BMD but gives no forecast."
+          },
+          {
+            "rank": 4,
+            "stance": "IRRELEVANT",
+            "reason": "Website ranking does not address the forecast."
+          },
+          {
+            "rank": 5,
+            "stance": "IRRELEVANT",
+            "reason": "Describes a 2013 system, not 2026."
+          }
+        ],
+        "model": "openai/gpt-6-luna",
+        "usage": {
+          "promptTokens": 391,
+          "completionTokens": 229,
+          "estimatedCostUsd": 0.0001536,
+          "cumulativeEstimatedCostUsd": 0.0235937
+        }
+      },
+      "v3": {
+        "verdict": "NOT ENOUGH INFO",
+        "method": "gpt_led_evidence_aware_fusion_v3",
+        "requiresReview": true,
+        "reason": "GPT found insufficient evidence",
+        "diagnostics": {
+          "mlVerdict": "NOT ENOUGH INFO",
+          "gptVerdict": "NOT ENOUGH INFO",
+          "validAssessments": 5,
+          "evidenceCount": 5,
+          "matchingAssessments": 0,
+          "relevantAssessments": 0,
+          "assessmentCoverage": 1
+        },
+        "warning": "Experimental fusion rule. Requires validation; not a calibrated probability."
+      },
+      "adaptive": {
+        "verdict": "NOT ENOUGH INFO",
+        "method": "adaptive_evidence_nli_gate_v1",
+        "requiresReview": true,
+        "reason": "No usable evidence or GPT returned insufficient information",
+        "diagnostics": {
+          "evidenceCount": 5,
+          "assessmentCoverage": 1
+        }
+      },
+      "v3Verdict": "NOT ENOUGH INFO",
+      "adaptiveVerdict": "NOT ENOUGH INFO"
+    },
+    {
+      "claim_id": "REAL-003",
+      "claim": "The Bangladesh Meteorological Department said winter was expected to begin setting in across Bangladesh from the third week of November 2026.",
+      "expected_label": "REAL",
+      "expectedVerdict": "SUPPORTS",
+      "source_url": "https://bdnews24.com/bangladesh/1akobewu0u",
+      "status": "completed",
+      "evidenceCount": 5,
+      "ml": {
+        "aggregation": "rank1_only",
+        "predictedLabel": "NOT ENOUGH INFO",
+        "probabilities": {
+          "REFUTES": 0.014110362157225609,
+          "SUPPORTS": 0.0012539022136479616,
+          "NOT ENOUGH INFO": 0.9846357107162476
+        },
+        "used_evidence_ranks": [
+          1
+        ],
+        "note": "Rank-1 evidence prediction; Top-K fallback disabled."
+      },
+      "evidence": [
+        {
+          "rank": 1,
+          "page_title": "Bangladesh Meteorological Department",
+          "page_id": "Bangladesh_Meteorological_Department",
+          "sentence_id": "0",
+          "bm25_score": -37.392149536199355,
+          "retrieval_score": 13.6154,
+          "title_match_score": 0,
+          "sentence_overlap": 0.2308,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "Bangladesh Meteorological Department -LRB- BMD -RRB- also known as Abohawa Office -LRB- Weather Office -RRB- is the national meteorological organization of Bangladesh , working under Ministry of Defense of the Government of Bangladesh .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.014110362157225609,
+            "SUPPORTS": 0.0012539022136479616,
+            "NOT ENOUGH INFO": 0.9846357107162476
+          }
+        },
+        {
+          "rank": 2,
+          "page_title": "2016–17 Bangladesh Super League season",
+          "page_id": "2016–17_Bangladesh_Super_League_season",
+          "sentence_id": "1",
+          "bm25_score": -33.13172840721647,
+          "retrieval_score": 11.6154,
+          "title_match_score": 0,
+          "sentence_overlap": 0.2308,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "The tournament is expected to begin in November or December 2016 with eight franchises .",
+          "nli_predicted_label": "REFUTES",
+          "nli_probabilities": {
+            "REFUTES": 0.7636231780052185,
+            "SUPPORTS": 0.0016459616599604487,
+            "NOT ENOUGH INFO": 0.23473091423511505
+          }
+        },
+        {
+          "rank": 3,
+          "page_title": "Bangladesh Meteorological Department",
+          "page_id": "Bangladesh_Meteorological_Department",
+          "sentence_id": "1",
+          "bm25_score": -36.38095996388044,
+          "retrieval_score": 11.0769,
+          "title_match_score": 0,
+          "sentence_overlap": 0.1538,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "It is responsible for maintaining the network of surface and upper air observatories , radar and satellite stations , agrometeorological observatories , geomagnetic and seismological observatories and meteorological telecommunication system of Bangladesh .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.030929632484912872,
+            "SUPPORTS": 0.00110490876249969,
+            "NOT ENOUGH INFO": 0.9679654240608215
+          }
+        },
+        {
+          "rank": 4,
+          "page_title": "BMD",
+          "page_id": "BMD",
+          "sentence_id": "2",
+          "bm25_score": -31.869619678230414,
+          "retrieval_score": 8.6154,
+          "title_match_score": 0,
+          "sentence_overlap": 0.2308,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "Bangladesh Meteorological Department",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.01050998829305172,
+            "SUPPORTS": 0.0014479291858151555,
+            "NOT ENOUGH INFO": 0.9880421161651611
+          }
+        },
+        {
+          "rank": 5,
+          "page_title": "2026 Winter Olympics",
+          "page_id": "2026_Winter_Olympics",
+          "sentence_id": "1",
+          "bm25_score": -32.32925375927333,
+          "retrieval_score": 7.5385,
+          "title_match_score": 0,
+          "sentence_overlap": 0.0769,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "The IOC Executive Board will meet in Lausanne , Switzerland to discuss the 2026 bid process on 9 June 2017 .",
+          "nli_predicted_label": "REFUTES",
+          "nli_probabilities": {
+            "REFUTES": 0.9915544390678406,
+            "SUPPORTS": 0.00022652400366496295,
+            "NOT ENOUGH INFO": 0.008219083771109581
+          }
+        }
+      ],
+      "gpt": {
+        "verdict": "NOT ENOUGH INFO",
+        "confidence": 0.99,
+        "explanation": "None of the evidence states the department’s forecast for winter in Bangladesh in November 2026.",
+        "evidence_assessments": [
+          {
+            "rank": 1,
+            "stance": "IRRELEVANT",
+            "reason": "Identifies the department, but gives no forecast."
+          },
+          {
+            "rank": 2,
+            "stance": "IRRELEVANT",
+            "reason": "Describes a 2016 sports tournament, not winter weather."
+          },
+          {
+            "rank": 3,
+            "stance": "IRRELEVANT",
+            "reason": "Lists department responsibilities, not a forecast."
+          },
+          {
+            "rank": 4,
+            "stance": "IRRELEVANT",
+            "reason": "Only expands the BMD abbreviation."
+          },
+          {
+            "rank": 5,
+            "stance": "IRRELEVANT",
+            "reason": "Discusses the 2026 Winter Olympics bid process."
+          }
+        ],
+        "model": "openai/gpt-6-luna",
+        "usage": {
+          "promptTokens": 396,
+          "completionTokens": 229,
+          "estimatedCostUsd": 0.0001541,
+          "cumulativeEstimatedCostUsd": 0.0237478
+        }
+      },
+      "v3": {
+        "verdict": "NOT ENOUGH INFO",
+        "method": "gpt_led_evidence_aware_fusion_v3",
+        "requiresReview": true,
+        "reason": "GPT found insufficient evidence",
+        "diagnostics": {
+          "mlVerdict": "NOT ENOUGH INFO",
+          "gptVerdict": "NOT ENOUGH INFO",
+          "validAssessments": 5,
+          "evidenceCount": 5,
+          "matchingAssessments": 0,
+          "relevantAssessments": 0,
+          "assessmentCoverage": 1
+        },
+        "warning": "Experimental fusion rule. Requires validation; not a calibrated probability."
+      },
+      "adaptive": {
+        "verdict": "NOT ENOUGH INFO",
+        "method": "adaptive_evidence_nli_gate_v1",
+        "requiresReview": true,
+        "reason": "No usable evidence or GPT returned insufficient information",
+        "diagnostics": {
+          "evidenceCount": 5,
+          "assessmentCoverage": 1
+        }
+      },
+      "v3Verdict": "NOT ENOUGH INFO",
+      "adaptiveVerdict": "NOT ENOUGH INFO"
+    },
+    {
+      "claim_id": "REAL-004",
+      "claim": "National Revolution and Solidarity Day 2026 was observed across Bangladesh with programmes including discussions, rallies, cultural events, award ceremonies and special prayers.",
+      "expected_label": "REAL",
+      "expectedVerdict": "SUPPORTS",
+      "source_url": "https://www.thedailystar.net/news/bangladesh/news/national-revolution-and-solidarity-day-observed-4318036",
+      "status": "completed",
+      "evidenceCount": 5,
+      "ml": {
+        "aggregation": "rank1_only",
+        "predictedLabel": "NOT ENOUGH INFO",
+        "probabilities": {
+          "REFUTES": 0.14918284118175507,
+          "SUPPORTS": 0.00301797641441226,
+          "NOT ENOUGH INFO": 0.8477991223335266
+        },
+        "used_evidence_ranks": [
+          1
+        ],
+        "note": "Rank-1 evidence prediction; Top-K fallback disabled."
+      },
+      "evidence": [
+        {
+          "rank": 1,
+          "page_title": "National Revolution and Solidarity Day",
+          "page_id": "National_Revolution_and_Solidarity_Day",
+          "sentence_id": "0",
+          "bm25_score": -52.77383562187714,
+          "retrieval_score": 14.5556,
+          "title_match_score": 0,
+          "sentence_overlap": 0.2778,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "In Bangladesh , November 7 was celebrated as the National Revolution and Solidarity Day .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.14918284118175507,
+            "SUPPORTS": 0.00301797641441226,
+            "NOT ENOUGH INFO": 0.8477991223335266
+          }
+        },
+        {
+          "rank": 2,
+          "page_title": "Anti-imperialism solidarity day",
+          "page_id": "Anti-imperialism_solidarity_day",
+          "sentence_id": "0",
+          "bm25_score": -40.162157830511916,
+          "retrieval_score": 9.4444,
+          "title_match_score": 0,
+          "sentence_overlap": 0.2222,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "Anti-imperialism solidarity day is observed on 1 January every year in Bangladesh by Communist Party of Bangladesh , Workers Party of Bangladesh , Socialist Party of Bangladesh , and many other left leaning organizations .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.034655142575502396,
+            "SUPPORTS": 0.0051413848996162415,
+            "NOT ENOUGH INFO": 0.9602034091949463
+          }
+        },
+        {
+          "rank": 3,
+          "page_title": "National Revolution and Solidarity Day",
+          "page_id": "National_Revolution_and_Solidarity_Day",
+          "sentence_id": "3",
+          "bm25_score": -49.301502118057094,
+          "retrieval_score": 9.1111,
+          "title_match_score": 0,
+          "sentence_overlap": 0.0556,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "It helped Major General Ziaur Rahman , founder of Bangladesh Nationalist Party , to grab power in the long run .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.008189226500689983,
+            "SUPPORTS": 0.0014560207491740584,
+            "NOT ENOUGH INFO": 0.9903547763824463
+          }
+        },
+        {
+          "rank": 4,
+          "page_title": "Revolution Day",
+          "page_id": "Revolution_Day",
+          "sentence_id": "44",
+          "bm25_score": -39.96720903188775,
+          "retrieval_score": 8.4444,
+          "title_match_score": 0,
+          "sentence_overlap": 0.2222,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "See National Revolution and Solidarity Day .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.0037962975911796093,
+            "SUPPORTS": 0.001692141522653401,
+            "NOT ENOUGH INFO": 0.994511604309082
+          }
+        },
+        {
+          "rank": 5,
+          "page_title": "National Revolution and Solidarity Day",
+          "page_id": "National_Revolution_and_Solidarity_Day",
+          "sentence_id": "2",
+          "bm25_score": -40.320031942631445,
+          "retrieval_score": 7.1111,
+          "title_match_score": 0,
+          "sentence_overlap": 0.0556,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "The uprising , led by Colonel Abu Taher and his political group Jatiyo Samajtantrik Dal , ended the three-day coup organised by self-proclaimed Major General Khaled Mosharraf .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.02921522594988346,
+            "SUPPORTS": 0.0014456992503255606,
+            "NOT ENOUGH INFO": 0.9693390727043152
+          }
+        }
+      ],
+      "gpt": {
+        "verdict": "NOT ENOUGH INFO",
+        "confidence": 0.99,
+        "explanation": "The evidence identifies the day and some historical context, but does not establish 2026 observances or their programmes.",
+        "evidence_assessments": [
+          {
+            "rank": 1,
+            "stance": "UNCLEAR",
+            "reason": "Identifies the day, not 2026 programmes."
+          },
+          {
+            "rank": 2,
+            "stance": "IRRELEVANT",
+            "reason": "Describes a different solidarity day."
+          },
+          {
+            "rank": 3,
+            "stance": "IRRELEVANT",
+            "reason": "Provides historical context, not observance details."
+          },
+          {
+            "rank": 4,
+            "stance": "IRRELEVANT",
+            "reason": "Redirects to the named day only."
+          },
+          {
+            "rank": 5,
+            "stance": "IRRELEVANT",
+            "reason": "Describes historical events, not 2026 programmes."
+          }
+        ],
+        "model": "openai/gpt-6-luna",
+        "usage": {
+          "promptTokens": 388,
+          "completionTokens": 243,
+          "estimatedCostUsd": 0.00016030000000000002,
+          "cumulativeEstimatedCostUsd": 0.0239081
+        }
+      },
+      "v3": {
+        "verdict": "NOT ENOUGH INFO",
+        "method": "gpt_led_evidence_aware_fusion_v3",
+        "requiresReview": true,
+        "reason": "GPT found insufficient evidence",
+        "diagnostics": {
+          "mlVerdict": "NOT ENOUGH INFO",
+          "gptVerdict": "NOT ENOUGH INFO",
+          "validAssessments": 5,
+          "evidenceCount": 5,
+          "matchingAssessments": 0,
+          "relevantAssessments": 0,
+          "assessmentCoverage": 1
+        },
+        "warning": "Experimental fusion rule. Requires validation; not a calibrated probability."
+      },
+      "adaptive": {
+        "verdict": "NOT ENOUGH INFO",
+        "method": "adaptive_evidence_nli_gate_v1",
+        "requiresReview": true,
+        "reason": "No usable evidence or GPT returned insufficient information",
+        "diagnostics": {
+          "evidenceCount": 5,
+          "assessmentCoverage": 1
+        }
+      },
+      "v3Verdict": "NOT ENOUGH INFO",
+      "adaptiveVerdict": "NOT ENOUGH INFO"
+    },
+    {
+      "claim_id": "REAL-005",
+      "claim": "The Centre for Policy Dialogue recommended a living wage of Tk 24,204 for garment workers, as reported by The Daily Star.",
+      "expected_label": "REAL",
+      "expectedVerdict": "SUPPORTS",
+      "source_url": "https://www.thedailystar.net/business/news/case-you-have-missed-4327181",
+      "status": "completed",
+      "evidenceCount": 5,
+      "ml": {
+        "aggregation": "rank1_only",
+        "predictedLabel": "REFUTES",
+        "probabilities": {
+          "REFUTES": 0.7661759257316589,
+          "SUPPORTS": 0.0007407633238472044,
+          "NOT ENOUGH INFO": 0.2330833375453949
+        },
+        "used_evidence_ranks": [
+          1
+        ],
+        "note": "Rank-1 evidence prediction; Top-K fallback disabled."
+      },
+      "evidence": [
+        {
+          "rank": 1,
+          "page_title": "Living Wage Foundation",
+          "page_id": "Living_Wage_Foundation",
+          "sentence_id": "0",
+          "bm25_score": -38.832796749761755,
+          "retrieval_score": 14.7143,
+          "title_match_score": 0,
+          "sentence_overlap": 0.2857,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "The Living Wage Foundation is an campaigning organisation in the United Kingdom which aims to persuade employers to pay a Living Wage , an independently-calculated recommended minimum wage to cover workers ' basic needs .",
+          "nli_predicted_label": "REFUTES",
+          "nli_probabilities": {
+            "REFUTES": 0.7661759257316589,
+            "SUPPORTS": 0.0007407633238472044,
+            "NOT ENOUGH INFO": 0.2330833375453949
+          }
+        },
+        {
+          "rank": 2,
+          "page_title": "Wage theft",
+          "page_id": "Wage_theft",
+          "sentence_id": "5",
+          "bm25_score": -35.836295208795164,
+          "retrieval_score": 13.7143,
+          "title_match_score": 0,
+          "sentence_overlap": 0.2857,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "The Economic Policy Institute reported in 2014 that survey evidence suggests wage theft costs US workers billions of dollars a year .",
+          "nli_predicted_label": "REFUTES",
+          "nli_probabilities": {
+            "REFUTES": 0.7457461953163147,
+            "SUPPORTS": 0.001015190500766039,
+            "NOT ENOUGH INFO": 0.25323861837387085
+          }
+        },
+        {
+          "rank": 3,
+          "page_title": "Living wage",
+          "page_id": "Living_wage",
+          "sentence_id": "0",
+          "bm25_score": -34.54808829647344,
+          "retrieval_score": 10.2857,
+          "title_match_score": 0,
+          "sentence_overlap": 0.2143,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "In public policy , a living wage is the minimum income necessary for a worker to meet their basic needs .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.014173898845911026,
+            "SUPPORTS": 0.0011969537008553743,
+            "NOT ENOUGH INFO": 0.9846291542053223
+          }
+        },
+        {
+          "rank": 4,
+          "page_title": "Living wage",
+          "page_id": "Living_wage",
+          "sentence_id": "25",
+          "bm25_score": -33.1860763840246,
+          "retrieval_score": 9.2857,
+          "title_match_score": 0,
+          "sentence_overlap": 0.2143,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "In the 1990s , the first living wage campaigns were launched by community initiatives in the US addressing increasing poverty faced by workers and their families .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.015350373461842537,
+            "SUPPORTS": 0.0011842448730021715,
+            "NOT ENOUGH INFO": 0.9834654331207275
+          }
+        },
+        {
+          "rank": 5,
+          "page_title": "Centre for Policy Dialogue",
+          "page_id": "Centre_for_Policy_Dialogue",
+          "sentence_id": "4",
+          "bm25_score": -35.42044367596413,
+          "retrieval_score": 8.4286,
+          "title_match_score": 0,
+          "sentence_overlap": 0.0714,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "CPD strives to bridge the gap between empirical research and policy advocacy through a sustained effort in public policy analyses .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.041121385991573334,
+            "SUPPORTS": 0.0010988148860633373,
+            "NOT ENOUGH INFO": 0.9577797651290894
+          }
+        }
+      ],
+      "gpt": {
+        "verdict": "NOT ENOUGH INFO",
+        "confidence": 0.99,
+        "explanation": "The evidence does not establish that CPD recommended Tk 24,204 or that The Daily Star reported it.",
+        "evidence_assessments": [
+          {
+            "rank": 1,
+            "stance": "IRRELEVANT",
+            "reason": "Describes a UK campaigning organisation."
+          },
+          {
+            "rank": 2,
+            "stance": "IRRELEVANT",
+            "reason": "Discusses wage theft in the US."
+          },
+          {
+            "rank": 3,
+            "stance": "IRRELEVANT",
+            "reason": "Defines a living wage generally."
+          },
+          {
+            "rank": 4,
+            "stance": "IRRELEVANT",
+            "reason": "Describes early US living wage campaigns."
+          },
+          {
+            "rank": 5,
+            "stance": "UNCLEAR",
+            "reason": "Describes CPD, but not the recommendation."
+          }
+        ],
+        "model": "openai/gpt-6-luna",
+        "usage": {
+          "promptTokens": 374,
+          "completionTokens": 228,
+          "estimatedCostUsd": 0.0001514,
+          "cumulativeEstimatedCostUsd": 0.0240595
+        }
+      },
+      "v3": {
+        "verdict": "NOT ENOUGH INFO",
+        "method": "gpt_led_evidence_aware_fusion_v3",
+        "requiresReview": true,
+        "reason": "GPT found insufficient evidence",
+        "diagnostics": {
+          "mlVerdict": "REFUTES",
+          "gptVerdict": "NOT ENOUGH INFO",
+          "validAssessments": 5,
+          "evidenceCount": 5,
+          "matchingAssessments": 0,
+          "relevantAssessments": 0,
+          "assessmentCoverage": 1
+        },
+        "warning": "Experimental fusion rule. Requires validation; not a calibrated probability."
+      },
+      "adaptive": {
+        "verdict": "NOT ENOUGH INFO",
+        "method": "adaptive_evidence_nli_gate_v1",
+        "requiresReview": true,
+        "reason": "No usable evidence or GPT returned insufficient information",
+        "diagnostics": {
+          "evidenceCount": 5,
+          "assessmentCoverage": 1
+        }
+      },
+      "v3Verdict": "NOT ENOUGH INFO",
+      "adaptiveVerdict": "NOT ENOUGH INFO"
+    },
+    {
+      "claim_id": "FALSE-001",
+      "claim": "Lieutenant General Mohammad Asadullah Minhazul Alam was removed from his post as UNFICYP force commander and recalled to Dhaka.",
+      "expected_label": "FALSE",
+      "expectedVerdict": "REFUTES",
+      "source_url": "https://rumorscanner.com/en/fact-check-en/minhazul-alam-not-removed-un-cyprus-mission/217336",
+      "status": "completed",
+      "evidenceCount": 5,
+      "ml": {
+        "aggregation": "rank1_only",
+        "predictedLabel": "REFUTES",
+        "probabilities": {
+          "REFUTES": 0.9667907953262329,
+          "SUPPORTS": 0.00035070060403086245,
+          "NOT ENOUGH INFO": 0.03285842761397362
+        },
+        "used_evidence_ranks": [
+          1
+        ],
+        "note": "Rank-1 evidence prediction; Top-K fallback disabled."
+      },
+      "evidence": [
+        {
+          "rank": 1,
+          "page_title": "Mohammad Humayun Kabir",
+          "page_id": "Mohammad_Humayun_Kabir",
+          "sentence_id": "1",
+          "bm25_score": -44.8954514888404,
+          "retrieval_score": 13.7143,
+          "title_match_score": 0,
+          "sentence_overlap": 0.2857,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "A Major General and the present Force Commander of United Nations Peacekeeping Force in Cyprus -LRB- UNFICYP -RRB- .",
+          "nli_predicted_label": "REFUTES",
+          "nli_probabilities": {
+            "REFUTES": 0.9667907953262329,
+            "SUPPORTS": 0.00035070060403086245,
+            "NOT ENOUGH INFO": 0.03285842761397362
+          }
+        },
+        {
+          "rank": 2,
+          "page_title": "Mohammad Habibul Alam",
+          "page_id": "Mohammad_Habibul_Alam",
+          "sentence_id": "6",
+          "bm25_score": -45.480955674682065,
+          "retrieval_score": 10.4286,
+          "title_match_score": 0,
+          "sentence_overlap": 0.0714,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "He attended Dhaka Residential Model College , and lives in Dhaka , Bangladesh .",
+          "nli_predicted_label": "REFUTES",
+          "nli_probabilities": {
+            "REFUTES": 0.8070142269134521,
+            "SUPPORTS": 0.0006938109872862697,
+            "NOT ENOUGH INFO": 0.1922919601202011
+          }
+        },
+        {
+          "rank": 3,
+          "page_title": "Khalifa Mohammad Asadullah",
+          "page_id": "Khalifa_Mohammad_Asadullah",
+          "sentence_id": "0",
+          "bm25_score": -36.471377776800814,
+          "retrieval_score": 9.8571,
+          "title_match_score": 0,
+          "sentence_overlap": 0.1429,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "Khalifa Mohammad Asadullah -LRB- 1890 -- 1949 -RRB- was a pioneer of the library movement in the Indian subcontinent before 1947 .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.23396264016628265,
+            "SUPPORTS": 0.0025462324265390635,
+            "NOT ENOUGH INFO": 0.7634910941123962
+          }
+        },
+        {
+          "rank": 4,
+          "page_title": "Mohammad Izhar Alam",
+          "page_id": "Mohammad_Izhar_Alam",
+          "sentence_id": "2",
+          "bm25_score": -35.831595142540365,
+          "retrieval_score": 7.4286,
+          "title_match_score": 0,
+          "sentence_overlap": 0.0714,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "The force is alleged to have been engaged in torture and extrajudicial killings of insurgents from 1984 to 1994 .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.18830104172229767,
+            "SUPPORTS": 0.0010859030298888683,
+            "NOT ENOUGH INFO": 0.8106130361557007
+          }
+        },
+        {
+          "rank": 5,
+          "page_title": "Mohammad Izhar Alam",
+          "page_id": "Mohammad_Izhar_Alam",
+          "sentence_id": "5",
+          "bm25_score": -35.53662795048531,
+          "retrieval_score": 5.8571,
+          "title_match_score": 0,
+          "sentence_overlap": 0.1429,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "After superannuation from the Police force , Alam became the chairman of the Wakf Board , the state unit of the Central Wakf Council .",
+          "nli_predicted_label": "REFUTES",
+          "nli_probabilities": {
+            "REFUTES": 0.8840508460998535,
+            "SUPPORTS": 0.0011425141710788012,
+            "NOT ENOUGH INFO": 0.11480671167373657
+          }
+        }
+      ],
+      "gpt": {
+        "verdict": "NOT ENOUGH INFO",
+        "confidence": 0.98,
+        "explanation": "The evidence does not establish whether Minhazul Alam was removed or recalled; it identifies a different force commander.",
+        "evidence_assessments": [
+          {
+            "rank": 1,
+            "stance": "UNCLEAR",
+            "reason": "Names another commander, not the alleged removal."
+          },
+          {
+            "rank": 2,
+            "stance": "IRRELEVANT",
+            "reason": "Only provides residence and education details."
+          },
+          {
+            "rank": 3,
+            "stance": "IRRELEVANT",
+            "reason": "Describes a different person and historical role."
+          },
+          {
+            "rank": 4,
+            "stance": "IRRELEVANT",
+            "reason": "Discusses alleged force abuses, not the commander."
+          },
+          {
+            "rank": 5,
+            "stance": "IRRELEVANT",
+            "reason": "Describes a different person's post-police role."
+          }
+        ],
+        "model": "openai/gpt-6-luna",
+        "usage": {
+          "promptTokens": 396,
+          "completionTokens": 288,
+          "estimatedCostUsd": 0.0001836,
+          "cumulativeEstimatedCostUsd": 0.0242431
+        }
+      },
+      "v3": {
+        "verdict": "NOT ENOUGH INFO",
+        "method": "gpt_led_evidence_aware_fusion_v3",
+        "requiresReview": true,
+        "reason": "GPT found insufficient evidence",
+        "diagnostics": {
+          "mlVerdict": "REFUTES",
+          "gptVerdict": "NOT ENOUGH INFO",
+          "validAssessments": 5,
+          "evidenceCount": 5,
+          "matchingAssessments": 0,
+          "relevantAssessments": 0,
+          "assessmentCoverage": 1
+        },
+        "warning": "Experimental fusion rule. Requires validation; not a calibrated probability."
+      },
+      "adaptive": {
+        "verdict": "NOT ENOUGH INFO",
+        "method": "adaptive_evidence_nli_gate_v1",
+        "requiresReview": true,
+        "reason": "No usable evidence or GPT returned insufficient information",
+        "diagnostics": {
+          "evidenceCount": 5,
+          "assessmentCoverage": 1
+        }
+      },
+      "v3Verdict": "NOT ENOUGH INFO",
+      "adaptiveVerdict": "NOT ENOUGH INFO"
+    },
+    {
+      "claim_id": "FALSE-002",
+      "claim": "The Daily Star editor Mahfuz Anam said India’s RAW was blocking Bangladesh from joining a ‘Mecca Pact’ and that a new defence alliance was being formed.",
+      "expected_label": "FALSE",
+      "expectedVerdict": "REFUTES",
+      "source_url": "https://rumorscanner.com/en/fact-check-en/mecca-pact-bangladesh-india-mahfuz-anam-deepfake-video/214980",
+      "status": "completed",
+      "evidenceCount": 5,
+      "ml": {
+        "aggregation": "rank1_only",
+        "predictedLabel": "NOT ENOUGH INFO",
+        "probabilities": {
+          "REFUTES": 0.01825968734920025,
+          "SUPPORTS": 0.002314236480742693,
+          "NOT ENOUGH INFO": 0.9794260859489441
+        },
+        "used_evidence_ranks": [
+          1
+        ],
+        "note": "Rank-1 evidence prediction; Top-K fallback disabled."
+      },
+      "evidence": [
+        {
+          "rank": 1,
+          "page_title": "Mahfuz Anam",
+          "page_id": "Mahfuz_Anam",
+          "sentence_id": "0",
+          "bm25_score": -67.28396640154952,
+          "retrieval_score": 16.0588,
+          "title_match_score": 0,
+          "sentence_overlap": 0.3529,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "Mahfuz Anam -LRB- born 18 June 1950 -RRB- is the editor and publisher of The Daily Star , one of Bangladesh 's English language newspapers .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.01825968734920025,
+            "SUPPORTS": 0.002314236480742693,
+            "NOT ENOUGH INFO": 0.9794260859489441
+          }
+        },
+        {
+          "rank": 2,
+          "page_title": "Abul Mansur Ahmed",
+          "page_id": "Abul_Mansur_Ahmed",
+          "sentence_id": "2",
+          "bm25_score": -46.82973031147644,
+          "retrieval_score": 11.8824,
+          "title_match_score": 0,
+          "sentence_overlap": 0.2941,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "He was the father of Mahfuz Anam , journalist and editor of The Daily Star .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.022293437272310257,
+            "SUPPORTS": 0.0012319398811087012,
+            "NOT ENOUGH INFO": 0.9764745831489563
+          }
+        },
+        {
+          "rank": 3,
+          "page_title": "The Daily Star -LRB-Bangladesh-RRB-",
+          "page_id": "The_Daily_Star_-LRB-Bangladesh-RRB-",
+          "sentence_id": "6",
+          "bm25_score": -59.144315520487154,
+          "retrieval_score": 10.3529,
+          "title_match_score": 0,
+          "sentence_overlap": 0.1176,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "The newspaper is led by Mahfuz Anam , a freedom fighter and former United Nations official .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.00856924057006836,
+            "SUPPORTS": 0.0033584521152079105,
+            "NOT ENOUGH INFO": 0.9880722761154175
+          }
+        },
+        {
+          "rank": 4,
+          "page_title": "Mahfuz -LRB-name-RRB-",
+          "page_id": "Mahfuz_-LRB-name-RRB-",
+          "sentence_id": "8",
+          "bm25_score": -45.54049320138337,
+          "retrieval_score": 8.5294,
+          "title_match_score": 0,
+          "sentence_overlap": 0.1765,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "Mahfuz Anam -LRB- born 1950 -RRB- , Bangladeshi editor and publisher",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.17675094306468964,
+            "SUPPORTS": 0.0022638002410531044,
+            "NOT ENOUGH INFO": 0.8209852576255798
+          }
+        },
+        {
+          "rank": 5,
+          "page_title": "Mahfuz Anam",
+          "page_id": "Mahfuz_Anam",
+          "sentence_id": "2",
+          "bm25_score": -54.60215742739419,
+          "retrieval_score": 8.1765,
+          "title_match_score": 0,
+          "sentence_overlap": 0.0588,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "He was the publisher of Prothom Alo , a Bengali daily .",
+          "nli_predicted_label": "REFUTES",
+          "nli_probabilities": {
+            "REFUTES": 0.9262751340866089,
+            "SUPPORTS": 0.0012112207477912307,
+            "NOT ENOUGH INFO": 0.072513647377491
+          }
+        }
+      ],
+      "gpt": {
+        "verdict": "NOT ENOUGH INFO",
+        "confidence": 0.99,
+        "explanation": "The evidence identifies Mahfuz Anam but does not address the alleged statement about RAW or a defence alliance.",
+        "evidence_assessments": [
+          {
+            "rank": 1,
+            "stance": "IRRELEVANT",
+            "reason": "Identifies Anam as editor, not his alleged statement."
+          },
+          {
+            "rank": 2,
+            "stance": "IRRELEVANT",
+            "reason": "Discusses Anam’s father, not the claim."
+          },
+          {
+            "rank": 3,
+            "stance": "IRRELEVANT",
+            "reason": "Confirms his leadership, not the alleged statement."
+          },
+          {
+            "rank": 4,
+            "stance": "IRRELEVANT",
+            "reason": "Identifies Anam, but gives no relevant statement."
+          },
+          {
+            "rank": 5,
+            "stance": "IRRELEVANT",
+            "reason": "Discusses another publication, not the claim."
+          }
+        ],
+        "model": "openai/gpt-6-luna",
+        "usage": {
+          "promptTokens": 388,
+          "completionTokens": 254,
+          "estimatedCostUsd": 0.00016580000000000002,
+          "cumulativeEstimatedCostUsd": 0.0244089
+        }
+      },
+      "v3": {
+        "verdict": "NOT ENOUGH INFO",
+        "method": "gpt_led_evidence_aware_fusion_v3",
+        "requiresReview": true,
+        "reason": "GPT found insufficient evidence",
+        "diagnostics": {
+          "mlVerdict": "NOT ENOUGH INFO",
+          "gptVerdict": "NOT ENOUGH INFO",
+          "validAssessments": 5,
+          "evidenceCount": 5,
+          "matchingAssessments": 0,
+          "relevantAssessments": 0,
+          "assessmentCoverage": 1
+        },
+        "warning": "Experimental fusion rule. Requires validation; not a calibrated probability."
+      },
+      "adaptive": {
+        "verdict": "NOT ENOUGH INFO",
+        "method": "adaptive_evidence_nli_gate_v1",
+        "requiresReview": true,
+        "reason": "No usable evidence or GPT returned insufficient information",
+        "diagnostics": {
+          "evidenceCount": 5,
+          "assessmentCoverage": 1
+        }
+      },
+      "v3Verdict": "NOT ENOUGH INFO",
+      "adaptiveVerdict": "NOT ENOUGH INFO"
+    },
+    {
+      "claim_id": "FALSE-003",
+      "claim": "Indian Army Chief General Upendra Dwivedi resigned in protest over concealed Operation Sindoor casualties.",
+      "expected_label": "FALSE",
+      "expectedVerdict": "REFUTES",
+      "source_url": "https://rumorscanner.com/en/fact-check-en/indian-army-chief-operation-sindoor-resignation-false-claim/210513",
+      "status": "completed",
+      "evidenceCount": 5,
+      "ml": {
+        "aggregation": "rank1_only",
+        "predictedLabel": "REFUTES",
+        "probabilities": {
+          "REFUTES": 0.8724040389060974,
+          "SUPPORTS": 0.0004812573315575719,
+          "NOT ENOUGH INFO": 0.1271146535873413
+        },
+        "used_evidence_ranks": [
+          1
+        ],
+        "note": "Rank-1 evidence prediction; Top-K fallback disabled."
+      },
+      "evidence": [
+        {
+          "rank": 1,
+          "page_title": "G. G. Dwivedi",
+          "page_id": "G._G._Dwivedi",
+          "sentence_id": "0",
+          "bm25_score": -33.40488528039622,
+          "retrieval_score": 14.1538,
+          "title_match_score": 0,
+          "sentence_overlap": 0.3077,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "Major General G G Dwivedi -LRB- Sena Medal , Vishisht Seva Medal & BAR -RRB- is an Indian Army career officer -LRB- retd -RRB- , academic , journalist , author and social worker .",
+          "nli_predicted_label": "REFUTES",
+          "nli_probabilities": {
+            "REFUTES": 0.8724040389060974,
+            "SUPPORTS": 0.0004812573315575719,
+            "NOT ENOUGH INFO": 0.1271146535873413
+          }
+        },
+        {
+          "rank": 2,
+          "page_title": "G. G. Dwivedi",
+          "page_id": "G._G._Dwivedi",
+          "sentence_id": "1",
+          "bm25_score": -34.29712884585197,
+          "retrieval_score": 12.0769,
+          "title_match_score": 0,
+          "sentence_overlap": 0.1538,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "He retired in 2009 from the Indian Army -LRB- Infantry -RRB- .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.02799975872039795,
+            "SUPPORTS": 0.0012996700825169683,
+            "NOT ENOUGH INFO": 0.9707005620002747
+          }
+        },
+        {
+          "rank": 3,
+          "page_title": "Janardan Dwivedi",
+          "page_id": "Janardan_Dwivedi",
+          "sentence_id": "0",
+          "bm25_score": -30.74314966413069,
+          "retrieval_score": 10.0769,
+          "title_match_score": 0,
+          "sentence_overlap": 0.1538,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "Janardan Dwivedi is an Indian politician of the Indian National Congress party .",
+          "nli_predicted_label": "REFUTES",
+          "nli_probabilities": {
+            "REFUTES": 0.9828002452850342,
+            "SUPPORTS": 0.0002519363188184798,
+            "NOT ENOUGH INFO": 0.016947880387306213
+          }
+        },
+        {
+          "rank": 4,
+          "page_title": "Operation Speedy Express",
+          "page_id": "Operation_Speedy_Express",
+          "sentence_id": "8",
+          "bm25_score": -29.58681437168048,
+          "retrieval_score": 9.1538,
+          "title_match_score": 0,
+          "sentence_overlap": 0.3077,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "The US Army Inspector General estimated there were 5,000 to 7,000 civilian casualties from the operation .",
+          "nli_predicted_label": "REFUTES",
+          "nli_probabilities": {
+            "REFUTES": 0.8059177994728088,
+            "SUPPORTS": 0.0007465371745638549,
+            "NOT ENOUGH INFO": 0.1933356672525406
+          }
+        },
+        {
+          "rank": 5,
+          "page_title": "Harish Dwivedi",
+          "page_id": "Harish_Dwivedi",
+          "sentence_id": "0",
+          "bm25_score": -29.847423651679925,
+          "retrieval_score": 8.6154,
+          "title_match_score": 0,
+          "sentence_overlap": 0.2308,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "Harish Dwivedi is a member of the Bharatiya Janata Party and has won the Indian general elections , 2014 from the Basti -LRB- Lok Sabha constituency -RRB- .",
+          "nli_predicted_label": "REFUTES",
+          "nli_probabilities": {
+            "REFUTES": 0.9953298568725586,
+            "SUPPORTS": 0.00018179907056037337,
+            "NOT ENOUGH INFO": 0.0044883377850055695
+          }
+        }
+      ],
+      "gpt": {
+        "verdict": "NOT ENOUGH INFO",
+        "confidence": 0.99,
+        "explanation": "None of the evidence addresses General Upendra Dwivedi’s resignation or Operation Sindoor casualties.",
+        "evidence_assessments": [
+          {
+            "rank": 1,
+            "stance": "IRRELEVANT",
+            "reason": "Describes a different Dwivedi."
+          },
+          {
+            "rank": 2,
+            "stance": "IRRELEVANT",
+            "reason": "Describes a different Dwivedi’s retirement."
+          },
+          {
+            "rank": 3,
+            "stance": "IRRELEVANT",
+            "reason": "Describes a politician, not the claim."
+          },
+          {
+            "rank": 4,
+            "stance": "IRRELEVANT",
+            "reason": "Concerns a different military operation."
+          },
+          {
+            "rank": 5,
+            "stance": "IRRELEVANT",
+            "reason": "Describes a politician, not the claim."
+          }
+        ],
+        "model": "openai/gpt-6-luna",
+        "usage": {
+          "promptTokens": 401,
+          "completionTokens": 199,
+          "estimatedCostUsd": 0.0001396,
+          "cumulativeEstimatedCostUsd": 0.0245485
+        }
+      },
+      "v3": {
+        "verdict": "NOT ENOUGH INFO",
+        "method": "gpt_led_evidence_aware_fusion_v3",
+        "requiresReview": true,
+        "reason": "GPT found insufficient evidence",
+        "diagnostics": {
+          "mlVerdict": "REFUTES",
+          "gptVerdict": "NOT ENOUGH INFO",
+          "validAssessments": 5,
+          "evidenceCount": 5,
+          "matchingAssessments": 0,
+          "relevantAssessments": 0,
+          "assessmentCoverage": 1
+        },
+        "warning": "Experimental fusion rule. Requires validation; not a calibrated probability."
+      },
+      "adaptive": {
+        "verdict": "NOT ENOUGH INFO",
+        "method": "adaptive_evidence_nli_gate_v1",
+        "requiresReview": true,
+        "reason": "No usable evidence or GPT returned insufficient information",
+        "diagnostics": {
+          "evidenceCount": 5,
+          "assessmentCoverage": 1
+        }
+      },
+      "v3Verdict": "NOT ENOUGH INFO",
+      "adaptiveVerdict": "NOT ENOUGH INFO"
+    },
+    {
+      "claim_id": "FALSE-004",
+      "claim": "A Hindu female teacher in Bangladesh was attacked by Islamists in the circulated assault video.",
+      "expected_label": "FALSE",
+      "expectedVerdict": "REFUTES",
+      "source_url": "https://rumorscanner.com/en/fact-check-en/muslim-woman-assault-falsely-portrayed-hindu-teacher-bangladesh/216392",
+      "status": "completed",
+      "evidenceCount": 5,
+      "ml": {
+        "aggregation": "rank1_only",
+        "predictedLabel": "NOT ENOUGH INFO",
+        "probabilities": {
+          "REFUTES": 0.02459857426583767,
+          "SUPPORTS": 0.001100202091038227,
+          "NOT ENOUGH INFO": 0.9743012189865112
+        },
+        "used_evidence_ranks": [
+          1
+        ],
+        "note": "Rank-1 evidence prediction; Top-K fallback disabled."
+      },
+      "evidence": [
+        {
+          "rank": 1,
+          "page_title": "1989 Bangladesh pogroms",
+          "page_id": "1989_Bangladesh_pogroms",
+          "sentence_id": "6",
+          "bm25_score": -32.89618666677095,
+          "retrieval_score": 13.4444,
+          "title_match_score": 0,
+          "sentence_overlap": 0.2222,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "Hindu men and women were attacked and molested .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.02459857426583767,
+            "SUPPORTS": 0.001100202091038227,
+            "NOT ENOUGH INFO": 0.9743012189865112
+          }
+        },
+        {
+          "rank": 2,
+          "page_title": "1989 Bangladesh pogroms",
+          "page_id": "1989_Bangladesh_pogroms",
+          "sentence_id": "8",
+          "bm25_score": -32.35147674050881,
+          "retrieval_score": 12.4444,
+          "title_match_score": 0,
+          "sentence_overlap": 0.2222,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "Hindu temples were attacked and destroyed by the mob .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.4460601806640625,
+            "SUPPORTS": 0.0012661800719797611,
+            "NOT ENOUGH INFO": 0.5526735782623291
+          }
+        },
+        {
+          "rank": 3,
+          "page_title": "1992 Bangladesh violence",
+          "page_id": "1992_Bangladesh_violence",
+          "sentence_id": "19",
+          "bm25_score": -30.37580832941343,
+          "retrieval_score": 10.4444,
+          "title_match_score": 0,
+          "sentence_overlap": 0.2222,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "Muslims attacked 14 Hindu temples , eight of them were burnt and six damaged .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.07792476564645767,
+            "SUPPORTS": 0.0013407693477347493,
+            "NOT ENOUGH INFO": 0.9207344651222229
+          }
+        },
+        {
+          "rank": 4,
+          "page_title": "1992 Bangladesh violence",
+          "page_id": "1992_Bangladesh_violence",
+          "sentence_id": "24",
+          "bm25_score": -30.37580832941343,
+          "retrieval_score": 9.4444,
+          "title_match_score": 0,
+          "sentence_overlap": 0.2222,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "Five Hindu temples including Panchanan Dham and Tulsi Dham were attacked and damaged .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.4900854527950287,
+            "SUPPORTS": 0.0013217939995229244,
+            "NOT ENOUGH INFO": 0.5085927844047546
+          }
+        },
+        {
+          "rank": 5,
+          "page_title": "2013 Bangladesh anti-Hindu violence",
+          "page_id": "2013_Bangladesh_anti-Hindu_violence",
+          "sentence_id": "1",
+          "bm25_score": -31.91305033223691,
+          "retrieval_score": 9.2222,
+          "title_match_score": 0,
+          "sentence_overlap": 0.1111,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "Following the sentence , activists of Jamaat-e-Islami and its student wing Islami Chhatra Shibir attacked Hindus in different parts of the country .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.00644673453643918,
+            "SUPPORTS": 0.0014547099126502872,
+            "NOT ENOUGH INFO": 0.9920985698699951
+          }
+        }
+      ],
+      "gpt": {
+        "verdict": "NOT ENOUGH INFO",
+        "confidence": 0.99,
+        "explanation": "The evidence describes other attacks and does not identify the teacher or establish who attacked her in the circulated video.",
+        "evidence_assessments": [
+          {
+            "rank": 1,
+            "stance": "IRRELEVANT",
+            "reason": "Does not identify the teacher or video."
+          },
+          {
+            "rank": 2,
+            "stance": "IRRELEVANT",
+            "reason": "Describes temple attacks, not this assault."
+          },
+          {
+            "rank": 3,
+            "stance": "IRRELEVANT",
+            "reason": "Describes different attacks on temples."
+          },
+          {
+            "rank": 4,
+            "stance": "IRRELEVANT",
+            "reason": "Describes different attacks on temples."
+          },
+          {
+            "rank": 5,
+            "stance": "IRRELEVANT",
+            "reason": "Describes other attacks, not the video."
+          }
+        ],
+        "model": "openai/gpt-6-luna",
+        "usage": {
+          "promptTokens": 340,
+          "completionTokens": 273,
+          "estimatedCostUsd": 0.0001705,
+          "cumulativeEstimatedCostUsd": 0.024719
+        }
+      },
+      "v3": {
+        "verdict": "NOT ENOUGH INFO",
+        "method": "gpt_led_evidence_aware_fusion_v3",
+        "requiresReview": true,
+        "reason": "GPT found insufficient evidence",
+        "diagnostics": {
+          "mlVerdict": "NOT ENOUGH INFO",
+          "gptVerdict": "NOT ENOUGH INFO",
+          "validAssessments": 5,
+          "evidenceCount": 5,
+          "matchingAssessments": 0,
+          "relevantAssessments": 0,
+          "assessmentCoverage": 1
+        },
+        "warning": "Experimental fusion rule. Requires validation; not a calibrated probability."
+      },
+      "adaptive": {
+        "verdict": "NOT ENOUGH INFO",
+        "method": "adaptive_evidence_nli_gate_v1",
+        "requiresReview": true,
+        "reason": "No usable evidence or GPT returned insufficient information",
+        "diagnostics": {
+          "evidenceCount": 5,
+          "assessmentCoverage": 1
+        }
+      },
+      "v3Verdict": "NOT ENOUGH INFO",
+      "adaptiveVerdict": "NOT ENOUGH INFO"
+    },
+    {
+      "claim_id": "FALSE-005",
+      "claim": "Islamist militants murdered retired teacher Ganapati Chakraborty and his family in Rangpur in a communal attack.",
+      "expected_label": "FALSE",
+      "expectedVerdict": "REFUTES",
+      "source_url": "https://rumorscanner.com/en/fact-check-en/claims-communalism-in-killing-of-four-including-teacher-ganapati-in-rangpur-are-baseless/215728",
+      "status": "completed",
+      "evidenceCount": 5,
+      "ml": {
+        "aggregation": "rank1_only",
+        "predictedLabel": "REFUTES",
+        "probabilities": {
+          "REFUTES": 0.9843088984489441,
+          "SUPPORTS": 0.0002315040328539908,
+          "NOT ENOUGH INFO": 0.01545961108058691
+        },
+        "used_evidence_ranks": [
+          1
+        ],
+        "note": "Rank-1 evidence prediction; Top-K fallback disabled."
+      },
+      "evidence": [
+        {
+          "rank": 1,
+          "page_title": "Ganapati Chakraborty",
+          "page_id": "Ganapati_Chakraborty",
+          "sentence_id": "0",
+          "bm25_score": -43.0590601273429,
+          "retrieval_score": 14,
+          "title_match_score": 0,
+          "sentence_overlap": 0.25,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "Ganapati Chakraborty -LRB- 1858 - 20 November 1939 -RRB- was an magician from Kolkata known for his mesmerizing tricks .",
+          "nli_predicted_label": "REFUTES",
+          "nli_probabilities": {
+            "REFUTES": 0.9843088984489441,
+            "SUPPORTS": 0.0002315040328539908,
+            "NOT ENOUGH INFO": 0.01545961108058691
+          }
+        },
+        {
+          "rank": 2,
+          "page_title": "March 2015 Kidal attack",
+          "page_id": "March_2015_Kidal_attack",
+          "sentence_id": "4",
+          "bm25_score": -29.6495899758184,
+          "retrieval_score": 11,
+          "title_match_score": 0,
+          "sentence_overlap": 0.25,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "It was not immediately clear who carried out the attack , but Islamist militants active in the area or Tuareg separatists were suspected .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.2374172806739807,
+            "SUPPORTS": 0.0010707979090511799,
+            "NOT ENOUGH INFO": 0.7615119218826294
+          }
+        },
+        {
+          "rank": 3,
+          "page_title": "Islamist plots to attack the Vatican",
+          "page_id": "Islamist_plots_to_attack_the_Vatican",
+          "sentence_id": "0",
+          "bm25_score": -29.1705358158505,
+          "retrieval_score": 8.3333,
+          "title_match_score": 0,
+          "sentence_overlap": 0.1667,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "Islamist plots to attack the Vatican refers to terrorist plans to attack the Vatican , neither of which has been carried out .",
+          "nli_predicted_label": "REFUTES",
+          "nli_probabilities": {
+            "REFUTES": 0.9392963647842407,
+            "SUPPORTS": 0.0003764473367482424,
+            "NOT ENOUGH INFO": 0.06032721698284149
+          }
+        },
+        {
+          "rank": 4,
+          "page_title": "Federal Government College attack",
+          "page_id": "Federal_Government_College_attack",
+          "sentence_id": "2",
+          "bm25_score": -28.240717750211033,
+          "retrieval_score": 8,
+          "title_match_score": 0,
+          "sentence_overlap": 0.25,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "No group has claimed responsibility for the attack , but according to media and local officials the Islamist militants Boko Haram are suspected to be behind the attack .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.3580639064311981,
+            "SUPPORTS": 0.0013802049215883017,
+            "NOT ENOUGH INFO": 0.6405558586120605
+          }
+        },
+        {
+          "rank": 5,
+          "page_title": "Ganapati Chakraborty",
+          "page_id": "Ganapati_Chakraborty",
+          "sentence_id": "2",
+          "bm25_score": -40.888434686132896,
+          "retrieval_score": 8,
+          "title_match_score": 0,
+          "sentence_overlap": 0,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "He was the mentor of P. C. Sorcar and K Lal .",
+          "nli_predicted_label": "REFUTES",
+          "nli_probabilities": {
+            "REFUTES": 0.9911734461784363,
+            "SUPPORTS": 0.00019669320317916572,
+            "NOT ENOUGH INFO": 0.008629882708191872
+          }
+        }
+      ],
+      "gpt": {
+        "verdict": "NOT ENOUGH INFO",
+        "confidence": 0.99,
+        "explanation": "The evidence does not establish whether the alleged killing or communal attack occurred.",
+        "evidence_assessments": [
+          {
+            "rank": 1,
+            "stance": "UNCLEAR",
+            "reason": "Same name, but different biographical details."
+          },
+          {
+            "rank": 2,
+            "stance": "IRRELEVANT",
+            "reason": "Describes an unrelated attack in Kidal."
+          },
+          {
+            "rank": 3,
+            "stance": "IRRELEVANT",
+            "reason": "Describes alleged Vatican plots."
+          },
+          {
+            "rank": 4,
+            "stance": "IRRELEVANT",
+            "reason": "Describes an unrelated college attack."
+          },
+          {
+            "rank": 5,
+            "stance": "UNCLEAR",
+            "reason": "Mentorship detail does not verify the claim."
+          }
+        ],
+        "model": "openai/gpt-6-luna",
+        "usage": {
+          "promptTokens": 382,
+          "completionTokens": 235,
+          "estimatedCostUsd": 0.0001557,
+          "cumulativeEstimatedCostUsd": 0.0248747
+        }
+      },
+      "v3": {
+        "verdict": "NOT ENOUGH INFO",
+        "method": "gpt_led_evidence_aware_fusion_v3",
+        "requiresReview": true,
+        "reason": "GPT found insufficient evidence",
+        "diagnostics": {
+          "mlVerdict": "REFUTES",
+          "gptVerdict": "NOT ENOUGH INFO",
+          "validAssessments": 5,
+          "evidenceCount": 5,
+          "matchingAssessments": 0,
+          "relevantAssessments": 0,
+          "assessmentCoverage": 1
+        },
+        "warning": "Experimental fusion rule. Requires validation; not a calibrated probability."
+      },
+      "adaptive": {
+        "verdict": "NOT ENOUGH INFO",
+        "method": "adaptive_evidence_nli_gate_v1",
+        "requiresReview": true,
+        "reason": "No usable evidence or GPT returned insufficient information",
+        "diagnostics": {
+          "evidenceCount": 5,
+          "assessmentCoverage": 1
+        }
+      },
+      "v3Verdict": "NOT ENOUGH INFO",
+      "adaptiveVerdict": "NOT ENOUGH INFO"
+    },
+    {
+      "claim_id": "FALSE-006",
+      "claim": "A photograph of a building damaged in the November 2025 Bangladesh earthquake showed damage in Bangladesh.",
+      "expected_label": "FALSE",
+      "expectedVerdict": "REFUTES",
+      "source_url": "https://rumorscanner.com/en/fact-check-en/damaged-building-bangladesh-earthquake-claim/177466",
+      "status": "completed",
+      "evidenceCount": 5,
+      "ml": {
+        "aggregation": "rank1_only",
+        "predictedLabel": "NOT ENOUGH INFO",
+        "probabilities": {
+          "REFUTES": 0.00857690628618002,
+          "SUPPORTS": 0.001299696508795023,
+          "NOT ENOUGH INFO": 0.990123450756073
+        },
+        "used_evidence_ranks": [
+          1
+        ],
+        "note": "Rank-1 evidence prediction; Top-K fallback disabled."
+      },
+      "evidence": [
+        {
+          "rank": 1,
+          "page_title": "Damage to infrastructure in the 2010 Haiti earthquake",
+          "page_id": "Damage_to_infrastructure_in_the_2010_Haiti_earthquake",
+          "sentence_id": "3",
+          "bm25_score": -35.05091435803466,
+          "retrieval_score": 13.4444,
+          "title_match_score": 0,
+          "sentence_overlap": 0.2222,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "Many notable landmark buildings were significantly damaged or destroyed , including the Presidential Palace , the National Assembly building , the Port-au-Prince Cathedral , and the main jail .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.00857690628618002,
+            "SUPPORTS": 0.001299696508795023,
+            "NOT ENOUGH INFO": 0.990123450756073
+          }
+        },
+        {
+          "rank": 2,
+          "page_title": "Buckner Building",
+          "page_id": "Buckner_Building",
+          "sentence_id": "2",
+          "bm25_score": -31.315248329672833,
+          "retrieval_score": 10.8889,
+          "title_match_score": 0,
+          "sentence_overlap": 0.4444,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "The building was slightly damaged by the 9.2 1964 Alaska earthquake , though damage was minimized by its reinforced concrete construction .",
+          "nli_predicted_label": "REFUTES",
+          "nli_probabilities": {
+            "REFUTES": 0.9946240782737732,
+            "SUPPORTS": 0.0002662493207026273,
+            "NOT ENOUGH INFO": 0.0051096174865961075
+          }
+        },
+        {
+          "rank": 3,
+          "page_title": "1966 Hualien earthquake",
+          "page_id": "1966_Hualien_earthquake",
+          "sentence_id": "6",
+          "bm25_score": -32.185321481495876,
+          "retrieval_score": 10.4444,
+          "title_match_score": 0,
+          "sentence_overlap": 0.2222,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "Building damage was reported .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.018740983679890633,
+            "SUPPORTS": 0.0012563300551846623,
+            "NOT ENOUGH INFO": 0.9800026416778564
+          }
+        },
+        {
+          "rank": 4,
+          "page_title": "Damage to infrastructure in the 2010 Haiti earthquake",
+          "page_id": "Damage_to_infrastructure_in_the_2010_Haiti_earthquake",
+          "sentence_id": "5",
+          "bm25_score": -34.48634082491668,
+          "retrieval_score": 10.2222,
+          "title_match_score": 0,
+          "sentence_overlap": 0.1111,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "In addition , the three main universities in Port-au-Prince were also severely damaged .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.039163824170827866,
+            "SUPPORTS": 0.0012052973033860326,
+            "NOT ENOUGH INFO": 0.9596309065818787
+          }
+        },
+        {
+          "rank": 5,
+          "page_title": "1995 Chiapas earthquake",
+          "page_id": "1995_Chiapas_earthquake",
+          "sentence_id": "3",
+          "bm25_score": -32.185321481495876,
+          "retrieval_score": 9.4444,
+          "title_match_score": 0,
+          "sentence_overlap": 0.2222,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "Building damage was reported .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.018740983679890633,
+            "SUPPORTS": 0.0012563300551846623,
+            "NOT ENOUGH INFO": 0.9800026416778564
+          }
+        }
+      ],
+      "gpt": {
+        "verdict": "NOT ENOUGH INFO",
+        "confidence": 0.99,
+        "explanation": "The evidence concerns other earthquakes and does not establish what the photograph showed or where the damage occurred.",
+        "evidence_assessments": [
+          {
+            "rank": 1,
+            "stance": "IRRELEVANT",
+            "reason": "Describes damage from Haiti’s 2010 earthquake."
+          },
+          {
+            "rank": 2,
+            "stance": "IRRELEVANT",
+            "reason": "Describes Alaska earthquake damage to one building."
+          },
+          {
+            "rank": 3,
+            "stance": "IRRELEVANT",
+            "reason": "Reports building damage from the Hualien earthquake."
+          },
+          {
+            "rank": 4,
+            "stance": "IRRELEVANT",
+            "reason": "Describes university damage in Haiti."
+          },
+          {
+            "rank": 5,
+            "stance": "IRRELEVANT",
+            "reason": "Reports building damage from the Chiapas earthquake."
+          }
+        ],
+        "model": "openai/gpt-6-luna",
+        "usage": {
+          "promptTokens": 342,
+          "completionTokens": 223,
+          "estimatedCostUsd": 0.0001457,
+          "cumulativeEstimatedCostUsd": 0.0250204
+        }
+      },
+      "v3": {
+        "verdict": "NOT ENOUGH INFO",
+        "method": "gpt_led_evidence_aware_fusion_v3",
+        "requiresReview": true,
+        "reason": "GPT found insufficient evidence",
+        "diagnostics": {
+          "mlVerdict": "NOT ENOUGH INFO",
+          "gptVerdict": "NOT ENOUGH INFO",
+          "validAssessments": 5,
+          "evidenceCount": 5,
+          "matchingAssessments": 0,
+          "relevantAssessments": 0,
+          "assessmentCoverage": 1
+        },
+        "warning": "Experimental fusion rule. Requires validation; not a calibrated probability."
+      },
+      "adaptive": {
+        "verdict": "NOT ENOUGH INFO",
+        "method": "adaptive_evidence_nli_gate_v1",
+        "requiresReview": true,
+        "reason": "No usable evidence or GPT returned insufficient information",
+        "diagnostics": {
+          "evidenceCount": 5,
+          "assessmentCoverage": 1
+        }
+      },
+      "v3Verdict": "NOT ENOUGH INFO",
+      "adaptiveVerdict": "NOT ENOUGH INFO"
+    },
+    {
+      "claim_id": "FALSE-007",
+      "claim": "A circulated photograph showed people killed by the Pakistani army during the 1971 Bangladesh Liberation War.",
+      "expected_label": "FALSE",
+      "expectedVerdict": "REFUTES",
+      "source_url": "https://rumorscanner.com/en/fact-check-en/armenian-genocide-images-used-for-bangladesh-war-victims/170335",
+      "status": "completed",
+      "evidenceCount": 5,
+      "ml": {
+        "aggregation": "rank1_only",
+        "predictedLabel": "REFUTES",
+        "probabilities": {
+          "REFUTES": 0.5033842325210571,
+          "SUPPORTS": 0.0015567091759294271,
+          "NOT ENOUGH INFO": 0.4950590431690216
+        },
+        "used_evidence_ranks": [
+          1
+        ],
+        "note": "Rank-1 evidence prediction; Top-K fallback disabled."
+      },
+      "evidence": [
+        {
+          "rank": 1,
+          "page_title": "Bangladesh Liberation War",
+          "page_id": "Bangladesh_Liberation_War",
+          "sentence_id": "2",
+          "bm25_score": -46.89672666777385,
+          "retrieval_score": 14.6667,
+          "title_match_score": 0,
+          "sentence_overlap": 0.3333,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "The war began after the Pakistani military junta based in West Pakistan launched Operation Searchlight against the people of East Pakistan on the night of 25 March 1971 .",
+          "nli_predicted_label": "REFUTES",
+          "nli_probabilities": {
+            "REFUTES": 0.5033842325210571,
+            "SUPPORTS": 0.0015567091759294271,
+            "NOT ENOUGH INFO": 0.4950590431690216
+          }
+        },
+        {
+          "rank": 2,
+          "page_title": "Bangla College killing field",
+          "page_id": "Bangla_College_killing_field",
+          "sentence_id": "1",
+          "bm25_score": -44.80378634901274,
+          "retrieval_score": 14.3333,
+          "title_match_score": 0,
+          "sentence_overlap": 0.6667,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "In 1971 , during the Bangladesh Liberation War , the Pakistani army killed 3 million Bangladeshis with the help of some local collaborators .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.001509129535406828,
+            "SUPPORTS": 0.012494591064751148,
+            "NOT ENOUGH INFO": 0.9859963059425354
+          }
+        },
+        {
+          "rank": 3,
+          "page_title": "Rape during the Bangladesh Liberation War",
+          "page_id": "Rape_during_the_Bangladesh_Liberation_War",
+          "sentence_id": "0",
+          "bm25_score": -46.44173475049851,
+          "retrieval_score": 14.3333,
+          "title_match_score": 0,
+          "sentence_overlap": 0.4167,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "During the 1971 Bangladesh war for independence , members of the Pakistani military and supporting Islamist militias from Jamaat e Islami raped between two and four hundred thousand Bangladeshi women in a systematic campaign of genocidal rape .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.1540837585926056,
+            "SUPPORTS": 0.0035451767034828663,
+            "NOT ENOUGH INFO": 0.8423710465431213
+          }
+        },
+        {
+          "rank": 4,
+          "page_title": "Bangladesh Liberation War",
+          "page_id": "Bangladesh_Liberation_War",
+          "sentence_id": "24",
+          "bm25_score": -47.028507293042125,
+          "retrieval_score": 14,
+          "title_match_score": 0,
+          "sentence_overlap": 0.25,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "By November , the Bangladesh forces restricted the Pakistani military to its barracks during the night .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.05446413531899452,
+            "SUPPORTS": 0.0017457022331655025,
+            "NOT ENOUGH INFO": 0.9437901377677917
+          }
+        },
+        {
+          "rank": 5,
+          "page_title": "Sri Angan",
+          "page_id": "Sri_Angan",
+          "sentence_id": "1",
+          "bm25_score": -39.56024755834275,
+          "retrieval_score": 13.3333,
+          "title_match_score": 0,
+          "sentence_overlap": 0.6667,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "This ashram is the headquarters of the Mahanam Sampraday in Bangladesh.During the Bangladesh liberation war of 1971 the Pakistani Army killed 8 monks in the Ashram while they were praying and damaged the ashram .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.0016012415289878845,
+            "SUPPORTS": 0.027959512546658516,
+            "NOT ENOUGH INFO": 0.9704392552375793
+          }
+        }
+      ],
+      "gpt": {
+        "verdict": "NOT ENOUGH INFO",
+        "confidence": 0.98,
+        "explanation": "The evidence describes killings during the war but does not identify or verify a circulated photograph.",
+        "evidence_assessments": [
+          {
+            "rank": 1,
+            "stance": "IRRELEVANT",
+            "reason": "Describes the war's beginning, not a photograph."
+          },
+          {
+            "rank": 2,
+            "stance": "IRRELEVANT",
+            "reason": "Describes killings, not the circulated photograph."
+          },
+          {
+            "rank": 3,
+            "stance": "IRRELEVANT",
+            "reason": "Describes sexual violence, not a photograph."
+          },
+          {
+            "rank": 4,
+            "stance": "IRRELEVANT",
+            "reason": "Describes military activity, not a photograph."
+          },
+          {
+            "rank": 5,
+            "stance": "IRRELEVANT",
+            "reason": "Describes killings at an ashram, not a photograph."
+          }
+        ],
+        "model": "openai/gpt-6-luna",
+        "usage": {
+          "promptTokens": 416,
+          "completionTokens": 215,
+          "estimatedCostUsd": 0.0001491,
+          "cumulativeEstimatedCostUsd": 0.0251695
+        }
+      },
+      "v3": {
+        "verdict": "NOT ENOUGH INFO",
+        "method": "gpt_led_evidence_aware_fusion_v3",
+        "requiresReview": true,
+        "reason": "GPT found insufficient evidence",
+        "diagnostics": {
+          "mlVerdict": "REFUTES",
+          "gptVerdict": "NOT ENOUGH INFO",
+          "validAssessments": 5,
+          "evidenceCount": 5,
+          "matchingAssessments": 0,
+          "relevantAssessments": 0,
+          "assessmentCoverage": 1
+        },
+        "warning": "Experimental fusion rule. Requires validation; not a calibrated probability."
+      },
+      "adaptive": {
+        "verdict": "NOT ENOUGH INFO",
+        "method": "adaptive_evidence_nli_gate_v1",
+        "requiresReview": true,
+        "reason": "No usable evidence or GPT returned insufficient information",
+        "diagnostics": {
+          "evidenceCount": 5,
+          "assessmentCoverage": 1
+        }
+      },
+      "v3Verdict": "NOT ENOUGH INFO",
+      "adaptiveVerdict": "NOT ENOUGH INFO"
+    },
+    {
+      "claim_id": "FALSE-008",
+      "claim": "A video of a field fight showed a recent conflict that took place in Bangladesh.",
+      "expected_label": "FALSE",
+      "expectedVerdict": "REFUTES",
+      "source_url": "https://rumorscanner.com/en/fact-check-en/video-shared-claiming-to-show-recent-conflict-in-bangladesh-actually-from-india/158059",
+      "status": "completed",
+      "evidenceCount": 5,
+      "ml": {
+        "aggregation": "rank1_only",
+        "predictedLabel": "REFUTES",
+        "probabilities": {
+          "REFUTES": 0.9888739585876465,
+          "SUPPORTS": 0.00024228091933764517,
+          "NOT ENOUGH INFO": 0.010883751325309277
+        },
+        "used_evidence_ranks": [
+          1
+        ],
+        "note": "Rank-1 evidence prediction; Top-K fallback disabled."
+      },
+      "evidence": [
+        {
+          "rank": 1,
+          "page_title": "Chechen–Russian conflict",
+          "page_id": "Chechen–Russian_conflict",
+          "sentence_id": "14",
+          "bm25_score": -30.831407474871874,
+          "retrieval_score": 17.8889,
+          "title_match_score": 0,
+          "sentence_overlap": 0.4444,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "The most recent conflict between Chechen and the Russian government took place in the 1990s .",
+          "nli_predicted_label": "REFUTES",
+          "nli_probabilities": {
+            "REFUTES": 0.9888739585876465,
+            "SUPPORTS": 0.00024228091933764517,
+            "NOT ENOUGH INFO": 0.010883751325309277
+          }
+        },
+        {
+          "rank": 2,
+          "page_title": "The Long Count Fight",
+          "page_id": "The_Long_Count_Fight",
+          "sentence_id": "1",
+          "bm25_score": -30.173560519108616,
+          "retrieval_score": 14.6667,
+          "title_match_score": 0,
+          "sentence_overlap": 0.3333,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "It took place on September 22 , 1927 , at Soldier Field in Chicago .",
+          "nli_predicted_label": "REFUTES",
+          "nli_probabilities": {
+            "REFUTES": 0.7939679622650146,
+            "SUPPORTS": 0.0006043127505108714,
+            "NOT ENOUGH INFO": 0.20542770624160767
+          }
+        },
+        {
+          "rank": 3,
+          "page_title": "Food fight",
+          "page_id": "Food_fight",
+          "sentence_id": "11",
+          "bm25_score": -27.736592807418766,
+          "retrieval_score": 11.4444,
+          "title_match_score": 0,
+          "sentence_overlap": 0.2222,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "Another took place in Hook .",
+          "nli_predicted_label": "REFUTES",
+          "nli_probabilities": {
+            "REFUTES": 0.9928774237632751,
+            "SUPPORTS": 0.00022003446065355092,
+            "NOT ENOUGH INFO": 0.006902551278471947
+          }
+        },
+        {
+          "rank": 4,
+          "page_title": "Bangladesh men's national field hockey team",
+          "page_id": "Bangladesh_men's_national_field_hockey_team",
+          "sentence_id": "15",
+          "bm25_score": -27.229481280196133,
+          "retrieval_score": 9.4444,
+          "title_match_score": 0,
+          "sentence_overlap": 0.2222,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "India , Pakistan , Korea , Malaysia , China , Japan , Srilanka , Singapore , Iran and Bangladesh took part in this tournament .",
+          "nli_predicted_label": "REFUTES",
+          "nli_probabilities": {
+            "REFUTES": 0.8541541695594788,
+            "SUPPORTS": 0.0005590703804045916,
+            "NOT ENOUGH INFO": 0.14528673887252808
+          }
+        },
+        {
+          "rank": 5,
+          "page_title": "Canadian Track and Field Championships",
+          "page_id": "Canadian_Track_and_Field_Championships",
+          "sentence_id": "1",
+          "bm25_score": -24.482301672400478,
+          "retrieval_score": 8.8889,
+          "title_match_score": 0,
+          "sentence_overlap": 0.4444,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "The most recent edition of the event took place at Foote Field , Edmonton , Alberta from July 2 to July 5 , 2015 .",
+          "nli_predicted_label": "REFUTES",
+          "nli_probabilities": {
+            "REFUTES": 0.9749515652656555,
+            "SUPPORTS": 0.0002469940227456391,
+            "NOT ENOUGH INFO": 0.024801496416330338
+          }
+        }
+      ],
+      "gpt": {
+        "verdict": "NOT ENOUGH INFO",
+        "confidence": 0.99,
+        "explanation": "None of the evidence identifies the video or establishes a recent conflict in Bangladesh.",
+        "evidence_assessments": [
+          {
+            "rank": 1,
+            "stance": "IRRELEVANT",
+            "reason": "Describes a Chechen–Russian conflict, not Bangladesh."
+          },
+          {
+            "rank": 2,
+            "stance": "IRRELEVANT",
+            "reason": "Describes a 1927 fight in Chicago."
+          },
+          {
+            "rank": 3,
+            "stance": "IRRELEVANT",
+            "reason": "Mentions a food fight in Hook."
+          },
+          {
+            "rank": 4,
+            "stance": "IRRELEVANT",
+            "reason": "Lists countries in a hockey tournament."
+          },
+          {
+            "rank": 5,
+            "stance": "IRRELEVANT",
+            "reason": "Describes a Canadian track and field event."
+          }
+        ],
+        "model": "openai/gpt-6-luna",
+        "usage": {
+          "promptTokens": 340,
+          "completionTokens": 259,
+          "estimatedCostUsd": 0.0001635,
+          "cumulativeEstimatedCostUsd": 0.025333
+        }
+      },
+      "v3": {
+        "verdict": "NOT ENOUGH INFO",
+        "method": "gpt_led_evidence_aware_fusion_v3",
+        "requiresReview": true,
+        "reason": "GPT found insufficient evidence",
+        "diagnostics": {
+          "mlVerdict": "REFUTES",
+          "gptVerdict": "NOT ENOUGH INFO",
+          "validAssessments": 5,
+          "evidenceCount": 5,
+          "matchingAssessments": 0,
+          "relevantAssessments": 0,
+          "assessmentCoverage": 1
+        },
+        "warning": "Experimental fusion rule. Requires validation; not a calibrated probability."
+      },
+      "adaptive": {
+        "verdict": "NOT ENOUGH INFO",
+        "method": "adaptive_evidence_nli_gate_v1",
+        "requiresReview": true,
+        "reason": "No usable evidence or GPT returned insufficient information",
+        "diagnostics": {
+          "evidenceCount": 5,
+          "assessmentCoverage": 1
+        }
+      },
+      "v3Verdict": "NOT ENOUGH INFO",
+      "adaptiveVerdict": "NOT ENOUGH INFO"
+    },
+    {
+      "claim_id": "FALSE-009",
+      "claim": "A video showed a primary school teacher being tortured after rape by a BNP activist in Bogra, Bangladesh.",
+      "expected_label": "FALSE",
+      "expectedVerdict": "REFUTES",
+      "source_url": "https://rumorscanner.com/en/fact-check-en/claim-video-from-bogra-bangladesh-female-teacher-brutally-assaulted/216633",
+      "status": "completed",
+      "evidenceCount": 5,
+      "ml": {
+        "aggregation": "rank1_only",
+        "predictedLabel": "NOT ENOUGH INFO",
+        "probabilities": {
+          "REFUTES": 0.3144795596599579,
+          "SUPPORTS": 0.0010989137226715684,
+          "NOT ENOUGH INFO": 0.6844214797019958
+        },
+        "used_evidence_ranks": [
+          1
+        ],
+        "note": "Rank-1 evidence prediction; Top-K fallback disabled."
+      },
+      "evidence": [
+        {
+          "rank": 1,
+          "page_title": "List of Zilla Schools of Bangladesh",
+          "page_id": "List_of_Zilla_Schools_of_Bangladesh",
+          "sentence_id": "8",
+          "bm25_score": -36.928578660178005,
+          "retrieval_score": 12.3333,
+          "title_match_score": 0,
+          "sentence_overlap": 0.1667,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "Bogra Zilla School -- Bogra , Rajshahi Division",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.3144795596599579,
+            "SUPPORTS": 0.0010989137226715684,
+            "NOT ENOUGH INFO": 0.6844214797019958
+          }
+        },
+        {
+          "rank": 2,
+          "page_title": "Bogra Cantonment Public School and College",
+          "page_id": "Bogra_Cantonment_Public_School_and_College",
+          "sentence_id": "0",
+          "bm25_score": -35.809158788860955,
+          "retrieval_score": 12,
+          "title_match_score": 0,
+          "sentence_overlap": 0.25,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "Bogra Cantonment Public School & College -LRB- BCPSC -RRB- is a school and college in Shahjahanpur Upazila , Bogra , Rajshahi , Bangladesh .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.26464685797691345,
+            "SUPPORTS": 0.0010481203207746148,
+            "NOT ENOUGH INFO": 0.7343050241470337
+          }
+        },
+        {
+          "rank": 3,
+          "page_title": "Bogra Zilla School",
+          "page_id": "Bogra_Zilla_School",
+          "sentence_id": "0",
+          "bm25_score": -35.29076584022953,
+          "retrieval_score": 11,
+          "title_match_score": 0,
+          "sentence_overlap": 0.25,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "Bogra Zilla School is the oldest high school in the Bogra district of Bangladesh and one of the top-ranked schools in the country .",
+          "nli_predicted_label": "REFUTES",
+          "nli_probabilities": {
+            "REFUTES": 0.9677230715751648,
+            "SUPPORTS": 0.0002689363027457148,
+            "NOT ENOUGH INFO": 0.03200801834464073
+          }
+        },
+        {
+          "rank": 4,
+          "page_title": "BZS",
+          "page_id": "BZS",
+          "sentence_id": "14",
+          "bm25_score": -34.00137252777651,
+          "retrieval_score": 10,
+          "title_match_score": 0,
+          "sentence_overlap": 0.25,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "Nickname of Bogra Zilla School in Bogra , Bangladesh",
+          "nli_predicted_label": "REFUTES",
+          "nli_probabilities": {
+            "REFUTES": 0.7773261070251465,
+            "SUPPORTS": 0.0006249392754398286,
+            "NOT ENOUGH INFO": 0.22204890847206116
+          }
+        },
+        {
+          "rank": 5,
+          "page_title": "Bogra Cantonment Public School and College",
+          "page_id": "Bogra_Cantonment_Public_School_and_College",
+          "sentence_id": "1",
+          "bm25_score": -36.67846214458663,
+          "retrieval_score": 9.6667,
+          "title_match_score": 0,
+          "sentence_overlap": 0.0833,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "It was established in 1979 by President of Bangladesh Ziaur Rahman .",
+          "nli_predicted_label": "REFUTES",
+          "nli_probabilities": {
+            "REFUTES": 0.8831695318222046,
+            "SUPPORTS": 0.0004644959408324212,
+            "NOT ENOUGH INFO": 0.11636599153280258
+          }
+        }
+      ],
+      "gpt": {
+        "verdict": "NOT ENOUGH INFO",
+        "confidence": 0.99,
+        "explanation": "The evidence describes schools in Bogra but does not address the alleged video, rape, torture, or BNP activist.",
+        "evidence_assessments": [
+          {
+            "rank": 1,
+            "stance": "IRRELEVANT",
+            "reason": "Lists a school in Bogra."
+          },
+          {
+            "rank": 2,
+            "stance": "IRRELEVANT",
+            "reason": "Describes a school and college in Bogra."
+          },
+          {
+            "rank": 3,
+            "stance": "IRRELEVANT",
+            "reason": "Describes Bogra Zilla School."
+          },
+          {
+            "rank": 4,
+            "stance": "IRRELEVANT",
+            "reason": "Identifies a school nickname."
+          },
+          {
+            "rank": 5,
+            "stance": "IRRELEVANT",
+            "reason": "Gives a school's establishment date and founder."
+          }
+        ],
+        "model": "openai/gpt-6-luna",
+        "usage": {
+          "promptTokens": 365,
+          "completionTokens": 200,
+          "estimatedCostUsd": 0.0001365,
+          "cumulativeEstimatedCostUsd": 0.0254695
+        }
+      },
+      "v3": {
+        "verdict": "NOT ENOUGH INFO",
+        "method": "gpt_led_evidence_aware_fusion_v3",
+        "requiresReview": true,
+        "reason": "GPT found insufficient evidence",
+        "diagnostics": {
+          "mlVerdict": "NOT ENOUGH INFO",
+          "gptVerdict": "NOT ENOUGH INFO",
+          "validAssessments": 5,
+          "evidenceCount": 5,
+          "matchingAssessments": 0,
+          "relevantAssessments": 0,
+          "assessmentCoverage": 1
+        },
+        "warning": "Experimental fusion rule. Requires validation; not a calibrated probability."
+      },
+      "adaptive": {
+        "verdict": "NOT ENOUGH INFO",
+        "method": "adaptive_evidence_nli_gate_v1",
+        "requiresReview": true,
+        "reason": "No usable evidence or GPT returned insufficient information",
+        "diagnostics": {
+          "evidenceCount": 5,
+          "assessmentCoverage": 1
+        }
+      },
+      "v3Verdict": "NOT ENOUGH INFO",
+      "adaptiveVerdict": "NOT ENOUGH INFO"
+    },
+    {
+      "claim_id": "FALSE-010",
+      "claim": "Sheikh Hasina had agreed with Jeffrey Epstein’s assistant Lesley Groff on an unspecified matter, as supposedly shown in the Epstein files.",
+      "expected_label": "FALSE",
+      "expectedVerdict": "REFUTES",
+      "source_url": "https://rumorscanner.com/en/fact-check-en/epstein-files-claim-sheikh-hasina-agreed-with-epstein-assistant-lesley-groff-false/189822",
+      "status": "completed",
+      "evidenceCount": 5,
+      "ml": {
+        "aggregation": "rank1_only",
+        "predictedLabel": "NOT ENOUGH INFO",
+        "probabilities": {
+          "REFUTES": 0.08595401048660278,
+          "SUPPORTS": 0.001644233474507928,
+          "NOT ENOUGH INFO": 0.9124017357826233
+        },
+        "used_evidence_ranks": [
+          1
+        ],
+        "note": "Rank-1 evidence prediction; Top-K fallback disabled."
+      },
+      "evidence": [
+        {
+          "rank": 1,
+          "page_title": "Sheikh Hasina University",
+          "page_id": "Sheikh_Hasina_University",
+          "sentence_id": "1",
+          "bm25_score": -42.7140709852247,
+          "retrieval_score": 13.6154,
+          "title_match_score": 0,
+          "sentence_overlap": 0.2308,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "On 30 January , 2017 in regular Cabinet meeting , chaired by prime minister , agreed in principle to the Acts for the Sheikh Hasina University in Netrokona District .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.08595401048660278,
+            "SUPPORTS": 0.001644233474507928,
+            "NOT ENOUGH INFO": 0.9124017357826233
+          }
+        },
+        {
+          "rank": 2,
+          "page_title": "Sheikh Hasina University",
+          "page_id": "Sheikh_Hasina_University",
+          "sentence_id": "0",
+          "bm25_score": -39.15911836746356,
+          "retrieval_score": 10.0769,
+          "title_match_score": 0,
+          "sentence_overlap": 0.1538,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "Sheikh Hasina University is a government financed public university of Bangladesh .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.41997548937797546,
+            "SUPPORTS": 0.0010588427539914846,
+            "NOT ENOUGH INFO": 0.5789656639099121
+          }
+        },
+        {
+          "rank": 3,
+          "page_title": "Sheikh Hasina",
+          "page_id": "Sheikh_Hasina",
+          "sentence_id": "3",
+          "bm25_score": -39.258245941524464,
+          "retrieval_score": 9.5385,
+          "title_match_score": 0,
+          "sentence_overlap": 0.0769,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "Hasina 's political career has spanned more than four decades .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.1468198597431183,
+            "SUPPORTS": 0.003764623776078224,
+            "NOT ENOUGH INFO": 0.8494154810905457
+          }
+        },
+        {
+          "rank": 4,
+          "page_title": "BNS Sheikh Hasina",
+          "page_id": "BNS_Sheikh_Hasina",
+          "sentence_id": "0",
+          "bm25_score": -38.45991477375347,
+          "retrieval_score": 9.0769,
+          "title_match_score": 0,
+          "sentence_overlap": 0.1538,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "BNS Sheikh Hasina is a new naval base being developed for the Bangladesh Navy .",
+          "nli_predicted_label": "REFUTES",
+          "nli_probabilities": {
+            "REFUTES": 0.5617187023162842,
+            "SUPPORTS": 0.0009766933508217335,
+            "NOT ENOUGH INFO": 0.43730461597442627
+          }
+        },
+        {
+          "rank": 5,
+          "page_title": "Sheikh Hasina",
+          "page_id": "Sheikh_Hasina",
+          "sentence_id": "5",
+          "bm25_score": -38.4511617559771,
+          "retrieval_score": 5,
+          "title_match_score": 0,
+          "sentence_overlap": 0,
+          "retrieval_source": "sentence_bm25",
+          "evidence": "In 2008 , she returned as Prime Minister with a landslide victory .",
+          "nli_predicted_label": "NOT ENOUGH INFO",
+          "nli_probabilities": {
+            "REFUTES": 0.1305149495601654,
+            "SUPPORTS": 0.002770966151729226,
+            "NOT ENOUGH INFO": 0.8667140603065491
+          }
+        }
+      ],
+      "gpt": {
+        "verdict": "NOT ENOUGH INFO",
+        "confidence": 0.99,
+        "explanation": "The evidence does not mention Jeffrey Epstein, Lesley Groff, or any agreement with Hasina; it cannot verify the claim.",
+        "evidence_assessments": [
+          {
+            "rank": 1,
+            "stance": "IRRELEVANT",
+            "reason": "Describes cabinet approval for university legislation."
+          },
+          {
+            "rank": 2,
+            "stance": "IRRELEVANT",
+            "reason": "Describes a public university in Bangladesh."
+          },
+          {
+            "rank": 3,
+            "stance": "IRRELEVANT",
+            "reason": "Describes Hasina's political career duration."
+          },
+          {
+            "rank": 4,
+            "stance": "IRRELEVANT",
+            "reason": "Describes a Bangladesh Navy base."
+          },
+          {
+            "rank": 5,
+            "stance": "IRRELEVANT",
+            "reason": "Describes Hasina's return as prime minister."
+          }
+        ],
+        "model": "openai/gpt-6-luna",
+        "usage": {
+          "promptTokens": 345,
+          "completionTokens": 171,
+          "estimatedCostUsd": 0.00012,
+          "cumulativeEstimatedCostUsd": 0.0255895
+        }
+      },
+      "v3": {
+        "verdict": "NOT ENOUGH INFO",
+        "method": "gpt_led_evidence_aware_fusion_v3",
+        "requiresReview": true,
+        "reason": "GPT found insufficient evidence",
+        "diagnostics": {
+          "mlVerdict": "NOT ENOUGH INFO",
+          "gptVerdict": "NOT ENOUGH INFO",
+          "validAssessments": 5,
+          "evidenceCount": 5,
+          "matchingAssessments": 0,
+          "relevantAssessments": 0,
+          "assessmentCoverage": 1
+        },
+        "warning": "Experimental fusion rule. Requires validation; not a calibrated probability."
+      },
+      "adaptive": {
+        "verdict": "NOT ENOUGH INFO",
+        "method": "adaptive_evidence_nli_gate_v1",
+        "requiresReview": true,
+        "reason": "No usable evidence or GPT returned insufficient information",
+        "diagnostics": {
+          "evidenceCount": 5,
+          "assessmentCoverage": 1
+        }
+      },
+      "v3Verdict": "NOT ENOUGH INFO",
+      "adaptiveVerdict": "NOT ENOUGH INFO"
+    }
+  ]
+}

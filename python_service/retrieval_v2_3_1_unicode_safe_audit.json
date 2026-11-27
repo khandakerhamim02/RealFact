@@ -1,0 +1,1454 @@
+{
+  "method": "FTS5 candidates with NFC normalized exact comparison",
+  "summary": {
+    "gold_pages_checked": 24,
+    "unicode_safe_exact_matches": 17,
+    "still_unmatched": 7
+  },
+  "results": [
+    {
+      "claim_id": "5666",
+      "claim": "One Flew Over the Cuckoo's Nest won an Academy Award.",
+      "gold_title": "One Flew Over the Cuckoo's Nest (film)",
+      "gold_slug": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-film-RRB-",
+      "unicode_safe_exact_match": false,
+      "matches": [],
+      "fts_candidates": []
+    },
+    {
+      "claim_id": "30259",
+      "claim": "Life is only applicable to inanimate objects.",
+      "gold_title": "Life",
+      "gold_slug": "Life",
+      "unicode_safe_exact_match": false,
+      "matches": [],
+      "fts_candidates": [
+        {
+          "page_title": "-LRB-Life May Be-RRB- A Big Insanity",
+          "page_id": "-LRB-Life_May_Be-RRB-_A_Big_Insanity"
+        },
+        {
+          "page_title": "18 and Life",
+          "page_id": "18_and_Life"
+        },
+        {
+          "page_title": "...Life Is but a Dream",
+          "page_id": "...Life_Is_but_a_Dream"
+        },
+        {
+          "page_title": "-LRB-Want You-RRB- Back in My Life Again",
+          "page_id": "-LRB-Want_You-RRB-_Back_in_My_Life_Again"
+        },
+        {
+          "page_title": "10 Things I Hate About Life",
+          "page_id": "10_Things_I_Hate_About_Life"
+        },
+        {
+          "page_title": "1988 Miller High Life 400 -LRB-September-RRB-",
+          "page_id": "1988_Miller_High_Life_400_-LRB-September-RRB-"
+        },
+        {
+          "page_title": "'Cos Life Hurts",
+          "page_id": "'Cos_Life_Hurts"
+        },
+        {
+          "page_title": "1986 Miller High Life 400",
+          "page_id": "1986_Miller_High_Life_400"
+        },
+        {
+          "page_title": "10-20-Life",
+          "page_id": "10-20-Life"
+        },
+        {
+          "page_title": "14 Days to Life",
+          "page_id": "14_Days_to_Life"
+        },
+        {
+          "page_title": "-LRB-I've Had-RRB- The Time of My Life",
+          "page_id": "-LRB-I've_Had-RRB-_The_Time_of_My_Life"
+        },
+        {
+          "page_title": "1988 Miller High Life 400 -LRB-June-RRB-",
+          "page_id": "1988_Miller_High_Life_400_-LRB-June-RRB-"
+        },
+        {
+          "page_title": "18 to Life",
+          "page_id": "18_to_Life"
+        },
+        {
+          "page_title": "1 Life 2 Live",
+          "page_id": "1_Life_2_Live"
+        },
+        {
+          "page_title": "1977 Mutual Benefit Life Open",
+          "page_id": "1977_Mutual_Benefit_Life_Open"
+        },
+        {
+          "page_title": "-LRB-There's Gotta Be-RRB- More to Life",
+          "page_id": "-LRB-There's_Gotta_Be-RRB-_More_to_Life"
+        },
+        {
+          "page_title": "16 to Life",
+          "page_id": "16_to_Life"
+        },
+        {
+          "page_title": "1 Life -LRB-Xandee song-RRB-",
+          "page_id": "1_Life_-LRB-Xandee_song-RRB-"
+        },
+        {
+          "page_title": "1972 Miller High Life 500",
+          "page_id": "1972_Miller_High_Life_500"
+        },
+        {
+          "page_title": "1983 Pioneer Life World Women's Curling Championship",
+          "page_id": "1983_Pioneer_Life_World_Women's_Curling_Championship"
+        }
+      ]
+    },
+    {
+      "claim_id": "42187",
+      "claim": "The horse has grown in size as it evolved.",
+      "gold_title": "Horse",
+      "gold_slug": "Horse",
+      "unicode_safe_exact_match": false,
+      "matches": [],
+      "fts_candidates": [
+        {
+          "page_title": "13th Light Horse Regiment -LRB-Australia-RRB-",
+          "page_id": "13th_Light_Horse_Regiment_-LRB-Australia-RRB-"
+        },
+        {
+          "page_title": "1st Australian Horse",
+          "page_id": "1st_Australian_Horse"
+        },
+        {
+          "page_title": "14th Light Horse Regiment -LRB-Australia-RRB-",
+          "page_id": "14th_Light_Horse_Regiment_-LRB-Australia-RRB-"
+        },
+        {
+          "page_title": "12th Light Horse Regiment -LRB-Australia-RRB-",
+          "page_id": "12th_Light_Horse_Regiment_-LRB-Australia-RRB-"
+        },
+        {
+          "page_title": "10th Light Horse Regiment -LRB-Australia-RRB-",
+          "page_id": "10th_Light_Horse_Regiment_-LRB-Australia-RRB-"
+        },
+        {
+          "page_title": "170th Battalion -LRB-Mississauga Horse-RRB-, CEF",
+          "page_id": "170th_Battalion_-LRB-Mississauga_Horse-RRB-,_CEF"
+        },
+        {
+          "page_title": "...To the Beat of a Dead Horse",
+          "page_id": "...To_the_Beat_of_a_Dead_Horse"
+        },
+        {
+          "page_title": "11th Light Horse Regiment -LRB-Australia-RRB-",
+          "page_id": "11th_Light_Horse_Regiment_-LRB-Australia-RRB-"
+        },
+        {
+          "page_title": "1st Cavalry Division Horse Cavalry Detachment",
+          "page_id": "1st_Cavalry_Division_Horse_Cavalry_Detachment"
+        },
+        {
+          "page_title": "14th Prince of Wales's Own Scinde Horse",
+          "page_id": "14th_Prince_of_Wales's_Own_Scinde_Horse"
+        },
+        {
+          "page_title": "15th Light Horse Regiment -LRB-Australia-RRB-",
+          "page_id": "15th_Light_Horse_Regiment_-LRB-Australia-RRB-"
+        },
+        {
+          "page_title": "202d RED HORSE Squadron",
+          "page_id": "202d_RED_HORSE_Squadron"
+        },
+        {
+          "page_title": "2010 Royal International Horse Show",
+          "page_id": "2010_Royal_International_Horse_Show"
+        },
+        {
+          "page_title": "3rd Light Horse Regiment -LRB-Australia-RRB-",
+          "page_id": "3rd_Light_Horse_Regiment_-LRB-Australia-RRB-"
+        },
+        {
+          "page_title": "2012 Falsterbo Horse Show",
+          "page_id": "2012_Falsterbo_Horse_Show"
+        },
+        {
+          "page_title": "3rd Light Horse Brigade",
+          "page_id": "3rd_Light_Horse_Brigade"
+        },
+        {
+          "page_title": "1st Regiment Royal Horse Artillery",
+          "page_id": "1st_Regiment_Royal_Horse_Artillery"
+        },
+        {
+          "page_title": "3rd Skinner's Horse",
+          "page_id": "3rd_Skinner's_Horse"
+        },
+        {
+          "page_title": "2013 Power Horse Cup",
+          "page_id": "2013_Power_Horse_Cup"
+        },
+        {
+          "page_title": "36th Jacob's Horse",
+          "page_id": "36th_Jacob's_Horse"
+        }
+      ]
+    },
+    {
+      "claim_id": "72194",
+      "claim": "Mellila is a city.",
+      "gold_title": "Melilla",
+      "gold_slug": "Melilla",
+      "unicode_safe_exact_match": true,
+      "matches": [
+        {
+          "page_title": "Melilla",
+          "page_id": "Melilla",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            },
+            {
+              "sentence_id": "1",
+              "found": true
+            }
+          ]
+        }
+      ],
+      "fts_candidates": [
+        {
+          "page_title": "Assembly of Melilla",
+          "page_id": "Assembly_of_Melilla"
+        },
+        {
+          "page_title": "Ceuta and Melilla",
+          "page_id": "Ceuta_and_Melilla"
+        },
+        {
+          "page_title": "Coalition for Melilla",
+          "page_id": "Coalition_for_Melilla"
+        },
+        {
+          "page_title": "Conquest of Melilla",
+          "page_id": "Conquest_of_Melilla"
+        },
+        {
+          "page_title": "Coat of arms of Melilla",
+          "page_id": "Coat_of_arms_of_Melilla"
+        },
+        {
+          "page_title": "Club Melilla Baloncesto",
+          "page_id": "Club_Melilla_Baloncesto"
+        },
+        {
+          "page_title": "Divisiones Regionales de Fútbol in Ceuta and Melilla",
+          "page_id": "Divisiones_Regionales_de_Fútbol_in_Ceuta_and_Melilla"
+        },
+        {
+          "page_title": "Flag of Melilla",
+          "page_id": "Flag_of_Melilla"
+        },
+        {
+          "page_title": "July 1936 military uprising in Melilla",
+          "page_id": "July_1936_military_uprising_in_Melilla"
+        },
+        {
+          "page_title": "List of political parties in Melilla",
+          "page_id": "List_of_political_parties_in_Melilla"
+        },
+        {
+          "page_title": "List of mammals of Ceuta, Melilla and the Plazas de Soberanía",
+          "page_id": "List_of_mammals_of_Ceuta,_Melilla_and_the_Plazas_de_Soberanía"
+        },
+        {
+          "page_title": "Localist Bloc of Melilla",
+          "page_id": "Localist_Bloc_of_Melilla"
+        },
+        {
+          "page_title": "List of governors of Melilla",
+          "page_id": "List_of_governors_of_Melilla"
+        },
+        {
+          "page_title": "List of lighthouses in Melilla",
+          "page_id": "List_of_lighthouses_in_Melilla"
+        },
+        {
+          "page_title": "Mayor-President of Melilla",
+          "page_id": "Mayor-President_of_Melilla"
+        },
+        {
+          "page_title": "Melilla Airlines",
+          "page_id": "Melilla_Airlines"
+        },
+        {
+          "page_title": "Melilla",
+          "page_id": "Melilla"
+        },
+        {
+          "page_title": "Melilla la Vieja",
+          "page_id": "Melilla_la_Vieja"
+        },
+        {
+          "page_title": "Melilla -LRB-disambiguation-RRB-",
+          "page_id": "Melilla_-LRB-disambiguation-RRB-"
+        },
+        {
+          "page_title": "Melilla -LRB-Santurce-RRB-",
+          "page_id": "Melilla_-LRB-Santurce-RRB-"
+        }
+      ]
+    },
+    {
+      "claim_id": "73269",
+      "claim": "The SpongeBob SquarePants Movie stars a dog.",
+      "gold_title": "The SpongeBob SquarePants Movie",
+      "gold_slug": "The_SpongeBob_SquarePants_Movie",
+      "unicode_safe_exact_match": true,
+      "matches": [
+        {
+          "page_title": "The SpongeBob SquarePants Movie",
+          "page_id": "The_SpongeBob_SquarePants_Movie",
+          "sentence_checks": [
+            {
+              "sentence_id": "1",
+              "found": true
+            }
+          ]
+        }
+      ],
+      "fts_candidates": [
+        {
+          "page_title": "The SpongeBob SquarePants Movie -LRB-video game-RRB-",
+          "page_id": "The_SpongeBob_SquarePants_Movie_-LRB-video_game-RRB-"
+        },
+        {
+          "page_title": "The SpongeBob SquarePants Movie",
+          "page_id": "The_SpongeBob_SquarePants_Movie"
+        },
+        {
+          "page_title": "The SpongeBob SquarePants Movie – Music from the Movie and More...",
+          "page_id": "The_SpongeBob_SquarePants_Movie_–_Music_from_the_Movie_and_More..."
+        }
+      ]
+    },
+    {
+      "claim_id": "79208",
+      "claim": "Arizona is not a part of the United States.",
+      "gold_title": "Arizona",
+      "gold_slug": "Arizona",
+      "unicode_safe_exact_match": false,
+      "matches": [],
+      "fts_candidates": [
+        {
+          "page_title": "1995 Palo Verde, Arizona derailment",
+          "page_id": "1995_Palo_Verde,_Arizona_derailment"
+        },
+        {
+          "page_title": "1952 Arizona Wildcats football team",
+          "page_id": "1952_Arizona_Wildcats_football_team"
+        },
+        {
+          "page_title": "1965 Arizona Wildcats football team",
+          "page_id": "1965_Arizona_Wildcats_football_team"
+        },
+        {
+          "page_title": "1965 Arizona State Sun Devils baseball team",
+          "page_id": "1965_Arizona_State_Sun_Devils_baseball_team"
+        },
+        {
+          "page_title": "1925 Arizona Wildcats football team",
+          "page_id": "1925_Arizona_Wildcats_football_team"
+        },
+        {
+          "page_title": "1935 Arizona State Bulldogs football team",
+          "page_id": "1935_Arizona_State_Bulldogs_football_team"
+        },
+        {
+          "page_title": "1927 Arizona Wildcats football team",
+          "page_id": "1927_Arizona_Wildcats_football_team"
+        },
+        {
+          "page_title": "15th Arizona State Legislature",
+          "page_id": "15th_Arizona_State_Legislature"
+        },
+        {
+          "page_title": "1988 Virginia Slims of Arizona",
+          "page_id": "1988_Virginia_Slims_of_Arizona"
+        },
+        {
+          "page_title": "1939 Arizona Wildcats football team",
+          "page_id": "1939_Arizona_Wildcats_football_team"
+        },
+        {
+          "page_title": "1932 Arizona State Bulldogs football team",
+          "page_id": "1932_Arizona_State_Bulldogs_football_team"
+        },
+        {
+          "page_title": "1942 Arizona Wildcats football team",
+          "page_id": "1942_Arizona_Wildcats_football_team"
+        },
+        {
+          "page_title": "1993 Arizona Rattlers season",
+          "page_id": "1993_Arizona_Rattlers_season"
+        },
+        {
+          "page_title": "1977 Arizona Wildcats football team",
+          "page_id": "1977_Arizona_Wildcats_football_team"
+        },
+        {
+          "page_title": "1995 Arizona Wildcats football team",
+          "page_id": "1995_Arizona_Wildcats_football_team"
+        },
+        {
+          "page_title": "1994 Arizona Wildcats football team",
+          "page_id": "1994_Arizona_Wildcats_football_team"
+        },
+        {
+          "page_title": "1967 Arizona State Sun Devils baseball team",
+          "page_id": "1967_Arizona_State_Sun_Devils_baseball_team"
+        },
+        {
+          "page_title": "16th Arizona State Legislature",
+          "page_id": "16th_Arizona_State_Legislature"
+        },
+        {
+          "page_title": "1981 Arizona State Sun Devils football team",
+          "page_id": "1981_Arizona_State_Sun_Devils_football_team"
+        },
+        {
+          "page_title": "1916 Arizona Wildcats football team",
+          "page_id": "1916_Arizona_Wildcats_football_team"
+        }
+      ]
+    },
+    {
+      "claim_id": "79208",
+      "claim": "Arizona is not a part of the United States.",
+      "gold_title": "Western United States",
+      "gold_slug": "Western_United_States",
+      "unicode_safe_exact_match": true,
+      "matches": [
+        {
+          "page_title": "Western United States",
+          "page_id": "Western_United_States",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        }
+      ],
+      "fts_candidates": [
+        {
+          "page_title": "2007 Western United States freeze",
+          "page_id": "2007_Western_United_States_freeze"
+        },
+        {
+          "page_title": "2000–01 fires in the Western United States",
+          "page_id": "2000–01_fires_in_the_Western_United_States"
+        },
+        {
+          "page_title": "August 2016 Western United States wildfires",
+          "page_id": "August_2016_Western_United_States_wildfires"
+        },
+        {
+          "page_title": "Church of Scientology Western United States",
+          "page_id": "Church_of_Scientology_Western_United_States"
+        },
+        {
+          "page_title": "Cuisine of the Western United States",
+          "page_id": "Cuisine_of_the_Western_United_States"
+        },
+        {
+          "page_title": "Largest cities in the western United States",
+          "page_id": "Largest_cities_in_the_western_United_States"
+        },
+        {
+          "page_title": "Professional sports in the Western United States",
+          "page_id": "Professional_sports_in_the_Western_United_States"
+        },
+        {
+          "page_title": "Western United States",
+          "page_id": "Western_United_States"
+        },
+        {
+          "page_title": "Western United States Pipe Band Association",
+          "page_id": "Western_United_States_Pipe_Band_Association"
+        }
+      ]
+    },
+    {
+      "claim_id": "79208",
+      "claim": "Arizona is not a part of the United States.",
+      "gold_title": "List of U.S. states and territories by area",
+      "gold_slug": "List_of_U.S._states_and_territories_by_area",
+      "unicode_safe_exact_match": true,
+      "matches": [
+        {
+          "page_title": "List of U.S. states and territories by area",
+          "page_id": "List_of_U.S._states_and_territories_by_area",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        }
+      ],
+      "fts_candidates": [
+        {
+          "page_title": "List of U.S. states and territories by area",
+          "page_id": "List_of_U.S._states_and_territories_by_area"
+        }
+      ]
+    },
+    {
+      "claim_id": "79208",
+      "claim": "Arizona is not a part of the United States.",
+      "gold_title": "Phoenix, Arizona",
+      "gold_slug": "Phoenix,_Arizona",
+      "unicode_safe_exact_match": true,
+      "matches": [
+        {
+          "page_title": "Phoenix, Arizona",
+          "page_id": "Phoenix,_Arizona",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        }
+      ],
+      "fts_candidates": [
+        {
+          "page_title": "Ashland Place Historic District -LRB-Phoenix, Arizona-RRB-",
+          "page_id": "Ashland_Place_Historic_District_-LRB-Phoenix,_Arizona-RRB-"
+        },
+        {
+          "page_title": "Bethlehem Baptist Church -LRB-Phoenix, Arizona-RRB-",
+          "page_id": "Bethlehem_Baptist_Church_-LRB-Phoenix,_Arizona-RRB-"
+        },
+        {
+          "page_title": "Central High School -LRB-Phoenix, Arizona-RRB-",
+          "page_id": "Central_High_School_-LRB-Phoenix,_Arizona-RRB-"
+        },
+        {
+          "page_title": "Carver High School -LRB-Phoenix, Arizona-RRB-",
+          "page_id": "Carver_High_School_-LRB-Phoenix,_Arizona-RRB-"
+        },
+        {
+          "page_title": "Cathedral of Saints Simon and Jude -LRB-Phoenix, Arizona-RRB-",
+          "page_id": "Cathedral_of_Saints_Simon_and_Jude_-LRB-Phoenix,_Arizona-RRB-"
+        },
+        {
+          "page_title": "César Chávez High School -LRB-Phoenix, Arizona-RRB-",
+          "page_id": "César_Chávez_High_School_-LRB-Phoenix,_Arizona-RRB-"
+        },
+        {
+          "page_title": "East High School -LRB-Phoenix, Arizona-RRB-",
+          "page_id": "East_High_School_-LRB-Phoenix,_Arizona-RRB-"
+        },
+        {
+          "page_title": "First Presbyterian Church -LRB-Phoenix, Arizona-RRB-",
+          "page_id": "First_Presbyterian_Church_-LRB-Phoenix,_Arizona-RRB-"
+        },
+        {
+          "page_title": "First Baptist Church -LRB-Phoenix, Arizona-RRB-",
+          "page_id": "First_Baptist_Church_-LRB-Phoenix,_Arizona-RRB-"
+        },
+        {
+          "page_title": "First Church of Christ, Scientist -LRB-Phoenix, Arizona-RRB-",
+          "page_id": "First_Church_of_Christ,_Scientist_-LRB-Phoenix,_Arizona-RRB-"
+        },
+        {
+          "page_title": "Evans House -LRB-Phoenix, Arizona-RRB-",
+          "page_id": "Evans_House_-LRB-Phoenix,_Arizona-RRB-"
+        },
+        {
+          "page_title": "History of Phoenix, Arizona",
+          "page_id": "History_of_Phoenix,_Arizona"
+        },
+        {
+          "page_title": "Knights of Pythias Building -LRB-Phoenix, Arizona-RRB-",
+          "page_id": "Knights_of_Pythias_Building_-LRB-Phoenix,_Arizona-RRB-"
+        },
+        {
+          "page_title": "Maryvale High School -LRB-Phoenix, Arizona-RRB-",
+          "page_id": "Maryvale_High_School_-LRB-Phoenix,_Arizona-RRB-"
+        },
+        {
+          "page_title": "Metrocenter -LRB-Phoenix, Arizona-RRB-",
+          "page_id": "Metrocenter_-LRB-Phoenix,_Arizona-RRB-"
+        },
+        {
+          "page_title": "Orpheum Theatre -LRB-Phoenix, Arizona-RRB-",
+          "page_id": "Orpheum_Theatre_-LRB-Phoenix,_Arizona-RRB-"
+        },
+        {
+          "page_title": "North High School -LRB-Phoenix, Arizona-RRB-",
+          "page_id": "North_High_School_-LRB-Phoenix,_Arizona-RRB-"
+        },
+        {
+          "page_title": "Phoenix, Arizona",
+          "page_id": "Phoenix,_Arizona"
+        },
+        {
+          "page_title": "Phoenix Arizona Temple",
+          "page_id": "Phoenix_Arizona_Temple"
+        },
+        {
+          "page_title": "Professional Building -LRB-Phoenix, Arizona-RRB-",
+          "page_id": "Professional_Building_-LRB-Phoenix,_Arizona-RRB-"
+        }
+      ]
+    },
+    {
+      "claim_id": "79208",
+      "claim": "Arizona is not a part of the United States.",
+      "gold_title": "Four Corners",
+      "gold_slug": "Four_Corners",
+      "unicode_safe_exact_match": true,
+      "matches": [
+        {
+          "page_title": "Four Corners",
+          "page_id": "Four_Corners",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        }
+      ],
+      "fts_candidates": [
+        {
+          "page_title": "1993 Four Corners hantavirus outbreak",
+          "page_id": "1993_Four_Corners_hantavirus_outbreak"
+        },
+        {
+          "page_title": "Candia Four Corners, New Hampshire",
+          "page_id": "Candia_Four_Corners,_New_Hampshire"
+        },
+        {
+          "page_title": "Canaseraga Four Corners Historic District",
+          "page_id": "Canaseraga_Four_Corners_Historic_District"
+        },
+        {
+          "page_title": "Four corners -LRB-game-RRB-",
+          "page_id": "Four_corners_-LRB-game-RRB-"
+        },
+        {
+          "page_title": "Four Corners, Oklahoma",
+          "page_id": "Four_Corners,_Oklahoma"
+        },
+        {
+          "page_title": "Four Corners Office/Retail Complex",
+          "page_id": "Four_Corners_Office/Retail_Complex"
+        },
+        {
+          "page_title": "Four corners of the world",
+          "page_id": "Four_corners_of_the_world"
+        },
+        {
+          "page_title": "Four Corners–Goodnow Farm Historic District",
+          "page_id": "Four_Corners–Goodnow_Farm_Historic_District"
+        },
+        {
+          "page_title": "Four Corners -LRB-film-RRB-",
+          "page_id": "Four_Corners_-LRB-film-RRB-"
+        },
+        {
+          "page_title": "Four Corners Formation",
+          "page_id": "Four_Corners_Formation"
+        },
+        {
+          "page_title": "Four Corners, Texas",
+          "page_id": "Four_Corners,_Texas"
+        },
+        {
+          "page_title": "Four Corners/Geneva Ave -LRB-MBTA station-RRB-",
+          "page_id": "Four_Corners/Geneva_Ave_-LRB-MBTA_station-RRB-"
+        },
+        {
+          "page_title": "Four corners offense",
+          "page_id": "Four_corners_offense"
+        },
+        {
+          "page_title": "Four Corners Monument",
+          "page_id": "Four_Corners_Monument"
+        },
+        {
+          "page_title": "Four Corners, Virginia",
+          "page_id": "Four_Corners,_Virginia"
+        },
+        {
+          "page_title": "Four Corners, San Diego County, California",
+          "page_id": "Four_Corners,_San_Diego_County,_California"
+        },
+        {
+          "page_title": "Four corners of the world -LRB-disambiguation-RRB-",
+          "page_id": "Four_corners_of_the_world_-LRB-disambiguation-RRB-"
+        },
+        {
+          "page_title": "Four Corners Historic District",
+          "page_id": "Four_Corners_Historic_District"
+        },
+        {
+          "page_title": "Four Corners, Monroe County, Wisconsin",
+          "page_id": "Four_Corners,_Monroe_County,_Wisconsin"
+        },
+        {
+          "page_title": "Four Corners Generating Station",
+          "page_id": "Four_Corners_Generating_Station"
+        }
+      ]
+    },
+    {
+      "claim_id": "79208",
+      "claim": "Arizona is not a part of the United States.",
+      "gold_title": "Contiguous United States",
+      "gold_slug": "Contiguous_United_States",
+      "unicode_safe_exact_match": true,
+      "matches": [
+        {
+          "page_title": "Contiguous United States",
+          "page_id": "Contiguous_United_States",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        }
+      ],
+      "fts_candidates": [
+        {
+          "page_title": "Contiguous United States",
+          "page_id": "Contiguous_United_States"
+        },
+        {
+          "page_title": "Geographic center of the contiguous United States",
+          "page_id": "Geographic_center_of_the_contiguous_United_States"
+        },
+        {
+          "page_title": "List of the largest optical telescopes in the contiguous United States",
+          "page_id": "List_of_the_largest_optical_telescopes_in_the_contiguous_United_States"
+        }
+      ]
+    },
+    {
+      "claim_id": "79208",
+      "claim": "Arizona is not a part of the United States.",
+      "gold_title": "Southern Arizona",
+      "gold_slug": "Southern_Arizona",
+      "unicode_safe_exact_match": true,
+      "matches": [
+        {
+          "page_title": "Southern Arizona",
+          "page_id": "Southern_Arizona",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        }
+      ],
+      "fts_candidates": [
+        {
+          "page_title": "Southern Arizona News Network",
+          "page_id": "Southern_Arizona_News_Network"
+        },
+        {
+          "page_title": "Southern Arizona Community Academy",
+          "page_id": "Southern_Arizona_Community_Academy"
+        },
+        {
+          "page_title": "Southern Arizona",
+          "page_id": "Southern_Arizona"
+        },
+        {
+          "page_title": "Southern Arizona Transportation Museum",
+          "page_id": "Southern_Arizona_Transportation_Museum"
+        }
+      ]
+    },
+    {
+      "claim_id": "79208",
+      "claim": "Arizona is not a part of the United States.",
+      "gold_title": "Northern Arizona",
+      "gold_slug": "Northern_Arizona",
+      "unicode_safe_exact_match": true,
+      "matches": [
+        {
+          "page_title": "Northern Arizona",
+          "page_id": "Northern_Arizona",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        }
+      ],
+      "fts_candidates": [
+        {
+          "page_title": "2016–17 Northern Arizona Lumberjacks women's basketball team",
+          "page_id": "2016–17_Northern_Arizona_Lumberjacks_women's_basketball_team"
+        },
+        {
+          "page_title": "2011 Northern Arizona Lumberjacks football team",
+          "page_id": "2011_Northern_Arizona_Lumberjacks_football_team"
+        },
+        {
+          "page_title": "2013–14 Northern Arizona Lumberjacks men's basketball team",
+          "page_id": "2013–14_Northern_Arizona_Lumberjacks_men's_basketball_team"
+        },
+        {
+          "page_title": "2014 Northern Arizona Lumberjacks football team",
+          "page_id": "2014_Northern_Arizona_Lumberjacks_football_team"
+        },
+        {
+          "page_title": "2012–13 Northern Arizona Lumberjacks men's basketball team",
+          "page_id": "2012–13_Northern_Arizona_Lumberjacks_men's_basketball_team"
+        },
+        {
+          "page_title": "2014–15 Northern Arizona Lumberjacks women's basketball team",
+          "page_id": "2014–15_Northern_Arizona_Lumberjacks_women's_basketball_team"
+        },
+        {
+          "page_title": "2016–17 Northern Arizona Lumberjacks men's basketball team",
+          "page_id": "2016–17_Northern_Arizona_Lumberjacks_men's_basketball_team"
+        },
+        {
+          "page_title": "2012 Northern Arizona Lumberjacks football team",
+          "page_id": "2012_Northern_Arizona_Lumberjacks_football_team"
+        },
+        {
+          "page_title": "2017 Northern Arizona Lumberjacks football team",
+          "page_id": "2017_Northern_Arizona_Lumberjacks_football_team"
+        },
+        {
+          "page_title": "2015–16 Northern Arizona Lumberjacks men's basketball team",
+          "page_id": "2015–16_Northern_Arizona_Lumberjacks_men's_basketball_team"
+        },
+        {
+          "page_title": "2010 Northern Arizona Lumberjacks football team",
+          "page_id": "2010_Northern_Arizona_Lumberjacks_football_team"
+        },
+        {
+          "page_title": "2016 Northern Arizona Lumberjacks football team",
+          "page_id": "2016_Northern_Arizona_Lumberjacks_football_team"
+        },
+        {
+          "page_title": "2014–15 Northern Arizona Lumberjacks men's basketball team",
+          "page_id": "2014–15_Northern_Arizona_Lumberjacks_men's_basketball_team"
+        },
+        {
+          "page_title": "2015 Northern Arizona Lumberjacks football team",
+          "page_id": "2015_Northern_Arizona_Lumberjacks_football_team"
+        },
+        {
+          "page_title": "2013 Northern Arizona Lumberjacks football team",
+          "page_id": "2013_Northern_Arizona_Lumberjacks_football_team"
+        },
+        {
+          "page_title": "2015–16 Northern Arizona Lumberjacks women's basketball team",
+          "page_id": "2015–16_Northern_Arizona_Lumberjacks_women's_basketball_team"
+        },
+        {
+          "page_title": "List of Northern Arizona Lumberjacks head football coaches",
+          "page_id": "List_of_Northern_Arizona_Lumberjacks_head_football_coaches"
+        },
+        {
+          "page_title": "List of Northern Arizona Lumberjacks in the NFL Draft",
+          "page_id": "List_of_Northern_Arizona_Lumberjacks_in_the_NFL_Draft"
+        },
+        {
+          "page_title": "List of Northern Arizona University alumni",
+          "page_id": "List_of_Northern_Arizona_University_alumni"
+        },
+        {
+          "page_title": "Museum of Northern Arizona",
+          "page_id": "Museum_of_Northern_Arizona"
+        }
+      ]
+    },
+    {
+      "claim_id": "79208",
+      "claim": "Arizona is not a part of the United States.",
+      "gold_title": "Alpine, Arizona",
+      "gold_slug": "Alpine,_Arizona",
+      "unicode_safe_exact_match": true,
+      "matches": [
+        {
+          "page_title": "Alpine, Arizona",
+          "page_id": "Alpine,_Arizona",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        }
+      ],
+      "fts_candidates": [
+        {
+          "page_title": "Alpine, Arizona",
+          "page_id": "Alpine,_Arizona"
+        },
+        {
+          "page_title": "Alpine Elementary School -LRB-Alpine, Arizona-RRB-",
+          "page_id": "Alpine_Elementary_School_-LRB-Alpine,_Arizona-RRB-"
+        }
+      ]
+    },
+    {
+      "claim_id": "79208",
+      "claim": "Arizona is not a part of the United States.",
+      "gold_title": "Grand Canyon",
+      "gold_slug": "Grand_Canyon",
+      "unicode_safe_exact_match": true,
+      "matches": [
+        {
+          "page_title": "Grand Canyon",
+          "page_id": "Grand_Canyon",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        }
+      ],
+      "fts_candidates": [
+        {
+          "page_title": "1956 Grand Canyon mid-air collision",
+          "page_id": "1956_Grand_Canyon_mid-air_collision"
+        },
+        {
+          "page_title": "2016–17 Grand Canyon Antelopes men's basketball team",
+          "page_id": "2016–17_Grand_Canyon_Antelopes_men's_basketball_team"
+        },
+        {
+          "page_title": "2013–14 Grand Canyon Antelopes men's basketball team",
+          "page_id": "2013–14_Grand_Canyon_Antelopes_men's_basketball_team"
+        },
+        {
+          "page_title": "2016–17 Grand Canyon Antelopes women's basketball team",
+          "page_id": "2016–17_Grand_Canyon_Antelopes_women's_basketball_team"
+        },
+        {
+          "page_title": "2014–15 Grand Canyon Antelopes men's basketball team",
+          "page_id": "2014–15_Grand_Canyon_Antelopes_men's_basketball_team"
+        },
+        {
+          "page_title": "2015–16 Grand Canyon Antelopes men's basketball team",
+          "page_id": "2015–16_Grand_Canyon_Antelopes_men's_basketball_team"
+        },
+        {
+          "page_title": "2014 Grand Canyon Antelopes baseball team",
+          "page_id": "2014_Grand_Canyon_Antelopes_baseball_team"
+        },
+        {
+          "page_title": "2013–14 Grand Canyon Antelopes women's basketball team",
+          "page_id": "2013–14_Grand_Canyon_Antelopes_women's_basketball_team"
+        },
+        {
+          "page_title": "2015–16 Grand Canyon Antelopes women's basketball team",
+          "page_id": "2015–16_Grand_Canyon_Antelopes_women's_basketball_team"
+        },
+        {
+          "page_title": "Brighty of the Grand Canyon",
+          "page_id": "Brighty_of_the_Grand_Canyon"
+        },
+        {
+          "page_title": "Geology of the Grand Canyon area",
+          "page_id": "Geology_of_the_Grand_Canyon_area"
+        },
+        {
+          "page_title": "Grand Canyon Adventure-COLON- River at Risk",
+          "page_id": "Grand_Canyon_Adventure-COLON-_River_at_Risk"
+        },
+        {
+          "page_title": "Grand Canyon Railway",
+          "page_id": "Grand_Canyon_Railway"
+        },
+        {
+          "page_title": "Grand Canyon Park Operations Building",
+          "page_id": "Grand_Canyon_Park_Operations_Building"
+        },
+        {
+          "page_title": "Grand Canyon Antelopes baseball",
+          "page_id": "Grand_Canyon_Antelopes_baseball"
+        },
+        {
+          "page_title": "Grand Canyon of the Stikine",
+          "page_id": "Grand_Canyon_of_the_Stikine"
+        },
+        {
+          "page_title": "Grand Canyon High School",
+          "page_id": "Grand_Canyon_High_School"
+        },
+        {
+          "page_title": "Grand Canyon Massacre",
+          "page_id": "Grand_Canyon_Massacre"
+        },
+        {
+          "page_title": "Grand Canyon Backcountry Camping",
+          "page_id": "Grand_Canyon_Backcountry_Camping"
+        },
+        {
+          "page_title": "Grand Canyon Limited",
+          "page_id": "Grand_Canyon_Limited"
+        }
+      ]
+    },
+    {
+      "claim_id": "79208",
+      "claim": "Arizona is not a part of the United States.",
+      "gold_title": "U.S. state",
+      "gold_slug": "U.S._state",
+      "unicode_safe_exact_match": true,
+      "matches": [
+        {
+          "page_title": "U.S. state",
+          "page_id": "U.S._state",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        }
+      ],
+      "fts_candidates": [
+        {
+          "page_title": "2009 U.S. state dinner security breaches",
+          "page_id": "2009_U.S._state_dinner_security_breaches"
+        },
+        {
+          "page_title": "African Americans in Georgia -LRB-U.S. state-RRB-",
+          "page_id": "African_Americans_in_Georgia_-LRB-U.S._state-RRB-"
+        },
+        {
+          "page_title": "Capital punishment in Georgia -LRB-U.S. state-RRB-",
+          "page_id": "Capital_punishment_in_Georgia_-LRB-U.S._state-RRB-"
+        },
+        {
+          "page_title": "Cannabis in Georgia -LRB-U.S. state-RRB-",
+          "page_id": "Cannabis_in_Georgia_-LRB-U.S._state-RRB-"
+        },
+        {
+          "page_title": "Commonwealth -LRB-U.S. state-RRB-",
+          "page_id": "Commonwealth_-LRB-U.S._state-RRB-"
+        },
+        {
+          "page_title": "City and County of Honolulu, Hawaii -LRB-U.S. state-RRB-",
+          "page_id": "City_and_County_of_Honolulu,_Hawaii_-LRB-U.S._state-RRB-"
+        },
+        {
+          "page_title": "Climate of Georgia -LRB-U.S. state-RRB-",
+          "page_id": "Climate_of_Georgia_-LRB-U.S._state-RRB-"
+        },
+        {
+          "page_title": "Comparison of U.S. state governments",
+          "page_id": "Comparison_of_U.S._state_governments"
+        },
+        {
+          "page_title": "Constitution of Georgia -LRB-U.S. state-RRB-",
+          "page_id": "Constitution_of_Georgia_-LRB-U.S._state-RRB-"
+        },
+        {
+          "page_title": "Courts of Georgia -LRB-U.S. state-RRB-",
+          "page_id": "Courts_of_Georgia_-LRB-U.S._state-RRB-"
+        },
+        {
+          "page_title": "Culture of Georgia -LRB-U.S. state-RRB-",
+          "page_id": "Culture_of_Georgia_-LRB-U.S._state-RRB-"
+        },
+        {
+          "page_title": "Crime in Georgia -LRB-U.S. state-RRB-",
+          "page_id": "Crime_in_Georgia_-LRB-U.S._state-RRB-"
+        },
+        {
+          "page_title": "Demographics of Georgia -LRB-U.S. state-RRB-",
+          "page_id": "Demographics_of_Georgia_-LRB-U.S._state-RRB-"
+        },
+        {
+          "page_title": "Education in Georgia -LRB-U.S. state-RRB-",
+          "page_id": "Education_in_Georgia_-LRB-U.S._state-RRB-"
+        },
+        {
+          "page_title": "Emergency medical responder levels by U.S. state",
+          "page_id": "Emergency_medical_responder_levels_by_U.S._state"
+        },
+        {
+          "page_title": "Elections in Georgia -LRB-U.S. state-RRB-",
+          "page_id": "Elections_in_Georgia_-LRB-U.S._state-RRB-"
+        },
+        {
+          "page_title": "Flag of Georgia -LRB-U.S. state-RRB-",
+          "page_id": "Flag_of_Georgia_-LRB-U.S._state-RRB-"
+        },
+        {
+          "page_title": "Film industry in Georgia -LRB-U.S. state-RRB-",
+          "page_id": "Film_industry_in_Georgia_-LRB-U.S._state-RRB-"
+        },
+        {
+          "page_title": "Georgia -LRB-U.S. state-RRB- wine",
+          "page_id": "Georgia_-LRB-U.S._state-RRB-_wine"
+        },
+        {
+          "page_title": "Georgia -LRB-U.S. state-RRB- elected officials",
+          "page_id": "Georgia_-LRB-U.S._state-RRB-_elected_officials"
+        }
+      ]
+    },
+    {
+      "claim_id": "96740",
+      "claim": "Cleopatre is rarely one of three operas.",
+      "gold_title": "Cléopâtre",
+      "gold_slug": "Cléopâtre",
+      "unicode_safe_exact_match": true,
+      "matches": [
+        {
+          "page_title": "Cléopâtre",
+          "page_id": "Cléopâtre",
+          "sentence_checks": [
+            {
+              "sentence_id": "4",
+              "found": true
+            }
+          ]
+        }
+      ],
+      "fts_candidates": [
+        {
+          "page_title": "Astérix et Cléopâtre",
+          "page_id": "Astérix_et_Cléopâtre"
+        },
+        {
+          "page_title": "Cléopâtre captive",
+          "page_id": "Cléopâtre_captive"
+        },
+        {
+          "page_title": "Cléopâtre Darleux",
+          "page_id": "Cléopâtre_Darleux"
+        },
+        {
+          "page_title": "Cléopâtre -LRB-ballet-RRB-",
+          "page_id": "Cléopâtre_-LRB-ballet-RRB-"
+        },
+        {
+          "page_title": "Cléopâtre",
+          "page_id": "Cléopâtre"
+        },
+        {
+          "page_title": "French frigate Cléopâtre -LRB-1781-RRB-",
+          "page_id": "French_frigate_Cléopâtre_-LRB-1781-RRB-"
+        },
+        {
+          "page_title": "Prix Cléopâtre",
+          "page_id": "Prix_Cléopâtre"
+        }
+      ]
+    },
+    {
+      "claim_id": "111976",
+      "claim": "Yvonne Strahovski worked on an ABC show.",
+      "gold_title": "Yvonne Strahovski",
+      "gold_slug": "Yvonne_Strahovski",
+      "unicode_safe_exact_match": true,
+      "matches": [
+        {
+          "page_title": "Yvonne Strahovski",
+          "page_id": "Yvonne_Strahovski",
+          "sentence_checks": [
+            {
+              "sentence_id": "4",
+              "found": true
+            }
+          ]
+        }
+      ],
+      "fts_candidates": [
+        {
+          "page_title": "Yvonne Strahovski",
+          "page_id": "Yvonne_Strahovski"
+        }
+      ]
+    },
+    {
+      "claim_id": "111976",
+      "claim": "Yvonne Strahovski worked on an ABC show.",
+      "gold_title": "The Astronaut Wives Club",
+      "gold_slug": "The_Astronaut_Wives_Club",
+      "unicode_safe_exact_match": true,
+      "matches": [
+        {
+          "page_title": "The Astronaut Wives Club",
+          "page_id": "The_Astronaut_Wives_Club",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        }
+      ],
+      "fts_candidates": [
+        {
+          "page_title": "The Astronaut Wives Club",
+          "page_id": "The_Astronaut_Wives_Club"
+        },
+        {
+          "page_title": "The Astronaut Wives Club -LRB-book-RRB-",
+          "page_id": "The_Astronaut_Wives_Club_-LRB-book-RRB-"
+        }
+      ]
+    },
+    {
+      "claim_id": "121472",
+      "claim": "Golf is played in a place.",
+      "gold_title": "Golf",
+      "gold_slug": "Golf",
+      "unicode_safe_exact_match": false,
+      "matches": [],
+      "fts_candidates": [
+        {
+          "page_title": "1897 U.S. Open -LRB-golf-RRB-",
+          "page_id": "1897_U.S._Open_-LRB-golf-RRB-"
+        },
+        {
+          "page_title": "1972 U.S. Open -LRB-golf-RRB-",
+          "page_id": "1972_U.S._Open_-LRB-golf-RRB-"
+        },
+        {
+          "page_title": "1965 U.S. Open -LRB-golf-RRB-",
+          "page_id": "1965_U.S._Open_-LRB-golf-RRB-"
+        },
+        {
+          "page_title": "1961 U.S. Women's Open Golf Championship",
+          "page_id": "1961_U.S._Women's_Open_Golf_Championship"
+        },
+        {
+          "page_title": "1920 Big Ten Conference Men's Golf Championship",
+          "page_id": "1920_Big_Ten_Conference_Men's_Golf_Championship"
+        },
+        {
+          "page_title": "1961 NCAA Golf Championship",
+          "page_id": "1961_NCAA_Golf_Championship"
+        },
+        {
+          "page_title": "1953 U.S. Open -LRB-golf-RRB-",
+          "page_id": "1953_U.S._Open_-LRB-golf-RRB-"
+        },
+        {
+          "page_title": "1954 U.S. Women's Open Golf Championship",
+          "page_id": "1954_U.S._Women's_Open_Golf_Championship"
+        },
+        {
+          "page_title": "1916 U.S. Open -LRB-golf-RRB-",
+          "page_id": "1916_U.S._Open_-LRB-golf-RRB-"
+        },
+        {
+          "page_title": "1915 U.S. Open -LRB-golf-RRB-",
+          "page_id": "1915_U.S._Open_-LRB-golf-RRB-"
+        },
+        {
+          "page_title": "1922 U.S. Open -LRB-golf-RRB-",
+          "page_id": "1922_U.S._Open_-LRB-golf-RRB-"
+        },
+        {
+          "page_title": "1995 U.S. Women's Open Golf Championship",
+          "page_id": "1995_U.S._Women's_Open_Golf_Championship"
+        },
+        {
+          "page_title": "1968 U.S. Women's Open Golf Championship",
+          "page_id": "1968_U.S._Women's_Open_Golf_Championship"
+        },
+        {
+          "page_title": "1900 U.S. Open -LRB-golf-RRB-",
+          "page_id": "1900_U.S._Open_-LRB-golf-RRB-"
+        },
+        {
+          "page_title": "1989 U.S. Women's Open Golf Championship",
+          "page_id": "1989_U.S._Women's_Open_Golf_Championship"
+        },
+        {
+          "page_title": "1990 U.S. Women's Open Golf Championship",
+          "page_id": "1990_U.S._Women's_Open_Golf_Championship"
+        },
+        {
+          "page_title": "1982 U.S. Women's Open Golf Championship",
+          "page_id": "1982_U.S._Women's_Open_Golf_Championship"
+        },
+        {
+          "page_title": "1970 U.S. Open -LRB-golf-RRB-",
+          "page_id": "1970_U.S._Open_-LRB-golf-RRB-"
+        },
+        {
+          "page_title": "1964 U.S. Women's Open Golf Championship",
+          "page_id": "1964_U.S._Women's_Open_Golf_Championship"
+        },
+        {
+          "page_title": "1961 U.S. Open -LRB-golf-RRB-",
+          "page_id": "1961_U.S._Open_-LRB-golf-RRB-"
+        }
+      ]
+    },
+    {
+      "claim_id": "125385",
+      "claim": "Cleopatre is one of three corpses.",
+      "gold_title": "Cléopâtre",
+      "gold_slug": "Cléopâtre",
+      "unicode_safe_exact_match": true,
+      "matches": [
+        {
+          "page_title": "Cléopâtre",
+          "page_id": "Cléopâtre",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            },
+            {
+              "sentence_id": "1",
+              "found": true
+            },
+            {
+              "sentence_id": "4",
+              "found": true
+            },
+            {
+              "sentence_id": "5",
+              "found": true
+            }
+          ]
+        }
+      ],
+      "fts_candidates": [
+        {
+          "page_title": "Astérix et Cléopâtre",
+          "page_id": "Astérix_et_Cléopâtre"
+        },
+        {
+          "page_title": "Cléopâtre captive",
+          "page_id": "Cléopâtre_captive"
+        },
+        {
+          "page_title": "Cléopâtre Darleux",
+          "page_id": "Cléopâtre_Darleux"
+        },
+        {
+          "page_title": "Cléopâtre -LRB-ballet-RRB-",
+          "page_id": "Cléopâtre_-LRB-ballet-RRB-"
+        },
+        {
+          "page_title": "Cléopâtre",
+          "page_id": "Cléopâtre"
+        },
+        {
+          "page_title": "French frigate Cléopâtre -LRB-1781-RRB-",
+          "page_id": "French_frigate_Cléopâtre_-LRB-1781-RRB-"
+        },
+        {
+          "page_title": "Prix Cléopâtre",
+          "page_id": "Prix_Cléopâtre"
+        }
+      ]
+    },
+    {
+      "claim_id": "141189",
+      "claim": "Tenacious D ended in 1987.",
+      "gold_title": "Tenacious D",
+      "gold_slug": "Tenacious_D",
+      "unicode_safe_exact_match": true,
+      "matches": [
+        {
+          "page_title": "Tenacious D",
+          "page_id": "Tenacious_D",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            },
+            {
+              "sentence_id": "1",
+              "found": true
+            }
+          ]
+        }
+      ],
+      "fts_candidates": [
+        {
+          "page_title": "Jazz -LRB-Tenacious D album-RRB-",
+          "page_id": "Jazz_-LRB-Tenacious_D_album-RRB-"
+        },
+        {
+          "page_title": "List of songs recorded by Tenacious D",
+          "page_id": "List_of_songs_recorded_by_Tenacious_D"
+        },
+        {
+          "page_title": "Tenacious D Live",
+          "page_id": "Tenacious_D_Live"
+        },
+        {
+          "page_title": "Tenacious D-COLON- Time Fixers",
+          "page_id": "Tenacious_D-COLON-_Time_Fixers"
+        },
+        {
+          "page_title": "Tenacious D in The Pick of Destiny",
+          "page_id": "Tenacious_D_in_The_Pick_of_Destiny"
+        },
+        {
+          "page_title": "Tenacious D",
+          "page_id": "Tenacious_D"
+        },
+        {
+          "page_title": "Tenacious D -LRB-album-RRB-",
+          "page_id": "Tenacious_D_-LRB-album-RRB-"
+        },
+        {
+          "page_title": "Tenacious D -LRB-disambiguation-RRB-",
+          "page_id": "Tenacious_D_-LRB-disambiguation-RRB-"
+        },
+        {
+          "page_title": "Tenacious D discography",
+          "page_id": "Tenacious_D_discography"
+        },
+        {
+          "page_title": "Tenacious D -LRB-TV series-RRB-",
+          "page_id": "Tenacious_D_-LRB-TV_series-RRB-"
+        },
+        {
+          "page_title": "Wonderboy -LRB-Tenacious D song-RRB-",
+          "page_id": "Wonderboy_-LRB-Tenacious_D_song-RRB-"
+        }
+      ]
+    },
+    {
+      "claim_id": "164101",
+      "claim": "Annie is a movie.",
+      "gold_title": "Annie (2014 film)",
+      "gold_slug": "Annie_-LRB-2014_film-RRB-",
+      "unicode_safe_exact_match": false,
+      "matches": [],
+      "fts_candidates": []
+    },
+    {
+      "claim_id": "165666",
+      "claim": "Tom Baker is from Georgia.",
+      "gold_title": "Tom Baker (English actor)",
+      "gold_slug": "Tom_Baker_-LRB-English_actor-RRB-",
+      "unicode_safe_exact_match": false,
+      "matches": [],
+      "fts_candidates": []
+    }
+  ]
+}

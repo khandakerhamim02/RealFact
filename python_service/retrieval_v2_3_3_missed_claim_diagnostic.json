@@ -1,0 +1,640 @@
+{
+  "purpose": "Diagnose exact Gold sentence retrieval versus Gold page retrieval for 13 missed claims",
+  "claims_checked": 13,
+  "exact_gold_sentence_recovered": 0,
+  "gold_page_recovered": 4,
+  "results": [
+    {
+      "id": 5666,
+      "claim": "One Flew Over the Cuckoo's Nest won an Academy Award.",
+      "gold_pairs": [
+        [
+          "One_Flew_Over_the_Cuckoo's_Nest_-LRB-film-RRB-",
+          "5"
+        ]
+      ],
+      "candidates": [
+        {
+          "text": "One Flew",
+          "source": "subject_noun_chunk"
+        },
+        {
+          "text": "Flew",
+          "source": "proper_noun_sequence"
+        },
+        {
+          "text": "Nest",
+          "source": "proper_noun_sequence"
+        },
+        {
+          "text": "Academy Award",
+          "source": "proper_noun_sequence"
+        }
+      ],
+      "V1": {
+        "exact_gold_hits": [],
+        "gold_page_hits": []
+      },
+      "V2_2": {
+        "exact_gold_hits": [],
+        "gold_page_hits": [
+          {
+            "rank": 7,
+            "page_title": "One Flew Over the Cuckoo's Nest -LRB-film-RRB-",
+            "page_id": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-film-RRB-",
+            "sentence_id": "6",
+            "source": "V2.2_entity_expansion",
+            "candidate": "One Flew",
+            "evidence": "It also won numerous Golden Globe and BAFTA Awards ."
+          },
+          {
+            "rank": 20,
+            "page_title": "One Flew Over the Cuckoo's Nest -LRB-film-RRB-",
+            "page_id": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-film-RRB-",
+            "sentence_id": "1",
+            "source": "V2.2_entity_expansion",
+            "candidate": "One Flew",
+            "evidence": "The film stars Jack Nicholson and features a supporting cast of Louise Fletcher , William Redfield , Will Sampson , and Brad Dourif ."
+          }
+        ]
+      },
+      "V2_2_1": {
+        "exact_gold_hits": [],
+        "gold_page_hits": [
+          {
+            "rank": 13,
+            "page_title": "One Flew Over the Cuckoo's Nest -LRB-film-RRB-",
+            "page_id": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-film-RRB-",
+            "sentence_id": "6",
+            "source": "V2.2_entity_expansion",
+            "candidate": "One Flew",
+            "evidence": "It also won numerous Golden Globe and BAFTA Awards ."
+          },
+          {
+            "rank": 20,
+            "page_title": "One Flew Over the Cuckoo's Nest -LRB-film-RRB-",
+            "page_id": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-film-RRB-",
+            "sentence_id": "1",
+            "source": "V2.2_entity_expansion",
+            "candidate": "One Flew",
+            "evidence": "The film stars Jack Nicholson and features a supporting cast of Louise Fletcher , William Redfield , Will Sampson , and Brad Dourif ."
+          }
+        ]
+      }
+    },
+    {
+      "id": 30259,
+      "claim": "Life is only applicable to inanimate objects.",
+      "gold_pairs": [
+        [
+          "Life",
+          "0"
+        ]
+      ],
+      "candidates": [
+        {
+          "text": "Life",
+          "source": "subject_noun_chunk"
+        }
+      ],
+      "V1": {
+        "exact_gold_hits": [],
+        "gold_page_hits": []
+      },
+      "V2_2": {
+        "exact_gold_hits": [],
+        "gold_page_hits": []
+      },
+      "V2_2_1": {
+        "exact_gold_hits": [],
+        "gold_page_hits": []
+      }
+    },
+    {
+      "id": 42187,
+      "claim": "The horse has grown in size as it evolved.",
+      "gold_pairs": [
+        [
+          "Horse",
+          "2"
+        ]
+      ],
+      "candidates": [
+        {
+          "text": "The horse",
+          "source": "subject_noun_chunk"
+        },
+        {
+          "text": "it",
+          "source": "subject_noun_chunk"
+        }
+      ],
+      "V1": {
+        "exact_gold_hits": [],
+        "gold_page_hits": []
+      },
+      "V2_2": {
+        "exact_gold_hits": [],
+        "gold_page_hits": []
+      },
+      "V2_2_1": {
+        "exact_gold_hits": [],
+        "gold_page_hits": []
+      }
+    },
+    {
+      "id": 72194,
+      "claim": "Mellila is a city.",
+      "gold_pairs": [
+        [
+          "Melilla",
+          "0"
+        ],
+        [
+          "Melilla",
+          "1"
+        ]
+      ],
+      "candidates": [
+        {
+          "text": "Mellila",
+          "source": "subject_noun_chunk"
+        }
+      ],
+      "V1": {
+        "exact_gold_hits": [],
+        "gold_page_hits": []
+      },
+      "V2_2": {
+        "exact_gold_hits": [],
+        "gold_page_hits": []
+      },
+      "V2_2_1": {
+        "exact_gold_hits": [],
+        "gold_page_hits": []
+      }
+    },
+    {
+      "id": 73269,
+      "claim": "The SpongeBob SquarePants Movie stars a dog.",
+      "gold_pairs": [
+        [
+          "The_SpongeBob_SquarePants_Movie",
+          "1"
+        ]
+      ],
+      "candidates": [
+        {
+          "text": "The SpongeBob SquarePants Movie",
+          "source": "subject_noun_chunk"
+        },
+        {
+          "text": "SpongeBob SquarePants Movie",
+          "source": "proper_noun_sequence"
+        }
+      ],
+      "V1": {
+        "exact_gold_hits": [],
+        "gold_page_hits": [
+          {
+            "rank": 3,
+            "page_title": "The SpongeBob SquarePants Movie",
+            "page_id": "The_SpongeBob_SquarePants_Movie",
+            "sentence_id": "0",
+            "source": "V1",
+            "candidate": null,
+            "evidence": "The SpongeBob SquarePants Movie is a 2004 American animated adventure comedy film based on the Nickelodeon television series SpongeBob SquarePants ."
+          }
+        ]
+      },
+      "V2_2": {
+        "exact_gold_hits": [],
+        "gold_page_hits": [
+          {
+            "rank": 3,
+            "page_title": "The SpongeBob SquarePants Movie",
+            "page_id": "The_SpongeBob_SquarePants_Movie",
+            "sentence_id": "0",
+            "source": "V1",
+            "candidate": null,
+            "evidence": "The SpongeBob SquarePants Movie is a 2004 American animated adventure comedy film based on the Nickelodeon television series SpongeBob SquarePants ."
+          }
+        ]
+      },
+      "V2_2_1": {
+        "exact_gold_hits": [],
+        "gold_page_hits": [
+          {
+            "rank": 3,
+            "page_title": "The SpongeBob SquarePants Movie",
+            "page_id": "The_SpongeBob_SquarePants_Movie",
+            "sentence_id": "0",
+            "source": "V1",
+            "candidate": null,
+            "evidence": "The SpongeBob SquarePants Movie is a 2004 American animated adventure comedy film based on the Nickelodeon television series SpongeBob SquarePants ."
+          }
+        ]
+      }
+    },
+    {
+      "id": 79208,
+      "claim": "Arizona is not a part of the United States.",
+      "gold_pairs": [
+        [
+          "Alpine,_Arizona",
+          "0"
+        ],
+        [
+          "Arizona",
+          "0"
+        ],
+        [
+          "Arizona",
+          "1"
+        ],
+        [
+          "Arizona",
+          "15"
+        ],
+        [
+          "Arizona",
+          "16"
+        ],
+        [
+          "Arizona",
+          "17"
+        ],
+        [
+          "Arizona",
+          "18"
+        ],
+        [
+          "Arizona",
+          "2"
+        ],
+        [
+          "Arizona",
+          "21"
+        ],
+        [
+          "Arizona",
+          "22"
+        ],
+        [
+          "Arizona",
+          "3"
+        ],
+        [
+          "Arizona",
+          "4"
+        ],
+        [
+          "Arizona",
+          "9"
+        ],
+        [
+          "Contiguous_United_States",
+          "0"
+        ],
+        [
+          "Four_Corners",
+          "0"
+        ],
+        [
+          "Grand_Canyon",
+          "0"
+        ],
+        [
+          "List_of_U.S._states_and_territories_by_area",
+          "0"
+        ],
+        [
+          "Northern_Arizona",
+          "0"
+        ],
+        [
+          "Phoenix,_Arizona",
+          "0"
+        ],
+        [
+          "Southern_Arizona",
+          "0"
+        ],
+        [
+          "U.S._state",
+          "0"
+        ],
+        [
+          "Western_United_States",
+          "0"
+        ]
+      ],
+      "candidates": [
+        {
+          "text": "Arizona",
+          "source": "subject_noun_chunk"
+        },
+        {
+          "text": "United States",
+          "source": "proper_noun_sequence"
+        }
+      ],
+      "V1": {
+        "exact_gold_hits": [],
+        "gold_page_hits": []
+      },
+      "V2_2": {
+        "exact_gold_hits": [],
+        "gold_page_hits": []
+      },
+      "V2_2_1": {
+        "exact_gold_hits": [],
+        "gold_page_hits": []
+      }
+    },
+    {
+      "id": 96740,
+      "claim": "Cleopatre is rarely one of three operas.",
+      "gold_pairs": [
+        [
+          "Cléopâtre",
+          "4"
+        ]
+      ],
+      "candidates": [
+        {
+          "text": "Cleopatre",
+          "source": "subject_noun_chunk"
+        }
+      ],
+      "V1": {
+        "exact_gold_hits": [],
+        "gold_page_hits": []
+      },
+      "V2_2": {
+        "exact_gold_hits": [],
+        "gold_page_hits": []
+      },
+      "V2_2_1": {
+        "exact_gold_hits": [],
+        "gold_page_hits": []
+      }
+    },
+    {
+      "id": 111976,
+      "claim": "Yvonne Strahovski worked on an ABC show.",
+      "gold_pairs": [
+        [
+          "The_Astronaut_Wives_Club",
+          "0"
+        ],
+        [
+          "Yvonne_Strahovski",
+          "4"
+        ]
+      ],
+      "candidates": [
+        {
+          "text": "Yvonne Strahovski",
+          "source": "subject_noun_chunk"
+        },
+        {
+          "text": "ABC",
+          "source": "proper_noun_sequence"
+        }
+      ],
+      "V1": {
+        "exact_gold_hits": [],
+        "gold_page_hits": [
+          {
+            "rank": 1,
+            "page_title": "Yvonne Strahovski",
+            "page_id": "Yvonne_Strahovski",
+            "sentence_id": "0",
+            "source": "V1",
+            "candidate": null,
+            "evidence": "Yvonne Jaqueline Strzechowski -LRB- born 30 July 1982 -RRB- , known professionally as Yvonne Strahovski -LRB- -LSB- strəˈhɒvski -RSB- -RRB- , is an Australian actress ."
+          }
+        ]
+      },
+      "V2_2": {
+        "exact_gold_hits": [],
+        "gold_page_hits": [
+          {
+            "rank": 1,
+            "page_title": "Yvonne Strahovski",
+            "page_id": "Yvonne_Strahovski",
+            "sentence_id": "0",
+            "source": "V1",
+            "candidate": null,
+            "evidence": "Yvonne Jaqueline Strzechowski -LRB- born 30 July 1982 -RRB- , known professionally as Yvonne Strahovski -LRB- -LSB- strəˈhɒvski -RSB- -RRB- , is an Australian actress ."
+          }
+        ]
+      },
+      "V2_2_1": {
+        "exact_gold_hits": [],
+        "gold_page_hits": [
+          {
+            "rank": 1,
+            "page_title": "Yvonne Strahovski",
+            "page_id": "Yvonne_Strahovski",
+            "sentence_id": "0",
+            "source": "V1",
+            "candidate": null,
+            "evidence": "Yvonne Jaqueline Strzechowski -LRB- born 30 July 1982 -RRB- , known professionally as Yvonne Strahovski -LRB- -LSB- strəˈhɒvski -RSB- -RRB- , is an Australian actress ."
+          }
+        ]
+      }
+    },
+    {
+      "id": 121472,
+      "claim": "Golf is played in a place.",
+      "gold_pairs": [
+        [
+          "Golf",
+          "4"
+        ]
+      ],
+      "candidates": [
+        {
+          "text": "Golf",
+          "source": "subject_noun_chunk"
+        }
+      ],
+      "V1": {
+        "exact_gold_hits": [],
+        "gold_page_hits": []
+      },
+      "V2_2": {
+        "exact_gold_hits": [],
+        "gold_page_hits": []
+      },
+      "V2_2_1": {
+        "exact_gold_hits": [],
+        "gold_page_hits": []
+      }
+    },
+    {
+      "id": 125385,
+      "claim": "Cleopatre is one of three corpses.",
+      "gold_pairs": [
+        [
+          "Cléopâtre",
+          "0"
+        ],
+        [
+          "Cléopâtre",
+          "1"
+        ],
+        [
+          "Cléopâtre",
+          "4"
+        ],
+        [
+          "Cléopâtre",
+          "5"
+        ]
+      ],
+      "candidates": [
+        {
+          "text": "Cleopatre",
+          "source": "subject_noun_chunk"
+        }
+      ],
+      "V1": {
+        "exact_gold_hits": [],
+        "gold_page_hits": []
+      },
+      "V2_2": {
+        "exact_gold_hits": [],
+        "gold_page_hits": []
+      },
+      "V2_2_1": {
+        "exact_gold_hits": [],
+        "gold_page_hits": []
+      }
+    },
+    {
+      "id": 141189,
+      "claim": "Tenacious D ended in 1987.",
+      "gold_pairs": [
+        [
+          "Tenacious_D",
+          "0"
+        ],
+        [
+          "Tenacious_D",
+          "1"
+        ]
+      ],
+      "candidates": [
+        {
+          "text": "Tenacious D",
+          "source": "subject_noun_chunk"
+        }
+      ],
+      "V1": {
+        "exact_gold_hits": [],
+        "gold_page_hits": [
+          {
+            "rank": 5,
+            "page_title": "Tenacious D",
+            "page_id": "Tenacious_D",
+            "sentence_id": "7",
+            "source": "V1",
+            "candidate": null,
+            "evidence": "In 2001 , they released Tenacious D , their debut album featuring a full band ."
+          }
+        ]
+      },
+      "V2_2": {
+        "exact_gold_hits": [],
+        "gold_page_hits": [
+          {
+            "rank": 5,
+            "page_title": "Tenacious D",
+            "page_id": "Tenacious_D",
+            "sentence_id": "7",
+            "source": "V1",
+            "candidate": null,
+            "evidence": "In 2001 , they released Tenacious D , their debut album featuring a full band ."
+          }
+        ]
+      },
+      "V2_2_1": {
+        "exact_gold_hits": [],
+        "gold_page_hits": [
+          {
+            "rank": 5,
+            "page_title": "Tenacious D",
+            "page_id": "Tenacious_D",
+            "sentence_id": "7",
+            "source": "V1",
+            "candidate": null,
+            "evidence": "In 2001 , they released Tenacious D , their debut album featuring a full band ."
+          }
+        ]
+      }
+    },
+    {
+      "id": 164101,
+      "claim": "Annie is a movie.",
+      "gold_pairs": [
+        [
+          "Annie_-LRB-2014_film-RRB-",
+          "0"
+        ]
+      ],
+      "candidates": [
+        {
+          "text": "Annie",
+          "source": "subject_noun_chunk"
+        }
+      ],
+      "V1": {
+        "exact_gold_hits": [],
+        "gold_page_hits": []
+      },
+      "V2_2": {
+        "exact_gold_hits": [],
+        "gold_page_hits": []
+      },
+      "V2_2_1": {
+        "exact_gold_hits": [],
+        "gold_page_hits": []
+      }
+    },
+    {
+      "id": 165666,
+      "claim": "Tom Baker is from Georgia.",
+      "gold_pairs": [
+        [
+          "Tom_Baker_-LRB-English_actor-RRB-",
+          "0"
+        ]
+      ],
+      "candidates": [
+        {
+          "text": "Tom Baker",
+          "source": "subject_noun_chunk"
+        },
+        {
+          "text": "Georgia",
+          "source": "proper_noun_sequence"
+        }
+      ],
+      "V1": {
+        "exact_gold_hits": [],
+        "gold_page_hits": []
+      },
+      "V2_2": {
+        "exact_gold_hits": [],
+        "gold_page_hits": []
+      },
+      "V2_2_1": {
+        "exact_gold_hits": [],
+        "gold_page_hits": []
+      }
+    }
+  ]
+}

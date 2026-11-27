@@ -1,0 +1,83 @@
+{
+  "method": "BM25 rank of exact Gold sentence under V2.2 title and context query",
+  "gold_sentence_query_matches": 0,
+  "within_top_100": 0,
+  "beyond_top_100": 0,
+  "results": [
+    {
+      "claim_id": 5666,
+      "candidate": "One Flew",
+      "error": "unable to use function bm25 in the requested context"
+    },
+    {
+      "claim_id": 5666,
+      "candidate": "Flew",
+      "error": "unable to use function bm25 in the requested context"
+    },
+    {
+      "claim_id": 5666,
+      "candidate": "Nest",
+      "error": "unable to use function bm25 in the requested context"
+    },
+    {
+      "claim_id": 30259,
+      "candidate": "Life",
+      "error": "unable to use function bm25 in the requested context"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "Arizona",
+      "error": "unable to use function bm25 in the requested context"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "Arizona",
+      "error": "unable to use function bm25 in the requested context"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "Arizona",
+      "error": "unable to use function bm25 in the requested context"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "Arizona",
+      "error": "unable to use function bm25 in the requested context"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "Arizona",
+      "error": "unable to use function bm25 in the requested context"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "Arizona",
+      "error": "unable to use function bm25 in the requested context"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "Arizona",
+      "error": "unable to use function bm25 in the requested context"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "Arizona",
+      "error": "unable to use function bm25 in the requested context"
+    },
+    {
+      "claim_id": 96740,
+      "candidate": "Cleopatre",
+      "error": "unable to use function bm25 in the requested context"
+    },
+    {
+      "claim_id": 121472,
+      "candidate": "Golf",
+      "error": "unable to use function bm25 in the requested context"
+    },
+    {
+      "claim_id": 125385,
+      "candidate": "Cleopatre",
+      "error": "unable to use function bm25 in the requested context"
+    }
+  ]
+}

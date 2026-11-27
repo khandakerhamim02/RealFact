@@ -1,0 +1,1577 @@
+{
+  "summary": {
+    "verifiable_claims": 98,
+    "gold_hit_at_100": 66,
+    "gold_miss_at_100": 32,
+    "gold_hit_at_100_percent": 67.35
+  },
+  "results": [
+    {
+      "id": 204647,
+      "claim": "Rio's sequel was released on April 11, 2012.",
+      "gold_titles": [
+        "Rio_-LRB-2011_film-RRB-"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 103,
+      "candidate_queries": 3,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 61504,
+      "claim": "Yale University's alumni doesn't include heads of state.",
+      "gold_titles": [
+        "Yale_University"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Yale University",
+          "page_id": "Yale_University",
+          "score": -22.52535052699494,
+          "candidate": "Yale University"
+        }
+      ],
+      "retrieved_unique_pages": 19,
+      "candidate_queries": 2,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 152021,
+      "claim": "Penguin Books had zero impact on publishing in the 1930s.",
+      "gold_titles": [
+        "Penguin_Books"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Penguin Books",
+          "page_id": "Penguin_Books",
+          "score": -27.088282869400075,
+          "candidate": "Penguin Books"
+        }
+      ],
+      "retrieved_unique_pages": 4,
+      "candidate_queries": 1,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 212309,
+      "claim": "Mary-Kate Olsen and Ashley Olsen are also known as the Olsen twins.",
+      "gold_titles": [
+        "Mary-Kate_and_Ashley_Olsen"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Mary-Kate and Ashley Olsen",
+          "page_id": "Mary-Kate_and_Ashley_Olsen",
+          "score": -26.411535454886476,
+          "candidate": "Ashley Olsen"
+        }
+      ],
+      "retrieved_unique_pages": 116,
+      "candidate_queries": 5,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 25739,
+      "claim": "Jamie Lee Curtis' father is Tony Curtis.",
+      "gold_titles": [
+        "Jamie_Lee_Curtis"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Jamie Lee Curtis",
+          "page_id": "Jamie_Lee_Curtis",
+          "score": -26.950789475968435,
+          "candidate": "Jamie Lee Curtis"
+        }
+      ],
+      "retrieved_unique_pages": 7,
+      "candidate_queries": 3,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 5578,
+      "claim": "Australia (2008 film) production took place in Kununurra.",
+      "gold_titles": [
+        "Australia_-LRB-2008_film-RRB-"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 92,
+      "candidate_queries": 2,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 131625,
+      "claim": "Amancio Ortega owns a retail company.",
+      "gold_titles": [
+        "Amancio_Ortega"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Amancio Ortega",
+          "page_id": "Amancio_Ortega",
+          "score": -29.683162308557133,
+          "candidate": "Amancio Ortega"
+        }
+      ],
+      "retrieved_unique_pages": 1,
+      "candidate_queries": 1,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 184099,
+      "claim": "Ernest Medina played a role in a Vietnam War mass murder.",
+      "gold_titles": [
+        "Ernest_Medina",
+        "My_Lai_Massacre"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Ernest Medina",
+          "page_id": "Ernest_Medina",
+          "score": -27.67815507457495,
+          "candidate": "Ernest Medina"
+        }
+      ],
+      "retrieved_unique_pages": 56,
+      "candidate_queries": 2,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 135113,
+      "claim": "The Raven (2012 film) was released in the United States on April 27, 2012.",
+      "gold_titles": [
+        "The_Raven_-LRB-2012_film-RRB-"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 149,
+      "candidate_queries": 4,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 189874,
+      "claim": "Augutus Prew's mother was a clothing designer.",
+      "gold_titles": [
+        "Augustus_Prew"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 0,
+      "candidate_queries": 2,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 8550,
+      "claim": "The Mirny (sloop-of-war) was commanded by a person.",
+      "gold_titles": [
+        "Mirny_-LRB-sloop-of-war-RRB-"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Mirny -LRB-sloop-of-war-RRB-",
+          "page_id": "Mirny_-LRB-sloop-of-war-RRB-",
+          "score": -16.661354962986017,
+          "candidate": "Mirny"
+        }
+      ],
+      "retrieved_unique_pages": 13,
+      "candidate_queries": 2,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 143046,
+      "claim": "Henry Cavill played Superman.",
+      "gold_titles": [
+        "Henry_Cavill"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Henry Cavill",
+          "page_id": "Henry_Cavill",
+          "score": -27.393278260134853,
+          "candidate": "Henry Cavill"
+        }
+      ],
+      "retrieved_unique_pages": 57,
+      "candidate_queries": 2,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 103005,
+      "claim": "Wish Upon did not star Ryan Phillipe.",
+      "gold_titles": [
+        "Wish_Upon"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 44,
+      "candidate_queries": 2,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 200262,
+      "claim": "Quentin Tarantino's original screenplay was the basis for the film Natural Born Killers.",
+      "gold_titles": [
+        "Natural_Born_Killers"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Natural Born Killers",
+          "page_id": "Natural_Born_Killers",
+          "score": -26.435420990223815,
+          "candidate": "Natural Born Killers"
+        }
+      ],
+      "retrieved_unique_pages": 7,
+      "candidate_queries": 3,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 188646,
+      "claim": "Foot Locker's headquarters are in Mobile, Alabama.",
+      "gold_titles": [
+        "Foot_Locker"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Foot Locker",
+          "page_id": "Foot_Locker",
+          "score": -26.8906233369845,
+          "candidate": "Foot Locker"
+        }
+      ],
+      "retrieved_unique_pages": 117,
+      "candidate_queries": 4,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 145041,
+      "claim": "The House of the Spirits is about the life of a young lady named Clara during the military dictatorship in Algeria.",
+      "gold_titles": [
+        "The_House_of_the_Spirits_-LRB-film-RRB-"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 235,
+      "candidate_queries": 5,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 135459,
+      "claim": "Jarhead, a 2005 Grammy-winning R&B album, was produced by Sam Mendes.",
+      "gold_titles": [
+        "Jarhead_-LRB-film-RRB-"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Jarhead -LRB-film-RRB-",
+          "page_id": "Jarhead_-LRB-film-RRB-",
+          "score": -26.002307824457535,
+          "candidate": "Jarhead"
+        }
+      ],
+      "retrieved_unique_pages": 160,
+      "candidate_queries": 4,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 90981,
+      "claim": "Lucy Hale works in the entertainment industry.",
+      "gold_titles": [
+        "American_Idol",
+        "Lucy_Hale",
+        "Road_Between"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Lucy Hale",
+          "page_id": "Lucy_Hale",
+          "score": -28.881428719905646,
+          "candidate": "Lucy Hale"
+        }
+      ],
+      "retrieved_unique_pages": 1,
+      "candidate_queries": 1,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 24204,
+      "claim": "Pink is an actress.",
+      "gold_titles": [
+        "Pink_-LRB-singer-RRB-"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 0,
+      "candidate_queries": 0,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 50074,
+      "claim": "The Tenth Doctor travels alone in The End of Time.",
+      "gold_titles": [
+        "Tenth_Doctor"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 73,
+      "candidate_queries": 2,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 79208,
+      "claim": "Arizona is not a part of the United States.",
+      "gold_titles": [
+        "Alpine,_Arizona",
+        "Arizona",
+        "Contiguous_United_States",
+        "Four_Corners",
+        "Grand_Canyon",
+        "List_of_U.S._states_and_territories_by_area",
+        "Northern_Arizona",
+        "Phoenix,_Arizona",
+        "Southern_Arizona",
+        "U.S._state",
+        "Western_United_States"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 82,
+      "candidate_queries": 2,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 148755,
+      "claim": "Humphrey Bogart received an award nomination.",
+      "gold_titles": [
+        "Humphrey_Bogart"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Humphrey Bogart",
+          "page_id": "Humphrey_Bogart",
+          "score": -26.70216243021177,
+          "candidate": "Humphrey Bogart"
+        }
+      ],
+      "retrieved_unique_pages": 2,
+      "candidate_queries": 1,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 124862,
+      "claim": "How to Train Your Dragon 2 used old animation software.",
+      "gold_titles": [
+        "How_to_Train_Your_Dragon_2"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 59,
+      "candidate_queries": 1,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 20603,
+      "claim": "Yemen does not have an area of 203,850 square miles.",
+      "gold_titles": [
+        "Yemen"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 26,
+      "candidate_queries": 1,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 109831,
+      "claim": "Wolfgang Amadeus Mozart had at least two sons.",
+      "gold_titles": [
+        "Wolfgang_Amadeus_Mozart"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Wolfgang Amadeus Mozart",
+          "page_id": "Wolfgang_Amadeus_Mozart",
+          "score": -24.00016463926063,
+          "candidate": "Wolfgang Amadeus Mozart"
+        }
+      ],
+      "retrieved_unique_pages": 12,
+      "candidate_queries": 1,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 121645,
+      "claim": "Billboard Dad stars Ashley and Mary-Kate Olsen.",
+      "gold_titles": [
+        "Billboard_Dad"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Billboard Dad",
+          "page_id": "Billboard_Dad",
+          "score": -28.92039222643778,
+          "candidate": "Billboard Dad"
+        }
+      ],
+      "retrieved_unique_pages": 150,
+      "candidate_queries": 4,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 88301,
+      "claim": "The third James Bond film directed by John Glen is A View to a Kill.",
+      "gold_titles": [
+        "A_View_to_a_Kill"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 109,
+      "candidate_queries": 4,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 1076,
+      "claim": "James Jones missed the finals once.",
+      "gold_titles": [
+        "James_Jones_-LRB-basketball_player-RRB-",
+        "NBA_playoffs"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "James Jones -LRB-basketball player-RRB-",
+          "page_id": "James_Jones_-LRB-basketball_player-RRB-",
+          "score": -23.096159692387012,
+          "candidate": "James Jones"
+        }
+      ],
+      "retrieved_unique_pages": 26,
+      "candidate_queries": 1,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 168612,
+      "claim": "The Thin Red Line (1998 film) features a performance by Sean Penn.",
+      "gold_titles": [
+        "The_Thin_Red_Line_-LRB-1998_film-RRB-"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "The Thin Red Line -LRB-1998 film-RRB-",
+          "page_id": "The_Thin_Red_Line_-LRB-1998_film-RRB-",
+          "score": -23.526672541136815,
+          "candidate": "The Thin Red Line"
+        }
+      ],
+      "retrieved_unique_pages": 9,
+      "candidate_queries": 3,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 218471,
+      "claim": "The Hanford Site contributes to the LIGO Hanford Observatory.",
+      "gold_titles": [
+        "Hanford_Site"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Hanford Site",
+          "page_id": "Hanford_Site",
+          "score": -26.039720733834937,
+          "candidate": "Hanford Site"
+        }
+      ],
+      "retrieved_unique_pages": 1,
+      "candidate_queries": 3,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 211848,
+      "claim": "See.SZA.Run only incorporates archaic urban genres.",
+      "gold_titles": [
+        "See.SZA.Run"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 0,
+      "candidate_queries": 0,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 108352,
+      "claim": "Nate Diaz declined to ever compete in World Extreme Cagefighting.",
+      "gold_titles": [
+        "Nate_Diaz"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Nate Diaz",
+          "page_id": "Nate_Diaz",
+          "score": -28.980774852333948,
+          "candidate": "Nate Diaz"
+        }
+      ],
+      "retrieved_unique_pages": 4,
+      "candidate_queries": 2,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 16025,
+      "claim": "Duane Chapman's full name is not Duane Lee \"Dog\" Chapman I.",
+      "gold_titles": [
+        "Duane_Chapman"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Duane Chapman",
+          "page_id": "Duane_Chapman",
+          "score": -27.937057150578216,
+          "candidate": "Duane Chapman"
+        }
+      ],
+      "retrieved_unique_pages": 46,
+      "candidate_queries": 5,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 200034,
+      "claim": "Boxing Helena received critical praise from American critics.",
+      "gold_titles": [
+        "Boxing_Helena"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Boxing Helena",
+          "page_id": "Boxing_Helena",
+          "score": -28.07941834796541,
+          "candidate": "Boxing Helena"
+        }
+      ],
+      "retrieved_unique_pages": 55,
+      "candidate_queries": 2,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 225277,
+      "claim": "Brian De Palma directs television but has yet to direct film.",
+      "gold_titles": [
+        "Brian_De_Palma"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Brian De Palma",
+          "page_id": "Brian_De_Palma",
+          "score": -29.05180789035111,
+          "candidate": "Brian De Palma"
+        }
+      ],
+      "retrieved_unique_pages": 1,
+      "candidate_queries": 1,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 165666,
+      "claim": "Tom Baker is from Georgia.",
+      "gold_titles": [
+        "Tom_Baker_-LRB-English_actor-RRB-"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Tom Baker -LRB-English actor-RRB-",
+          "page_id": "Tom_Baker_-LRB-English_actor-RRB-",
+          "score": -23.825393841608083,
+          "candidate": "Tom Baker"
+        }
+      ],
+      "retrieved_unique_pages": 55,
+      "candidate_queries": 2,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 22441,
+      "claim": "Richard Kuklinski committed crimes.",
+      "gold_titles": [
+        "Richard_Kuklinski"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Richard Kuklinski",
+          "page_id": "Richard_Kuklinski",
+          "score": -27.2866886217633,
+          "candidate": "Richard Kuklinski"
+        }
+      ],
+      "retrieved_unique_pages": 1,
+      "candidate_queries": 1,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 161570,
+      "claim": "Baz Luhrmann's film Australia is an epic historical romantic drama from 2001.",
+      "gold_titles": [
+        "Baz_Luhrmann"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Baz Luhrmann",
+          "page_id": "Baz_Luhrmann",
+          "score": -27.023255918837556,
+          "candidate": "Baz Luhrmann"
+        }
+      ],
+      "retrieved_unique_pages": 93,
+      "candidate_queries": 3,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 146288,
+      "claim": "Ekta Kapoor directed Kumkum Bhagya.",
+      "gold_titles": [
+        "Ekta_Kapoor",
+        "Kumkum_Bhagya"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Ekta Kapoor",
+          "page_id": "Ekta_Kapoor",
+          "score": -27.448220536007234,
+          "candidate": "Ekta Kapoor"
+        },
+        {
+          "page_title": "Kumkum Bhagya",
+          "page_id": "Kumkum_Bhagya",
+          "score": -28.269531620492,
+          "candidate": "Kumkum Bhagya"
+        }
+      ],
+      "retrieved_unique_pages": 2,
+      "candidate_queries": 2,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 180578,
+      "claim": "Swordfish (film) is a film that is about a type of person.",
+      "gold_titles": [
+        "Security_hacker",
+        "Swordfish_-LRB-film-RRB-"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Swordfish -LRB-film-RRB-",
+          "page_id": "Swordfish_-LRB-film-RRB-",
+          "score": -22.882215256600208,
+          "candidate": "Swordfish"
+        }
+      ],
+      "retrieved_unique_pages": 95,
+      "candidate_queries": 2,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 27564,
+      "claim": "The Dark Tower has remained unadapted to film.",
+      "gold_titles": [
+        "The_Dark_Tower_-LRB-2017_film-RRB-"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "The Dark Tower -LRB-2017 film-RRB-",
+          "page_id": "The_Dark_Tower_-LRB-2017_film-RRB-",
+          "score": -21.307186151781693,
+          "candidate": "The Dark Tower"
+        }
+      ],
+      "retrieved_unique_pages": 30,
+      "candidate_queries": 2,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 164101,
+      "claim": "Annie is a movie.",
+      "gold_titles": [
+        "Annie_-LRB-2014_film-RRB-"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 28,
+      "candidate_queries": 1,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 179105,
+      "claim": "Fritz Lang directed the film The Good German.",
+      "gold_titles": [
+        "The_Good_German"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 62,
+      "candidate_queries": 2,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 16996,
+      "claim": "Solanum contains the horse nettles.",
+      "gold_titles": [
+        "Solanum"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 12,
+      "candidate_queries": 1,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 46059,
+      "claim": "An exampled of a folk hero was Bhagat Singh.",
+      "gold_titles": [
+        "Bhagat_Singh"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Bhagat Singh",
+          "page_id": "Bhagat_Singh",
+          "score": -23.930869813500742,
+          "candidate": "Bhagat Singh"
+        }
+      ],
+      "retrieved_unique_pages": 12,
+      "candidate_queries": 1,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 54915,
+      "claim": "The Airbus A380 entered commercial service on October 25, 2017.",
+      "gold_titles": [
+        "Airbus_A380"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 67,
+      "candidate_queries": 3,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 121472,
+      "claim": "Golf is played in a place.",
+      "gold_titles": [
+        "Golf"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 55,
+      "candidate_queries": 1,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 26839,
+      "claim": "Hedda Gabler's world premiere took place at the Battle of Hastings.",
+      "gold_titles": [
+        "Hedda_Gabler"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Hedda Gabler",
+          "page_id": "Hedda_Gabler",
+          "score": -24.646131626459006,
+          "candidate": "Hedda Gabler"
+        }
+      ],
+      "retrieved_unique_pages": 101,
+      "candidate_queries": 4,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 72194,
+      "claim": "Mellila is a city.",
+      "gold_titles": [
+        "Melilla"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 2,
+      "candidate_queries": 1,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 96740,
+      "claim": "Cleopatre is rarely one of three operas.",
+      "gold_titles": [
+        "Cléopâtre"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 7,
+      "candidate_queries": 1,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 142717,
+      "claim": "A person who was born in August discovered Uranium-235.",
+      "gold_titles": [
+        "Arthur_Jeffrey_Dempster",
+        "Uranium-235"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 128,
+      "candidate_queries": 3,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 72090,
+      "claim": "Rick Ross had nothing to do with the creation of Hood Billionaire.",
+      "gold_titles": [
+        "Rick_Ross"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Rick Ross",
+          "page_id": "Rick_Ross",
+          "score": -23.933718095579355,
+          "candidate": "Rick Ross"
+        }
+      ],
+      "retrieved_unique_pages": 14,
+      "candidate_queries": 2,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 7639,
+      "claim": "A part of Saw (franchise) is Saw II.",
+      "gold_titles": [
+        "Saw_-LRB-franchise-RRB-",
+        "Saw_II"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Saw -LRB-franchise-RRB-",
+          "page_id": "Saw_-LRB-franchise-RRB-",
+          "score": -18.261272016025565,
+          "candidate": "Saw"
+        }
+      ],
+      "retrieved_unique_pages": 140,
+      "candidate_queries": 3,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 60008,
+      "claim": "\"Artist of the Year\" was a name given to Danny Brown by Metro Times.",
+      "gold_titles": [
+        "Danny_Brown"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Danny Brown",
+          "page_id": "Danny_Brown",
+          "score": -25.355574346451473,
+          "candidate": "Danny Brown"
+        }
+      ],
+      "retrieved_unique_pages": 103,
+      "candidate_queries": 4,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 30259,
+      "claim": "Life is only applicable to inanimate objects.",
+      "gold_titles": [
+        "Life"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 60,
+      "candidate_queries": 1,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 174604,
+      "claim": "Artpop had first-week sales of about 500,000 copies.",
+      "gold_titles": [
+        "Artpop"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Artpop",
+          "page_id": "Artpop",
+          "score": -24.646131626459006,
+          "candidate": "Artpop"
+        }
+      ],
+      "retrieved_unique_pages": 3,
+      "candidate_queries": 1,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 188136,
+      "claim": "Stephen Moyer worked with Ron Perlman.",
+      "gold_titles": [
+        "Stephen_Moyer"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Stephen Moyer",
+          "page_id": "Stephen_Moyer",
+          "score": -26.773907122413032,
+          "candidate": "Stephen Moyer"
+        }
+      ],
+      "retrieved_unique_pages": 2,
+      "candidate_queries": 2,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 162035,
+      "claim": "Benjamin Walker (actor) is a thespian.",
+      "gold_titles": [
+        "Benjamin_Walker_-LRB-actor-RRB-"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Benjamin Walker -LRB-actor-RRB-",
+          "page_id": "Benjamin_Walker_-LRB-actor-RRB-",
+          "score": -24.290152663152323,
+          "candidate": "Benjamin Walker"
+        }
+      ],
+      "retrieved_unique_pages": 4,
+      "candidate_queries": 1,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 93173,
+      "claim": "The Fame was released in February 2016.",
+      "gold_titles": [
+        "The_Fame"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "The Fame",
+          "page_id": "The_Fame",
+          "score": -24.919159358792154,
+          "candidate": "The Fame"
+        }
+      ],
+      "retrieved_unique_pages": 87,
+      "candidate_queries": 3,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 102789,
+      "claim": "The Burj Khalifa contains 65 escalators.",
+      "gold_titles": [
+        "Burj_Khalifa"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Burj Khalifa",
+          "page_id": "Burj_Khalifa",
+          "score": -26.808289035716403,
+          "candidate": "Burj Khalifa"
+        }
+      ],
+      "retrieved_unique_pages": 3,
+      "candidate_queries": 2,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 187785,
+      "claim": "The Sterile Cuckoo was adapted from a commercial.",
+      "gold_titles": [
+        "The_Sterile_Cuckoo"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "The Sterile Cuckoo",
+          "page_id": "The_Sterile_Cuckoo",
+          "score": -27.083771920690356,
+          "candidate": "The Sterile Cuckoo"
+        }
+      ],
+      "retrieved_unique_pages": 2,
+      "candidate_queries": 2,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 143803,
+      "claim": "Diana, Princess of Wales became known as Lady Diana Thatcher.",
+      "gold_titles": [
+        "Diana,_Princess_of_Wales"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 143,
+      "candidate_queries": 4,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 220205,
+      "claim": "Raabta (song) is a romantic Hindi song from a movie.",
+      "gold_titles": [
+        "Raabta_-LRB-song-RRB-"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Raabta -LRB-song-RRB-",
+          "page_id": "Raabta_-LRB-song-RRB-",
+          "score": -26.169058756708278,
+          "candidate": "Raabta"
+        }
+      ],
+      "retrieved_unique_pages": 38,
+      "candidate_queries": 2,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 141189,
+      "claim": "Tenacious D ended in 1987.",
+      "gold_titles": [
+        "Tenacious_D"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Tenacious D",
+          "page_id": "Tenacious_D",
+          "score": -23.612404892062024,
+          "candidate": "Tenacious D"
+        }
+      ],
+      "retrieved_unique_pages": 11,
+      "candidate_queries": 1,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 125385,
+      "claim": "Cleopatre is one of three corpses.",
+      "gold_titles": [
+        "Cléopâtre"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 7,
+      "candidate_queries": 1,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 47357,
+      "claim": "Margaret Thatcher implemented policies.",
+      "gold_titles": [
+        "Margaret_Thatcher"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Margaret Thatcher",
+          "page_id": "Margaret_Thatcher",
+          "score": -24.08316245058716,
+          "candidate": "Margaret Thatcher"
+        }
+      ],
+      "retrieved_unique_pages": 15,
+      "candidate_queries": 1,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 158912,
+      "claim": "Unison (Celine Dion album) was originally released by a Russian record label.",
+      "gold_titles": [
+        "Columbia_Records",
+        "Unison_-LRB-Celine_Dion_album-RRB-"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Unison -LRB-Celine Dion album-RRB-",
+          "page_id": "Unison_-LRB-Celine_Dion_album-RRB-",
+          "score": -22.271196950106777,
+          "candidate": "Unison"
+        }
+      ],
+      "retrieved_unique_pages": 59,
+      "candidate_queries": 2,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 116870,
+      "claim": "A River Runs Through It has been nominated for an Oscar.",
+      "gold_titles": [
+        "A_River_Runs_Through_It_-LRB-film-RRB-"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "A River Runs Through It -LRB-film-RRB-",
+          "page_id": "A_River_Runs_Through_It_-LRB-film-RRB-",
+          "score": -25.762580159452654,
+          "candidate": "A River Runs"
+        }
+      ],
+      "retrieved_unique_pages": 64,
+      "candidate_queries": 3,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 203156,
+      "claim": "Polynesian languages include Tahitian.",
+      "gold_titles": [
+        "Polynesian_languages"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Polynesian languages",
+          "page_id": "Polynesian_languages",
+          "score": -25.70046983655135,
+          "candidate": "Polynesian languages"
+        }
+      ],
+      "retrieved_unique_pages": 25,
+      "candidate_queries": 2,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 53998,
+      "claim": "The Visigoths converted from Arianism to Nicene Christianity in 589 under Reccared I.",
+      "gold_titles": [
+        "Visigoths"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 4,
+      "candidate_queries": 4,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 20782,
+      "claim": "John S. McCain Jr. graduated from the U.S. Naval Academy.",
+      "gold_titles": [
+        "John_S._McCain_Jr."
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "John S. McCain Jr.",
+          "page_id": "John_S._McCain_Jr.",
+          "score": -27.448220536007234,
+          "candidate": "John S. McCain Jr."
+        }
+      ],
+      "retrieved_unique_pages": 2,
+      "candidate_queries": 2,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 187564,
+      "claim": "Dan Brown wrote a 2003 bestselling novel.",
+      "gold_titles": [
+        "Dan_Brown"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Dan Brown",
+          "page_id": "Dan_Brown",
+          "score": -25.319485372386744,
+          "candidate": "Dan Brown"
+        }
+      ],
+      "retrieved_unique_pages": 3,
+      "candidate_queries": 1,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 175742,
+      "claim": "The Cry of the Owl is based on a song.",
+      "gold_titles": [
+        "The_Cry_of_the_Owl_-LRB-2009_film-RRB-"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "The Cry of the Owl -LRB-2009 film-RRB-",
+          "page_id": "The_Cry_of_the_Owl_-LRB-2009_film-RRB-",
+          "score": -21.010641253252373,
+          "candidate": "The Cry"
+        }
+      ],
+      "retrieved_unique_pages": 111,
+      "candidate_queries": 3,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 131250,
+      "claim": "Johann Wolfgang von Goethe failed to publish Hermann and Dorothea.",
+      "gold_titles": [
+        "Johann_Wolfgang_von_Goethe"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Johann Wolfgang von Goethe",
+          "page_id": "Johann_Wolfgang_von_Goethe",
+          "score": -23.399140933886375,
+          "candidate": "Johann Wolfgang von Goethe"
+        }
+      ],
+      "retrieved_unique_pages": 101,
+      "candidate_queries": 3,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 34924,
+      "claim": "Kenny Chesney's full name is Kenny Clark Chesney.",
+      "gold_titles": [
+        "Kenny_Chesney"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Kenny Chesney",
+          "page_id": "Kenny_Chesney",
+          "score": -24.25720501311702,
+          "candidate": "Kenny Chesney"
+        }
+      ],
+      "retrieved_unique_pages": 18,
+      "candidate_queries": 3,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 80338,
+      "claim": "David Packouz refused to ever be an arms dealer.",
+      "gold_titles": [
+        "David_Packouz"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "David Packouz",
+          "page_id": "David_Packouz",
+          "score": -26.729222722041193,
+          "candidate": "David Packouz"
+        }
+      ],
+      "retrieved_unique_pages": 1,
+      "candidate_queries": 1,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 122692,
+      "claim": "The Residenztheater is where Hedda Gabler's world premiere took place.",
+      "gold_titles": [
+        "Hedda_Gabler"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Hedda Gabler",
+          "page_id": "Hedda_Gabler",
+          "score": -24.646131626459006,
+          "candidate": "Hedda Gabler"
+        }
+      ],
+      "retrieved_unique_pages": 7,
+      "candidate_queries": 4,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 31904,
+      "claim": "Sebastian Vettel works for Red Bull as a race car driver.",
+      "gold_titles": [
+        "Sebastian_Vettel"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Sebastian Vettel",
+          "page_id": "Sebastian_Vettel",
+          "score": -26.51284603089281,
+          "candidate": "Sebastian Vettel"
+        }
+      ],
+      "retrieved_unique_pages": 51,
+      "candidate_queries": 2,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 24595,
+      "claim": "One Dance reached number one in the Netherlands.",
+      "gold_titles": [
+        "One_Dance"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "One Dance",
+          "page_id": "One_Dance",
+          "score": -21.247926187572055,
+          "candidate": "One Dance"
+        }
+      ],
+      "retrieved_unique_pages": 174,
+      "candidate_queries": 3,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 104808,
+      "claim": "Heroes has had 7 seasons.",
+      "gold_titles": [
+        "Heroes_-LRB-TV_series-RRB-"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 47,
+      "candidate_queries": 1,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 119253,
+      "claim": "Robert Palmer (writer) has yet to write anything.",
+      "gold_titles": [
+        "Robert_Palmer_-LRB-writer-RRB-"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Robert Palmer -LRB-writer-RRB-",
+          "page_id": "Robert_Palmer_-LRB-writer-RRB-",
+          "score": -21.09035420483786,
+          "candidate": "Robert Palmer"
+        }
+      ],
+      "retrieved_unique_pages": 24,
+      "candidate_queries": 1,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 31905,
+      "claim": "Lost lasted from September 22, 2004 to May 23, 2010.",
+      "gold_titles": [
+        "Lost_-LRB-TV_series-RRB-"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 161,
+      "candidate_queries": 3,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 204650,
+      "claim": "Rio's sequel is only called Tiny Mike.",
+      "gold_titles": [
+        "Rio_-LRB-2011_film-RRB-"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 49,
+      "candidate_queries": 3,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 28324,
+      "claim": "Muscarinic acetylcholine receptors are actylcholine receptors.",
+      "gold_titles": [
+        "Muscarinic_acetylcholine_receptor"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 0,
+      "candidate_queries": 1,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 177974,
+      "claim": "In some cultures, money is given away instead of candy when Trick-or-Treating.",
+      "gold_titles": [
+        "Trick-or-treating"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Trick-or-treating",
+          "page_id": "Trick-or-treating",
+          "score": -24.88442942323306,
+          "candidate": "Treating"
+        }
+      ],
+      "retrieved_unique_pages": 61,
+      "candidate_queries": 2,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 152955,
+      "claim": "I Want to Know What Love Is is a single.",
+      "gold_titles": [
+        "I_Want_to_Know_What_Love_Is"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 104,
+      "candidate_queries": 2,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 36308,
+      "claim": "Marco Polo left a chronicle.",
+      "gold_titles": [
+        "Marco_Polo"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Marco Polo",
+          "page_id": "Marco_Polo",
+          "score": -22.412080620153738,
+          "candidate": "Marco Polo"
+        }
+      ],
+      "retrieved_unique_pages": 39,
+      "candidate_queries": 1,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 42187,
+      "claim": "The horse has grown in size as it evolved.",
+      "gold_titles": [
+        "Horse"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 84,
+      "candidate_queries": 2,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 52559,
+      "claim": "The genre of Colombiana is action.",
+      "gold_titles": [
+        "Colombiana"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Colombiana",
+          "page_id": "Colombiana",
+          "score": -22.742494498222772,
+          "candidate": "Colombiana"
+        }
+      ],
+      "retrieved_unique_pages": 45,
+      "candidate_queries": 2,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 187571,
+      "claim": "Dan Brown published a 2003 bestselling novel.",
+      "gold_titles": [
+        "Dan_Brown"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Dan Brown",
+          "page_id": "Dan_Brown",
+          "score": -25.319485372386744,
+          "candidate": "Dan Brown"
+        }
+      ],
+      "retrieved_unique_pages": 3,
+      "candidate_queries": 1,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 1916,
+      "claim": "Anna Nicole Smith had a modelling career.",
+      "gold_titles": [
+        "Anna_Nicole_Smith"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Anna Nicole Smith",
+          "page_id": "Anna_Nicole_Smith",
+          "score": -26.620517682248924,
+          "candidate": "Anna Nicole Smith"
+        }
+      ],
+      "retrieved_unique_pages": 2,
+      "candidate_queries": 1,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 111976,
+      "claim": "Yvonne Strahovski worked on an ABC show.",
+      "gold_titles": [
+        "The_Astronaut_Wives_Club",
+        "Yvonne_Strahovski"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Yvonne Strahovski",
+          "page_id": "Yvonne_Strahovski",
+          "score": -26.949998926759296,
+          "candidate": "Yvonne Strahovski"
+        }
+      ],
+      "retrieved_unique_pages": 50,
+      "candidate_queries": 2,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 5666,
+      "claim": "One Flew Over the Cuckoo's Nest won an Academy Award.",
+      "gold_titles": [
+        "One_Flew_Over_the_Cuckoo's_Nest_-LRB-film-RRB-"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "One Flew Over the Cuckoo's Nest -LRB-film-RRB-",
+          "page_id": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-film-RRB-",
+          "score": -24.229138137945927,
+          "candidate": "One Flew"
+        }
+      ],
+      "retrieved_unique_pages": 112,
+      "candidate_queries": 4,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 140067,
+      "claim": "South Island lacks 23 percent of New Zealand's million inhabitants.",
+      "gold_titles": [
+        "South_Island"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "South Island",
+          "page_id": "South_Island",
+          "score": -22.793693294746877,
+          "candidate": "South Island"
+        }
+      ],
+      "retrieved_unique_pages": 51,
+      "candidate_queries": 2,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 80075,
+      "claim": "The Columbia River undergoes drainage.",
+      "gold_titles": [
+        "Columbia_River",
+        "Drainage_basin"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Columbia River",
+          "page_id": "Columbia_River",
+          "score": -21.09156090944462,
+          "candidate": "Columbia River"
+        }
+      ],
+      "retrieved_unique_pages": 22,
+      "candidate_queries": 2,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 73269,
+      "claim": "The SpongeBob SquarePants Movie stars a dog.",
+      "gold_titles": [
+        "The_SpongeBob_SquarePants_Movie"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "The SpongeBob SquarePants Movie",
+          "page_id": "The_SpongeBob_SquarePants_Movie",
+          "score": -24.969412472590303,
+          "candidate": "The SpongeBob SquarePants Movie"
+        }
+      ],
+      "retrieved_unique_pages": 3,
+      "candidate_queries": 2,
+      "gold_hit_at_100": true
+    },
+    {
+      "id": 110221,
+      "claim": "Knowledge and research in multiple fields is incorporated with Speech recognition.",
+      "gold_titles": [
+        "Speech_recognition"
+      ],
+      "matched_gold_pages": [],
+      "retrieved_unique_pages": 66,
+      "candidate_queries": 2,
+      "gold_hit_at_100": false
+    },
+    {
+      "id": 28013,
+      "claim": "Noel Fisher acted in Shameless.",
+      "gold_titles": [
+        "Noel_Fisher"
+      ],
+      "matched_gold_pages": [
+        {
+          "page_title": "Noel Fisher",
+          "page_id": "Noel_Fisher",
+          "score": -27.46022720762836,
+          "candidate": "Noel Fisher"
+        }
+      ],
+      "retrieved_unique_pages": 34,
+      "candidate_queries": 2,
+      "gold_hit_at_100": true
+    }
+  ]
+}

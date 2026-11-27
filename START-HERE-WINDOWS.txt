@@ -1,0 +1,29 @@
+TRUTHGARD — WINDOWS QUICK START
+
+Extract the ZIP to a folder, e.g. C:\Projects\TruthGard.
+
+1) Python service (PowerShell window 1):
+cd C:\Projects\TruthGard\python_service
+py -3.11 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+Copy-Item .env.example .env
+Edit .env and set your existing Wikipedia BM25 SQLite DB path.
+uvicorn app:app --host 127.0.0.1 --port 8001
+
+2) Node backend (PowerShell window 2):
+cd C:\Projects\TruthGard\backend
+npm install
+Copy-Item .env.example .env
+Edit backend\.env locally; add OPENROUTER_API_KEY.
+npm run dev
+
+3) React frontend (PowerShell window 3):
+cd C:\Projects\TruthGard\frontend
+npm install
+Copy-Item .env.example .env
+npm run dev
+
+Open the Vite URL printed in terminal (usually http://localhost:5173).
+Do not send your API key in chat. Do not commit .env.
+Test one claim first. Check backend\usage.json for estimated usage.

@@ -1,0 +1,551 @@
+{
+  "method": "Exact Gold sentence component diagnosis",
+  "failed_tests_checked": 54,
+  "reason_counts": {
+    "TITLE_PHRASE_MISMATCH": 29,
+    "BOTH_COMPONENTS_MISMATCH": 5,
+    "CONTEXT_TERM_MISMATCH": 20
+  },
+  "results": [
+    {
+      "claim_id": 5666,
+      "candidate": "Academy Award",
+      "gold_title": "One Flew Over the Cuckoo's Nest (film)",
+      "gold_sentence_id": "5",
+      "title_match": false,
+      "context_match": true,
+      "combined_match": false,
+      "reason": "TITLE_PHRASE_MISMATCH"
+    },
+    {
+      "claim_id": 42187,
+      "candidate": "The horse",
+      "gold_title": "Horse",
+      "gold_sentence_id": "2",
+      "title_match": false,
+      "context_match": true,
+      "combined_match": false,
+      "reason": "TITLE_PHRASE_MISMATCH"
+    },
+    {
+      "claim_id": 72194,
+      "candidate": "Mellila",
+      "gold_title": "Melilla",
+      "gold_sentence_id": "0",
+      "title_match": false,
+      "context_match": true,
+      "combined_match": false,
+      "reason": "TITLE_PHRASE_MISMATCH"
+    },
+    {
+      "claim_id": 72194,
+      "candidate": "Mellila",
+      "gold_title": "Melilla",
+      "gold_sentence_id": "1",
+      "title_match": false,
+      "context_match": false,
+      "combined_match": false,
+      "reason": "BOTH_COMPONENTS_MISMATCH"
+    },
+    {
+      "claim_id": 73269,
+      "candidate": "The SpongeBob SquarePants Movie",
+      "gold_title": "The SpongeBob SquarePants Movie",
+      "gold_sentence_id": "1",
+      "title_match": true,
+      "context_match": false,
+      "combined_match": false,
+      "reason": "CONTEXT_TERM_MISMATCH"
+    },
+    {
+      "claim_id": 73269,
+      "candidate": "SpongeBob SquarePants Movie",
+      "gold_title": "The SpongeBob SquarePants Movie",
+      "gold_sentence_id": "1",
+      "title_match": true,
+      "context_match": false,
+      "combined_match": false,
+      "reason": "CONTEXT_TERM_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "United States",
+      "gold_title": "Arizona",
+      "gold_sentence_id": "0",
+      "title_match": false,
+      "context_match": true,
+      "combined_match": false,
+      "reason": "TITLE_PHRASE_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "United States",
+      "gold_title": "Arizona",
+      "gold_sentence_id": "1",
+      "title_match": false,
+      "context_match": true,
+      "combined_match": false,
+      "reason": "TITLE_PHRASE_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "Arizona",
+      "gold_title": "Arizona",
+      "gold_sentence_id": "15",
+      "title_match": true,
+      "context_match": false,
+      "combined_match": false,
+      "reason": "CONTEXT_TERM_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "United States",
+      "gold_title": "Arizona",
+      "gold_sentence_id": "15",
+      "title_match": false,
+      "context_match": true,
+      "combined_match": false,
+      "reason": "TITLE_PHRASE_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "Arizona",
+      "gold_title": "Arizona",
+      "gold_sentence_id": "16",
+      "title_match": true,
+      "context_match": false,
+      "combined_match": false,
+      "reason": "CONTEXT_TERM_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "United States",
+      "gold_title": "Arizona",
+      "gold_sentence_id": "16",
+      "title_match": false,
+      "context_match": true,
+      "combined_match": false,
+      "reason": "TITLE_PHRASE_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "Arizona",
+      "gold_title": "Arizona",
+      "gold_sentence_id": "17",
+      "title_match": true,
+      "context_match": false,
+      "combined_match": false,
+      "reason": "CONTEXT_TERM_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "United States",
+      "gold_title": "Arizona",
+      "gold_sentence_id": "17",
+      "title_match": false,
+      "context_match": true,
+      "combined_match": false,
+      "reason": "TITLE_PHRASE_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "Arizona",
+      "gold_title": "Arizona",
+      "gold_sentence_id": "18",
+      "title_match": true,
+      "context_match": false,
+      "combined_match": false,
+      "reason": "CONTEXT_TERM_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "United States",
+      "gold_title": "Arizona",
+      "gold_sentence_id": "18",
+      "title_match": false,
+      "context_match": true,
+      "combined_match": false,
+      "reason": "TITLE_PHRASE_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "United States",
+      "gold_title": "Arizona",
+      "gold_sentence_id": "2",
+      "title_match": false,
+      "context_match": true,
+      "combined_match": false,
+      "reason": "TITLE_PHRASE_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "United States",
+      "gold_title": "Arizona",
+      "gold_sentence_id": "21",
+      "title_match": false,
+      "context_match": true,
+      "combined_match": false,
+      "reason": "TITLE_PHRASE_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "Arizona",
+      "gold_title": "Arizona",
+      "gold_sentence_id": "22",
+      "title_match": true,
+      "context_match": false,
+      "combined_match": false,
+      "reason": "CONTEXT_TERM_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "United States",
+      "gold_title": "Arizona",
+      "gold_sentence_id": "22",
+      "title_match": false,
+      "context_match": true,
+      "combined_match": false,
+      "reason": "TITLE_PHRASE_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "Arizona",
+      "gold_title": "Arizona",
+      "gold_sentence_id": "3",
+      "title_match": true,
+      "context_match": false,
+      "combined_match": false,
+      "reason": "CONTEXT_TERM_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "United States",
+      "gold_title": "Arizona",
+      "gold_sentence_id": "3",
+      "title_match": false,
+      "context_match": true,
+      "combined_match": false,
+      "reason": "TITLE_PHRASE_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "United States",
+      "gold_title": "Arizona",
+      "gold_sentence_id": "4",
+      "title_match": false,
+      "context_match": true,
+      "combined_match": false,
+      "reason": "TITLE_PHRASE_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "United States",
+      "gold_title": "Arizona",
+      "gold_sentence_id": "9",
+      "title_match": false,
+      "context_match": true,
+      "combined_match": false,
+      "reason": "TITLE_PHRASE_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "Arizona",
+      "gold_title": "Western United States",
+      "gold_sentence_id": "0",
+      "title_match": false,
+      "context_match": true,
+      "combined_match": false,
+      "reason": "TITLE_PHRASE_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "United States",
+      "gold_title": "Western United States",
+      "gold_sentence_id": "0",
+      "title_match": true,
+      "context_match": false,
+      "combined_match": false,
+      "reason": "CONTEXT_TERM_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "Arizona",
+      "gold_title": "List of U.S. states and territories by area",
+      "gold_sentence_id": "0",
+      "title_match": false,
+      "context_match": true,
+      "combined_match": false,
+      "reason": "TITLE_PHRASE_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "United States",
+      "gold_title": "List of U.S. states and territories by area",
+      "gold_sentence_id": "0",
+      "title_match": false,
+      "context_match": false,
+      "combined_match": false,
+      "reason": "BOTH_COMPONENTS_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "Arizona",
+      "gold_title": "Phoenix, Arizona",
+      "gold_sentence_id": "0",
+      "title_match": true,
+      "context_match": false,
+      "combined_match": false,
+      "reason": "CONTEXT_TERM_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "United States",
+      "gold_title": "Phoenix, Arizona",
+      "gold_sentence_id": "0",
+      "title_match": false,
+      "context_match": true,
+      "combined_match": false,
+      "reason": "TITLE_PHRASE_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "Arizona",
+      "gold_title": "Four Corners",
+      "gold_sentence_id": "0",
+      "title_match": false,
+      "context_match": true,
+      "combined_match": false,
+      "reason": "TITLE_PHRASE_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "United States",
+      "gold_title": "Four Corners",
+      "gold_sentence_id": "0",
+      "title_match": false,
+      "context_match": true,
+      "combined_match": false,
+      "reason": "TITLE_PHRASE_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "Arizona",
+      "gold_title": "Contiguous United States",
+      "gold_sentence_id": "0",
+      "title_match": false,
+      "context_match": true,
+      "combined_match": false,
+      "reason": "TITLE_PHRASE_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "United States",
+      "gold_title": "Contiguous United States",
+      "gold_sentence_id": "0",
+      "title_match": true,
+      "context_match": false,
+      "combined_match": false,
+      "reason": "CONTEXT_TERM_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "United States",
+      "gold_title": "Southern Arizona",
+      "gold_sentence_id": "0",
+      "title_match": false,
+      "context_match": true,
+      "combined_match": false,
+      "reason": "TITLE_PHRASE_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "Arizona",
+      "gold_title": "Northern Arizona",
+      "gold_sentence_id": "0",
+      "title_match": true,
+      "context_match": false,
+      "combined_match": false,
+      "reason": "CONTEXT_TERM_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "United States",
+      "gold_title": "Northern Arizona",
+      "gold_sentence_id": "0",
+      "title_match": false,
+      "context_match": true,
+      "combined_match": false,
+      "reason": "TITLE_PHRASE_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "United States",
+      "gold_title": "Alpine, Arizona",
+      "gold_sentence_id": "0",
+      "title_match": false,
+      "context_match": true,
+      "combined_match": false,
+      "reason": "TITLE_PHRASE_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "Arizona",
+      "gold_title": "Grand Canyon",
+      "gold_sentence_id": "0",
+      "title_match": false,
+      "context_match": false,
+      "combined_match": false,
+      "reason": "BOTH_COMPONENTS_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "United States",
+      "gold_title": "Grand Canyon",
+      "gold_sentence_id": "0",
+      "title_match": false,
+      "context_match": true,
+      "combined_match": false,
+      "reason": "TITLE_PHRASE_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "Arizona",
+      "gold_title": "U.S. state",
+      "gold_sentence_id": "0",
+      "title_match": false,
+      "context_match": true,
+      "combined_match": false,
+      "reason": "TITLE_PHRASE_MISMATCH"
+    },
+    {
+      "claim_id": 79208,
+      "candidate": "United States",
+      "gold_title": "U.S. state",
+      "gold_sentence_id": "0",
+      "title_match": false,
+      "context_match": false,
+      "combined_match": false,
+      "reason": "BOTH_COMPONENTS_MISMATCH"
+    },
+    {
+      "claim_id": 111976,
+      "candidate": "Yvonne Strahovski",
+      "gold_title": "Yvonne Strahovski",
+      "gold_sentence_id": "4",
+      "title_match": true,
+      "context_match": false,
+      "combined_match": false,
+      "reason": "CONTEXT_TERM_MISMATCH"
+    },
+    {
+      "claim_id": 111976,
+      "candidate": "ABC",
+      "gold_title": "Yvonne Strahovski",
+      "gold_sentence_id": "4",
+      "title_match": false,
+      "context_match": true,
+      "combined_match": false,
+      "reason": "TITLE_PHRASE_MISMATCH"
+    },
+    {
+      "claim_id": 111976,
+      "candidate": "Yvonne Strahovski",
+      "gold_title": "The Astronaut Wives Club",
+      "gold_sentence_id": "0",
+      "title_match": false,
+      "context_match": true,
+      "combined_match": false,
+      "reason": "TITLE_PHRASE_MISMATCH"
+    },
+    {
+      "claim_id": 111976,
+      "candidate": "ABC",
+      "gold_title": "The Astronaut Wives Club",
+      "gold_sentence_id": "0",
+      "title_match": false,
+      "context_match": false,
+      "combined_match": false,
+      "reason": "BOTH_COMPONENTS_MISMATCH"
+    },
+    {
+      "claim_id": 125385,
+      "candidate": "Cleopatre",
+      "gold_title": "Cléopâtre",
+      "gold_sentence_id": "0",
+      "title_match": true,
+      "context_match": false,
+      "combined_match": false,
+      "reason": "CONTEXT_TERM_MISMATCH"
+    },
+    {
+      "claim_id": 125385,
+      "candidate": "Cleopatre",
+      "gold_title": "Cléopâtre",
+      "gold_sentence_id": "1",
+      "title_match": true,
+      "context_match": false,
+      "combined_match": false,
+      "reason": "CONTEXT_TERM_MISMATCH"
+    },
+    {
+      "claim_id": 125385,
+      "candidate": "Cleopatre",
+      "gold_title": "Cléopâtre",
+      "gold_sentence_id": "5",
+      "title_match": true,
+      "context_match": false,
+      "combined_match": false,
+      "reason": "CONTEXT_TERM_MISMATCH"
+    },
+    {
+      "claim_id": 141189,
+      "candidate": "Tenacious D",
+      "gold_title": "Tenacious D",
+      "gold_sentence_id": "0",
+      "title_match": true,
+      "context_match": false,
+      "combined_match": false,
+      "reason": "CONTEXT_TERM_MISMATCH"
+    },
+    {
+      "claim_id": 141189,
+      "candidate": "Tenacious D",
+      "gold_title": "Tenacious D",
+      "gold_sentence_id": "1",
+      "title_match": true,
+      "context_match": false,
+      "combined_match": false,
+      "reason": "CONTEXT_TERM_MISMATCH"
+    },
+    {
+      "claim_id": 164101,
+      "candidate": "Annie",
+      "gold_title": "Annie (2014 film)",
+      "gold_sentence_id": "0",
+      "title_match": true,
+      "context_match": false,
+      "combined_match": false,
+      "reason": "CONTEXT_TERM_MISMATCH"
+    },
+    {
+      "claim_id": 165666,
+      "candidate": "Tom Baker",
+      "gold_title": "Tom Baker (English actor)",
+      "gold_sentence_id": "0",
+      "title_match": true,
+      "context_match": false,
+      "combined_match": false,
+      "reason": "CONTEXT_TERM_MISMATCH"
+    },
+    {
+      "claim_id": 165666,
+      "candidate": "Georgia",
+      "gold_title": "Tom Baker (English actor)",
+      "gold_sentence_id": "0",
+      "title_match": false,
+      "context_match": true,
+      "combined_match": false,
+      "reason": "TITLE_PHRASE_MISMATCH"
+    }
+  ]
+}

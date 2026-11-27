@@ -1,0 +1,2550 @@
+{
+  "total": 300,
+  "matched": [
+    {
+      "id": 163988,
+      "claim": "Veeram is an Japanese Tamil film.",
+      "phrases": [
+        "Veeram"
+      ],
+      "matched_titles": [
+        "Veeram"
+      ]
+    },
+    {
+      "id": 125869,
+      "claim": "Ann Richards was an actor.",
+      "phrases": [
+        "ann richards"
+      ],
+      "matched_titles": [
+        "Ann Richards"
+      ]
+    },
+    {
+      "id": 175921,
+      "claim": "Aunt May is a character that appeared in comics.",
+      "phrases": [
+        "aunt may"
+      ],
+      "matched_titles": [
+        "Aunt May"
+      ]
+    },
+    {
+      "id": 72358,
+      "claim": "Ripon College is in hell.",
+      "phrases": [
+        "ripon college"
+      ],
+      "matched_titles": [
+        "Ripon College"
+      ]
+    },
+    {
+      "id": 171638,
+      "claim": "Dave Gibbons is a writer.",
+      "phrases": [
+        "dave gibbons"
+      ],
+      "matched_titles": [
+        "Dave Gibbons"
+      ]
+    },
+    {
+      "id": 14069,
+      "claim": "Qui-Gon Jinn is a fictional Star Wars character.",
+      "phrases": [
+        "qui-gon jinn"
+      ],
+      "matched_titles": [
+        "Qui-Gon Jinn"
+      ]
+    },
+    {
+      "id": 171480,
+      "claim": "Jiang Wen is a Chinese cuisine.",
+      "phrases": [
+        "jiang wen"
+      ],
+      "matched_titles": [
+        "Jiang Wen"
+      ]
+    },
+    {
+      "id": 194221,
+      "claim": "Mike Friedrich is American.",
+      "phrases": [
+        "mike friedrich"
+      ],
+      "matched_titles": [
+        "Mike Friedrich"
+      ]
+    },
+    {
+      "id": 215140,
+      "claim": "Private Lives is only a horror movie made by a Bollywood director.",
+      "phrases": [
+        "private lives"
+      ],
+      "matched_titles": [
+        "Private Lives"
+      ]
+    },
+    {
+      "id": 125803,
+      "claim": "Jason Bourne is a book.",
+      "phrases": [
+        "jason bourne"
+      ],
+      "matched_titles": [
+        "Jason Bourne"
+      ]
+    },
+    {
+      "id": 133510,
+      "claim": "Benjamin Franklin was a murderer.",
+      "phrases": [
+        "benjamin franklin"
+      ],
+      "matched_titles": [
+        "Benjamin Franklin"
+      ]
+    },
+    {
+      "id": 121916,
+      "claim": "Jamie Murray is a Davis Cup maker.",
+      "phrases": [
+        "jamie murray"
+      ],
+      "matched_titles": [
+        "Jamie Murray"
+      ]
+    },
+    {
+      "id": 191664,
+      "claim": "Ang Lee is solely Japanese.",
+      "phrases": [
+        "ang lee"
+      ],
+      "matched_titles": [
+        "Ang Lee"
+      ]
+    },
+    {
+      "id": 133445,
+      "claim": "Shane Black was born in the first month of winter.",
+      "phrases": [
+        "shane black"
+      ],
+      "matched_titles": [
+        "Shane Black"
+      ]
+    },
+    {
+      "id": 102214,
+      "claim": "South Island is sometimes referred to as the \"mainland\" of New Zealand and it is a cultured place.",
+      "phrases": [
+        "south island"
+      ],
+      "matched_titles": [
+        "South Island"
+      ]
+    },
+    {
+      "id": 173505,
+      "claim": "Sancho Panza is a character in a novel written by an author.",
+      "phrases": [
+        "sancho panza"
+      ],
+      "matched_titles": [
+        "Sancho Panza"
+      ]
+    },
+    {
+      "id": 205109,
+      "claim": "Gaius Julius Caesar was the uncle of a dictator.",
+      "phrases": [
+        "gaius julius caesar"
+      ],
+      "matched_titles": [
+        "Gaius Julius Caesar"
+      ]
+    },
+    {
+      "id": 185394,
+      "claim": "CHiPs is based on a TV series series written by Rick Rosner.",
+      "phrases": [
+        "CHiPs"
+      ],
+      "matched_titles": [
+        "CHiPs"
+      ]
+    },
+    {
+      "id": 2198,
+      "claim": "Key & Peele has won two Academy Awards.",
+      "phrases": [
+        "key & peele"
+      ],
+      "matched_titles": [
+        "Key & Peele"
+      ]
+    },
+    {
+      "id": 77175,
+      "claim": "Josh Hutcherson was in two different television shows within two years.",
+      "phrases": [
+        "josh hutcherson"
+      ],
+      "matched_titles": [
+        "Josh Hutcherson"
+      ]
+    },
+    {
+      "id": 166934,
+      "claim": "Baadshah was only dubbed into two other languages.",
+      "phrases": [
+        "Baadshah"
+      ],
+      "matched_titles": [
+        "Baadshah"
+      ]
+    },
+    {
+      "id": 204010,
+      "claim": "Glee.com was first launched in March of 2008.",
+      "phrases": [
+        "glee.com"
+      ],
+      "matched_titles": [
+        "Glee.com"
+      ]
+    },
+    {
+      "id": 85350,
+      "claim": "Andrew Kevin Walker was born on Monday August 14, 1964.",
+      "phrases": [
+        "andrew kevin walker"
+      ],
+      "matched_titles": [
+        "Andrew Kevin Walker"
+      ]
+    },
+    {
+      "id": 23634,
+      "claim": "James VI and I was Spanish.",
+      "phrases": [
+        "james vi and i"
+      ],
+      "matched_titles": [
+        "James VI and I"
+      ]
+    },
+    {
+      "id": 163978,
+      "claim": "Veeram is an award-winning Indian Tamil film.",
+      "phrases": [
+        "Veeram"
+      ],
+      "matched_titles": [
+        "Veeram"
+      ]
+    },
+    {
+      "id": 102161,
+      "claim": "Shannon Lee is not American.",
+      "phrases": [
+        "shannon lee"
+      ],
+      "matched_titles": [
+        "Shannon Lee"
+      ]
+    },
+    {
+      "id": 37112,
+      "claim": "TakePart is the digital division of Participant Media.",
+      "phrases": [
+        "TakePart"
+      ],
+      "matched_titles": [
+        "TakePart"
+      ]
+    },
+    {
+      "id": 25025,
+      "claim": "Bonaire was part of the Netherlands Antilles until 2000.",
+      "phrases": [
+        "Bonaire"
+      ],
+      "matched_titles": [
+        "Bonaire"
+      ]
+    },
+    {
+      "id": 223690,
+      "claim": "UNICEF UK is also known as the company Committee for UNICEF.",
+      "phrases": [
+        "unicef uk"
+      ],
+      "matched_titles": [
+        "UNICEF UK"
+      ]
+    },
+    {
+      "id": 153303,
+      "claim": "EA Black Box was a picture game developer.",
+      "phrases": [
+        "ea black box"
+      ],
+      "matched_titles": [
+        "EA Black Box"
+      ]
+    },
+    {
+      "id": 66493,
+      "claim": "Wish Upon was eaten by John R. Leonetti.",
+      "phrases": [
+        "wish upon"
+      ],
+      "matched_titles": [
+        "Wish Upon"
+      ]
+    },
+    {
+      "id": 208417,
+      "claim": "Excuse My French is a song.",
+      "phrases": [
+        "excuse my french"
+      ],
+      "matched_titles": [
+        "Excuse My French"
+      ]
+    },
+    {
+      "id": 35720,
+      "claim": "Agent Raghav – Crime Branch was nominated for Best Weekend Show.",
+      "phrases": [
+        "agent raghav – crime branch"
+      ],
+      "matched_titles": [
+        "Agent Raghav – Crime Branch"
+      ]
+    },
+    {
+      "id": 173510,
+      "claim": "Sancho Panza is a character in Estonia.",
+      "phrases": [
+        "sancho panza"
+      ],
+      "matched_titles": [
+        "Sancho Panza"
+      ]
+    },
+    {
+      "id": 157426,
+      "claim": "Scaramouche is not a character in commedia dell'arte.",
+      "phrases": [
+        "Scaramouche"
+      ],
+      "matched_titles": [
+        "Scaramouche"
+      ]
+    },
+    {
+      "id": 34764,
+      "claim": "Eric Bana has stayed away from acting completely.",
+      "phrases": [
+        "eric bana"
+      ],
+      "matched_titles": [
+        "Eric Bana"
+      ]
+    },
+    {
+      "id": 161021,
+      "claim": "No Strings Attached was released in the Philippines.",
+      "phrases": [
+        "no strings attached"
+      ],
+      "matched_titles": [
+        "No Strings Attached"
+      ]
+    },
+    {
+      "id": 85895,
+      "claim": "Garden State was shown at an American film fair.",
+      "phrases": [
+        "garden state"
+      ],
+      "matched_titles": [
+        "Garden State"
+      ]
+    },
+    {
+      "id": 83758,
+      "claim": "Soul Food was released by DreamWorks Animation.",
+      "phrases": [
+        "soul food"
+      ],
+      "matched_titles": [
+        "Soul Food",
+        "Soul food"
+      ]
+    },
+    {
+      "id": 181823,
+      "claim": "Don Hall is a Walt Disney Animation Studios filmmaker.",
+      "phrases": [
+        "don hall"
+      ],
+      "matched_titles": [
+        "Don Hall"
+      ]
+    },
+    {
+      "id": 86593,
+      "claim": "In the End has guitar in it.",
+      "phrases": [
+        "In the End"
+      ],
+      "matched_titles": [
+        "In the End"
+      ]
+    },
+    {
+      "id": 1709,
+      "claim": "The IPhone 4 was marketed by Apple Inc..",
+      "phrases": [
+        "IPhone 4"
+      ],
+      "matched_titles": [
+        "IPhone 4"
+      ]
+    },
+    {
+      "id": 215504,
+      "claim": "Weekly Idol is hosted by a rapper.",
+      "phrases": [
+        "weekly idol"
+      ],
+      "matched_titles": [
+        "Weekly Idol"
+      ]
+    },
+    {
+      "id": 89461,
+      "claim": "Gin is popular.",
+      "phrases": [
+        "Gin"
+      ],
+      "matched_titles": [
+        "Gin"
+      ]
+    },
+    {
+      "id": 101558,
+      "claim": "NRG Recording Studios was created by Jay Z.",
+      "phrases": [
+        "nrg recording studios"
+      ],
+      "matched_titles": [
+        "NRG Recording Studios"
+      ]
+    },
+    {
+      "id": 91823,
+      "claim": "Gravel is part of the History of Earth.",
+      "phrases": [
+        "Gravel"
+      ],
+      "matched_titles": [
+        "Gravel"
+      ]
+    },
+    {
+      "id": 121468,
+      "claim": "Homo sapiens are on the IUCN Red List.",
+      "phrases": [
+        "homo sapiens"
+      ],
+      "matched_titles": [
+        "Homo sapiens"
+      ]
+    },
+    {
+      "id": 77815,
+      "claim": "Scotty Moore was only a singer.",
+      "phrases": [
+        "scotty moore"
+      ],
+      "matched_titles": [
+        "Scotty Moore"
+      ]
+    },
+    {
+      "id": 82367,
+      "claim": "The Washington Monument is less than 553 ft tall.",
+      "phrases": [
+        "washington monument"
+      ],
+      "matched_titles": [
+        "Washington Monument"
+      ]
+    },
+    {
+      "id": 123445,
+      "claim": "Daggering is popular.",
+      "phrases": [
+        "Daggering"
+      ],
+      "matched_titles": [
+        "Daggering"
+      ]
+    },
+    {
+      "id": 163977,
+      "claim": "Veeram is an Indian Tamil film.",
+      "phrases": [
+        "Veeram"
+      ],
+      "matched_titles": [
+        "Veeram"
+      ]
+    },
+    {
+      "id": 97886,
+      "claim": "Penguin Books is a whore house.",
+      "phrases": [
+        "penguin books"
+      ],
+      "matched_titles": [
+        "Penguin Books"
+      ]
+    },
+    {
+      "id": 207332,
+      "claim": "Military deception is a form of disinformation.",
+      "phrases": [
+        "military deception"
+      ],
+      "matched_titles": [
+        "Military deception"
+      ]
+    },
+    {
+      "id": 164056,
+      "claim": "The Saturn Award for Best Fantasy Film is presented to the best book in the fantasy genre.",
+      "phrases": [
+        "saturn award for best fantasy film"
+      ],
+      "matched_titles": [
+        "Saturn Award for Best Fantasy Film"
+      ]
+    },
+    {
+      "id": 104650,
+      "claim": "Sleipnir is an animal.",
+      "phrases": [
+        "Sleipnir"
+      ],
+      "matched_titles": [
+        "Sleipnir"
+      ]
+    },
+    {
+      "id": 106926,
+      "claim": "Nicholas Brody is a non-fictional human.",
+      "phrases": [
+        "nicholas brody"
+      ],
+      "matched_titles": [
+        "Nicholas Brody"
+      ]
+    },
+    {
+      "id": 122250,
+      "claim": "Paul Nicholls is a carpenter.",
+      "phrases": [
+        "paul nicholls"
+      ],
+      "matched_titles": [
+        "Paul Nicholls"
+      ]
+    },
+    {
+      "id": 16721,
+      "claim": "Goldie Hawn was a bankable star.",
+      "phrases": [
+        "goldie hawn"
+      ],
+      "matched_titles": [
+        "Goldie Hawn"
+      ]
+    },
+    {
+      "id": 167977,
+      "claim": "Don Bradman was called the \"greatest living Australian\" by a President.",
+      "phrases": [
+        "don bradman"
+      ],
+      "matched_titles": [
+        "Don Bradman"
+      ]
+    },
+    {
+      "id": 62419,
+      "claim": "The Punisher has a protagonist.",
+      "phrases": [
+        "Punisher"
+      ],
+      "matched_titles": [
+        "Punisher"
+      ]
+    },
+    {
+      "id": 75232,
+      "claim": "See You on the Other Side was involved with a cinematic production team.",
+      "phrases": [
+        "see you on the other side"
+      ],
+      "matched_titles": [
+        "See You on the Other Side"
+      ]
+    },
+    {
+      "id": 92410,
+      "claim": "Shape of You was on the constitutions of the UK, Australia, and Canada.",
+      "phrases": [
+        "shape of you"
+      ],
+      "matched_titles": [
+        "Shape of You"
+      ]
+    },
+    {
+      "id": 57085,
+      "claim": "Legendary Entertainment is the owner of Wanda Cinemas.",
+      "phrases": [
+        "legendary entertainment"
+      ],
+      "matched_titles": [
+        "Legendary Entertainment"
+      ]
+    },
+    {
+      "id": 32255,
+      "claim": "Dilwale Dulhania Le Jayenge was shot in different locations.",
+      "phrases": [
+        "dilwale dulhania le jayenge"
+      ],
+      "matched_titles": [
+        "Dilwale Dulhania Le Jayenge"
+      ]
+    },
+    {
+      "id": 86568,
+      "claim": "In the End was the only song written by Linkin Park.",
+      "phrases": [
+        "In the End"
+      ],
+      "matched_titles": [
+        "In the End"
+      ]
+    },
+    {
+      "id": 154630,
+      "claim": "James Earl Jones was a viewer of The Lion King.",
+      "phrases": [
+        "james earl jones"
+      ],
+      "matched_titles": [
+        "James Earl Jones"
+      ]
+    },
+    {
+      "id": 86914,
+      "claim": "Gin is a berry flavoured spirit.",
+      "phrases": [
+        "Gin"
+      ],
+      "matched_titles": [
+        "Gin"
+      ]
+    },
+    {
+      "id": 92625,
+      "claim": "Maximum Overdrive is a film from 1986.",
+      "phrases": [
+        "maximum overdrive"
+      ],
+      "matched_titles": [
+        "Maximum Overdrive"
+      ]
+    },
+    {
+      "id": 119281,
+      "claim": "Joe Walsh was inducted in a speedy manner.",
+      "phrases": [
+        "joe walsh"
+      ],
+      "matched_titles": [
+        "Joe Walsh"
+      ]
+    },
+    {
+      "id": 124215,
+      "claim": "Manchester by the Sea is a town.",
+      "phrases": [
+        "manchester by the sea"
+      ],
+      "matched_titles": [
+        "Manchester by the Sea"
+      ]
+    },
+    {
+      "id": 70310,
+      "claim": "The Maze Runner is a motion picture.",
+      "phrases": [
+        "maze runner"
+      ],
+      "matched_titles": [
+        "Maze runner"
+      ]
+    },
+    {
+      "id": 159936,
+      "claim": "Christa McAuliffe was a teacher at Concord High School.",
+      "phrases": [
+        "christa mcauliffe"
+      ],
+      "matched_titles": [
+        "Christa McAuliffe"
+      ]
+    },
+    {
+      "id": 165890,
+      "claim": "Alice Cooper was born on February 4th, 1948.",
+      "phrases": [
+        "alice cooper"
+      ],
+      "matched_titles": [
+        "Alice Cooper"
+      ]
+    },
+    {
+      "id": 103116,
+      "claim": "Jack Dylan Grazer is a child actor, who is an American.",
+      "phrases": [
+        "jack dylan grazer"
+      ],
+      "matched_titles": [
+        "Jack Dylan Grazer"
+      ]
+    },
+    {
+      "id": 208420,
+      "claim": "Excuse My French is a speech by French Montana.",
+      "phrases": [
+        "excuse my french"
+      ],
+      "matched_titles": [
+        "Excuse My French"
+      ]
+    },
+    {
+      "id": 121902,
+      "claim": "Trouble with the Curve was released in May of 2012.",
+      "phrases": [
+        "trouble with the curve"
+      ],
+      "matched_titles": [
+        "Trouble with the Curve"
+      ]
+    },
+    {
+      "id": 154989,
+      "claim": "Poldark has three series.",
+      "phrases": [
+        "Poldark"
+      ],
+      "matched_titles": [
+        "Poldark"
+      ]
+    },
+    {
+      "id": 27584,
+      "claim": "Annie Lennox was named one of \"The 100 Greatest Dancers of All Time.\"",
+      "phrases": [
+        "annie lennox"
+      ],
+      "matched_titles": [
+        "Annie Lennox"
+      ]
+    },
+    {
+      "id": 143042,
+      "claim": "Staton is the middle name of Matt Bomer.",
+      "phrases": [
+        "Staton"
+      ],
+      "matched_titles": [
+        "Staton"
+      ]
+    },
+    {
+      "id": 58896,
+      "claim": "Omar Khadr was detained at Guantanamo Bay.",
+      "phrases": [
+        "omar khadr"
+      ],
+      "matched_titles": [
+        "Omar Khadr"
+      ]
+    },
+    {
+      "id": 86222,
+      "claim": "James, Viscount Severn was born in the 2000s.",
+      "phrases": [
+        "james, viscount severn"
+      ],
+      "matched_titles": [
+        "James, Viscount Severn"
+      ]
+    },
+    {
+      "id": 123094,
+      "claim": "The Bengal tiger has a coat.",
+      "phrases": [
+        "bengal tiger"
+      ],
+      "matched_titles": [
+        "Bengal tiger"
+      ]
+    },
+    {
+      "id": 14431,
+      "claim": "Pocahontas was not the daughter of the paramount chief of Wahunsenacah.",
+      "phrases": [
+        "Pocahontas"
+      ],
+      "matched_titles": [
+        "Pocahontas"
+      ]
+    },
+    {
+      "id": 199763,
+      "claim": "Tijuana is located 30 miles outside of the Tijuana metropolitan area.",
+      "phrases": [
+        "Tijuana"
+      ],
+      "matched_titles": [
+        "Tijuana"
+      ]
+    },
+    {
+      "id": 72647,
+      "claim": "The Burj Khalifa is a tall building with 163 floors.",
+      "phrases": [
+        "burj khalifa"
+      ],
+      "matched_titles": [
+        "Burj Khalifa"
+      ]
+    },
+    {
+      "id": 195241,
+      "claim": "Kevin Bacon is only in films directed by Quentin Tarantino.",
+      "phrases": [
+        "kevin bacon"
+      ],
+      "matched_titles": [
+        "Kevin Bacon"
+      ]
+    },
+    {
+      "id": 134349,
+      "claim": "Sam Claflin is a person.",
+      "phrases": [
+        "sam claflin"
+      ],
+      "matched_titles": [
+        "Sam Claflin"
+      ]
+    },
+    {
+      "id": 217025,
+      "claim": "Jab Tak Hai Jaan was praised for its cinematography and direction.",
+      "phrases": [
+        "jab tak hai jaan"
+      ],
+      "matched_titles": [
+        "Jab Tak Hai Jaan"
+      ]
+    },
+    {
+      "id": 119066,
+      "claim": "Chris Kyle was a United States Navy SEAL veteran and sniper.",
+      "phrases": [
+        "chris kyle"
+      ],
+      "matched_titles": [
+        "Chris Kyle"
+      ]
+    },
+    {
+      "id": 41683,
+      "claim": "Tiber Oil Field is a deepwater offshore oil canyon.",
+      "phrases": [
+        "tiber oil field"
+      ],
+      "matched_titles": [
+        "Tiber Oil Field"
+      ]
+    },
+    {
+      "id": 138821,
+      "claim": "The New York Knicks are in the Eastern Conference at the Guggenheim Museum.",
+      "phrases": [
+        "new york knicks"
+      ],
+      "matched_titles": [
+        "New York Knicks"
+      ]
+    },
+    {
+      "id": 168920,
+      "claim": "The Boeing 767 is an airliner.",
+      "phrases": [
+        "boeing 767"
+      ],
+      "matched_titles": [
+        "Boeing 767"
+      ]
+    },
+    {
+      "id": 68676,
+      "claim": "Natasha Lyonne was born in 1995.",
+      "phrases": [
+        "natasha lyonne"
+      ],
+      "matched_titles": [
+        "Natasha Lyonne"
+      ]
+    },
+    {
+      "id": 192974,
+      "claim": "Roland Emmerich is a collector.",
+      "phrases": [
+        "roland emmerich"
+      ],
+      "matched_titles": [
+        "Roland Emmerich"
+      ]
+    },
+    {
+      "id": 127233,
+      "claim": "Alvin and the Chipmunks is exclusively audio.",
+      "phrases": [
+        "alvin and the chipmunks"
+      ],
+      "matched_titles": [
+        "Alvin and the Chipmunks"
+      ]
+    },
+    {
+      "id": 212225,
+      "claim": "Gory Guerrero was a professional businessman.",
+      "phrases": [
+        "gory guerrero"
+      ],
+      "matched_titles": [
+        "Gory Guerrero"
+      ]
+    },
+    {
+      "id": 78982,
+      "claim": "John Perry Barlow is still a member of the Grateful Dead.",
+      "phrases": [
+        "john perry barlow"
+      ],
+      "matched_titles": [
+        "John Perry Barlow"
+      ]
+    },
+    {
+      "id": 51962,
+      "claim": "Mandy Moore is a Canadian film actress.",
+      "phrases": [
+        "mandy moore"
+      ],
+      "matched_titles": [
+        "Mandy Moore"
+      ]
+    },
+    {
+      "id": 185397,
+      "claim": "CHiPs was created in a box.",
+      "phrases": [
+        "CHiPs"
+      ],
+      "matched_titles": [
+        "CHiPs"
+      ]
+    },
+    {
+      "id": 221087,
+      "claim": "A&E is a German channel.",
+      "phrases": [
+        "A&E"
+      ],
+      "matched_titles": [
+        "A&E",
+        "A+E"
+      ]
+    },
+    {
+      "id": 115173,
+      "claim": "Wildfang was established in Portland, Oregon.",
+      "phrases": [
+        "Wildfang"
+      ],
+      "matched_titles": [
+        "Wildfang"
+      ]
+    },
+    {
+      "id": 194581,
+      "claim": "Kyle Maclachlan has won a Golden Globe for Best Director.",
+      "phrases": [
+        "kyle maclachlan"
+      ],
+      "matched_titles": [
+        "Kyle MacLachlan"
+      ]
+    },
+    {
+      "id": 22480,
+      "claim": "EA Black Box was based outside of Canada.",
+      "phrases": [
+        "ea black box"
+      ],
+      "matched_titles": [
+        "EA Black Box"
+      ]
+    },
+    {
+      "id": 112087,
+      "claim": "South Island is rarely referred to as the \"mainland\" of New Zealand.",
+      "phrases": [
+        "south island"
+      ],
+      "matched_titles": [
+        "South Island"
+      ]
+    },
+    {
+      "id": 52907,
+      "claim": "The CONCACAF Champions League is almost an annual continental football club competition.",
+      "phrases": [
+        "concacaf champions league"
+      ],
+      "matched_titles": [
+        "CONCACAF Champions League"
+      ]
+    },
+    {
+      "id": 185167,
+      "claim": "You Only Live Twice was directed by Lewis Gilbert.",
+      "phrases": [
+        "you only live twice"
+      ],
+      "matched_titles": [
+        "You Only Live Twice"
+      ]
+    },
+    {
+      "id": 33277,
+      "claim": "Sandra Bullock was fired by ABC.",
+      "phrases": [
+        "sandra bullock"
+      ],
+      "matched_titles": [
+        "Sandra Bullock"
+      ]
+    },
+    {
+      "id": 5738,
+      "claim": "Melancholia was directed by a Japanese sushi chef.",
+      "phrases": [
+        "Melancholia"
+      ],
+      "matched_titles": [
+        "Melancholia"
+      ]
+    },
+    {
+      "id": 23306,
+      "claim": "Luke Cage was part of a cult.",
+      "phrases": [
+        "luke cage"
+      ],
+      "matched_titles": [
+        "Luke Cage"
+      ]
+    },
+    {
+      "id": 58585,
+      "claim": "Floyd Mayweather Jr. is a professional beat boxer.",
+      "phrases": [
+        "floyd mayweather jr."
+      ],
+      "matched_titles": [
+        "Floyd Mayweather Jr."
+      ]
+    },
+    {
+      "id": 77277,
+      "claim": "Victor Frankenstein is only a Spanish film from 2014.",
+      "phrases": [
+        "victor frankenstein"
+      ],
+      "matched_titles": [
+        "Victor Frankenstein"
+      ]
+    },
+    {
+      "id": 183447,
+      "claim": "Henry III of France was murdered.",
+      "phrases": [
+        "henry iii of france"
+      ],
+      "matched_titles": [
+        "Henry III of France"
+      ]
+    },
+    {
+      "id": 26524,
+      "claim": "Harvard University is a thousand square feet.",
+      "phrases": [
+        "harvard university"
+      ],
+      "matched_titles": [
+        "Harvard University"
+      ]
+    },
+    {
+      "id": 116668,
+      "claim": "A Milli is a song by Lil Wayne.",
+      "phrases": [
+        "Milli"
+      ],
+      "matched_titles": [
+        "Milli-"
+      ]
+    },
+    {
+      "id": 34876,
+      "claim": "Luis Fonsi was born in the nineties.",
+      "phrases": [
+        "luis fonsi"
+      ],
+      "matched_titles": [
+        "Luis Fonsi"
+      ]
+    },
+    {
+      "id": 58534,
+      "claim": "The United Nations Charter was drafted in June of 1945.",
+      "phrases": [
+        "united nations charter"
+      ],
+      "matched_titles": [
+        "United Nations Charter"
+      ]
+    },
+    {
+      "id": 26281,
+      "claim": "Legendary Entertainment has been a subsidiary of Wanda Group since 2016.",
+      "phrases": [
+        "legendary entertainment"
+      ],
+      "matched_titles": [
+        "Legendary Entertainment"
+      ]
+    },
+    {
+      "id": 116095,
+      "claim": "Jed Whedon is an American icon.",
+      "phrases": [
+        "jed whedon"
+      ],
+      "matched_titles": [
+        "Jed Whedon"
+      ]
+    },
+    {
+      "id": 80693,
+      "claim": "Stan Beeman is the main character.",
+      "phrases": [
+        "stan beeman"
+      ],
+      "matched_titles": [
+        "Stan Beeman"
+      ]
+    },
+    {
+      "id": 41265,
+      "claim": "Carlos Santana is a musician.",
+      "phrases": [
+        "carlos santana"
+      ],
+      "matched_titles": [
+        "Carlos Santana"
+      ]
+    },
+    {
+      "id": 91788,
+      "claim": "Duff McKagan is Japanese.",
+      "phrases": [
+        "duff mckagan"
+      ],
+      "matched_titles": [
+        "Duff McKagan"
+      ]
+    },
+    {
+      "id": 183626,
+      "claim": "Finding Dory was directed by an American and it is a film.",
+      "phrases": [
+        "finding dory"
+      ],
+      "matched_titles": [
+        "Finding Dory"
+      ]
+    },
+    {
+      "id": 68611,
+      "claim": "No Country for Old Men is about a diverse cast set in the desert of 1980 West Texas.",
+      "phrases": [
+        "no country for old men"
+      ],
+      "matched_titles": [
+        "No Country for Old Men"
+      ]
+    },
+    {
+      "id": 103934,
+      "claim": "Maximum Overdrive was written by The United States' government.",
+      "phrases": [
+        "maximum overdrive"
+      ],
+      "matched_titles": [
+        "Maximum Overdrive"
+      ]
+    },
+    {
+      "id": 163795,
+      "claim": "Ukrainian Soviet Socialist Republic was a founding member of the UN.",
+      "phrases": [
+        "ukrainian soviet socialist republic"
+      ],
+      "matched_titles": [
+        "Ukrainian Soviet Socialist Republic"
+      ]
+    },
+    {
+      "id": 201757,
+      "claim": "North Vietnam was officially called the Democratic Republic of Congo.",
+      "phrases": [
+        "north vietnam"
+      ],
+      "matched_titles": [
+        "North Vietnam"
+      ]
+    },
+    {
+      "id": 92586,
+      "claim": "Firefox is one of the most popular web browsers.",
+      "phrases": [
+        "Firefox"
+      ],
+      "matched_titles": [
+        "Firefox"
+      ]
+    },
+    {
+      "id": 101638,
+      "claim": "GLOW does not have a first season.",
+      "phrases": [
+        "GLOW"
+      ],
+      "matched_titles": [
+        "Glow"
+      ]
+    },
+    {
+      "id": 201114,
+      "claim": "Marcus Bentley is incapable of being a voice-over artist.",
+      "phrases": [
+        "marcus bentley"
+      ],
+      "matched_titles": [
+        "Marcus Bentley"
+      ]
+    },
+    {
+      "id": 172709,
+      "claim": "Northwestern University is a founding member of the Big Ten Conference starting in 1893.",
+      "phrases": [
+        "northwestern university"
+      ],
+      "matched_titles": [
+        "Northwestern University"
+      ]
+    },
+    {
+      "id": 86474,
+      "claim": "Benzodiazepine is a medication.",
+      "phrases": [
+        "Benzodiazepine"
+      ],
+      "matched_titles": [
+        "Benzodiazepine"
+      ]
+    },
+    {
+      "id": 67425,
+      "claim": "The Greek language is spoken in Nicosia.",
+      "phrases": [
+        "greek language"
+      ],
+      "matched_titles": [
+        "Greek language"
+      ]
+    },
+    {
+      "id": 137788,
+      "claim": "Luke Cage is not a superhero.",
+      "phrases": [
+        "luke cage"
+      ],
+      "matched_titles": [
+        "Luke Cage"
+      ]
+    },
+    {
+      "id": 224202,
+      "claim": "The 66th Primetime Emmy Awards was hosted exclusively by Ellen DeGeneres.",
+      "phrases": [
+        "66th primetime emmy awards"
+      ],
+      "matched_titles": [
+        "66th Primetime Emmy Awards"
+      ]
+    },
+    {
+      "id": 157602,
+      "claim": "John DiMaggio has had roles on eighteen shows from Cartoon Network.",
+      "phrases": [
+        "john dimaggio"
+      ],
+      "matched_titles": [
+        "John DiMaggio"
+      ]
+    },
+    {
+      "id": 186591,
+      "claim": "Asylum Records is a record label founded in 1971.",
+      "phrases": [
+        "asylum records"
+      ],
+      "matched_titles": [
+        "Asylum Records"
+      ]
+    },
+    {
+      "id": 62898,
+      "claim": "In the End does not have piano in it.",
+      "phrases": [
+        "In the End"
+      ],
+      "matched_titles": [
+        "In the End"
+      ]
+    },
+    {
+      "id": 70100,
+      "claim": "Kuching is in the east of Sarawak.",
+      "phrases": [
+        "Kuching"
+      ],
+      "matched_titles": [
+        "Kuching"
+      ]
+    },
+    {
+      "id": 222746,
+      "claim": "Practical Magic is based on an essay of the same name.",
+      "phrases": [
+        "practical magic"
+      ],
+      "matched_titles": [
+        "Practical Magic"
+      ]
+    },
+    {
+      "id": 17031,
+      "claim": "Reign Over Me was written and directed by Mike Binder in 2001.",
+      "phrases": [
+        "reign over me"
+      ],
+      "matched_titles": [
+        "Reign Over Me"
+      ]
+    },
+    {
+      "id": 153118,
+      "claim": "Edward Cullen is exclusively in books.",
+      "phrases": [
+        "edward cullen"
+      ],
+      "matched_titles": [
+        "Edward Cullen"
+      ]
+    },
+    {
+      "id": 201086,
+      "claim": "Regina King has received zero Critics' Choice Television nomination.",
+      "phrases": [
+        "regina king"
+      ],
+      "matched_titles": [
+        "Regina King"
+      ]
+    },
+    {
+      "id": 93610,
+      "claim": "Britt Robertson is an entertainer.",
+      "phrases": [
+        "britt robertson"
+      ],
+      "matched_titles": [
+        "Britt Robertson"
+      ]
+    },
+    {
+      "id": 187379,
+      "claim": "Rob McElhenney is on an FX/FXX comedy series playing a character.",
+      "phrases": [
+        "rob mcelhenney"
+      ],
+      "matched_titles": [
+        "Rob McElhenney"
+      ]
+    },
+    {
+      "id": 212231,
+      "claim": "Gory Guerrero was a Nacho Libre wrestler.",
+      "phrases": [
+        "gory guerrero"
+      ],
+      "matched_titles": [
+        "Gory Guerrero"
+      ]
+    },
+    {
+      "id": 151767,
+      "claim": "Advertising is utilized to vend a service.",
+      "phrases": [
+        "Advertising"
+      ],
+      "matched_titles": [
+        "Advertising"
+      ]
+    },
+    {
+      "id": 122000,
+      "claim": "Danger UXB is a TV show.",
+      "phrases": [
+        "danger uxb"
+      ],
+      "matched_titles": [
+        "Danger UXB"
+      ]
+    }
+  ],
+  "unmatched": [
+    {
+      "id": 204647,
+      "claim": "Rio's sequel was released on April 11, 2012.",
+      "phrases": [
+        "rio's sequel"
+      ]
+    },
+    {
+      "id": 149697,
+      "claim": "John DiMaggio did a voice-over role in a series created by Alex Hirsch.",
+      "phrases": [
+        "john dimaggio did a voice-over role in a series created by alex hirsch"
+      ]
+    },
+    {
+      "id": 61504,
+      "claim": "Yale University's alumni doesn't include heads of state.",
+      "phrases": [
+        "yale university's alumni doesn't include heads of state"
+      ]
+    },
+    {
+      "id": 152021,
+      "claim": "Penguin Books had zero impact on publishing in the 1930s.",
+      "phrases": [
+        "penguin books had zero impact on publishing in the 1930s"
+      ]
+    },
+    {
+      "id": 202040,
+      "claim": "Tamerlan Tsarnaev had a sister.",
+      "phrases": [
+        "tamerlan tsarnaev had a sister"
+      ]
+    },
+    {
+      "id": 212309,
+      "claim": "Mary-Kate Olsen and Ashley Olsen are also known as the Olsen twins.",
+      "phrases": [
+        "mary-kate olsen and ashley olsen"
+      ]
+    },
+    {
+      "id": 25739,
+      "claim": "Jamie Lee Curtis' father is Tony Curtis.",
+      "phrases": [
+        "jamie lee curtis' father"
+      ]
+    },
+    {
+      "id": 5578,
+      "claim": "Australia (2008 film) production took place in Kununurra.",
+      "phrases": [
+        "australia (2008 film) production took place in kununurra"
+      ]
+    },
+    {
+      "id": 131625,
+      "claim": "Amancio Ortega owns a retail company.",
+      "phrases": [
+        "amancio ortega owns a retail company"
+      ]
+    },
+    {
+      "id": 20115,
+      "claim": "Simon Cowell burns down charities.",
+      "phrases": [
+        "simon cowell burns down charities"
+      ]
+    },
+    {
+      "id": 89471,
+      "claim": "Personality is affected by the development of thoughts.",
+      "phrases": [
+        "Personality"
+      ]
+    },
+    {
+      "id": 184099,
+      "claim": "Ernest Medina played a role in a Vietnam War mass murder.",
+      "phrases": [
+        "ernest medina played a role in a vietnam war mass murder"
+      ]
+    },
+    {
+      "id": 89493,
+      "claim": "Touchscreens are used in Japan.",
+      "phrases": [
+        "Touchscreens"
+      ]
+    },
+    {
+      "id": 226859,
+      "claim": "Jenna Jameson only worked as a professional actress.",
+      "phrases": [
+        "jenna jameson only worked as a professional actress"
+      ]
+    },
+    {
+      "id": 135113,
+      "claim": "The Raven (2012 film) was released in the United States on April 27, 2012.",
+      "phrases": [
+        "raven (2012 film)"
+      ]
+    },
+    {
+      "id": 46873,
+      "claim": "Joni Mitchell released her final album in 2007.",
+      "phrases": [
+        "joni mitchell released her final album in 2007"
+      ]
+    },
+    {
+      "id": 189874,
+      "claim": "Augutus Prew's mother was a clothing designer.",
+      "phrases": [
+        "augutus prew's mother"
+      ]
+    },
+    {
+      "id": 8550,
+      "claim": "The Mirny (sloop-of-war) was commanded by a person.",
+      "phrases": [
+        "mirny (sloop-of-war)"
+      ]
+    },
+    {
+      "id": 149990,
+      "claim": "Janelle Monáe's full name is Janelle Monáe Sokolowski.",
+      "phrases": [
+        "janelle monáe's full name"
+      ]
+    },
+    {
+      "id": 143046,
+      "claim": "Henry Cavill played Superman.",
+      "phrases": [
+        "henry cavill played superman"
+      ]
+    },
+    {
+      "id": 103005,
+      "claim": "Wish Upon did not star Ryan Phillipe.",
+      "phrases": [
+        "wish upon did not star ryan phillipe"
+      ]
+    },
+    {
+      "id": 200262,
+      "claim": "Quentin Tarantino's original screenplay was the basis for the film Natural Born Killers.",
+      "phrases": [
+        "quentin tarantino's original screenplay"
+      ]
+    },
+    {
+      "id": 188646,
+      "claim": "Foot Locker's headquarters are in Mobile, Alabama.",
+      "phrases": [
+        "foot locker's headquarters"
+      ]
+    },
+    {
+      "id": 145041,
+      "claim": "The House of the Spirits is about the life of a young lady named Clara during the military dictatorship in Algeria.",
+      "phrases": [
+        "house of the spirits"
+      ]
+    },
+    {
+      "id": 79921,
+      "claim": "Exotic Birds opened in America.",
+      "phrases": [
+        "exotic birds opened in america"
+      ]
+    },
+    {
+      "id": 205105,
+      "claim": "Gaius Julius Caesar died in May of 85 BC.",
+      "phrases": [
+        "gaius julius caesar died in may of 85 bc"
+      ]
+    },
+    {
+      "id": 171905,
+      "claim": "Research is funded privately or federally.",
+      "phrases": [
+        "Research"
+      ]
+    },
+    {
+      "id": 135459,
+      "claim": "Jarhead, a 2005 Grammy-winning R&B album, was produced by Sam Mendes.",
+      "phrases": [
+        "jarhead, a 2005 grammy-winning r&b album,"
+      ]
+    },
+    {
+      "id": 90981,
+      "claim": "Lucy Hale works in the entertainment industry.",
+      "phrases": [
+        "lucy hale works in the entertainment industry"
+      ]
+    },
+    {
+      "id": 24204,
+      "claim": "Pink is an actress.",
+      "phrases": [
+        "Pink"
+      ]
+    },
+    {
+      "id": 50074,
+      "claim": "The Tenth Doctor travels alone in The End of Time.",
+      "phrases": [
+        "tenth doctor travels alone in the end of time"
+      ]
+    },
+    {
+      "id": 219172,
+      "claim": "Species distribution can be understood through factors such as continental drift and extinction.",
+      "phrases": [
+        "species distribution can be understood through factors such as continental drift and extinction"
+      ]
+    },
+    {
+      "id": 79208,
+      "claim": "Arizona is not a part of the United States.",
+      "phrases": [
+        "Arizona"
+      ]
+    },
+    {
+      "id": 148755,
+      "claim": "Humphrey Bogart received an award nomination.",
+      "phrases": [
+        "humphrey bogart received an award nomination"
+      ]
+    },
+    {
+      "id": 124862,
+      "claim": "How to Train Your Dragon 2 used old animation software.",
+      "phrases": [
+        "how to train your dragon 2 used old animation software"
+      ]
+    },
+    {
+      "id": 20603,
+      "claim": "Yemen does not have an area of 203,850 square miles.",
+      "phrases": [
+        "Yemen"
+      ]
+    },
+    {
+      "id": 109831,
+      "claim": "Wolfgang Amadeus Mozart had at least two sons.",
+      "phrases": [
+        "wolfgang amadeus mozart had at least two sons"
+      ]
+    },
+    {
+      "id": 194734,
+      "claim": "L. Ron Hubbard spent the last years of his life on his ranch.",
+      "phrases": [
+        "l. ron hubbard spent the last years of his life on his ranch"
+      ]
+    },
+    {
+      "id": 121645,
+      "claim": "Billboard Dad stars Ashley and Mary-Kate Olsen.",
+      "phrases": [
+        "billboard dad stars ashley and mary-kate olsen"
+      ]
+    },
+    {
+      "id": 88301,
+      "claim": "The third James Bond film directed by John Glen is A View to a Kill.",
+      "phrases": [
+        "third james bond film directed by john glen"
+      ]
+    },
+    {
+      "id": 1076,
+      "claim": "James Jones missed the finals once.",
+      "phrases": [
+        "james jones missed the finals once"
+      ]
+    },
+    {
+      "id": 168612,
+      "claim": "The Thin Red Line (1998 film) features a performance by Sean Penn.",
+      "phrases": [
+        "thin red line (1998 film) features a performance by sean penn"
+      ]
+    },
+    {
+      "id": 51247,
+      "claim": "SummerSlam closed in Brooklyn.",
+      "phrases": [
+        "summerslam closed in brooklyn"
+      ]
+    },
+    {
+      "id": 90458,
+      "claim": "Hermit crabs belong to the superfamily the Incredibles.",
+      "phrases": [
+        "hermit crabs belong to the superfamily the incredibles"
+      ]
+    },
+    {
+      "id": 218471,
+      "claim": "The Hanford Site contributes to the LIGO Hanford Observatory.",
+      "phrases": [
+        "hanford site contributes to the ligo hanford observatory"
+      ]
+    },
+    {
+      "id": 211848,
+      "claim": "See.SZA.Run only incorporates archaic urban genres.",
+      "phrases": [
+        "see.sza.run only incorporates archaic urban genres"
+      ]
+    },
+    {
+      "id": 108352,
+      "claim": "Nate Diaz declined to ever compete in World Extreme Cagefighting.",
+      "phrases": [
+        "nate diaz declined to ever compete in world extreme cagefighting"
+      ]
+    },
+    {
+      "id": 108203,
+      "claim": "Private sexual oppression is a reason for human trafficking.",
+      "phrases": [
+        "private sexual oppression"
+      ]
+    },
+    {
+      "id": 44075,
+      "claim": "Creatures with backbones have ovaries.",
+      "phrases": [
+        "creatures with backbones"
+      ]
+    },
+    {
+      "id": 16025,
+      "claim": "Duane Chapman's full name is not Duane Lee \"Dog\" Chapman I.",
+      "phrases": [
+        "duane chapman's full name"
+      ]
+    },
+    {
+      "id": 200034,
+      "claim": "Boxing Helena received critical praise from American critics.",
+      "phrases": [
+        "boxing helena received critical praise from american critics"
+      ]
+    },
+    {
+      "id": 225277,
+      "claim": "Brian De Palma directs television but has yet to direct film.",
+      "phrases": [
+        "brian de palma directs television but"
+      ]
+    },
+    {
+      "id": 165666,
+      "claim": "Tom Baker is from Georgia.",
+      "phrases": [
+        "tom baker"
+      ]
+    },
+    {
+      "id": 22441,
+      "claim": "Richard Kuklinski committed crimes.",
+      "phrases": [
+        "richard kuklinski committed crimes"
+      ]
+    },
+    {
+      "id": 157131,
+      "claim": "Scream incorporates acting by only five actors.",
+      "phrases": [
+        "scream incorporates acting by only five actors"
+      ]
+    },
+    {
+      "id": 161570,
+      "claim": "Baz Luhrmann's film Australia is an epic historical romantic drama from 2001.",
+      "phrases": [
+        "baz luhrmann's film australia"
+      ]
+    },
+    {
+      "id": 130747,
+      "claim": "Salman Rushdie published a novel in Scotland.",
+      "phrases": [
+        "salman rushdie published a novel in scotland"
+      ]
+    },
+    {
+      "id": 24298,
+      "claim": "Sabbir Khan directed a film starring Indian actress Dolly Parton.",
+      "phrases": [
+        "sabbir khan directed a film starring indian actress dolly parton"
+      ]
+    },
+    {
+      "id": 90455,
+      "claim": "Nero's death sparked a brief period of world wars.",
+      "phrases": [
+        "nero's death sparked a brief period of world wars"
+      ]
+    },
+    {
+      "id": 146288,
+      "claim": "Ekta Kapoor directed Kumkum Bhagya.",
+      "phrases": [
+        "ekta kapoor directed kumkum bhagya"
+      ]
+    },
+    {
+      "id": 187778,
+      "claim": "The Sterile Cuckoo was adapted from a novel written by an American father.",
+      "phrases": [
+        "sterile cuckoo"
+      ]
+    },
+    {
+      "id": 133748,
+      "claim": "The Bassoon King has a subtitle.",
+      "phrases": [
+        "bassoon king"
+      ]
+    },
+    {
+      "id": 132818,
+      "claim": "Pharrell Williams makes drums.",
+      "phrases": [
+        "pharrell williams makes drums"
+      ]
+    },
+    {
+      "id": 55157,
+      "claim": "Ekta Kapoor worked on an Indian soap opera that was canceled before airing.",
+      "phrases": [
+        "ekta kapoor worked on an indian soap opera that"
+      ]
+    },
+    {
+      "id": 180578,
+      "claim": "Swordfish (film) is a film that is about a type of person.",
+      "phrases": [
+        "swordfish (film)"
+      ]
+    },
+    {
+      "id": 27564,
+      "claim": "The Dark Tower has remained unadapted to film.",
+      "phrases": [
+        "dark tower"
+      ]
+    },
+    {
+      "id": 107554,
+      "claim": "Five major windstorms have hit Stanley Park in the past 100 years.",
+      "phrases": [
+        "five major windstorms"
+      ]
+    },
+    {
+      "id": 164101,
+      "claim": "Annie is a movie.",
+      "phrases": [
+        "Annie"
+      ]
+    },
+    {
+      "id": 179105,
+      "claim": "Fritz Lang directed the film The Good German.",
+      "phrases": [
+        "fritz lang directed the film the good german"
+      ]
+    },
+    {
+      "id": 16996,
+      "claim": "Solanum contains the horse nettles.",
+      "phrases": [
+        "solanum contains the horse nettles"
+      ]
+    },
+    {
+      "id": 46059,
+      "claim": "An exampled of a folk hero was Bhagat Singh.",
+      "phrases": [
+        "exampled of a folk hero"
+      ]
+    },
+    {
+      "id": 100757,
+      "claim": "Janet Leigh sang \"I'm Not Sorry.\"",
+      "phrases": [
+        "janet leigh sang \"i'm not sorry.\""
+      ]
+    },
+    {
+      "id": 54915,
+      "claim": "The Airbus A380 entered commercial service on October 25, 2017.",
+      "phrases": [
+        "airbus a380 entered commercial service on october 25, 2017"
+      ]
+    },
+    {
+      "id": 121472,
+      "claim": "Golf is played in a place.",
+      "phrases": [
+        "Golf"
+      ]
+    },
+    {
+      "id": 26839,
+      "claim": "Hedda Gabler's world premiere took place at the Battle of Hastings.",
+      "phrases": [
+        "hedda gabler's world premiere took place at the battle of hastings"
+      ]
+    },
+    {
+      "id": 111474,
+      "claim": "Nate Diaz competed in New York.",
+      "phrases": [
+        "nate diaz competed in new york"
+      ]
+    },
+    {
+      "id": 72194,
+      "claim": "Mellila is a city.",
+      "phrases": [
+        "Mellila"
+      ]
+    },
+    {
+      "id": 96740,
+      "claim": "Cleopatre is rarely one of three operas.",
+      "phrases": [
+        "Cleopatre"
+      ]
+    },
+    {
+      "id": 142717,
+      "claim": "A person who was born in August discovered Uranium-235.",
+      "phrases": [
+        "person who"
+      ]
+    },
+    {
+      "id": 72090,
+      "claim": "Rick Ross had nothing to do with the creation of Hood Billionaire.",
+      "phrases": [
+        "rick ross had nothing to"
+      ]
+    },
+    {
+      "id": 209089,
+      "claim": "Stadium Arcadium featured Ryan Ross.",
+      "phrases": [
+        "stadium arcadium featured ryan ross"
+      ]
+    },
+    {
+      "id": 7639,
+      "claim": "A part of Saw (franchise) is Saw II.",
+      "phrases": [
+        "part of saw (franchise)"
+      ]
+    },
+    {
+      "id": 60008,
+      "claim": "\"Artist of the Year\" was a name given to Danny Brown by Metro Times.",
+      "phrases": [
+        "\"artist of the year\""
+      ]
+    },
+    {
+      "id": 30259,
+      "claim": "Life is only applicable to inanimate objects.",
+      "phrases": [
+        "Life"
+      ]
+    },
+    {
+      "id": 174604,
+      "claim": "Artpop had first-week sales of about 500,000 copies.",
+      "phrases": [
+        "artpop had first-week sales of about 500,000 copies"
+      ]
+    },
+    {
+      "id": 188136,
+      "claim": "Stephen Moyer worked with Ron Perlman.",
+      "phrases": [
+        "stephen moyer worked with ron perlman"
+      ]
+    },
+    {
+      "id": 162035,
+      "claim": "Benjamin Walker (actor) is a thespian.",
+      "phrases": [
+        "benjamin walker (actor)"
+      ]
+    },
+    {
+      "id": 93173,
+      "claim": "The Fame was released in February 2016.",
+      "phrases": [
+        "Fame"
+      ]
+    },
+    {
+      "id": 102789,
+      "claim": "The Burj Khalifa contains 65 escalators.",
+      "phrases": [
+        "burj khalifa contains 65 escalators"
+      ]
+    },
+    {
+      "id": 187785,
+      "claim": "The Sterile Cuckoo was adapted from a commercial.",
+      "phrases": [
+        "sterile cuckoo"
+      ]
+    },
+    {
+      "id": 143803,
+      "claim": "Diana, Princess of Wales became known as Lady Diana Thatcher.",
+      "phrases": [
+        "diana, princess of wales became known as lady diana thatcher"
+      ]
+    },
+    {
+      "id": 220205,
+      "claim": "Raabta (song) is a romantic Hindi song from a movie.",
+      "phrases": [
+        "raabta (song)"
+      ]
+    },
+    {
+      "id": 141189,
+      "claim": "Tenacious D ended in 1987.",
+      "phrases": [
+        "tenacious d ended in 1987"
+      ]
+    },
+    {
+      "id": 125385,
+      "claim": "Cleopatre is one of three corpses.",
+      "phrases": [
+        "Cleopatre"
+      ]
+    },
+    {
+      "id": 155531,
+      "claim": "Elizabeth I's mother was 6 feet tall.",
+      "phrases": [
+        "elizabeth i's mother"
+      ]
+    },
+    {
+      "id": 47357,
+      "claim": "Margaret Thatcher implemented policies.",
+      "phrases": [
+        "margaret thatcher implemented policies"
+      ]
+    },
+    {
+      "id": 45336,
+      "claim": "Yves Saint Laurent closed in 1961.",
+      "phrases": [
+        "yves saint laurent closed in 1961"
+      ]
+    },
+    {
+      "id": 158912,
+      "claim": "Unison (Celine Dion album) was originally released by a Russian record label.",
+      "phrases": [
+        "unison (celine dion album)"
+      ]
+    },
+    {
+      "id": 133434,
+      "claim": "In America, Warcraft was released by a distribution company.",
+      "phrases": [
+        "in america, warcraft"
+      ]
+    },
+    {
+      "id": 206452,
+      "claim": "Uta Hagan is an American farmer.",
+      "phrases": [
+        "uta hagan"
+      ]
+    },
+    {
+      "id": 116870,
+      "claim": "A River Runs Through It has been nominated for an Oscar.",
+      "phrases": [
+        "river runs through it"
+      ]
+    },
+    {
+      "id": 203156,
+      "claim": "Polynesian languages include Tahitian.",
+      "phrases": [
+        "polynesian languages include tahitian"
+      ]
+    },
+    {
+      "id": 186331,
+      "claim": "The Hunchback of Notre Dame kills Quasimodo.",
+      "phrases": [
+        "hunchback of notre dame kills quasimodo"
+      ]
+    },
+    {
+      "id": 53998,
+      "claim": "The Visigoths converted from Arianism to Nicene Christianity in 589 under Reccared I.",
+      "phrases": [
+        "visigoths converted from arianism to nicene christianity in 589 under reccared i"
+      ]
+    },
+    {
+      "id": 20782,
+      "claim": "John S. McCain Jr. graduated from the U.S. Naval Academy.",
+      "phrases": [
+        "john s. mccain jr. graduated from the u.s. naval academy"
+      ]
+    },
+    {
+      "id": 187564,
+      "claim": "Dan Brown wrote a 2003 bestselling novel.",
+      "phrases": [
+        "dan brown wrote a 2003 bestselling novel"
+      ]
+    },
+    {
+      "id": 175742,
+      "claim": "The Cry of the Owl is based on a song.",
+      "phrases": [
+        "cry of the owl"
+      ]
+    },
+    {
+      "id": 131250,
+      "claim": "Johann Wolfgang von Goethe failed to publish Hermann and Dorothea.",
+      "phrases": [
+        "johann wolfgang von goethe failed to publish hermann and dorothea"
+      ]
+    },
+    {
+      "id": 80478,
+      "claim": "Life applies only to physical entities with integrity.",
+      "phrases": [
+        "life applies only to physical entities with integrity"
+      ]
+    },
+    {
+      "id": 12520,
+      "claim": "Bryan Howard died before the first ever Golden Globe ceremony.",
+      "phrases": [
+        "bryan howard died before the first ever golden globe ceremony"
+      ]
+    },
+    {
+      "id": 34924,
+      "claim": "Kenny Chesney's full name is Kenny Clark Chesney.",
+      "phrases": [
+        "kenny chesney's full name"
+      ]
+    },
+    {
+      "id": 55975,
+      "claim": "Derek Hough starred in an American film.",
+      "phrases": [
+        "derek hough starred in an american film"
+      ]
+    },
+    {
+      "id": 80338,
+      "claim": "David Packouz refused to ever be an arms dealer.",
+      "phrases": [
+        "david packouz refused to ever be an arms dealer"
+      ]
+    },
+    {
+      "id": 93957,
+      "claim": "San Francisco is where Blue Jasmine took place.",
+      "phrases": [
+        "san francisco"
+      ]
+    },
+    {
+      "id": 188642,
+      "claim": "Foot Locker operates in 28 cities worldwide.",
+      "phrases": [
+        "foot locker operates in 28 cities worldwide"
+      ]
+    },
+    {
+      "id": 122692,
+      "claim": "The Residenztheater is where Hedda Gabler's world premiere took place.",
+      "phrases": [
+        "Residenztheater"
+      ]
+    },
+    {
+      "id": 31904,
+      "claim": "Sebastian Vettel works for Red Bull as a race car driver.",
+      "phrases": [
+        "sebastian vettel works for red bull as a race car driver"
+      ]
+    },
+    {
+      "id": 24595,
+      "claim": "One Dance reached number one in the Netherlands.",
+      "phrases": [
+        "one dance reached number one in the netherlands"
+      ]
+    },
+    {
+      "id": 132834,
+      "claim": "Gamal Abdel Nasser's business was in the capital of Egypt.",
+      "phrases": [
+        "gamal abdel nasser's business"
+      ]
+    },
+    {
+      "id": 104808,
+      "claim": "Heroes has had 7 seasons.",
+      "phrases": [
+        "Heroes"
+      ]
+    },
+    {
+      "id": 119253,
+      "claim": "Robert Palmer (writer) has yet to write anything.",
+      "phrases": [
+        "robert palmer (writer)"
+      ]
+    },
+    {
+      "id": 26499,
+      "claim": "The Gifted was created by the dark lord.",
+      "phrases": [
+        "Gifted"
+      ]
+    },
+    {
+      "id": 31905,
+      "claim": "Lost lasted from September 22, 2004 to May 23, 2010.",
+      "phrases": [
+        "lost lasted from september 22, 2004 to may 23, 2010"
+      ]
+    },
+    {
+      "id": 223283,
+      "claim": "The Baja 1000 had Jeff Gordon as a participant.",
+      "phrases": [
+        "baja 1000 had jeff gordon as a participant"
+      ]
+    },
+    {
+      "id": 63669,
+      "claim": "Global warming threatens traveling from the increase in floods.",
+      "phrases": [
+        "global warming threatens traveling from the increase in floods"
+      ]
+    },
+    {
+      "id": 187780,
+      "claim": "The Sterile Cuckoo was Alan J. Pakula's directorial debut.",
+      "phrases": [
+        "sterile cuckoo"
+      ]
+    },
+    {
+      "id": 204650,
+      "claim": "Rio's sequel is only called Tiny Mike.",
+      "phrases": [
+        "rio's sequel"
+      ]
+    },
+    {
+      "id": 28324,
+      "claim": "Muscarinic acetylcholine receptors are actylcholine receptors.",
+      "phrases": [
+        "muscarinic acetylcholine receptors"
+      ]
+    },
+    {
+      "id": 177974,
+      "claim": "In some cultures, money is given away instead of candy when Trick-or-Treating.",
+      "phrases": [
+        "in some cultures, money"
+      ]
+    },
+    {
+      "id": 152955,
+      "claim": "I Want to Know What Love Is is a single.",
+      "phrases": [
+        "i want to know what love"
+      ]
+    },
+    {
+      "id": 140846,
+      "claim": "Shooter is about an expert marksman who tries to stop the assassination of the president.",
+      "phrases": [
+        "Shooter"
+      ]
+    },
+    {
+      "id": 173609,
+      "claim": "After its revival in 2009 Hair (musical) won a Tony.",
+      "phrases": [
+        "after its revival in 2009 hair (musical) won a tony"
+      ]
+    },
+    {
+      "id": 162427,
+      "claim": "The Suite Life of Zack & Cody was created by John Wayne.",
+      "phrases": [
+        "suite life of zack & cody"
+      ]
+    },
+    {
+      "id": 36308,
+      "claim": "Marco Polo left a chronicle.",
+      "phrases": [
+        "marco polo left a chronicle"
+      ]
+    },
+    {
+      "id": 42187,
+      "claim": "The horse has grown in size as it evolved.",
+      "phrases": [
+        "horse"
+      ]
+    },
+    {
+      "id": 125095,
+      "claim": "Raven-Symoné appears in Deadwood.",
+      "phrases": [
+        "raven-symoné appears in deadwood"
+      ]
+    },
+    {
+      "id": 52559,
+      "claim": "The genre of Colombiana is action.",
+      "phrases": [
+        "genre of colombiana"
+      ]
+    },
+    {
+      "id": 58861,
+      "claim": "Oscar Isaac acted as the superhero Apocalypse.",
+      "phrases": [
+        "oscar isaac acted as the superhero apocalypse"
+      ]
+    },
+    {
+      "id": 153086,
+      "claim": "Macklemore plays chess with Ryan Lewis.",
+      "phrases": [
+        "macklemore plays chess with ryan lewis"
+      ]
+    },
+    {
+      "id": 64906,
+      "claim": "Paul Nicholls played Superman.",
+      "phrases": [
+        "paul nicholls played superman"
+      ]
+    },
+    {
+      "id": 187571,
+      "claim": "Dan Brown published a 2003 bestselling novel.",
+      "phrases": [
+        "dan brown published a 2003 bestselling novel"
+      ]
+    },
+    {
+      "id": 1916,
+      "claim": "Anna Nicole Smith had a modelling career.",
+      "phrases": [
+        "anna nicole smith had a modelling career"
+      ]
+    },
+    {
+      "id": 41745,
+      "claim": "Luke Cage became a \"hero for fire.\"",
+      "phrases": [
+        "luke cage became a \"hero for fire.\""
+      ]
+    },
+    {
+      "id": 111976,
+      "claim": "Yvonne Strahovski worked on an ABC show.",
+      "phrases": [
+        "yvonne strahovski worked on an abc show"
+      ]
+    },
+    {
+      "id": 217104,
+      "claim": "Innovation is often also viewed as the application of better solutions that meet new people.",
+      "phrases": [
+        "Innovation"
+      ]
+    },
+    {
+      "id": 203618,
+      "claim": "The 1974 crime film The Sugarland Express was scored by Steven Spielberg.",
+      "phrases": [
+        "1974 crime film the sugarland express"
+      ]
+    },
+    {
+      "id": 5666,
+      "claim": "One Flew Over the Cuckoo's Nest won an Academy Award.",
+      "phrases": [
+        "one flew over the cuckoo's nest won an academy award"
+      ]
+    },
+    {
+      "id": 140067,
+      "claim": "South Island lacks 23 percent of New Zealand's million inhabitants.",
+      "phrases": [
+        "south island lacks 23 percent of new zealand's million inhabitants"
+      ]
+    },
+    {
+      "id": 80075,
+      "claim": "The Columbia River undergoes drainage.",
+      "phrases": [
+        "columbia river undergoes drainage"
+      ]
+    },
+    {
+      "id": 73269,
+      "claim": "The SpongeBob SquarePants Movie stars a dog.",
+      "phrases": [
+        "spongebob squarepants movie stars a dog"
+      ]
+    },
+    {
+      "id": 5743,
+      "claim": "Louie (season 1) is an award-winning TV series.",
+      "phrases": [
+        "louie (season 1)"
+      ]
+    },
+    {
+      "id": 110221,
+      "claim": "Knowledge and research in multiple fields is incorporated with Speech recognition.",
+      "phrases": [
+        "knowledge and research in multiple fields"
+      ]
+    },
+    {
+      "id": 28013,
+      "claim": "Noel Fisher acted in Shameless.",
+      "phrases": [
+        "noel fisher acted in shameless"
+      ]
+    }
+  ]
+}

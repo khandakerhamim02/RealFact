@@ -1,0 +1,4180 @@
+[
+  {
+    "id": 204647,
+    "claim": "Rio's sequel was released on April 11, 2012.",
+    "candidates": [
+      {
+        "text": "Rio's sequel",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      },
+      {
+        "text": "Rio",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1958 Rio de Janeiro train crash",
+          "1997 Rio de Janeiro motorcycle Grand Prix",
+          "1996 IndyCar Rio 400",
+          "1960 Rio de Janeiro mid-air collision",
+          "1999 Rio de Janeiro motorcycle Grand Prix"
+        ]
+      },
+      {
+        "text": "April",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1997 April Fool's Day blizzard",
+          "15 April 2013 Iraq attacks",
+          "1977 ATP Buenos Aires -LRB-April-RRB- – Singles",
+          "1964 in spaceflight -LRB-April–June-RRB-",
+          "1947 Scottish League Cup Final -LRB-April-RRB-"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 149697,
+    "claim": "John DiMaggio did a voice-over role in a series created by Alex Hirsch.",
+    "candidates": [
+      {
+        "text": "John DiMaggio",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "John DiMaggio"
+        ]
+      },
+      {
+        "text": "Alex Hirsch",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Alex Hirsch"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 61504,
+    "claim": "Yale University's alumni doesn't include heads of state.",
+    "candidates": [
+      {
+        "text": "Yale University's alumni",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      },
+      {
+        "text": "Yale University",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Berkeley College -LRB-Yale University-RRB-",
+          "Betts House -LRB-Yale University-RRB-",
+          "Franklin College -LRB-Yale University-RRB-",
+          "List of Presidents of Yale University",
+          "List of Yale University people"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 152021,
+    "claim": "Penguin Books had zero impact on publishing in the 1930s.",
+    "candidates": [
+      {
+        "text": "Penguin Books",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Irving v Penguin Books Ltd",
+          "Penguin Books Ltd. v. India Book Distributors and Others",
+          "Penguin Books",
+          "R v Penguin Books Ltd"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 202040,
+    "claim": "Tamerlan Tsarnaev had a sister.",
+    "candidates": [
+      {
+        "text": "Tamerlan Tsarnaev",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Tamerlan Tsarnaev"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 212309,
+    "claim": "Mary-Kate Olsen and Ashley Olsen are also known as the Olsen twins.",
+    "candidates": [
+      {
+        "text": "Mary-Kate Olsen and Ashley Olsen",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      },
+      {
+        "text": "Mary",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1957 William & Mary Indians football team",
+          "1942 William & Mary Indians football team",
+          "1895–96 Southampton St. Mary's F.C. season",
+          "1932–33 William & Mary Indians men's basketball team",
+          "1922–23 William & Mary Indians men's basketball team"
+        ]
+      },
+      {
+        "text": "Kate Olsen",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Kate Olsen",
+          "Mary-Kate Olsen"
+        ]
+      },
+      {
+        "text": "Ashley Olsen",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Ashley Olsen",
+          "Mary-Kate and Ashley Olsen"
+        ]
+      },
+      {
+        "text": "Olsen",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "...But the Olsen Gang Wasn't Dead",
+          "Adam Olsen",
+          "Agnete Olsen",
+          "Aasulv Olsen Bryggesaa",
+          "Ammon Olsen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 25739,
+    "claim": "Jamie Lee Curtis' father is Tony Curtis.",
+    "candidates": [
+      {
+        "text": "Jamie Lee Curtis' father",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      },
+      {
+        "text": "Jamie Lee Curtis",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Jamie Lee Curtis"
+        ]
+      },
+      {
+        "text": "Tony Curtis",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "The Jill & Tony Curtis Story",
+          "Tony Curtis -LRB-American football-RRB-",
+          "Tony Curtis -LRB-Irish poet-RRB-",
+          "Tony Curtis",
+          "Tony Curtis -LRB-Welsh poet-RRB-"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5578,
+    "claim": "Australia (2008 film) production took place in Kununurra.",
+    "candidates": [
+      {
+        "text": "Australia",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1911 in Australia",
+          "171st Aviation Squadron -LRB-Australia-RRB-",
+          "1999 Australia national soccer team season",
+          "1909 in Australia",
+          "1930 in Australia"
+        ]
+      },
+      {
+        "text": "Kununurra",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "Eurysticta kununurra",
+          "Lake Kununurra",
+          "Kununurra, Western Australia",
+          "Lakes Argyle and Kununurra Ramsar Site"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 131625,
+    "claim": "Amancio Ortega owns a retail company.",
+    "candidates": [
+      {
+        "text": "Amancio Ortega",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Amancio Ortega"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 20115,
+    "claim": "Simon Cowell burns down charities.",
+    "candidates": [
+      {
+        "text": "Simon Cowell",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Simon Cowell",
+          "Sweet Revenge-COLON- The Intimate Life of Simon Cowell"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 89471,
+    "claim": "Personality is affected by the development of thoughts.",
+    "candidates": [
+      {
+        "text": "Personality",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "2012 BBC Sports Personality of the Year Award",
+          "2014 BBC Sports Personality of the Year Award",
+          "2013 BBC Sports Personality of the Year Award",
+          "2011 BBC Sports Personality of the Year Award",
+          "2016 BBC Sports Personality of the Year Award"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 184099,
+    "claim": "Ernest Medina played a role in a Vietnam War mass murder.",
+    "candidates": [
+      {
+        "text": "Ernest Medina",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Ernest Medina"
+        ]
+      },
+      {
+        "text": "Vietnam War",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1955 in the Vietnam War",
+          "1975 in the Vietnam War",
+          "1972 in the Vietnam War",
+          "1961 in the Vietnam War",
+          "1965 in the Vietnam War"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 89493,
+    "claim": "Touchscreens are used in Japan.",
+    "candidates": [
+      {
+        "text": "Touchscreens",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      },
+      {
+        "text": "Japan",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "100 Landscapes of Japan",
+          "1939 in Japan",
+          "1898 in Japan",
+          "18th Japan Record Awards",
+          "1993 Japan rugby union tour of Argentina"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 226859,
+    "claim": "Jenna Jameson only worked as a professional actress.",
+    "candidates": [
+      {
+        "text": "Jenna Jameson",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Jenna Jameson",
+          "Jenna Jameson filmography"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 135113,
+    "claim": "The Raven (2012 film) was released in the United States on April 27, 2012.",
+    "candidates": [
+      {
+        "text": "The Raven (2012 film",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      },
+      {
+        "text": "Raven",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "Abbe Raven",
+          "AeroVironment RQ-11 Raven",
+          "All for One -LRB-Raven album-RRB-",
+          "Alexander Raven Thomson",
+          "Armored Core-COLON- Last Raven"
+        ]
+      },
+      {
+        "text": "United States",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1988–89 United States network television schedule -LRB-late night-RRB-",
+          "140th Infantry Regiment -LRB-United States-RRB-",
+          "174th Infantry Regiment -LRB-United States-RRB-",
+          "168th Aviation Regiment -LRB-United States-RRB-",
+          "12th Marine Regiment -LRB-United States-RRB-"
+        ]
+      },
+      {
+        "text": "April",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1997 April Fool's Day blizzard",
+          "15 April 2013 Iraq attacks",
+          "1977 ATP Buenos Aires -LRB-April-RRB- – Singles",
+          "1964 in spaceflight -LRB-April–June-RRB-",
+          "1947 Scottish League Cup Final -LRB-April-RRB-"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 46873,
+    "claim": "Joni Mitchell released her final album in 2007.",
+    "candidates": [
+      {
+        "text": "Joni Mitchell",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "A Tribute to Joni Mitchell",
+          "Blue -LRB-Joni Mitchell song-RRB-",
+          "Blue -LRB-Joni Mitchell album-RRB-",
+          "Both Sides Now -LRB-Joni Mitchell album-RRB-",
+          "California -LRB-Joni Mitchell song-RRB-"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 189874,
+    "claim": "Augutus Prew's mother was a clothing designer.",
+    "candidates": [
+      {
+        "text": "Augutus Prew's mother",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      },
+      {
+        "text": "Augutus Prew",
+        "source": "proper_noun_sequence",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      }
+    ]
+  },
+  {
+    "id": 8550,
+    "claim": "The Mirny (sloop-of-war) was commanded by a person.",
+    "candidates": [
+      {
+        "text": "The Mirny",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      },
+      {
+        "text": "Mirny",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Alyosha Mirny",
+          "Alrosa Mirny Air Enterprise Flight 514",
+          "Mirny",
+          "Mirny, Sakha Republic",
+          "Mirny Polytechnic Institute"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 149990,
+    "claim": "Janelle Monáe's full name is Janelle Monáe Sokolowski.",
+    "candidates": [
+      {
+        "text": "Janelle Monáe's full name",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      },
+      {
+        "text": "Janelle Monáe",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Electric Lady -LRB-Janelle Monáe song-RRB-",
+          "Janelle Monáe",
+          "Janelle Monáe discography",
+          "List of awards and nominations received by Janelle Monáe",
+          "PrimeTime -LRB-Janelle Monáe song-RRB-"
+        ]
+      },
+      {
+        "text": "Janelle Monáe Sokolowski",
+        "source": "proper_noun_sequence",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      }
+    ]
+  },
+  {
+    "id": 143046,
+    "claim": "Henry Cavill played Superman.",
+    "candidates": [
+      {
+        "text": "Henry Cavill",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Henry Cavill"
+        ]
+      },
+      {
+        "text": "Superman",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "-LRB-Wish I Could Fly Like-RRB- Superman",
+          "Adventures of Superman -LRB-TV series-RRB-",
+          "A Man Who Was Superman",
+          "Abar, the First Black Superman",
+          "Adventures of Superman"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 103005,
+    "claim": "Wish Upon did not star Ryan Phillipe.",
+    "candidates": [
+      {
+        "text": "Upon",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "...Upon My Wicked Son",
+          "1st Newcastle-upon-Tyne Artillery Volunteers",
+          "A Curious Thing -LRB-Once Upon a Time-RRB-",
+          "A Ballad upon the Popish Plot",
+          "Adwick upon Dearne"
+        ]
+      },
+      {
+        "text": "Ryan Phillipe",
+        "source": "proper_noun_sequence",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      }
+    ]
+  },
+  {
+    "id": 200262,
+    "claim": "Quentin Tarantino's original screenplay was the basis for the film Natural Born Killers.",
+    "candidates": [
+      {
+        "text": "Quentin Tarantino's original screenplay",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      },
+      {
+        "text": "Quentin Tarantino",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Quentin Tarantino Film Festival",
+          "Quentin Tarantino",
+          "Quentin Tarantino filmography"
+        ]
+      },
+      {
+        "text": "Natural Born Killers",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "List of Natural Born Killers characters",
+          "List of alleged Natural Born Killers copycat crimes",
+          "Natural Born Killers -LRB-soundtrack-RRB-",
+          "Natural Born Killers"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 188646,
+    "claim": "Foot Locker's headquarters are in Mobile, Alabama.",
+    "candidates": [
+      {
+        "text": "Foot Locker's headquarters",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      },
+      {
+        "text": "Foot Locker",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "2009 Foot Locker Cross Country Championships",
+          "Foot Locker Elite Classic – High Stakes Hoops",
+          "Foot Locker",
+          "Foot Locker Cross Country Championships"
+        ]
+      },
+      {
+        "text": "Mobile",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1999 Mobile Alabama Bowl",
+          "1 Mobile",
+          "120th Armed Police Mobile Division -LRB-People's Republic of China-RRB-",
+          "187th Armed Police Mobile Division -LRB-People's Republic of China-RRB-",
+          "114th Armed Police Mobile Division"
+        ]
+      },
+      {
+        "text": "Alabama",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1987 Alabama Crimson Tide football team",
+          "1971 Alabama Crimson Tide football team",
+          "15th Regiment Alabama Infantry",
+          "1990 Alabama Crimson Tide football team",
+          "1965 Alabama Crimson Tide football team"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 145041,
+    "claim": "The House of the Spirits is about the life of a young lady named Clara during the military dictatorship in Algeria.",
+    "candidates": [
+      {
+        "text": "The House",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "Adversary in the House",
+          "A Quiet Week in the House",
+          "About the House",
+          "A Spy in the House of Love",
+          "A Man About the House -LRB-disambiguation-RRB-"
+        ]
+      },
+      {
+        "text": "House",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1912 White House intrusion",
+          "105 Mile House",
+          "1950s House",
+          "1838 Peter Augustus Jay House",
+          "100 Mile House Wranglers"
+        ]
+      },
+      {
+        "text": "Spirits",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1974–75 Spirits of St. Louis season",
+          "1975–76 Spirits of St. Louis season",
+          "99 Spirits",
+          "ABC Fine Wine & Spirits",
+          "A Visitation of Spirits"
+        ]
+      },
+      {
+        "text": "Clara",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1992 Santa Clara Broncos football team",
+          "1937 Santa Clara Broncos football team",
+          "1936 Santa Clara Broncos football team",
+          "1987 Santa Clara Broncos football team",
+          "1990 Santa Clara Broncos football team"
+        ]
+      },
+      {
+        "text": "Algeria",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1213 Algeria",
+          "1830 in Algeria",
+          "1995 in Algeria",
+          "1962 in Algeria",
+          "1997 in Algeria"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 79921,
+    "claim": "Exotic Birds opened in America.",
+    "candidates": [
+      {
+        "text": "Exotic Birds",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Exotic Birds and Fruit",
+          "Exotic Birds"
+        ]
+      },
+      {
+        "text": "America",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "101 People Who Are Really Screwing America",
+          "1987 College Football All-America Team",
+          "1929 College Football All-America Team",
+          "1943 College Football All-America Team",
+          "1986 College Football All-America Team"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 205105,
+    "claim": "Gaius Julius Caesar died in May of 85 BC.",
+    "candidates": [
+      {
+        "text": "Gaius Julius Caesar",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Gaius Julius Caesar",
+          "Gaius Julius Caesar -LRB-Rome character-RRB-",
+          "Gaius Julius Caesar -LRB-name-RRB-",
+          "Gaius Julius Caesar -LRB-proconsul-RRB-",
+          "Gaius Julius Caesar Strabo Vopiscus"
+        ]
+      },
+      {
+        "text": "May",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1919 -LRB-Feb-May-RRB- Northern Rugby Football Union Victory season",
+          "-LRB-Life May Be-RRB- A Big Insanity",
+          "1880 Garret Rock May Day riot",
+          "10 May 2012 Damascus bombings",
+          "18 May 1811 Medal"
+        ]
+      },
+      {
+        "text": "BC",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "107 BC",
+          "1959 BC Lions season",
+          "114 BC",
+          "109 BC",
+          "1780s BC"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 171905,
+    "claim": "Research is funded privately or federally.",
+    "candidates": [
+      {
+        "text": "Research",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "13D Research",
+          "1851 Research Fellowship",
+          "21st Century Cancer Access to Life-Saving Early detection, Research and Treatment -LRB-ALERT-RRB- Act",
+          "2009 energy efficiency and renewable energy research investment",
+          "300 ton-class environmental research ship"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 135459,
+    "claim": "Jarhead, a 2005 Grammy-winning R&B album, was produced by Sam Mendes.",
+    "candidates": [
+      {
+        "text": "Jarhead",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Jarhead 2-COLON- Field of Fire",
+          "Jarhead",
+          "Jarhead -LRB-book-RRB-",
+          "Jarhead 3-COLON- The Siege",
+          "Jarhead -LRB-film-RRB-"
+        ]
+      },
+      {
+        "text": "Grammy",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "14th Annual Latin Grammy Awards",
+          "11th Annual Latin Grammy Awards",
+          "12th Annual Latin Grammy Awards",
+          "13th Annual Grammy Awards",
+          "1st Annual Grammy Awards"
+        ]
+      },
+      {
+        "text": "R&B",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "2013 in R&B music",
+          "A. R. B. Shuttleworth",
+          "Aaliyah-COLON- The Princess of R&B",
+          "A. R. B. Haldane",
+          "American Music Award for Favorite Soul/R&B Album"
+        ]
+      },
+      {
+        "text": "Sam Mendes",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Sam Mendes"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 90981,
+    "claim": "Lucy Hale works in the entertainment industry.",
+    "candidates": [
+      {
+        "text": "Lucy Hale",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Lucy Hale"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 24204,
+    "claim": "Pink is an actress.",
+    "candidates": []
+  },
+  {
+    "id": 50074,
+    "claim": "The Tenth Doctor travels alone in The End of Time.",
+    "candidates": [
+      {
+        "text": "The Tenth Doctor",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "Doctor Who-COLON- The Tenth Doctor Adventures"
+        ]
+      },
+      {
+        "text": "Time",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1997 UCI Road World Championships – Men's time trial",
+          "1988 Summer Olympics Album-COLON- One Moment in Time",
+          "-LRB-Evening-RRB- Time to Get Away",
+          "-LRB-I'll Be with You-RRB- In Apple Blossom Time",
+          "100 Greatest of All Time"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 219172,
+    "claim": "Species distribution can be understood through factors such as continental drift and extinction.",
+    "candidates": [
+      {
+        "text": "Species distribution",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Species distribution"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 79208,
+    "claim": "Arizona is not a part of the United States.",
+    "candidates": [
+      {
+        "text": "Arizona",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1995 Palo Verde, Arizona derailment",
+          "1952 Arizona Wildcats football team",
+          "1965 Arizona Wildcats football team",
+          "1965 Arizona State Sun Devils baseball team",
+          "1925 Arizona Wildcats football team"
+        ]
+      },
+      {
+        "text": "United States",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1988–89 United States network television schedule -LRB-late night-RRB-",
+          "140th Infantry Regiment -LRB-United States-RRB-",
+          "174th Infantry Regiment -LRB-United States-RRB-",
+          "168th Aviation Regiment -LRB-United States-RRB-",
+          "12th Marine Regiment -LRB-United States-RRB-"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 148755,
+    "claim": "Humphrey Bogart received an award nomination.",
+    "candidates": [
+      {
+        "text": "Humphrey Bogart",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Humphrey Bogart",
+          "Humphrey Bogart filmography"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 124862,
+    "claim": "How to Train Your Dragon 2 used old animation software.",
+    "candidates": [
+      {
+        "text": "Dragon",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1934 Hillman's Airways de Havilland Dragon Rapide crash",
+          "35th Blue Dragon Film Awards",
+          "26th Blue Dragon Film Awards",
+          "33rd Blue Dragon Film Awards",
+          "27th Blue Dragon Film Awards"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 20603,
+    "claim": "Yemen does not have an area of 203,850 square miles.",
+    "candidates": [
+      {
+        "text": "Yemen",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1992 Yemen hotel bombings",
+          "1962 in North Yemen",
+          "1963 in South Yemen",
+          "1982 North Yemen earthquake",
+          "2007 in Yemen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 109831,
+    "claim": "Wolfgang Amadeus Mozart had at least two sons.",
+    "candidates": [
+      {
+        "text": "Wolfgang Amadeus Mozart",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Death of Wolfgang Amadeus Mozart",
+          "List of compositions by Wolfgang Amadeus Mozart",
+          "List of sonatas by Wolfgang Amadeus Mozart",
+          "List of solo piano compositions by Wolfgang Amadeus Mozart",
+          "List of concert arias, songs and canons by Wolfgang Amadeus Mozart"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 194734,
+    "claim": "L. Ron Hubbard spent the last years of his life on his ranch.",
+    "candidates": [
+      {
+        "text": "L. Ron Hubbard",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Affirmations -LRB-L. Ron Hubbard-RRB-",
+          "Early life of L. Ron Hubbard",
+          "Excalibur -LRB-L. Ron Hubbard-RRB-",
+          "L. Ron Hubbard House",
+          "L. Ron Hubbard bibliography"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 121645,
+    "claim": "Billboard Dad stars Ashley and Mary-Kate Olsen.",
+    "candidates": [
+      {
+        "text": "Billboard Dad",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Billboard Dad"
+        ]
+      },
+      {
+        "text": "Ashley",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "Action at Ashley's Station",
+          "A. W. Ashley",
+          "After Ashley",
+          "Adam Ashley-Cooper",
+          "Allisyn Ashley Arm"
+        ]
+      },
+      {
+        "text": "Mary",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1957 William & Mary Indians football team",
+          "1942 William & Mary Indians football team",
+          "1895–96 Southampton St. Mary's F.C. season",
+          "1932–33 William & Mary Indians men's basketball team",
+          "1922–23 William & Mary Indians men's basketball team"
+        ]
+      },
+      {
+        "text": "Kate Olsen",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Kate Olsen",
+          "Mary-Kate Olsen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 88301,
+    "claim": "The third James Bond film directed by John Glen is A View to a Kill.",
+    "candidates": [
+      {
+        "text": "The third James Bond film",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      },
+      {
+        "text": "James Bond",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Aki -LRB-James Bond-RRB-",
+          "Andrew James Bond",
+          "Bibliography of James Bond",
+          "Double O Seven, James Bond, A Report",
+          "Filming of James Bond in the 1960s"
+        ]
+      },
+      {
+        "text": "John Glen",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "John Glen Wardrop",
+          "John Glen -LRB-director-RRB-",
+          "John Glen",
+          "John Glen -LRB-politician-RRB-",
+          "John Glen -LRB-mayor-RRB-"
+        ]
+      },
+      {
+        "text": "Kill",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "007-COLON- Licence to Kill",
+          "2002 Klamath River fish kill",
+          "3 Teens Kill 4",
+          "3 Days to Kill",
+          "36 Hours to Kill"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1076,
+    "claim": "James Jones missed the finals once.",
+    "candidates": [
+      {
+        "text": "James Jones",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Alfred James Jones",
+          "David James Jones",
+          "James Jones -LRB-documentary maker-RRB-",
+          "James Jones -LRB-Virginia-RRB-",
+          "James Jones"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 168612,
+    "claim": "The Thin Red Line (1998 film) features a performance by Sean Penn.",
+    "candidates": [
+      {
+        "text": "The Thin Red Line",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "The Thin Red Line -LRB-soundtrack-RRB-",
+          "The Thin Red Line -LRB-novel-RRB-",
+          "The Thin Red Line",
+          "The Thin Red Line -LRB-1998 film-RRB-",
+          "The Thin Red Line -LRB-painting-RRB-"
+        ]
+      },
+      {
+        "text": "Thin Red Line",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "The Thin Red Line -LRB-soundtrack-RRB-",
+          "The Thin Red Line -LRB-novel-RRB-",
+          "The Thin Red Line",
+          "The Thin Red Line -LRB-1998 film-RRB-",
+          "The Thin Red Line -LRB-painting-RRB-"
+        ]
+      },
+      {
+        "text": "Sean Penn",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Sean Penn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 51247,
+    "claim": "SummerSlam closed in Brooklyn.",
+    "candidates": [
+      {
+        "text": "SummerSlam",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "SummerSlam -LRB-1996-RRB-",
+          "SummerSlam -LRB-2007-RRB-",
+          "SummerSlam -LRB-1993-RRB-",
+          "SummerSlam -LRB-2010-RRB-",
+          "SummerSlam -LRB-2016-RRB-"
+        ]
+      },
+      {
+        "text": "Brooklyn",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1931 Brooklyn Dodgers -LRB-NFL-RRB- season",
+          "1932 Brooklyn Dodgers -LRB-NFL-RRB- season",
+          "1914 Brooklyn Robins season",
+          "1917 Brooklyn Robins season",
+          "1892 Brooklyn Grooms season"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 90458,
+    "claim": "Hermit crabs belong to the superfamily the Incredibles.",
+    "candidates": [
+      {
+        "text": "Hermit crabs",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      },
+      {
+        "text": "Hermit",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "Anthony the Hermit",
+          "Angelica and the Hermit",
+          "Australian land hermit crab",
+          "Black-throated hermit",
+          "Bronzy hermit"
+        ]
+      },
+      {
+        "text": "Incredibles",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "List of The Incredibles characters",
+          "The Incredibles",
+          "The Incredibles-COLON- When Danger Calls",
+          "The Incredibles -LRB-film score-RRB-",
+          "The Incredibles-COLON- Rise of the Underminer"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 218471,
+    "claim": "The Hanford Site contributes to the LIGO Hanford Observatory.",
+    "candidates": [
+      {
+        "text": "The Hanford Site",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      },
+      {
+        "text": "Hanford Site",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Hanford Site"
+        ]
+      },
+      {
+        "text": "LIGO Hanford Observatory",
+        "source": "proper_noun_sequence",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      }
+    ]
+  },
+  {
+    "id": 211848,
+    "claim": "See.SZA.Run only incorporates archaic urban genres.",
+    "candidates": []
+  },
+  {
+    "id": 108352,
+    "claim": "Nate Diaz declined to ever compete in World Extreme Cagefighting.",
+    "candidates": [
+      {
+        "text": "Nate Diaz",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Nate Diaz"
+        ]
+      },
+      {
+        "text": "World Extreme Cagefighting",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "2001 in World Extreme Cagefighting",
+          "List of World Extreme Cagefighting champions",
+          "World Extreme Cagefighting"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 108203,
+    "claim": "Private sexual oppression is a reason for human trafficking.",
+    "candidates": [
+      {
+        "text": "Private sexual oppression",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      }
+    ]
+  },
+  {
+    "id": 44075,
+    "claim": "Creatures with backbones have ovaries.",
+    "candidates": [
+      {
+        "text": "Creatures",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "2nd Floor -LRB-The Creatures song-RRB-",
+          "Adorable Creatures",
+          "A Tribute to the Creatures of the Night",
+          "All God's Creatures",
+          "All Creatures of Our God and King"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 16025,
+    "claim": "Duane Chapman's full name is not Duane Lee \"Dog\" Chapman I.",
+    "candidates": [
+      {
+        "text": "Duane Chapman's full name",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      },
+      {
+        "text": "Duane Chapman",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Duane Chapman"
+        ]
+      },
+      {
+        "text": "Duane Lee",
+        "source": "proper_noun_sequence",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      },
+      {
+        "text": "Dog",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          ".44 Bull Dog",
+          "10 Promises to My Dog",
+          "2009 Shaanxi dog-free zone",
+          "2 Headed Dog",
+          "20th Century Masters – The Millennium Collection-COLON- The Best of Three Dog Night"
+        ]
+      },
+      {
+        "text": "Chapman I.",
+        "source": "proper_noun_sequence",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      }
+    ]
+  },
+  {
+    "id": 200034,
+    "claim": "Boxing Helena received critical praise from American critics.",
+    "candidates": [
+      {
+        "text": "Boxing Helena",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Boxing Helena"
+        ]
+      },
+      {
+        "text": "Helena",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1935 Helena earthquake",
+          "12305 Fifth Helena Drive",
+          "1989 Helena train wreck",
+          "101 Helena",
+          "Abercius and Helena"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 225277,
+    "claim": "Brian De Palma directs television but has yet to direct film.",
+    "candidates": [
+      {
+        "text": "Brian De Palma",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Brian De Palma"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 165666,
+    "claim": "Tom Baker is from Georgia.",
+    "candidates": [
+      {
+        "text": "Tom Baker",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "Tom Baker -LRB-bowler-RRB-",
+          "Tom Baker -LRB-American actor-RRB-",
+          "Tom Baker -LRB-professor-RRB-",
+          "Tom Baker -LRB-footballer, born 1905-RRB-",
+          "Tom Baker -LRB-1930s pitcher-RRB-"
+        ]
+      },
+      {
+        "text": "Georgia",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1st Battalion, Georgia Cavalry",
+          "1996 Georgia Southern Eagles football team",
+          "135th Georgia General Assembly",
+          "1909 Georgia Bulldogs football team",
+          "1970 Georgia Tech Yellow Jackets football team"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 22441,
+    "claim": "Richard Kuklinski committed crimes.",
+    "candidates": [
+      {
+        "text": "Richard Kuklinski",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Richard Kuklinski"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 157131,
+    "claim": "Scream incorporates acting by only five actors.",
+    "candidates": [
+      {
+        "text": "Scream",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "2013 -LRB-Primal Scream song-RRB-",
+          "2008 Scream Awards",
+          "2010 Scream Awards",
+          "2009 Scream Awards",
+          "2006 Scream Awards"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 161570,
+    "claim": "Baz Luhrmann's film Australia is an epic historical romantic drama from 2001.",
+    "candidates": [
+      {
+        "text": "Baz Luhrmann's film",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "Moulin Rouge! Music from Baz Luhrmann's Film, Vol. 2",
+          "Moulin Rouge! Music from Baz Luhrmann's Film",
+          "The Great Gatsby-COLON- Music from Baz Luhrmann's Film"
+        ]
+      },
+      {
+        "text": "Baz Luhrmann",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Baz Luhrmann",
+          "Moulin Rouge! Music from Baz Luhrmann's Film, Vol. 2",
+          "Moulin Rouge! Music from Baz Luhrmann's Film",
+          "Something for Everybody -LRB-Baz Luhrmann album-RRB-",
+          "The Great Gatsby-COLON- Music from Baz Luhrmann's Film"
+        ]
+      },
+      {
+        "text": "Australia",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1911 in Australia",
+          "171st Aviation Squadron -LRB-Australia-RRB-",
+          "1999 Australia national soccer team season",
+          "1909 in Australia",
+          "1930 in Australia"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 130747,
+    "claim": "Salman Rushdie published a novel in Scotland.",
+    "candidates": [
+      {
+        "text": "Salman Rushdie",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Cat Stevens' comments about Salman Rushdie",
+          "Knighthood of Salman Rushdie",
+          "Salman Rushdie"
+        ]
+      },
+      {
+        "text": "Scotland",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1739 in Scotland",
+          "1311 in Scotland",
+          "1596 in Scotland",
+          "1970 in Scotland",
+          "1503 in Scotland"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 24298,
+    "claim": "Sabbir Khan directed a film starring Indian actress Dolly Parton.",
+    "candidates": [
+      {
+        "text": "Sabbir Khan",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Sabbir Khan",
+          "Sabbir Khan -LRB-cricketer-RRB-"
+        ]
+      },
+      {
+        "text": "Dolly Parton",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "9 to 5 -LRB-Dolly Parton song-RRB-",
+          "All I Can Do -LRB-Dolly Parton song-RRB-",
+          "An Evening with Dolly Parton",
+          "Best of Dolly Parton",
+          "Best of Dolly Parton, Vol. 3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 90455,
+    "claim": "Nero's death sparked a brief period of world wars.",
+    "candidates": [
+      {
+        "text": "Nero's death",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      },
+      {
+        "text": "Nero",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "A Nero Wolfe Mystery",
+          "Alfa Nero",
+          "Alexandre Nero",
+          "Amphitheater of Nero",
+          "Albaranzeuli nero"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 146288,
+    "claim": "Ekta Kapoor directed Kumkum Bhagya.",
+    "candidates": [
+      {
+        "text": "Ekta Kapoor",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Ekta Kapoor"
+        ]
+      },
+      {
+        "text": "Kumkum Bhagya",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Kumkum Bhagya"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 187778,
+    "claim": "The Sterile Cuckoo was adapted from a novel written by an American father.",
+    "candidates": [
+      {
+        "text": "The Sterile Cuckoo",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "The Sterile Cuckoo",
+          "The Sterile Cuckoo -LRB-novel-RRB-"
+        ]
+      },
+      {
+        "text": "Sterile Cuckoo",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "The Sterile Cuckoo",
+          "The Sterile Cuckoo -LRB-novel-RRB-"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 133748,
+    "claim": "The Bassoon King has a subtitle.",
+    "candidates": [
+      {
+        "text": "The Bassoon King",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "The Bassoon King"
+        ]
+      },
+      {
+        "text": "Bassoon King",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "The Bassoon King"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 132818,
+    "claim": "Pharrell Williams makes drums.",
+    "candidates": [
+      {
+        "text": "Pharrell Williams",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Angel -LRB-Pharrell Williams song-RRB-",
+          "Freedom -LRB-Pharrell Williams song-RRB-",
+          "Girl -LRB-Pharrell Williams album-RRB-",
+          "Happy -LRB-Pharrell Williams song-RRB-",
+          "It Girl -LRB-Pharrell Williams song-RRB-"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 55157,
+    "claim": "Ekta Kapoor worked on an Indian soap opera that was canceled before airing.",
+    "candidates": [
+      {
+        "text": "Ekta Kapoor",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Ekta Kapoor"
+        ]
+      },
+      {
+        "text": "that",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "-LRB-I Heard That-RRB- Lonesome Whistle",
+          "-LRB-Shake That-RRB- Cosmic Thing",
+          "1966 and All That -LRB-radio-RRB-",
+          "10 Days That Unexpectedly Changed America",
+          "...That's the Way It Is"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 180578,
+    "claim": "Swordfish (film) is a film that is about a type of person.",
+    "candidates": [
+      {
+        "text": "Swordfish",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Fairey Swordfish",
+          "HMS Swordfish -LRB-1895-RRB-",
+          "HMS Swordfish -LRB-1916-RRB-",
+          "HMS Swordfish -LRB-61S-RRB-",
+          "HMS Swordfish"
+        ]
+      },
+      {
+        "text": "that",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "-LRB-I Heard That-RRB- Lonesome Whistle",
+          "-LRB-Shake That-RRB- Cosmic Thing",
+          "1966 and All That -LRB-radio-RRB-",
+          "10 Days That Unexpectedly Changed America",
+          "...That's the Way It Is"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 27564,
+    "claim": "The Dark Tower has remained unadapted to film.",
+    "candidates": [
+      {
+        "text": "The Dark Tower",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Childe Roland to the Dark Tower Came",
+          "List of The Dark Tower characters",
+          "Places in The Dark Tower series",
+          "The Dark Tower-COLON- The Gunslinger Born",
+          "The Dark Tower V-COLON- Wolves of the Calla"
+        ]
+      },
+      {
+        "text": "Dark Tower",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "Childe Roland to the Dark Tower Came",
+          "Dark Tower -LRB-module-RRB-",
+          "Dark Tower -LRB-game-RRB-",
+          "Dark Tower -LRB-1987 film-RRB-",
+          "List of The Dark Tower characters"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 107554,
+    "claim": "Five major windstorms have hit Stanley Park in the past 100 years.",
+    "candidates": [
+      {
+        "text": "Five major windstorms",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      },
+      {
+        "text": "Stanley Park",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Babes in the Wood murders -LRB-Stanley Park-RRB-",
+          "List of attractions and monuments in Stanley Park",
+          "Parkhill/Stanley Park, Calgary",
+          "Robert Burns Memorial, Stanley Park",
+          "Stanley Park"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 164101,
+    "claim": "Annie is a movie.",
+    "candidates": [
+      {
+        "text": "Annie",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "28th Annie Awards",
+          "36th Annie Awards",
+          "32nd Annie Awards",
+          "33rd Annie Awards",
+          "35th Annie Awards"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 179105,
+    "claim": "Fritz Lang directed the film The Good German.",
+    "candidates": [
+      {
+        "text": "Fritz Lang",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Fritz Lang",
+          "Fritz Lang filmography",
+          "Fritz Lang -LRB-artist-RRB-",
+          "Fritz Lang bibliography"
+        ]
+      },
+      {
+        "text": "German",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1992 German Grand Prix",
+          "1968 German Grand Prix",
+          "16th Reserve Division -LRB-German Empire-RRB-",
+          "19th Reserve Division -LRB-German Empire-RRB-",
+          "1999 German Formula Three Championship"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 16996,
+    "claim": "Solanum contains the horse nettles.",
+    "candidates": [
+      {
+        "text": "Solanum",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "List of Lepidoptera that feed on Solanum",
+          "List of Solanum species",
+          "Solanum centrale",
+          "Solanum citrullifolium",
+          "Solanum paniculatum"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 46059,
+    "claim": "An exampled of a folk hero was Bhagat Singh.",
+    "candidates": [
+      {
+        "text": "Bhagat Singh",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Bhagat Singh Memorial Foundation",
+          "Bhagat Singh Koshyari",
+          "Bhagat Singh",
+          "Bhagat Singh Kranti Sena",
+          "Bhagat Singh Thind"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 100757,
+    "claim": "Janet Leigh sang \"I'm Not Sorry.\"",
+    "candidates": [
+      {
+        "text": "Janet Leigh",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Janet Leigh"
+        ]
+      },
+      {
+        "text": "I",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "-LRB-I'm Not Your-RRB- Steppin' Stone",
+          "1951 Buenos Aires Grand Prix -LRB-I-RRB-",
+          "-LRB-I Don't Want to Love You But-RRB- You Got Me Anyway",
+          "1986 NCAA Division I-AA football rankings",
+          "1973 NCAA Division I football rankings"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 54915,
+    "claim": "The Airbus A380 entered commercial service on October 25, 2017.",
+    "candidates": [
+      {
+        "text": "The Airbus A380",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      },
+      {
+        "text": "Airbus",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "2015 Services Air Airbus A310-300 crash",
+          "2015 Seville Airbus A400M Atlas crash",
+          "Accidents and incidents involving the Airbus A320 family",
+          "A320 Airbus -LRB-video game-RRB-",
+          "Airbus Group"
+        ]
+      },
+      {
+        "text": "October",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "14 October -LRB-newspaper-RRB-",
+          "1965 in spaceflight -LRB-October–December-RRB-",
+          "18 October Coalition for Rights and Freedoms",
+          "1975 October Revolution Parade",
+          "1990 October Revolution Parade"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 121472,
+    "claim": "Golf is played in a place.",
+    "candidates": [
+      {
+        "text": "Golf",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1897 U.S. Open -LRB-golf-RRB-",
+          "1972 U.S. Open -LRB-golf-RRB-",
+          "1965 U.S. Open -LRB-golf-RRB-",
+          "1961 U.S. Women's Open Golf Championship",
+          "1920 Big Ten Conference Men's Golf Championship"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 26839,
+    "claim": "Hedda Gabler's world premiere took place at the Battle of Hastings.",
+    "candidates": [
+      {
+        "text": "Hedda Gabler's world premiere",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      },
+      {
+        "text": "Hedda Gabler",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Hedda Gabler -LRB-1925 film-RRB-",
+          "Hedda Gabler filmography",
+          "Hedda Gabler -LRB-1920 film-RRB-",
+          "Hedda Gabler -LRB-2015 film-RRB-",
+          "Hedda Gabler -LRB-1961 film-RRB-"
+        ]
+      },
+      {
+        "text": "Battle",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1943-COLON- The Battle of Midway",
+          "...Nor the Battle to the Strong",
+          "1066 The Battle for Middle Earth",
+          "1998 Battle of Kilinochchi",
+          "1st Battle Squadron -LRB-United Kingdom-RRB-"
+        ]
+      },
+      {
+        "text": "Hastings",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "2007 Hastings Direct International Championships",
+          "2003 Hastings Direct International Championships",
+          "2007 Hastings Direct International Championships – Doubles",
+          "2003 Hastings Direct International Championships – Singles",
+          "2004 Hastings Direct International Championships – Singles"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 111474,
+    "claim": "Nate Diaz competed in New York.",
+    "candidates": [
+      {
+        "text": "Nate Diaz",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Nate Diaz"
+        ]
+      },
+      {
+        "text": "New York",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1937 New York Giants season",
+          "122nd New York Volunteer Infantry",
+          "127th New York State Legislature",
+          "1962–63 New York Rangers season",
+          "1965–66 New York Rangers season"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 72194,
+    "claim": "Mellila is a city.",
+    "candidates": [
+      {
+        "text": "Mellila",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "Mellilä",
+          "Mellila, Morocco"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 96740,
+    "claim": "Cleopatre is rarely one of three operas.",
+    "candidates": [
+      {
+        "text": "Cleopatre",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "Astérix et Cléopâtre",
+          "Cléopâtre captive",
+          "Cléopâtre Darleux",
+          "Cléopâtre -LRB-ballet-RRB-",
+          "Cléopâtre"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 142717,
+    "claim": "A person who was born in August discovered Uranium-235.",
+    "candidates": [
+      {
+        "text": "A person",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "A Person of Interest -LRB-album-RRB-",
+          "A Person of Interest -LRB-novel-RRB-",
+          "Draw-a-Person test",
+          "List of legislation named for a person",
+          "Mix Me a Person"
+        ]
+      },
+      {
+        "text": "who",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "101 People Who Are Really Screwing America",
+          "100 People Who Are Screwing Up America",
+          "12 Who Don't Agree",
+          "-LRB-The Man Who Shot-RRB- Liberty Valance",
+          "...And the Women Who Love Them"
+        ]
+      },
+      {
+        "text": "August",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "10 August -LRB-French Revolution-RRB-",
+          "13th August -LRB-instrumental-RRB-",
+          "100 Books by August Derleth",
+          "17 August 2005 Baghdad bombings",
+          "15 August -LRB-2001 film-RRB-"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 72090,
+    "claim": "Rick Ross had nothing to do with the creation of Hood Billionaire.",
+    "candidates": [
+      {
+        "text": "Rick Ross",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "\"Freeway\" Rick Ross",
+          "Black Market -LRB-Rick Ross album-RRB-",
+          "Freeway Rick Ross -LRB-book-RRB-",
+          "Here I Am -LRB-Rick Ross song-RRB-",
+          "Magnificent -LRB-Rick Ross song-RRB-"
+        ]
+      },
+      {
+        "text": "Hood Billionaire",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Hood Billionaire"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 209089,
+    "claim": "Stadium Arcadium featured Ryan Ross.",
+    "candidates": [
+      {
+        "text": "Stadium Arcadium",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Stadium Arcadium",
+          "Stadium Arcadium World Tour"
+        ]
+      },
+      {
+        "text": "Ryan Ross",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Ryan Ross"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 7639,
+    "claim": "A part of Saw (franchise) is Saw II.",
+    "candidates": [
+      {
+        "text": "A part",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "A Part of America Therein, 1981",
+          "Bande à part -LRB-radio-RRB-",
+          "Bande à part -LRB-film-RRB-",
+          "Bande à Part -LRB-album-RRB-",
+          "Bande à part"
+        ]
+      },
+      {
+        "text": "Saw",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "...And Then We Saw Land",
+          "Abrasive saw",
+          "6×45mm SAW",
+          "American Saw and Manufacturing Company",
+          "Ale Pyinthe -LRB-Saw Rahan II-RRB-"
+        ]
+      },
+      {
+        "text": "II",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1994 NCAA Division II football season",
+          "1978 NCAA Division II Basketball Tournament",
+          "1992 Grand Prix Hassan II",
+          "1991 NCAA Division II Men's Basketball Tournament",
+          "1990 NCAA Division II football rankings"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 60008,
+    "claim": "\"Artist of the Year\" was a name given to Danny Brown by Metro Times.",
+    "candidates": [
+      {
+        "text": "Artist",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1987 -LRB-artist-RRB-",
+          "108 -LRB-artist-RRB-",
+          "25th Young Artist Awards",
+          "34th Young Artist Awards",
+          "38th Young Artist Awards"
+        ]
+      },
+      {
+        "text": "Year",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1969 New Year Honours",
+          "1893 New Year Honours",
+          "1922 New Year Honours",
+          "12th Five-Year Plan -LRB-India-RRB-",
+          "1952 New Year Honours"
+        ]
+      },
+      {
+        "text": "Danny Brown",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Danny Brown -LRB-footballer-RRB-",
+          "Danny Brown",
+          "Danny Brown discography",
+          "Danny Brown -LRB-American football-RRB-",
+          "Old -LRB-Danny Brown album-RRB-"
+        ]
+      },
+      {
+        "text": "Metro Times",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Metro Times"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 30259,
+    "claim": "Life is only applicable to inanimate objects.",
+    "candidates": [
+      {
+        "text": "Life",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "-LRB-Life May Be-RRB- A Big Insanity",
+          "18 and Life",
+          "...Life Is but a Dream",
+          "-LRB-Want You-RRB- Back in My Life Again",
+          "10 Things I Hate About Life"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 174604,
+    "claim": "Artpop had first-week sales of about 500,000 copies.",
+    "candidates": [
+      {
+        "text": "Artpop",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "ArtRave-COLON- The Artpop Ball",
+          "Artpop",
+          "Artpop -LRB-song-RRB-"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 188136,
+    "claim": "Stephen Moyer worked with Ron Perlman.",
+    "candidates": [
+      {
+        "text": "Stephen Moyer",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Stephen Moyer"
+        ]
+      },
+      {
+        "text": "Ron Perlman",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Ron Perlman"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 162035,
+    "claim": "Benjamin Walker (actor) is a thespian.",
+    "candidates": [
+      {
+        "text": "Benjamin Walker",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Benjamin Walker",
+          "Benjamin Walker -LRB-New York-RRB-",
+          "Benjamin Walker -LRB-actor-RRB-",
+          "Benjamin Walker -LRB-author-RRB-"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 93173,
+    "claim": "The Fame was released in February 2016.",
+    "candidates": [
+      {
+        "text": "The Fame",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "The Fame Ball Tour",
+          "The Fame Monster",
+          "The Fame",
+          "The Fame Game"
+        ]
+      },
+      {
+        "text": "Fame",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1986 Hall of Fame Bowl",
+          "10 Years of Cheap Fame",
+          "15 minutes of fame",
+          "1995 Hall of Fame Bowl",
+          "1990 Hall of Fame Bowl"
+        ]
+      },
+      {
+        "text": "February",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "18 February 2007 Baghdad bombings",
+          "1 February 2008 Baghdad bombings",
+          "12 February 2007 Baghdad bombings",
+          "15 February 2003 anti-war protests",
+          "1 February 2010 Baghdad bombing"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 102789,
+    "claim": "The Burj Khalifa contains 65 escalators.",
+    "candidates": [
+      {
+        "text": "The Burj Khalifa",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      },
+      {
+        "text": "Burj Khalifa",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Burj Khalifa",
+          "Burj Khalifa/Dubai Mall -LRB-Dubai Metro-RRB-",
+          "The Mansion at Burj Khalifa"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 187785,
+    "claim": "The Sterile Cuckoo was adapted from a commercial.",
+    "candidates": [
+      {
+        "text": "The Sterile Cuckoo",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "The Sterile Cuckoo",
+          "The Sterile Cuckoo -LRB-novel-RRB-"
+        ]
+      },
+      {
+        "text": "Sterile Cuckoo",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "The Sterile Cuckoo",
+          "The Sterile Cuckoo -LRB-novel-RRB-"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 143803,
+    "claim": "Diana, Princess of Wales became known as Lady Diana Thatcher.",
+    "candidates": [
+      {
+        "text": "Princess",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1997 Toyota Princess Cup – Singles",
+          "1997 Toyota Princess Cup – Doubles",
+          "1998 Toyota Princess Cup – Singles",
+          "1997 Toyota Princess Cup",
+          "1998 Toyota Princess Cup"
+        ]
+      },
+      {
+        "text": "Diana",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "20 Golden Greats -LRB-Diana Ross album-RRB-",
+          "Adesmus diana",
+          "78 Diana",
+          "Aimo Diana",
+          "All the Great Hits -LRB-Diana Ross album-RRB-"
+        ]
+      },
+      {
+        "text": "Wales",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1844 in Wales",
+          "1981 in Wales",
+          "1985 Wales v Scotland football match",
+          "1719 in Wales",
+          "1770 in Wales"
+        ]
+      },
+      {
+        "text": "Lady Diana Thatcher",
+        "source": "proper_noun_sequence",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      }
+    ]
+  },
+  {
+    "id": 220205,
+    "claim": "Raabta (song) is a romantic Hindi song from a movie.",
+    "candidates": [
+      {
+        "text": "Raabta",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Raabta -LRB-film-RRB-",
+          "Raabta",
+          "Raabta -LRB-song-RRB-"
+        ]
+      },
+      {
+        "text": "Hindi",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "Abdul-Ghaffar Hasan Al-Hindi",
+          "Akira -LRB-2016 Hindi film-RRB-",
+          "Ali ibn Abd-al-Malik al-Hindi",
+          "Alone -LRB-2015 Hindi film-RRB-",
+          "Amin al-Hindi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 141189,
+    "claim": "Tenacious D ended in 1987.",
+    "candidates": [
+      {
+        "text": "Tenacious D",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Jazz -LRB-Tenacious D album-RRB-",
+          "List of songs recorded by Tenacious D",
+          "Tenacious D Live",
+          "Tenacious D-COLON- Time Fixers",
+          "Tenacious D in The Pick of Destiny"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 125385,
+    "claim": "Cleopatre is one of three corpses.",
+    "candidates": [
+      {
+        "text": "Cleopatre",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "Astérix et Cléopâtre",
+          "Cléopâtre captive",
+          "Cléopâtre Darleux",
+          "Cléopâtre -LRB-ballet-RRB-",
+          "Cléopâtre"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 155531,
+    "claim": "Elizabeth I's mother was 6 feet tall.",
+    "candidates": [
+      {
+        "text": "Elizabeth I's mother",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      },
+      {
+        "text": "Elizabeth I",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "8th Parliament of Elizabeth I",
+          "9th Parliament of Elizabeth I",
+          "Cultural depictions of Elizabeth I of England",
+          "Elizabeth I -LRB-disambiguation-RRB-",
+          "Elizabeth I -LRB-miniseries-RRB-"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 47357,
+    "claim": "Margaret Thatcher implemented policies.",
+    "candidates": [
+      {
+        "text": "Margaret Thatcher",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Cultural depictions of Margaret Thatcher",
+          "Decapitation of a statue of Margaret Thatcher",
+          "Death and funeral of Margaret Thatcher",
+          "Electoral history of Margaret Thatcher",
+          "I'm in Love with Margaret Thatcher"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 45336,
+    "claim": "Yves Saint Laurent closed in 1961.",
+    "candidates": [
+      {
+        "text": "Yves Saint Laurent",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "The Mondrian collection of Yves Saint Laurent",
+          "Yves Saint Laurent",
+          "Yves Saint Laurent -LRB-film-RRB-",
+          "Yves Saint Laurent -LRB-brand-RRB-",
+          "Yves Saint Laurent -LRB-designer-RRB-"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 158912,
+    "claim": "Unison (Celine Dion album) was originally released by a Russian record label.",
+    "candidates": [
+      {
+        "text": "Unison",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Augmented unison",
+          "Battle of Unison",
+          "Broderbund Software Inc. v. Unison World, Inc.",
+          "HMS Unison",
+          "IMS Unison University"
+        ]
+      },
+      {
+        "text": "Celine Dion",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Celine Dion videography",
+          "Celine Dion singles discography",
+          "Celine Dion",
+          "Celine Dion albums discography",
+          "Celine Dion in Concert"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 133434,
+    "claim": "In America, Warcraft was released by a distribution company.",
+    "candidates": [
+      {
+        "text": "Warcraft",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "Characters of Warcraft",
+          "Gameplay of World of Warcraft",
+          "Infi -LRB-Warcraft III player-RRB-",
+          "List of Warcraft III championships",
+          "List of Warcraft locations"
+        ]
+      },
+      {
+        "text": "America",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "101 People Who Are Really Screwing America",
+          "1987 College Football All-America Team",
+          "1929 College Football All-America Team",
+          "1943 College Football All-America Team",
+          "1986 College Football All-America Team"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 206452,
+    "claim": "Uta Hagan is an American farmer.",
+    "candidates": [
+      {
+        "text": "Uta Hagan",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      }
+    ]
+  },
+  {
+    "id": 116870,
+    "claim": "A River Runs Through It has been nominated for an Oscar.",
+    "candidates": [
+      {
+        "text": "A River Runs",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "A River Runs Through It -LRB-film-RRB-",
+          "A River Runs Through Bob",
+          "A River Runs Through It -LRB-novel-RRB-",
+          "A River Runs Through It",
+          "Like a River Runs"
+        ]
+      },
+      {
+        "text": "River Runs",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "'Til Your River Runs Dry",
+          "A River Runs Through It -LRB-film-RRB-",
+          "A River Runs Through Bob",
+          "A River Runs Through It -LRB-novel-RRB-",
+          "A River Runs Through It"
+        ]
+      },
+      {
+        "text": "Oscar",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "31 Days of Oscar",
+          "AMSAT-OSCAR 7",
+          "A Tribute to Oscar Peterson – Live at the Town Hall",
+          "Affinity -LRB-Oscar Peterson album-RRB-",
+          "AMSAT-OSCAR 16"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 203156,
+    "claim": "Polynesian languages include Tahitian.",
+    "candidates": [
+      {
+        "text": "Polynesian languages",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Central–Eastern Malayo-Polynesian languages",
+          "Malayo-Polynesian languages",
+          "Nuclear Malayo-Polynesian languages",
+          "Nuclear Polynesian languages",
+          "Polynesian languages"
+        ]
+      },
+      {
+        "text": "Tahitian",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Democratic Rally of the Tahitian People",
+          "Franco-Tahitian War",
+          "List of Tahitian records in swimming",
+          "Maui -LRB-Tahitian mythology-RRB-",
+          "Rata -LRB-Tahitian mythology-RRB-"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 186331,
+    "claim": "The Hunchback of Notre Dame kills Quasimodo.",
+    "candidates": [
+      {
+        "text": "The Hunchback",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "Disney's Animated Storybook-COLON- The Hunchback of Notre Dame",
+          "Esmeralda -LRB-The Hunchback of Notre-Dame-RRB-",
+          "John the Hunchback",
+          "Konrad II the Hunchback",
+          "Pepin the Hunchback"
+        ]
+      },
+      {
+        "text": "Hunchback",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "Disney's Animated Storybook-COLON- The Hunchback of Notre Dame",
+          "Esmeralda -LRB-The Hunchback of Notre-Dame-RRB-",
+          "Hunchback -LRB-disambiguation-RRB-",
+          "Hunchback -LRB-video game-RRB-",
+          "Hunchback amphipod"
+        ]
+      },
+      {
+        "text": "Notre Dame",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1976–77 Notre Dame Fighting Irish men's basketball team",
+          "1974 Notre Dame Fighting Irish football team",
+          "1924 Notre Dame Fighting Irish football team",
+          "1947 Notre Dame Fighting Irish football team",
+          "1938 Notre Dame Fighting Irish football team"
+        ]
+      },
+      {
+        "text": "Quasimodo",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Bulbophyllum quasimodo",
+          "James Bond 007-COLON- The Quasimodo Gambit",
+          "Maria Cumani Quasimodo",
+          "Quasimodo's Dream -LRB-song-RRB-",
+          "Quasimodo's Dream"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 53998,
+    "claim": "The Visigoths converted from Arianism to Nicene Christianity in 589 under Reccared I.",
+    "candidates": [
+      {
+        "text": "The Visigoths",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      },
+      {
+        "text": "Arianism",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Arianism",
+          "Semi-Arianism"
+        ]
+      },
+      {
+        "text": "Nicene Christianity",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Nicene Christianity"
+        ]
+      },
+      {
+        "text": "Reccared I.",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "Reccared I"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 20782,
+    "claim": "John S. McCain Jr. graduated from the U.S. Naval Academy.",
+    "candidates": [
+      {
+        "text": "John S. McCain Jr.",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "John S. McCain Jr."
+        ]
+      },
+      {
+        "text": "U.S. Naval Academy",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "U.S. Naval Academy Museum"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 187564,
+    "claim": "Dan Brown wrote a 2003 bestselling novel.",
+    "candidates": [
+      {
+        "text": "Dan Brown",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Dan Brown",
+          "Dan Brown -LRB-blogger-RRB-",
+          "Inferno -LRB-Dan Brown novel-RRB-"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 175742,
+    "claim": "The Cry of the Owl is based on a song.",
+    "candidates": [
+      {
+        "text": "The Cry",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "As the Cry Flows",
+          "Gertrude – The Cry",
+          "The Cry of the Halidon",
+          "The Cry of the Owl -LRB-2009 film-RRB-",
+          "The Cry of Love"
+        ]
+      },
+      {
+        "text": "Cry",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "-LRB-My My-RRB- Baby's Gonna Cry",
+          "'Til You Cry",
+          "A Cry in the Night -LRB-song-RRB-",
+          "A Cry in the Night",
+          "A Child's Cry for Help"
+        ]
+      },
+      {
+        "text": "Owl",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "African grass owl",
+          "African wood owl",
+          "Aachen Lacquer Shield Owl pigeon",
+          "Abyssinian owl",
+          "African Owl pigeon"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 131250,
+    "claim": "Johann Wolfgang von Goethe failed to publish Hermann and Dorothea.",
+    "candidates": [
+      {
+        "text": "Johann Wolfgang von Goethe",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Johann-Wolfgang-von-Goethe-Gymnasium",
+          "Johann Wolfgang von Goethe",
+          "Johann Wolfgang von Goethe bibliography",
+          "Johann Wolfgang von Goethe -LRB-Fischer-RRB-"
+        ]
+      },
+      {
+        "text": "Hermann",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1st Fallschirm-Panzer Division Hermann Göring",
+          "Adolf Hermann Hagen",
+          "Alexander Hermann, Count of Wartensleben",
+          "Alfred-Hermann Reinhardt",
+          "Alexander Hermann"
+        ]
+      },
+      {
+        "text": "Dorothea",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "339 Dorothea",
+          "Acacia dorothea",
+          "Anna Dorothea, Abbess of Quedlinburg",
+          "Anna Dorothea",
+          "Archduchess Maria Dorothea of Austria"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 80478,
+    "claim": "Life applies only to physical entities with integrity.",
+    "candidates": [
+      {
+        "text": "Life",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "-LRB-Life May Be-RRB- A Big Insanity",
+          "18 and Life",
+          "...Life Is but a Dream",
+          "-LRB-Want You-RRB- Back in My Life Again",
+          "10 Things I Hate About Life"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 12520,
+    "claim": "Bryan Howard died before the first ever Golden Globe ceremony.",
+    "candidates": [
+      {
+        "text": "Bryan Howard",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "Bryan Howard -LRB-athlete-RRB-"
+        ]
+      },
+      {
+        "text": "Golden Globe",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "18th Golden Globe Awards",
+          "15th Golden Globe Awards",
+          "19th Golden Globe Awards",
+          "11th Golden Globe Awards",
+          "14th Golden Globe Awards"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 34924,
+    "claim": "Kenny Chesney's full name is Kenny Clark Chesney.",
+    "candidates": [
+      {
+        "text": "Kenny Chesney's full name",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      },
+      {
+        "text": "Kenny Chesney",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "All I Need to Know -LRB-Kenny Chesney song-RRB-",
+          "Big Star -LRB-Kenny Chesney song-RRB-",
+          "Come Over -LRB-Kenny Chesney song-RRB-",
+          "Greatest Hits II -LRB-Kenny Chesney album-RRB-",
+          "Greatest Hits -LRB-Kenny Chesney album-RRB-"
+        ]
+      },
+      {
+        "text": "Kenny Clark Chesney",
+        "source": "proper_noun_sequence",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      }
+    ]
+  },
+  {
+    "id": 55975,
+    "claim": "Derek Hough starred in an American film.",
+    "candidates": [
+      {
+        "text": "Derek Hough",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Derek Hough"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 80338,
+    "claim": "David Packouz refused to ever be an arms dealer.",
+    "candidates": [
+      {
+        "text": "David Packouz",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "David Packouz"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 93957,
+    "claim": "San Francisco is where Blue Jasmine took place.",
+    "candidates": [
+      {
+        "text": "San Francisco",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1984 San Francisco Giants season",
+          "1985 San Francisco Giants season",
+          "1995 San Francisco 49ers season",
+          "1965 San Francisco Giants season",
+          "1906 San Francisco earthquake"
+        ]
+      },
+      {
+        "text": "Blue Jasmine",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Blue Jasmine",
+          "List of accolades received by Blue Jasmine"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 188642,
+    "claim": "Foot Locker operates in 28 cities worldwide.",
+    "candidates": [
+      {
+        "text": "Foot Locker",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "2009 Foot Locker Cross Country Championships",
+          "Foot Locker Elite Classic – High Stakes Hoops",
+          "Foot Locker",
+          "Foot Locker Cross Country Championships"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 122692,
+    "claim": "The Residenztheater is where Hedda Gabler's world premiere took place.",
+    "candidates": [
+      {
+        "text": "The Residenztheater",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      },
+      {
+        "text": "Hedda Gabler's world premiere",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      },
+      {
+        "text": "Residenztheater",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "Residenztheater -LRB-Munich-RRB-"
+        ]
+      },
+      {
+        "text": "Hedda Gabler",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Hedda Gabler -LRB-1925 film-RRB-",
+          "Hedda Gabler filmography",
+          "Hedda Gabler -LRB-1920 film-RRB-",
+          "Hedda Gabler -LRB-2015 film-RRB-",
+          "Hedda Gabler -LRB-1961 film-RRB-"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 31904,
+    "claim": "Sebastian Vettel works for Red Bull as a race car driver.",
+    "candidates": [
+      {
+        "text": "Sebastian Vettel",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Sebastian Vettel"
+        ]
+      },
+      {
+        "text": "Red Bull",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "2015 Red Bull Air Race of Abu Dhabi",
+          "2008 Red Bull Air Race World Series",
+          "2016 Red Bull Air Race of Ascot",
+          "2008 Red Bull MotoGP Rookies Cup",
+          "2009 Red Bull Air Race World Championship"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 24595,
+    "claim": "One Dance reached number one in the Netherlands.",
+    "candidates": [
+      {
+        "text": "One Dance",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "List of RPM number-one dance singles of 2000",
+          "List of RPM number-one dance singles of 1990",
+          "List of RPM number-one dance singles of 1978",
+          "List of RPM number-one dance singles of 1998",
+          "List of RPM number-one dance singles of 1993"
+        ]
+      },
+      {
+        "text": "Dance",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "...And a Time to Dance",
+          "-LRB-Dance With The-RRB- Guitar Man",
+          "...And I Know You Wanna Dance",
+          "-LRB-Baby Tell Me-RRB- Can You Dance",
+          "3001 -LRB-Dance or Die album-RRB-"
+        ]
+      },
+      {
+        "text": "Netherlands",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1899–1900 Netherlands Football League Championship",
+          "1730 in the Netherlands",
+          "120 Squadron Royal Netherlands Air Force",
+          "1929–30 Netherlands Football League Championship",
+          "1906–07 Netherlands Football League Championship"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 132834,
+    "claim": "Gamal Abdel Nasser's business was in the capital of Egypt.",
+    "candidates": [
+      {
+        "text": "Gamal Abdel Nasser's business",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      },
+      {
+        "text": "Gamal Abdel Nasser",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "ENS Gamal Abdel Nasser",
+          "Gamal Abdel Nasser",
+          "Gamal Abdel Nasser University of Conakry",
+          "Gamal Abdel Nasser Museum",
+          "Gamal Abdel Nasser -LRB-disambiguation-RRB-"
+        ]
+      },
+      {
+        "text": "Egypt",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1977 Egypt Cup Final",
+          "1945 Anti-Jewish riots in Egypt",
+          "1960 Egypt Cup Final",
+          "1988 Egypt Cup Final",
+          "1959 Egypt Cup Final"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 104808,
+    "claim": "Heroes has had 7 seasons.",
+    "candidates": [
+      {
+        "text": "Heroes",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "\"Heroes\" -LRB-David Bowie song-RRB-",
+          "\"Heroes\" -LRB-David Bowie album-RRB-",
+          "...For the Kids -LRB-Gym Class Heroes album-RRB-",
+          "100 Welsh Heroes",
+          "1961 -LRB-Heroes-RRB-"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 119253,
+    "claim": "Robert Palmer (writer) has yet to write anything.",
+    "candidates": [
+      {
+        "text": "Robert Palmer",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "20th Century Masters – The Millennium Collection-COLON- The Best of Robert Palmer",
+          "Best of Both Worlds -LRB-Robert Palmer song-RRB-",
+          "Clues -LRB-Robert Palmer album-RRB-",
+          "Drive -LRB-Robert Palmer album-RRB-",
+          "Don't Explain -LRB-Robert Palmer album-RRB-"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 26499,
+    "claim": "The Gifted was created by the dark lord.",
+    "candidates": [
+      {
+        "text": "The Gifted",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "Bắc Ninh High School for the Gifted",
+          "Choice School for the Gifted and Exceptional",
+          "High School for the Gifted",
+          "Istaria-COLON- Chronicles of the Gifted",
+          "Jemini the Gifted One"
+        ]
+      },
+      {
+        "text": "Gifted",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "Academy for Gifted Children",
+          "A Gifted Man",
+          "Belin-Blank Center for Gifted Education and Talent Development",
+          "Bắc Ninh High School for the Gifted",
+          "Center for Gifted Education"
+        ]
+      },
+      {
+        "text": "lord",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "10,000 Reasons -LRB-Bless the Lord-RRB-",
+          "1878 Amherst Lord Jeffs football team",
+          "1894 Amherst Lord Jeffs football team",
+          "1895 vote of no confidence in the government of Lord Rosebery",
+          "1880 Amherst Lord Jeffs football team"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 31905,
+    "claim": "Lost lasted from September 22, 2004 to May 23, 2010.",
+    "candidates": [
+      {
+        "text": "Lost",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "-LRB-I-RRB- Get Lost",
+          "2009-COLON- Lost Memories",
+          "316 -LRB-Lost-RRB-",
+          "A Little Girl Lost",
+          "A Lost Life"
+        ]
+      },
+      {
+        "text": "September",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "13 September 2008 Delhi bombings",
+          "11 September 1922 Revolution",
+          "1990 Miller Genuine Draft 400 -LRB-September-RRB-",
+          "19 September 2010 Baghdad bombings",
+          "10 September -LRB-political group-RRB-"
+        ]
+      },
+      {
+        "text": "May",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1919 -LRB-Feb-May-RRB- Northern Rugby Football Union Victory season",
+          "-LRB-Life May Be-RRB- A Big Insanity",
+          "1880 Garret Rock May Day riot",
+          "10 May 2012 Damascus bombings",
+          "18 May 1811 Medal"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 223283,
+    "claim": "The Baja 1000 had Jeff Gordon as a participant.",
+    "candidates": [
+      {
+        "text": "The Baja",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "The Mystic of the Baja"
+        ]
+      },
+      {
+        "text": "Baja",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "2010 Baja California earthquake",
+          "ARM Baja California",
+          "Abaurrepea/Abaurrea Baja",
+          "Améscoa Baja",
+          "Baja California slider"
+        ]
+      },
+      {
+        "text": "Jeff Gordon",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "24 x 24-COLON- Wide Open with Jeff Gordon",
+          "Jeff Gordon",
+          "Jeff Gordon XS Racing",
+          "Jeff Gordon, Secret Agent",
+          "Jeff Gordon in popular culture"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 63669,
+    "claim": "Global warming threatens traveling from the increase in floods.",
+    "candidates": [
+      {
+        "text": "Global warming",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Contribution to global warming by Australia",
+          "Cool It-COLON- The Skeptical Environmentalist's Guide to Global Warming",
+          "Economics of global warming",
+          "Effects of global warming on oceans",
+          "Effects of global warming on human health"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 187780,
+    "claim": "The Sterile Cuckoo was Alan J. Pakula's directorial debut.",
+    "candidates": [
+      {
+        "text": "The Sterile Cuckoo",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "The Sterile Cuckoo",
+          "The Sterile Cuckoo -LRB-novel-RRB-"
+        ]
+      },
+      {
+        "text": "Sterile Cuckoo",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "The Sterile Cuckoo",
+          "The Sterile Cuckoo -LRB-novel-RRB-"
+        ]
+      },
+      {
+        "text": "Alan J. Pakula",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Alan J. Pakula"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 204650,
+    "claim": "Rio's sequel is only called Tiny Mike.",
+    "candidates": [
+      {
+        "text": "Rio's sequel",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      },
+      {
+        "text": "Rio",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1958 Rio de Janeiro train crash",
+          "1997 Rio de Janeiro motorcycle Grand Prix",
+          "1996 IndyCar Rio 400",
+          "1960 Rio de Janeiro mid-air collision",
+          "1999 Rio de Janeiro motorcycle Grand Prix"
+        ]
+      },
+      {
+        "text": "Tiny Mike",
+        "source": "proper_noun_sequence",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      }
+    ]
+  },
+  {
+    "id": 28324,
+    "claim": "Muscarinic acetylcholine receptors are actylcholine receptors.",
+    "candidates": [
+      {
+        "text": "Muscarinic acetylcholine receptors",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      }
+    ]
+  },
+  {
+    "id": 177974,
+    "claim": "In some cultures, money is given away instead of candy when Trick-or-Treating.",
+    "candidates": [
+      {
+        "text": "money",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "123 Money",
+          "'Tis Money makes a Man-COLON- Or, The Good-Fellows Folly",
+          "-LRB-I Do It-RRB- For the Money",
+          "A Phule and His Money",
+          "A Fool and His Money"
+        ]
+      },
+      {
+        "text": "Treating",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Amine gas treating",
+          "Heat treating",
+          "Treating",
+          "Treating Survivors of Satanist Abuse",
+          "Trick-or-treating"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 152955,
+    "claim": "I Want to Know What Love Is is a single.",
+    "candidates": [
+      {
+        "text": "I",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "-LRB-I'm Not Your-RRB- Steppin' Stone",
+          "1951 Buenos Aires Grand Prix -LRB-I-RRB-",
+          "-LRB-I Don't Want to Love You But-RRB- You Got Me Anyway",
+          "1986 NCAA Division I-AA football rankings",
+          "1973 NCAA Division I football rankings"
+        ]
+      },
+      {
+        "text": "Love",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "-LRB-I Don't Want to Love You But-RRB- You Got Me Anyway",
+          "-LRB-You're My One and Only-RRB- True Love",
+          "'65 Love Affair",
+          "1984 -LRB-For the Love of Big Brother-RRB-",
+          "...with Love"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 140846,
+    "claim": "Shooter is about an expert marksman who tries to stop the assassination of the president.",
+    "candidates": [
+      {
+        "text": "Shooter",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "Ahmed Mohamed -LRB-sport shooter-RRB-",
+          "Ahmad Al Maktoum -LRB-shooter-RRB-",
+          "Ahmed Darwish -LRB-sport shooter-RRB-",
+          "Adam Vella -LRB-sport shooter-RRB-",
+          "Abel Vázquez -LRB-sport shooter-RRB-"
+        ]
+      },
+      {
+        "text": "who",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "101 People Who Are Really Screwing America",
+          "100 People Who Are Screwing Up America",
+          "12 Who Don't Agree",
+          "-LRB-The Man Who Shot-RRB- Liberty Valance",
+          "...And the Women Who Love Them"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 173609,
+    "claim": "After its revival in 2009 Hair (musical) won a Tony.",
+    "candidates": [
+      {
+        "text": "Hair",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "\"Good Hair\" and Other Dubious Distinctions",
+          "2012 Bucharest hair salon shooting",
+          "Afro-textured hair",
+          "AACTA Award for Best Hair and Makeup",
+          "AG Hair Care"
+        ]
+      },
+      {
+        "text": "Tony",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "16th Tony Awards",
+          "14th Tony Awards",
+          "10th Tony Awards",
+          "17th Tony Awards",
+          "18th Tony Awards"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 162427,
+    "claim": "The Suite Life of Zack & Cody was created by John Wayne.",
+    "candidates": [
+      {
+        "text": "The Suite Life",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "List of The Suite Life of Karan & Kabir episodes",
+          "List of recurring characters in The Suite Life of Zack & Cody",
+          "List of recurring characters in The Suite Life on Deck",
+          "List of The Suite Life of Zack & Cody episodes",
+          "List of The Suite Life on Deck episodes"
+        ]
+      },
+      {
+        "text": "Suite Life",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "List of The Suite Life of Karan & Kabir episodes",
+          "List of recurring characters in The Suite Life of Zack & Cody",
+          "List of recurring characters in The Suite Life on Deck",
+          "List of The Suite Life of Zack & Cody episodes",
+          "List of The Suite Life on Deck episodes"
+        ]
+      },
+      {
+        "text": "Zack",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "Alma Zack",
+          "Arnold M. Zack",
+          "Curt Hawkins and Zack Ryder",
+          "Darren Zack",
+          "Death of Raymond Zack"
+        ]
+      },
+      {
+        "text": "Cody",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "Agent Cody Banks 2-COLON- Destination London",
+          "Agent Cody Banks",
+          "All Day -LRB-Cody Simpson song-RRB-",
+          "Bec Cody",
+          "Bill Cody -LRB-American football-RRB-"
+        ]
+      },
+      {
+        "text": "John Wayne",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Je t'aime John Wayne",
+          "John Wayne Elementary School",
+          "John Wayne",
+          "John Wayne Is Big Leggy",
+          "John Wayne Pioneer Trail"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 36308,
+    "claim": "Marco Polo left a chronicle.",
+    "candidates": [
+      {
+        "text": "Marco Polo",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "CMA CGM Marco Polo",
+          "Did Marco Polo Go to China?",
+          "Fronte Marco Polo",
+          "Italian cruiser Marco Polo",
+          "In Search of Marco Polo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 42187,
+    "claim": "The horse has grown in size as it evolved.",
+    "candidates": [
+      {
+        "text": "The horse",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "And the Horse They Rode In On",
+          "And the Horse You Rode in On",
+          "Boxer the Horse",
+          "Bringing Down the Horse",
+          "Captain Jinks of the Horse Marines"
+        ]
+      },
+      {
+        "text": "it",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "'Bout It",
+          "-LRB-I Just Want It-RRB- To Be Over",
+          "-LRB-It's Gonna Be a-RRB- Lonely Christmas",
+          "-LRB-I Wish I Knew How It Would Feel to Be-RRB- Free / One",
+          "-LRB-Freak-RRB- And U Know It"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 125095,
+    "claim": "Raven-Symoné appears in Deadwood.",
+    "candidates": [
+      {
+        "text": "Raven-Symoné",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "List of songs recorded by Raven-Symoné",
+          "List of awards and nominations received by Raven-Symoné",
+          "Raven-Symoné",
+          "Raven-Symoné -LRB-album-RRB-",
+          "Raven-Symoné discography"
+        ]
+      },
+      {
+        "text": "Symoné",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "List of songs recorded by Raven-Symoné",
+          "List of awards and nominations received by Raven-Symoné",
+          "Raven-Symoné",
+          "Raven-Symoné -LRB-album-RRB-",
+          "Raven-Symoné discography"
+        ]
+      },
+      {
+        "text": "Deadwood",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Bad Man of Deadwood",
+          "Deadwood Creek",
+          "Deadwood -LRB-shipbuilding-RRB-",
+          "Deadwood Police Department -LRB-South Dakota-RRB-",
+          "Deadwood, California"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 52559,
+    "claim": "The genre of Colombiana is action.",
+    "candidates": [
+      {
+        "text": "The genre",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "In Defense of the Genre",
+          "Mnet Asian Music Awards in the Genre-Specific Awards Category"
+        ]
+      },
+      {
+        "text": "Colombiana",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "2014 Superliga Colombiana",
+          "2013 Superliga Colombiana",
+          "2016 Superliga Colombiana",
+          "2012 Superliga Colombiana",
+          "2017 Superliga Colombiana"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 58861,
+    "claim": "Oscar Isaac acted as the superhero Apocalypse.",
+    "candidates": [
+      {
+        "text": "Oscar Isaac",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Oscar Isaac"
+        ]
+      },
+      {
+        "text": "Apocalypse",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "10.5-COLON- Apocalypse",
+          "Agony -LRB-Fleshgod Apocalypse album-RRB-",
+          "Age of Apocalypse",
+          "Ages of Apocalypse",
+          "After the Apocalypse"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 153086,
+    "claim": "Macklemore plays chess with Ryan Lewis.",
+    "candidates": [
+      {
+        "text": "Macklemore",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "And We Danced -LRB-Macklemore song-RRB-",
+          "Downtown -LRB-Macklemore & Ryan Lewis song-RRB-",
+          "List of awards and nominations received by Macklemore & Ryan Lewis",
+          "Macklemore",
+          "Macklemore & Ryan Lewis"
+        ]
+      },
+      {
+        "text": "Ryan Lewis",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Downtown -LRB-Macklemore & Ryan Lewis song-RRB-",
+          "List of awards and nominations received by Macklemore & Ryan Lewis",
+          "Macklemore & Ryan Lewis",
+          "Macklemore & Ryan Lewis discography",
+          "Ryan Lewis"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 64906,
+    "claim": "Paul Nicholls played Superman.",
+    "candidates": [
+      {
+        "text": "Paul Nicholls",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Paul Nicholls -LRB-actor-RRB-",
+          "Paul Nicholls -LRB-sportsman-RRB-",
+          "Paul Nicholls",
+          "Paul Nicholls -LRB-horse racing-RRB-"
+        ]
+      },
+      {
+        "text": "Superman",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "-LRB-Wish I Could Fly Like-RRB- Superman",
+          "Adventures of Superman -LRB-TV series-RRB-",
+          "A Man Who Was Superman",
+          "Abar, the First Black Superman",
+          "Adventures of Superman"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 187571,
+    "claim": "Dan Brown published a 2003 bestselling novel.",
+    "candidates": [
+      {
+        "text": "Dan Brown",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Dan Brown",
+          "Dan Brown -LRB-blogger-RRB-",
+          "Inferno -LRB-Dan Brown novel-RRB-"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1916,
+    "claim": "Anna Nicole Smith had a modelling career.",
+    "candidates": [
+      {
+        "text": "Anna Nicole Smith",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Anna Nicole Smith",
+          "The Anna Nicole Smith Story"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 41745,
+    "claim": "Luke Cage became a \"hero for fire.\"",
+    "candidates": [
+      {
+        "text": "Luke Cage",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "List of Luke Cage characters",
+          "Luke Cage -LRB-TV series-RRB-",
+          "Luke Cage -LRB-soundtrack-RRB-",
+          "Luke Cage",
+          "Luke Cage -LRB-season 1-RRB-"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 111976,
+    "claim": "Yvonne Strahovski worked on an ABC show.",
+    "candidates": [
+      {
+        "text": "Yvonne Strahovski",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Yvonne Strahovski"
+        ]
+      },
+      {
+        "text": "ABC",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1963 ABC Championship",
+          "1983 ABC Championship",
+          "1974 ABC Championship for Women",
+          "1999 ABC Champions Cup",
+          "1984 ABC Championship for Women"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 217104,
+    "claim": "Innovation is often also viewed as the application of better solutions that meet new people.",
+    "candidates": [
+      {
+        "text": "Innovation",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "Agency for Innovation by Science and Technology",
+          "AWI-Ability With Innovation LLC",
+          "Agence de l'innovation industrielle",
+          "Agriculture Innovation Center",
+          "ARC Centre of Excellence for Creative Industries and Innovation"
+        ]
+      },
+      {
+        "text": "that",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "-LRB-I Heard That-RRB- Lonesome Whistle",
+          "-LRB-Shake That-RRB- Cosmic Thing",
+          "1966 and All That -LRB-radio-RRB-",
+          "10 Days That Unexpectedly Changed America",
+          "...That's the Way It Is"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 203618,
+    "claim": "The 1974 crime film The Sugarland Express was scored by Steven Spielberg.",
+    "candidates": [
+      {
+        "text": "The 1974 crime film",
+        "source": "subject_noun_chunk",
+        "status": "NO_MATCH",
+        "matched_titles": []
+      },
+      {
+        "text": "The Sugarland Express",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "The Sugarland Express"
+        ]
+      },
+      {
+        "text": "Sugarland Express",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "The Sugarland Express"
+        ]
+      },
+      {
+        "text": "Steven Spielberg",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Lights! Camera! Action! Hosted by Steven Spielberg",
+          "Steven Spielberg's unrealized projects",
+          "Steven Spielberg filmography",
+          "Steven Spielberg bibliography",
+          "Steven Spielberg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5666,
+    "claim": "One Flew Over the Cuckoo's Nest won an Academy Award.",
+    "candidates": [
+      {
+        "text": "One Flew",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "One Flew Over the Cuckoo's Nest -LRB-novel-RRB-",
+          "One Flew Over the Cuckoo Clock",
+          "One Flew Over the Cuckoo's Nest -LRB-film-RRB-",
+          "One Flew Over the Cuckoo's Nest",
+          "One Flew Over the Cuckoo's Nest -LRB-play-RRB-"
+        ]
+      },
+      {
+        "text": "Flew",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "After the Wreck, I Picked Myself Up, Spread My Wings, and Flew Away",
+          "Antony Flew",
+          "Flew",
+          "One Flew Over the Cuckoo's Nest -LRB-novel-RRB-",
+          "One Flew Over the Cuckoo Clock"
+        ]
+      },
+      {
+        "text": "Nest",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "192nd -LRB-Crow's Nest Pass-RRB- Battalion, CEF",
+          "A Cuckoo in the Nest -LRB-film-RRB-",
+          "African foam-nest tree frog",
+          "A Nest of Occasionals",
+          "Af-nest"
+        ]
+      },
+      {
+        "text": "Academy Award",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "Academy Award for Best Makeup and Hairstyling",
+          "Africa Movie Academy Award for Best Actor in a Supporting Role",
+          "Africa Movie Academy Award for Best Soundtrack",
+          "Africa Movie Academy Award for Best Documentary",
+          "Academy Award for Best Cinematography"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 140067,
+    "claim": "South Island lacks 23 percent of New Zealand's million inhabitants.",
+    "candidates": [
+      {
+        "text": "South Island",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "History of the South Island Line and West Island Line",
+          "Lists of cities and towns in the South Island by population",
+          "List of military units based in or affiliated with the South Island",
+          "List of South Island companies",
+          "List of cities and towns in the South Island"
+        ]
+      },
+      {
+        "text": "New Zealand",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1983 New Zealand NBL season",
+          "1980 New Zealand National Soccer League",
+          "1972 New Zealand Grand Prix",
+          "1955 New Zealand Grand Prix",
+          "1912 in New Zealand"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 80075,
+    "claim": "The Columbia River undergoes drainage.",
+    "candidates": [
+      {
+        "text": "The Columbia River",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "Big Bend of the Columbia River",
+          "List of cities on the Columbia River",
+          "List of rapids of the Columbia River",
+          "List of steamboats on the Columbia River",
+          "List of tributaries of the Columbia River"
+        ]
+      },
+      {
+        "text": "Columbia River",
+        "source": "proper_noun_sequence",
+        "status": "EXACT",
+        "matched_titles": [
+          "Big Bend of the Columbia River",
+          "Beaver River -LRB-Columbia River-RRB-",
+          "China Creek -LRB-Columbia River-RRB-",
+          "Cascade and Columbia River Railroad",
+          "Columbia River -LRB-electoral district-RRB-"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 73269,
+    "claim": "The SpongeBob SquarePants Movie stars a dog.",
+    "candidates": [
+      {
+        "text": "The SpongeBob SquarePants Movie",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "The SpongeBob SquarePants Movie -LRB-video game-RRB-",
+          "The SpongeBob SquarePants Movie",
+          "The SpongeBob SquarePants Movie – Music from the Movie and More..."
+        ]
+      },
+      {
+        "text": "SpongeBob SquarePants Movie",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "The SpongeBob SquarePants Movie -LRB-video game-RRB-",
+          "The SpongeBob SquarePants Movie",
+          "The SpongeBob SquarePants Movie – Music from the Movie and More..."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5743,
+    "claim": "Louie (season 1) is an award-winning TV series.",
+    "candidates": [
+      {
+        "text": "Louie",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "88 Fingers Louie",
+          "88 Fingers Louie LIVES",
+          "Alexina Louie",
+          "Ann Louie Li",
+          "Bar Louie Restaurants"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 110221,
+    "claim": "Knowledge and research in multiple fields is incorporated with Speech recognition.",
+    "candidates": [
+      {
+        "text": "Knowledge",
+        "source": "subject_noun_chunk",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "Advent Online Knowledge, Inc.",
+          "Activist knowledge",
+          "Access to Knowledge movement",
+          "A Treatise Concerning the Principles of Human Knowledge",
+          "A History of Knowledge"
+        ]
+      },
+      {
+        "text": "Speech",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "1936 Madison Square Garden speech",
+          "2006 Chávez speech at the United Nations",
+          "Acceptance Speech -LRB-Dance Gavin Dance album-RRB-",
+          "Acceptance Speech -LRB-Hip Hop Pantsula album-RRB-",
+          "A More Perfect Union -LRB-speech-RRB-"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 28013,
+    "claim": "Noel Fisher acted in Shameless.",
+    "candidates": [
+      {
+        "text": "Noel Fisher",
+        "source": "subject_noun_chunk",
+        "status": "EXACT",
+        "matched_titles": [
+          "Noel Fisher -LRB-footballer-RRB-",
+          "Noel Fisher -LRB-disambiguation-RRB-",
+          "Noel Fisher"
+        ]
+      },
+      {
+        "text": "Shameless",
+        "source": "proper_noun_sequence",
+        "status": "PARTIAL",
+        "matched_titles": [
+          "Doctor Shameless",
+          "Frank Gallagher -LRB-Shameless-RRB-",
+          "I'm Not Your Steppin' Stone-COLON- Shameless",
+          "Lifestyles of the Rich & Shameless",
+          "List of Shameless -LRB-U.S. TV series-RRB- episodes"
+        ]
+      }
+    ]
+  }
+]

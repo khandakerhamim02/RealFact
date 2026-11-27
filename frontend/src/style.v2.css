@@ -1,0 +1,47 @@
+﻿
+/* TruthGard Frontend V2 additions */
+
+.assessment {
+  margin-top: 10px;
+  padding: 12px;
+  background: #101f31;
+  border: 1px solid #30445c;
+  border-radius: 10px;
+}
+
+.evidence-details {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #28384d;
+}
+
+.evidence-details h4 {
+  color: #8bd5c2;
+  font-size: 12px;
+  margin: 14px 0 8px;
+}
+
+.evidence-details p {
+  line-height: 1.5;
+}
+
+.assessment p {
+  color: #c6d1df;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+.output .sub h3 {
+  color: #8bd5c2;
+}
+
+.output .verdict {
+  display: inline-block;
+}
+
+@media(max-width:650px) {
+  .evidence-details {
+    padding-top: 10px;
+  }
+}

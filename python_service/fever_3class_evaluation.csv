@@ -1,0 +1,61 @@
+﻿id,claim,gold_label,rank1_prediction,current_prediction,aggregation
+200262,Quentin Tarantino's original screenplay was the basis for the film Natural Born Killers.,SUPPORTS,NOT ENOUGH INFO,NOT ENOUGH INFO,rank1_only
+92586,Firefox is one of the most popular web browsers.,SUPPORTS,SUPPORTS,SUPPORTS,rank1_only
+28324,Muscarinic acetylcholine receptors are actylcholine receptors.,SUPPORTS,SUPPORTS,SUPPORTS,rank1_only
+46059,An exampled of a folk hero was Bhagat Singh.,SUPPORTS,SUPPORTS,SUPPORTS,rank1_only
+209093,Stadium Arcadium was released in or before 1997.,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,rank1_only
+26289,Fist of Legend is a direct sequel to Fist of Fury.,REFUTES,REFUTES,REFUTES,rank1_only
+70310,The Maze Runner is a motion picture.,SUPPORTS,REFUTES,REFUTES,rank1_only
+207332,Military deception is a form of disinformation.,SUPPORTS,NOT ENOUGH INFO,NOT ENOUGH INFO,rank1_only
+72194,Mellila is a city.,SUPPORTS,SUPPORTS,SUPPORTS,rank1_only
+51683,Toy Story 2 was released by North Korea.,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,rank1_only
+136214,Two and a Half Men is an American television sitcom released in 1999.,REFUTES,REFUTES,REFUTES,rank1_only
+54761,A.J. Styles is a German DJ.,REFUTES,REFUTES,REFUTES,rank1_only
+128584,Natasha Lyonne is also known as Natasha Rebecca Lyonne Renner.,REFUTES,REFUTES,REFUTES,rank1_only
+188640,Foot Locker operates in only 11 countries.,REFUTES,REFUTES,REFUTES,rank1_only
+128837,Quay premiered in 2001.,REFUTES,REFUTES,REFUTES,rank1_only
+86914,Gin is a berry flavoured spirit.,SUPPORTS,SUPPORTS,SUPPORTS,rank1_only
+191428,Keith Urban was released by a Belgian-based record label.,REFUTES,REFUTES,REFUTES,rank1_only
+124189,"On May 19, 1945, Ian Gillan was born.",REFUTES,REFUTES,REFUTES,rank1_only
+194222,Mike Friedrich is only German.,REFUTES,REFUTES,REFUTES,rank1_only
+20603,"Yemen does not have an area of 203,850 square miles.",SUPPORTS,NOT ENOUGH INFO,NOT ENOUGH INFO,rank1_only
+211016,Resident Evil is an unadapted video game.,REFUTES,REFUTES,REFUTES,rank1_only
+142717,A person who was born in August discovered Uranium-235.,SUPPORTS,NOT ENOUGH INFO,NOT ENOUGH INFO,rank1_only
+61025,Road House is only a book.,REFUTES,REFUTES,REFUTES,rank1_only
+183447,Henry III of France was murdered.,SUPPORTS,SUPPORTS,SUPPORTS,rank1_only
+102745,Uganda was not a protectorate.,REFUTES,REFUTES,REFUTES,rank1_only
+41265,Carlos Santana is a musician.,SUPPORTS,SUPPORTS,SUPPORTS,rank1_only
+173505,Sancho Panza is a character in a novel written by an author.,SUPPORTS,SUPPORTS,SUPPORTS,rank1_only
+86474,Benzodiazepine is a medication.,SUPPORTS,SUPPORTS,SUPPORTS,rank1_only
+116870,A River Runs Through It has been nominated for an Oscar.,SUPPORTS,NOT ENOUGH INFO,NOT ENOUGH INFO,rank1_only
+121468,Homo sapiens are on the IUCN Red List.,SUPPORTS,SUPPORTS,SUPPORTS,rank1_only
+163795,Ukrainian Soviet Socialist Republic was a founding member of the UN.,SUPPORTS,SUPPORTS,SUPPORTS,rank1_only
+141072,Telemundo is owned by ESPN.,REFUTES,REFUTES,REFUTES,rank1_only
+195038,Girl is by Waluigi.,REFUTES,REFUTES,REFUTES,rank1_only
+19169,"Poseidon lost $181,674,817.",REFUTES,REFUTES,REFUTES,rank1_only
+203156,Polynesian languages include Tahitian.,SUPPORTS,SUPPORTS,SUPPORTS,rank1_only
+104135,Anneliese van der Pol is a mayor.,REFUTES,REFUTES,REFUTES,rank1_only
+5578,Australia (2008 film) production took place in Kununurra.,SUPPORTS,NOT ENOUGH INFO,REFUTES,topk_consensus_fallback
+126962,Chumlee is the stage name of Tom Cruise.,REFUTES,REFUTES,REFUTES,rank1_only
+93610,Britt Robertson is an entertainer.,SUPPORTS,REFUTES,REFUTES,rank1_only
+79525,"The first inauguration of Bill Clinton was held on June 20th, 1993.",REFUTES,REFUTES,REFUTES,rank1_only
+224366,Southampton F.C. came in third in the First Division.,NOT ENOUGH INFO,REFUTES,REFUTES,rank1_only
+187582,Dan Brown is an American author with five kids.,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,rank1_only
+100899,Penguin Books revolutionized flying in the 1930s.,NOT ENOUGH INFO,REFUTES,REFUTES,rank1_only
+201597,A thunderstorm has an effect on the Earth's atmosphere.,NOT ENOUGH INFO,SUPPORTS,SUPPORTS,rank1_only
+134789,Raees (film) stars Nawazuddin Siddiqui as IPS Jaideep Ambalal Majmudar.,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,rank1_only
+56774,Lizzy Caplan bought the DVD collectible for the show Party Down.,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,rank1_only
+164638,To Pimp a Butterfly sold two million copies worldwide.,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,topk_consensus_fallback
+222648,A United Kingdom is a 2016 play.,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,rank1_only
+57989,Arjit Singh is an Indian male musician.,NOT ENOUGH INFO,REFUTES,REFUTES,rank1_only
+200288,The screenplay for Natural Born Killers was heavily revised by screenwriter David Veloz.,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,rank1_only
+205651,St. Anger is the eighth painting by Metallica.,NOT ENOUGH INFO,REFUTES,REFUTES,rank1_only
+173115,Anne Sullivan died in October of 1936 from natural causes.,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,topk_consensus_fallback
+94471,I Kissed a Girl was recorded by an American singer in 2008.,NOT ENOUGH INFO,SUPPORTS,SUPPORTS,rank1_only
+195019,Girl is by an French singer.,NOT ENOUGH INFO,SUPPORTS,SUPPORTS,rank1_only
+107275,"University of Chicago Law School is ranked egg for ""Faculty quality based on American Academy of Arts and Sciences Membership.""",NOT ENOUGH INFO,REFUTES,REFUTES,rank1_only
+152283,Canada is sometimes considered a part of Scandinavia.,NOT ENOUGH INFO,REFUTES,REFUTES,rank1_only
+108967,Joe Rogan was diabetic.,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,rank1_only
+211786,Brick (film) had 2005 viewers.,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,rank1_only
+138691,Temple Grandin was directed by a Croatian filmmaker.,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,topk_consensus_fallback
+33059,Lithuanians are a trait group.,NOT ENOUGH INFO,REFUTES,REFUTES,rank1_only

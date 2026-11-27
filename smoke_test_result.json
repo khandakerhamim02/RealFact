@@ -1,0 +1,346 @@
+﻿{
+    "claim":  "The Eiffel Tower is located in Paris, France.",
+    "verdict":  "SUPPORTS",
+    "explanation":  "Evidence directly states that the Eiffel Tower is in Paris, France, including the cited location in the official website snippet.",
+    "evidence":  [
+                     {
+                         "rank":  1,
+                         "page_title":  "Eiffel Tower",
+                         "page_id":  "Eiffel_Tower",
+                         "sentence_id":  "0",
+                         "bm25_score":  -39.74802146794743,
+                         "retrieval_score":  223,
+                         "title_match_score":  100,
+                         "sentence_overlap":  1,
+                         "source_type":  "wikipedia_bm25",
+                         "retrieval_source":  "sentence_bm25+title_match",
+                         "url":  null,
+                         "retrieved_at":  "2026-11-19T14:43:16.503942+00:00",
+                         "is_snippet_only":  false,
+                         "evidence":  "The Eiffel Tower -LRB- -LSB- ˈaɪfəl_ˈtaʊr -RSB- ; tour Eiffel , -LSB- tuʁ ‿ ɛfɛl -RSB- -RRB- is a wrought iron lattice tower on the Champ de Mars in Paris , France .",
+                         "nli_predicted_label":  "SUPPORTS",
+                         "nli_probabilities":  {
+                                                   "REFUTES":  0.0035483723040670156,
+                                                   "SUPPORTS":  0.970259428024292,
+                                                   "NOT ENOUGH INFO":  0.026192182675004005
+                                               }
+                     },
+                     {
+                         "rank":  2,
+                         "page_title":  "Eiffel Tower",
+                         "page_id":  "Eiffel_Tower",
+                         "sentence_id":  "11",
+                         "bm25_score":  -31.343239854196128,
+                         "retrieval_score":  215,
+                         "title_match_score":  100,
+                         "sentence_overlap":  0.75,
+                         "source_type":  "wikipedia_bm25",
+                         "retrieval_source":  "sentence_bm25+title_match",
+                         "url":  null,
+                         "retrieved_at":  "2026-11-19T14:43:16.503942+00:00",
+                         "is_snippet_only":  false,
+                         "evidence":  "Due to the addition of a broadcasting aerial at the top of the tower in 1957 , it is now taller than the Chrysler Building by 17 ft. Excluding transmitters , the Eiffel Tower is the second-tallest structure in France after the Millau Viaduct .",
+                         "nli_predicted_label":  "NOT ENOUGH INFO",
+                         "nli_probabilities":  {
+                                                   "REFUTES":  0.009572482667863369,
+                                                   "SUPPORTS":  0.012678533792495728,
+                                                   "NOT ENOUGH INFO":  0.9777489900588989
+                                               }
+                     },
+                     {
+                         "rank":  3,
+                         "page_title":  "Eiffel Tower",
+                         "page_id":  "Eiffel_Tower",
+                         "sentence_id":  "8",
+                         "bm25_score":  -36.31664348124451,
+                         "retrieval_score":  211,
+                         "title_match_score":  100,
+                         "sentence_overlap":  0.5,
+                         "source_type":  "wikipedia_bm25",
+                         "retrieval_source":  "sentence_bm25+title_match",
+                         "url":  null,
+                         "retrieved_at":  "2026-11-19T14:43:16.503942+00:00",
+                         "is_snippet_only":  false,
+                         "evidence":  "The tower is 324 m tall , about the same height as an 81 - building , and the tallest structure in Paris .",
+                         "nli_predicted_label":  "NOT ENOUGH INFO",
+                         "nli_probabilities":  {
+                                                   "REFUTES":  0.005697101354598999,
+                                                   "SUPPORTS":  0.008589504286646843,
+                                                   "NOT ENOUGH INFO":  0.9857133626937866
+                                               }
+                     },
+                     {
+                         "rank":  4,
+                         "page_title":  "Eiffel Tower",
+                         "page_id":  "Eiffel_Tower",
+                         "sentence_id":  "1",
+                         "bm25_score":  -32.03499985263532,
+                         "retrieval_score":  210,
+                         "title_match_score":  100,
+                         "sentence_overlap":  0.5,
+                         "source_type":  "wikipedia_bm25",
+                         "retrieval_source":  "sentence_bm25+title_match",
+                         "url":  null,
+                         "retrieved_at":  "2026-11-19T14:43:16.503942+00:00",
+                         "is_snippet_only":  false,
+                         "evidence":  "It is named after the engineer Gustave Eiffel , whose company designed and built the tower .",
+                         "nli_predicted_label":  "NOT ENOUGH INFO",
+                         "nli_probabilities":  {
+                                                   "REFUTES":  0.00271671824157238,
+                                                   "SUPPORTS":  0.005555087700486183,
+                                                   "NOT ENOUGH INFO":  0.9917281866073608
+                                               }
+                     },
+                     {
+                         "rank":  5,
+                         "page_title":  "Eiffel Tower",
+                         "page_id":  "Eiffel_Tower",
+                         "sentence_id":  "5",
+                         "bm25_score":  -31.10921815155264,
+                         "retrieval_score":  210,
+                         "title_match_score":  100,
+                         "sentence_overlap":  0.5,
+                         "source_type":  "wikipedia_bm25",
+                         "retrieval_source":  "sentence_bm25+title_match",
+                         "url":  null,
+                         "retrieved_at":  "2026-11-19T14:43:16.503942+00:00",
+                         "is_snippet_only":  false,
+                         "evidence":  "The Eiffel Tower is the most-visited paid monument in the world ; 6.91 million people ascended it in 2015 .",
+                         "nli_predicted_label":  "NOT ENOUGH INFO",
+                         "nli_probabilities":  {
+                                                   "REFUTES":  0.0030396569054573774,
+                                                   "SUPPORTS":  0.012623189017176628,
+                                                   "NOT ENOUGH INFO":  0.9843371510505676
+                                               }
+                     },
+                     {
+                         "page_title":  "Eiffel Tower",
+                         "page_id":  null,
+                         "sentence_id":  null,
+                         "bm25_score":  null,
+                         "retrieval_score":  null,
+                         "title_match_score":  null,
+                         "sentence_overlap":  null,
+                         "source_type":  "live_web_serper",
+                         "retrieval_source":  "serper_live_search",
+                         "url":  "https://en.wikipedia.org/wiki/Eiffel_Tower",
+                         "retrieved_at":  "2026-11-19T14:43:14.143Z",
+                         "is_snippet_only":  true,
+                         "evidence":  "is a lattice tower on the Champ de Mars in Paris, France. built the tower from 1887 to 1889. is 330 metres (1,083 ft) tall,",
+                         "rank":  6,
+                         "nli_predicted_label":  "NOT ENOUGH INFO",
+                         "nli_probabilities":  {
+                                                   "REFUTES":  0.43326109647750854,
+                                                   "SUPPORTS":  0.017878340557217598,
+                                                   "NOT ENOUGH INFO":  0.5488605499267578
+                                               }
+                     },
+                     {
+                         "page_title":  "Eiffel Tower | History, Height, \u0026 Facts",
+                         "page_id":  null,
+                         "sentence_id":  null,
+                         "bm25_score":  null,
+                         "retrieval_score":  null,
+                         "title_match_score":  null,
+                         "sentence_overlap":  null,
+                         "source_type":  "live_web_serper",
+                         "retrieval_source":  "serper_live_search",
+                         "url":  "https://www.britannica.com/topic/Eiffel-Tower-Paris-France",
+                         "retrieved_at":  "2026-11-19T14:43:14.143Z",
+                         "is_snippet_only":  true,
+                         "evidence":  "The Eiffel Tower can be found on the Champs de Mars at 5 Avenue Anatole France within the 7th arrondissement of Paris. Situated on the “Left ...",
+                         "rank":  7,
+                         "nli_predicted_label":  "SUPPORTS",
+                         "nli_probabilities":  {
+                                                   "REFUTES":  0.01619155891239643,
+                                                   "SUPPORTS":  0.9348167181015015,
+                                                   "NOT ENOUGH INFO":  0.048991765826940536
+                                               }
+                     },
+                     {
+                         "page_title":  "Access: getting to the Eiffel Tower - OFFICIAL website",
+                         "page_id":  null,
+                         "sentence_id":  null,
+                         "bm25_score":  null,
+                         "retrieval_score":  null,
+                         "title_match_score":  null,
+                         "sentence_overlap":  null,
+                         "source_type":  "live_web_serper",
+                         "retrieval_source":  "serper_live_search",
+                         "url":  "https://www.toureiffel.paris/en/access-map",
+                         "retrieved_at":  "2026-11-19T14:43:14.143Z",
+                         "is_snippet_only":  true,
+                         "evidence":  "The Eiffel Tower is located in the heart of Paris, in the 7th arrondissement ... Its official address is: 5 avenue Anatole France, 75007 Paris, France.",
+                         "rank":  8,
+                         "nli_predicted_label":  "SUPPORTS",
+                         "nli_probabilities":  {
+                                                   "REFUTES":  0.0009792530909180641,
+                                                   "SUPPORTS":  0.9911114573478699,
+                                                   "NOT ENOUGH INFO":  0.00790927093476057
+                                               }
+                     },
+                     {
+                         "page_title":  "Eiffel Tower",
+                         "page_id":  null,
+                         "sentence_id":  null,
+                         "bm25_score":  null,
+                         "retrieval_score":  null,
+                         "title_match_score":  null,
+                         "sentence_overlap":  null,
+                         "source_type":  "live_web_serper",
+                         "retrieval_source":  "serper_live_search",
+                         "url":  "https://kids.nationalgeographic.com/history/article/eiffel-tower",
+                         "retrieved_at":  "2026-11-19T14:43:14.143Z",
+                         "is_snippet_only":  true,
+                         "evidence":  "The Eiffel Tower in Paris, France, has serious celeb status. Completed in March 1889, it\u0027s one of the most recognizable monuments in the world.",
+                         "rank":  9,
+                         "nli_predicted_label":  "SUPPORTS",
+                         "nli_probabilities":  {
+                                                   "REFUTES":  0.000673353613819927,
+                                                   "SUPPORTS":  0.9934288859367371,
+                                                   "NOT ENOUGH INFO":  0.005897704046219587
+                                               }
+                     },
+                     {
+                         "page_title":  "Gustave Eiffel, The Eiffel Tower",
+                         "page_id":  null,
+                         "sentence_id":  null,
+                         "bm25_score":  null,
+                         "retrieval_score":  null,
+                         "title_match_score":  null,
+                         "sentence_overlap":  null,
+                         "source_type":  "live_web_serper",
+                         "retrieval_source":  "serper_live_search",
+                         "url":  "https://www.youtube.com/watch?v=vurh8_SO6_c",
+                         "retrieved_at":  "2026-11-19T14:43:14.143Z",
+                         "is_snippet_only":  true,
+                         "evidence":  "Gustave Eiffel, Eiffel Tower, built for the 1889 Universal Exposition, Paris, 1887–89, puddled iron, 1,083 feet tall.",
+                         "rank":  10,
+                         "nli_predicted_label":  "SUPPORTS",
+                         "nli_probabilities":  {
+                                                   "REFUTES":  0.0024178670719265938,
+                                                   "SUPPORTS":  0.8608343601226807,
+                                                   "NOT ENOUGH INFO":  0.13674785196781158
+                                               }
+                     }
+                 ],
+    "ml":  {
+               "aggregation":  "rank1_only_diagnostic",
+               "predictedLabel":  "SUPPORTS",
+               "probabilities":  {
+                                     "REFUTES":  0.0035483723040670156,
+                                     "SUPPORTS":  0.970259428024292,
+                                     "NOT ENOUGH INFO":  0.026192182675004005
+                                 },
+               "used_evidence_ranks":  [
+                                           1
+                                       ],
+               "diagnostic_only":  true,
+               "note":  "Rank-1 evidence prediction (diagnostic only; auxiliary to GPT-led fusion)."
+           },
+    "gpt":  {
+                "verdict":  "SUPPORTS",
+                "confidence":  0.99,
+                "explanation":  "Evidence directly states that the Eiffel Tower is in Paris, France, including the cited location in the official website snippet.",
+                "evidence_assessments":  [
+                                             {
+                                                 "rank":  1,
+                                                 "stance":  "SUPPORTS",
+                                                 "reason":  "Explicitly describes the tower as being on the Champ de Mars in Paris, France."
+                                             },
+                                             {
+                                                 "rank":  2,
+                                                 "stance":  "IRRELEVANT",
+                                                 "reason":  "Discusses the tower\u0027s height and ranking, not its location."
+                                             },
+                                             {
+                                                 "rank":  3,
+                                                 "stance":  "SUPPORTS",
+                                                 "reason":  "States that the Eiffel Tower is the tallest structure in Paris, indicating it is located there."
+                                             },
+                                             {
+                                                 "rank":  4,
+                                                 "stance":  "IRRELEVANT",
+                                                 "reason":  "Discusses the origin of the tower\u0027s name and its construction, not its location."
+                                             },
+                                             {
+                                                 "rank":  5,
+                                                 "stance":  "IRRELEVANT",
+                                                 "reason":  "Discusses visitor numbers, not the tower\u0027s location."
+                                             },
+                                             {
+                                                 "rank":  6,
+                                                 "stance":  "SUPPORTS",
+                                                 "reason":  "The snippet identifies the tower as being on the Champ de Mars in Paris, France."
+                                             },
+                                             {
+                                                 "rank":  7,
+                                                 "stance":  "SUPPORTS",
+                                                 "reason":  "The snippet places the Eiffel Tower at an address in Paris."
+                                             },
+                                             {
+                                                 "rank":  8,
+                                                 "stance":  "SUPPORTS",
+                                                 "reason":  "The official website snippet explicitly says the tower is located in Paris, France."
+                                             },
+                                             {
+                                                 "rank":  9,
+                                                 "stance":  "SUPPORTS",
+                                                 "reason":  "Explicitly calls it the Eiffel Tower in Paris, France."
+                                             },
+                                             {
+                                                 "rank":  10,
+                                                 "stance":  "UNCLEAR",
+                                                 "reason":  "The fragment mentions Paris alongside the construction dates but does not clearly state the tower\u0027s location."
+                                             }
+                                         ],
+                "model":  "openai/gpt-6-luna",
+                "usage":  {
+                              "promptTokens":  1534,
+                              "completionTokens":  456,
+                              "estimatedCostUsd":  0.0003814,
+                              "cumulativeEstimatedCostUsd":  0.0186328
+                          }
+            },
+    "fusion":  {
+                   "verdict":  "SUPPORTS",
+                   "method":  "gpt_led_evidence_gated_fusion_v5",
+                   "requiresReview":  false,
+                   "reason":  "GPT-led verdict passed evidence gate",
+                   "rationale":  "GPT-led verdict passed evidence gate",
+                   "diagnostics":  {
+                                       "mlVerdict":  "SUPPORTS",
+                                       "gptVerdict":  "SUPPORTS",
+                                       "mlConflict":  false,
+                                       "nliVetoApplied":  false,
+                                       "completeOneToOneAssessments":  true,
+                                       "gatePassed":  true,
+                                       "evidenceCount":  10,
+                                       "wikipediaEvidenceCount":  5,
+                                       "liveWebEvidenceCount":  5,
+                                       "validAssessments":  10,
+                                       "matchingAssessments":  6,
+                                       "stanceCounts":  {
+                                                            "SUPPORTS":  6,
+                                                            "REFUTES":  0,
+                                                            "IRRELEVANT":  3,
+                                                            "UNCLEAR":  1
+                                                        }
+                                   },
+                   "warning":  "Research prototype fusion v5. GPT-led with evidence gating; NLI disagreement is diagnostic only."
+               },
+    "retrieval":  {
+                      "liveSearch":  {
+                                         "provider":  "serper.dev",
+                                         "enabled":  true,
+                                         "status":  "ok",
+                                         "error":  null,
+                                         "retrievedAt":  "2026-11-19T14:43:14.143Z",
+                                         "retrievedCount":  5
+                                     },
+                      "totalMergedEvidence":  10,
+                      "wikipediaCount":  5,
+                      "liveWebCount":  5
+                  },
+    "disclaimer":  "Research prototype. Live search items are search snippets, not full articles. Automated verdicts can be wrong; inspect evidence and diagnostics."
+}

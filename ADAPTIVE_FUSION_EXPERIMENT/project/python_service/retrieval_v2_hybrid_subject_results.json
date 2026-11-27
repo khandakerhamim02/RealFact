@@ -1,0 +1,3652 @@
+[
+  {
+    "id": 163988,
+    "claim": "Veeram is an Japanese Tamil film.",
+    "old": [],
+    "v2": [
+      "Veeram"
+    ],
+    "hybrid": [
+      "Veeram"
+    ]
+  },
+  {
+    "id": 125869,
+    "claim": "Ann Richards was an actor.",
+    "old": [
+      "ann richards"
+    ],
+    "v2": [
+      "Ann Richards"
+    ],
+    "hybrid": [
+      "Ann Richards"
+    ]
+  },
+  {
+    "id": 175921,
+    "claim": "Aunt May is a character that appeared in comics.",
+    "old": [
+      "aunt may"
+    ],
+    "v2": [
+      "Aunt May"
+    ],
+    "hybrid": [
+      "Aunt May"
+    ]
+  },
+  {
+    "id": 204647,
+    "claim": "Rio's sequel was released on April 11, 2012.",
+    "old": [
+      "rio's sequel"
+    ],
+    "v2": [
+      "Rio's sequel"
+    ],
+    "hybrid": [
+      "Rio's sequel"
+    ]
+  },
+  {
+    "id": 149697,
+    "claim": "John DiMaggio did a voice-over role in a series created by Alex Hirsch.",
+    "old": [
+      "john dimaggio did a voice-over role in a series created by alex hirsch"
+    ],
+    "v2": [
+      "John DiMaggio"
+    ],
+    "hybrid": [
+      "John DiMaggio"
+    ]
+  },
+  {
+    "id": 72358,
+    "claim": "Ripon College is in hell.",
+    "old": [
+      "ripon college"
+    ],
+    "v2": [
+      "Ripon College"
+    ],
+    "hybrid": [
+      "Ripon College"
+    ]
+  },
+  {
+    "id": 171638,
+    "claim": "Dave Gibbons is a writer.",
+    "old": [
+      "dave gibbons"
+    ],
+    "v2": [
+      "Dave Gibbons"
+    ],
+    "hybrid": [
+      "Dave Gibbons"
+    ]
+  },
+  {
+    "id": 14069,
+    "claim": "Qui-Gon Jinn is a fictional Star Wars character.",
+    "old": [
+      "qui-gon jinn"
+    ],
+    "v2": [
+      "Qui-Gon Jinn"
+    ],
+    "hybrid": [
+      "Qui-Gon Jinn"
+    ]
+  },
+  {
+    "id": 171480,
+    "claim": "Jiang Wen is a Chinese cuisine.",
+    "old": [
+      "jiang wen"
+    ],
+    "v2": [
+      "Jiang Wen"
+    ],
+    "hybrid": [
+      "Jiang Wen"
+    ]
+  },
+  {
+    "id": 61504,
+    "claim": "Yale University's alumni doesn't include heads of state.",
+    "old": [
+      "yale university's alumni doesn't include heads of state"
+    ],
+    "v2": [],
+    "hybrid": [
+      "yale university's alumni doesn't include heads of state"
+    ]
+  },
+  {
+    "id": 194221,
+    "claim": "Mike Friedrich is American.",
+    "old": [
+      "mike friedrich"
+    ],
+    "v2": [
+      "Mike Friedrich"
+    ],
+    "hybrid": [
+      "Mike Friedrich"
+    ]
+  },
+  {
+    "id": 215140,
+    "claim": "Private Lives is only a horror movie made by a Bollywood director.",
+    "old": [
+      "private lives"
+    ],
+    "v2": [
+      "Private Lives"
+    ],
+    "hybrid": [
+      "Private Lives"
+    ]
+  },
+  {
+    "id": 152021,
+    "claim": "Penguin Books had zero impact on publishing in the 1930s.",
+    "old": [
+      "penguin books had zero impact on publishing in the 1930s"
+    ],
+    "v2": [
+      "Penguin Books"
+    ],
+    "hybrid": [
+      "Penguin Books"
+    ]
+  },
+  {
+    "id": 202040,
+    "claim": "Tamerlan Tsarnaev had a sister.",
+    "old": [
+      "tamerlan tsarnaev had a sister"
+    ],
+    "v2": [
+      "Tamerlan Tsarnaev"
+    ],
+    "hybrid": [
+      "Tamerlan Tsarnaev"
+    ]
+  },
+  {
+    "id": 125803,
+    "claim": "Jason Bourne is a book.",
+    "old": [
+      "jason bourne"
+    ],
+    "v2": [
+      "Jason Bourne"
+    ],
+    "hybrid": [
+      "Jason Bourne"
+    ]
+  },
+  {
+    "id": 133510,
+    "claim": "Benjamin Franklin was a murderer.",
+    "old": [
+      "benjamin franklin"
+    ],
+    "v2": [
+      "Benjamin Franklin"
+    ],
+    "hybrid": [
+      "Benjamin Franklin"
+    ]
+  },
+  {
+    "id": 212309,
+    "claim": "Mary-Kate Olsen and Ashley Olsen are also known as the Olsen twins.",
+    "old": [
+      "mary-kate olsen and ashley olsen"
+    ],
+    "v2": [
+      "Mary-Kate Olsen and Ashley Olsen"
+    ],
+    "hybrid": [
+      "Mary-Kate Olsen and Ashley Olsen"
+    ]
+  },
+  {
+    "id": 121916,
+    "claim": "Jamie Murray is a Davis Cup maker.",
+    "old": [
+      "jamie murray"
+    ],
+    "v2": [
+      "Jamie Murray"
+    ],
+    "hybrid": [
+      "Jamie Murray"
+    ]
+  },
+  {
+    "id": 191664,
+    "claim": "Ang Lee is solely Japanese.",
+    "old": [
+      "ang lee"
+    ],
+    "v2": [
+      "Ang Lee"
+    ],
+    "hybrid": [
+      "Ang Lee"
+    ]
+  },
+  {
+    "id": 25739,
+    "claim": "Jamie Lee Curtis' father is Tony Curtis.",
+    "old": [
+      "jamie lee curtis' father"
+    ],
+    "v2": [
+      "Jamie Lee Curtis' father"
+    ],
+    "hybrid": [
+      "Jamie Lee Curtis' father"
+    ]
+  },
+  {
+    "id": 5578,
+    "claim": "Australia (2008 film) production took place in Kununurra.",
+    "old": [
+      "australia (2008 film) production took place in kununurra"
+    ],
+    "v2": [],
+    "hybrid": [
+      "australia (2008 film) production took place in kununurra"
+    ]
+  },
+  {
+    "id": 131625,
+    "claim": "Amancio Ortega owns a retail company.",
+    "old": [
+      "amancio ortega owns a retail company"
+    ],
+    "v2": [],
+    "hybrid": [
+      "amancio ortega owns a retail company"
+    ]
+  },
+  {
+    "id": 133445,
+    "claim": "Shane Black was born in the first month of winter.",
+    "old": [
+      "shane black"
+    ],
+    "v2": [
+      "Shane Black"
+    ],
+    "hybrid": [
+      "Shane Black"
+    ]
+  },
+  {
+    "id": 102214,
+    "claim": "South Island is sometimes referred to as the \"mainland\" of New Zealand and it is a cultured place.",
+    "old": [
+      "south island"
+    ],
+    "v2": [
+      "South Island"
+    ],
+    "hybrid": [
+      "South Island"
+    ]
+  },
+  {
+    "id": 173505,
+    "claim": "Sancho Panza is a character in a novel written by an author.",
+    "old": [
+      "sancho panza"
+    ],
+    "v2": [
+      "Sancho Panza"
+    ],
+    "hybrid": [
+      "Sancho Panza"
+    ]
+  },
+  {
+    "id": 205109,
+    "claim": "Gaius Julius Caesar was the uncle of a dictator.",
+    "old": [
+      "gaius julius caesar"
+    ],
+    "v2": [
+      "Gaius Julius Caesar"
+    ],
+    "hybrid": [
+      "Gaius Julius Caesar"
+    ]
+  },
+  {
+    "id": 185394,
+    "claim": "CHiPs is based on a TV series series written by Rick Rosner.",
+    "old": [],
+    "v2": [
+      "CHiPs"
+    ],
+    "hybrid": [
+      "CHiPs"
+    ]
+  },
+  {
+    "id": 2198,
+    "claim": "Key & Peele has won two Academy Awards.",
+    "old": [
+      "key & peele"
+    ],
+    "v2": [
+      "Key & Peele"
+    ],
+    "hybrid": [
+      "Key & Peele"
+    ]
+  },
+  {
+    "id": 77175,
+    "claim": "Josh Hutcherson was in two different television shows within two years.",
+    "old": [
+      "josh hutcherson"
+    ],
+    "v2": [
+      "Josh Hutcherson"
+    ],
+    "hybrid": [
+      "Josh Hutcherson"
+    ]
+  },
+  {
+    "id": 20115,
+    "claim": "Simon Cowell burns down charities.",
+    "old": [
+      "simon cowell burns down charities"
+    ],
+    "v2": [],
+    "hybrid": [
+      "simon cowell burns down charities"
+    ]
+  },
+  {
+    "id": 89471,
+    "claim": "Personality is affected by the development of thoughts.",
+    "old": [],
+    "v2": [
+      "Personality"
+    ],
+    "hybrid": [
+      "Personality"
+    ]
+  },
+  {
+    "id": 166934,
+    "claim": "Baadshah was only dubbed into two other languages.",
+    "old": [],
+    "v2": [
+      "Baadshah"
+    ],
+    "hybrid": [
+      "Baadshah"
+    ]
+  },
+  {
+    "id": 184099,
+    "claim": "Ernest Medina played a role in a Vietnam War mass murder.",
+    "old": [
+      "ernest medina played a role in a vietnam war mass murder"
+    ],
+    "v2": [],
+    "hybrid": [
+      "ernest medina played a role in a vietnam war mass murder"
+    ]
+  },
+  {
+    "id": 89493,
+    "claim": "Touchscreens are used in Japan.",
+    "old": [],
+    "v2": [
+      "Touchscreens"
+    ],
+    "hybrid": [
+      "Touchscreens"
+    ]
+  },
+  {
+    "id": 204010,
+    "claim": "Glee.com was first launched in March of 2008.",
+    "old": [
+      "glee.com"
+    ],
+    "v2": [
+      "Glee.com"
+    ],
+    "hybrid": [
+      "Glee.com"
+    ]
+  },
+  {
+    "id": 226859,
+    "claim": "Jenna Jameson only worked as a professional actress.",
+    "old": [
+      "jenna jameson only worked as a professional actress"
+    ],
+    "v2": [],
+    "hybrid": [
+      "jenna jameson only worked as a professional actress"
+    ]
+  },
+  {
+    "id": 85350,
+    "claim": "Andrew Kevin Walker was born on Monday August 14, 1964.",
+    "old": [
+      "andrew kevin walker"
+    ],
+    "v2": [
+      "Andrew Kevin Walker"
+    ],
+    "hybrid": [
+      "Andrew Kevin Walker"
+    ]
+  },
+  {
+    "id": 135113,
+    "claim": "The Raven (2012 film) was released in the United States on April 27, 2012.",
+    "old": [
+      "raven (2012 film)"
+    ],
+    "v2": [
+      "Raven (2012 film)"
+    ],
+    "hybrid": [
+      "Raven (2012 film)"
+    ]
+  },
+  {
+    "id": 46873,
+    "claim": "Joni Mitchell released her final album in 2007.",
+    "old": [
+      "joni mitchell released her final album in 2007"
+    ],
+    "v2": [],
+    "hybrid": [
+      "joni mitchell released her final album in 2007"
+    ]
+  },
+  {
+    "id": 189874,
+    "claim": "Augutus Prew's mother was a clothing designer.",
+    "old": [
+      "augutus prew's mother"
+    ],
+    "v2": [
+      "Augutus Prew's mother"
+    ],
+    "hybrid": [
+      "Augutus Prew's mother"
+    ]
+  },
+  {
+    "id": 23634,
+    "claim": "James VI and I was Spanish.",
+    "old": [
+      "james vi and i"
+    ],
+    "v2": [
+      "James VI and I"
+    ],
+    "hybrid": [
+      "James VI and I"
+    ]
+  },
+  {
+    "id": 8550,
+    "claim": "The Mirny (sloop-of-war) was commanded by a person.",
+    "old": [
+      "mirny (sloop-of-war)"
+    ],
+    "v2": [
+      "Mirny (sloop-of-war)"
+    ],
+    "hybrid": [
+      "Mirny (sloop-of-war)"
+    ]
+  },
+  {
+    "id": 163978,
+    "claim": "Veeram is an award-winning Indian Tamil film.",
+    "old": [],
+    "v2": [
+      "Veeram"
+    ],
+    "hybrid": [
+      "Veeram"
+    ]
+  },
+  {
+    "id": 102161,
+    "claim": "Shannon Lee is not American.",
+    "old": [
+      "shannon lee"
+    ],
+    "v2": [
+      "Shannon Lee"
+    ],
+    "hybrid": [
+      "Shannon Lee"
+    ]
+  },
+  {
+    "id": 37112,
+    "claim": "TakePart is the digital division of Participant Media.",
+    "old": [],
+    "v2": [
+      "TakePart"
+    ],
+    "hybrid": [
+      "TakePart"
+    ]
+  },
+  {
+    "id": 149990,
+    "claim": "Janelle Monáe's full name is Janelle Monáe Sokolowski.",
+    "old": [
+      "janelle monáe's full name"
+    ],
+    "v2": [
+      "Janelle Monáe's full name"
+    ],
+    "hybrid": [
+      "Janelle Monáe's full name"
+    ]
+  },
+  {
+    "id": 143046,
+    "claim": "Henry Cavill played Superman.",
+    "old": [
+      "henry cavill played superman"
+    ],
+    "v2": [],
+    "hybrid": [
+      "henry cavill played superman"
+    ]
+  },
+  {
+    "id": 103005,
+    "claim": "Wish Upon did not star Ryan Phillipe.",
+    "old": [
+      "wish upon did not star ryan phillipe"
+    ],
+    "v2": [
+      "Wish Upon"
+    ],
+    "hybrid": [
+      "Wish Upon"
+    ]
+  },
+  {
+    "id": 25025,
+    "claim": "Bonaire was part of the Netherlands Antilles until 2000.",
+    "old": [],
+    "v2": [
+      "Bonaire"
+    ],
+    "hybrid": [
+      "Bonaire"
+    ]
+  },
+  {
+    "id": 200262,
+    "claim": "Quentin Tarantino's original screenplay was the basis for the film Natural Born Killers.",
+    "old": [
+      "quentin tarantino's original screenplay"
+    ],
+    "v2": [
+      "Quentin Tarantino's original screenplay"
+    ],
+    "hybrid": [
+      "Quentin Tarantino's original screenplay"
+    ]
+  },
+  {
+    "id": 223690,
+    "claim": "UNICEF UK is also known as the company Committee for UNICEF.",
+    "old": [
+      "unicef uk"
+    ],
+    "v2": [
+      "UNICEF UK"
+    ],
+    "hybrid": [
+      "UNICEF UK"
+    ]
+  },
+  {
+    "id": 153303,
+    "claim": "EA Black Box was a picture game developer.",
+    "old": [
+      "ea black box"
+    ],
+    "v2": [
+      "EA Black Box"
+    ],
+    "hybrid": [
+      "EA Black Box"
+    ]
+  },
+  {
+    "id": 66493,
+    "claim": "Wish Upon was eaten by John R. Leonetti.",
+    "old": [
+      "wish upon"
+    ],
+    "v2": [
+      "Wish Upon"
+    ],
+    "hybrid": [
+      "Wish Upon"
+    ]
+  },
+  {
+    "id": 208417,
+    "claim": "Excuse My French is a song.",
+    "old": [
+      "excuse my french"
+    ],
+    "v2": [
+      "Excuse My French"
+    ],
+    "hybrid": [
+      "Excuse My French"
+    ]
+  },
+  {
+    "id": 188646,
+    "claim": "Foot Locker's headquarters are in Mobile, Alabama.",
+    "old": [
+      "foot locker's headquarters"
+    ],
+    "v2": [
+      "Foot Locker's headquarters"
+    ],
+    "hybrid": [
+      "Foot Locker's headquarters"
+    ]
+  },
+  {
+    "id": 145041,
+    "claim": "The House of the Spirits is about the life of a young lady named Clara during the military dictatorship in Algeria.",
+    "old": [
+      "house of the spirits"
+    ],
+    "v2": [
+      "House of the Spirits"
+    ],
+    "hybrid": [
+      "House of the Spirits"
+    ]
+  },
+  {
+    "id": 79921,
+    "claim": "Exotic Birds opened in America.",
+    "old": [
+      "exotic birds opened in america"
+    ],
+    "v2": [],
+    "hybrid": [
+      "exotic birds opened in america"
+    ]
+  },
+  {
+    "id": 205105,
+    "claim": "Gaius Julius Caesar died in May of 85 BC.",
+    "old": [
+      "gaius julius caesar died in may of 85 bc"
+    ],
+    "v2": [],
+    "hybrid": [
+      "gaius julius caesar died in may of 85 bc"
+    ]
+  },
+  {
+    "id": 171905,
+    "claim": "Research is funded privately or federally.",
+    "old": [],
+    "v2": [
+      "Research"
+    ],
+    "hybrid": [
+      "Research"
+    ]
+  },
+  {
+    "id": 35720,
+    "claim": "Agent Raghav – Crime Branch was nominated for Best Weekend Show.",
+    "old": [
+      "agent raghav – crime branch"
+    ],
+    "v2": [
+      "Agent Raghav – Crime Branch"
+    ],
+    "hybrid": [
+      "Agent Raghav – Crime Branch"
+    ]
+  },
+  {
+    "id": 173510,
+    "claim": "Sancho Panza is a character in Estonia.",
+    "old": [
+      "sancho panza"
+    ],
+    "v2": [
+      "Sancho Panza"
+    ],
+    "hybrid": [
+      "Sancho Panza"
+    ]
+  },
+  {
+    "id": 157426,
+    "claim": "Scaramouche is not a character in commedia dell'arte.",
+    "old": [],
+    "v2": [
+      "Scaramouche"
+    ],
+    "hybrid": [
+      "Scaramouche"
+    ]
+  },
+  {
+    "id": 135459,
+    "claim": "Jarhead, a 2005 Grammy-winning R&B album, was produced by Sam Mendes.",
+    "old": [
+      "jarhead, a 2005 grammy-winning r&b album,"
+    ],
+    "v2": [
+      "Jarhead, a 2005 Grammy-winning R&B album"
+    ],
+    "hybrid": [
+      "Jarhead, a 2005 Grammy-winning R&B album"
+    ]
+  },
+  {
+    "id": 90981,
+    "claim": "Lucy Hale works in the entertainment industry.",
+    "old": [
+      "lucy hale works in the entertainment industry"
+    ],
+    "v2": [],
+    "hybrid": [
+      "lucy hale works in the entertainment industry"
+    ]
+  },
+  {
+    "id": 24204,
+    "claim": "Pink is an actress.",
+    "old": [],
+    "v2": [
+      "Pink"
+    ],
+    "hybrid": [
+      "Pink"
+    ]
+  },
+  {
+    "id": 34764,
+    "claim": "Eric Bana has stayed away from acting completely.",
+    "old": [
+      "eric bana"
+    ],
+    "v2": [
+      "Eric Bana"
+    ],
+    "hybrid": [
+      "Eric Bana"
+    ]
+  },
+  {
+    "id": 161021,
+    "claim": "No Strings Attached was released in the Philippines.",
+    "old": [
+      "no strings attached"
+    ],
+    "v2": [
+      "No Strings Attached"
+    ],
+    "hybrid": [
+      "No Strings Attached"
+    ]
+  },
+  {
+    "id": 50074,
+    "claim": "The Tenth Doctor travels alone in The End of Time.",
+    "old": [
+      "tenth doctor travels alone in the end of time"
+    ],
+    "v2": [],
+    "hybrid": [
+      "tenth doctor travels alone in the end of time"
+    ]
+  },
+  {
+    "id": 219172,
+    "claim": "Species distribution can be understood through factors such as continental drift and extinction.",
+    "old": [
+      "species distribution can be understood through factors such as continental drift and extinction"
+    ],
+    "v2": [],
+    "hybrid": [
+      "species distribution can be understood through factors such as continental drift and extinction"
+    ]
+  },
+  {
+    "id": 85895,
+    "claim": "Garden State was shown at an American film fair.",
+    "old": [
+      "garden state"
+    ],
+    "v2": [
+      "Garden State"
+    ],
+    "hybrid": [
+      "Garden State"
+    ]
+  },
+  {
+    "id": 79208,
+    "claim": "Arizona is not a part of the United States.",
+    "old": [],
+    "v2": [
+      "Arizona"
+    ],
+    "hybrid": [
+      "Arizona"
+    ]
+  },
+  {
+    "id": 148755,
+    "claim": "Humphrey Bogart received an award nomination.",
+    "old": [
+      "humphrey bogart received an award nomination"
+    ],
+    "v2": [],
+    "hybrid": [
+      "humphrey bogart received an award nomination"
+    ]
+  },
+  {
+    "id": 83758,
+    "claim": "Soul Food was released by DreamWorks Animation.",
+    "old": [
+      "soul food"
+    ],
+    "v2": [
+      "Soul Food"
+    ],
+    "hybrid": [
+      "Soul Food"
+    ]
+  },
+  {
+    "id": 181823,
+    "claim": "Don Hall is a Walt Disney Animation Studios filmmaker.",
+    "old": [
+      "don hall"
+    ],
+    "v2": [
+      "Don Hall"
+    ],
+    "hybrid": [
+      "Don Hall"
+    ]
+  },
+  {
+    "id": 86593,
+    "claim": "In the End has guitar in it.",
+    "old": [],
+    "v2": [
+      "In the End"
+    ],
+    "hybrid": [
+      "In the End"
+    ]
+  },
+  {
+    "id": 124862,
+    "claim": "How to Train Your Dragon 2 used old animation software.",
+    "old": [
+      "how to train your dragon 2 used old animation software"
+    ],
+    "v2": [],
+    "hybrid": [
+      "how to train your dragon 2 used old animation software"
+    ]
+  },
+  {
+    "id": 20603,
+    "claim": "Yemen does not have an area of 203,850 square miles.",
+    "old": [],
+    "v2": [
+      "Yemen"
+    ],
+    "hybrid": [
+      "Yemen"
+    ]
+  },
+  {
+    "id": 109831,
+    "claim": "Wolfgang Amadeus Mozart had at least two sons.",
+    "old": [
+      "wolfgang amadeus mozart had at least two sons"
+    ],
+    "v2": [
+      "Wolfgang Amadeus Mozart"
+    ],
+    "hybrid": [
+      "Wolfgang Amadeus Mozart"
+    ]
+  },
+  {
+    "id": 194734,
+    "claim": "L. Ron Hubbard spent the last years of his life on his ranch.",
+    "old": [
+      "l. ron hubbard spent the last years of his life on his ranch"
+    ],
+    "v2": [],
+    "hybrid": [
+      "l. ron hubbard spent the last years of his life on his ranch"
+    ]
+  },
+  {
+    "id": 121645,
+    "claim": "Billboard Dad stars Ashley and Mary-Kate Olsen.",
+    "old": [
+      "billboard dad stars ashley and mary-kate olsen"
+    ],
+    "v2": [],
+    "hybrid": [
+      "billboard dad stars ashley and mary-kate olsen"
+    ]
+  },
+  {
+    "id": 1709,
+    "claim": "The IPhone 4 was marketed by Apple Inc..",
+    "old": [],
+    "v2": [
+      "IPhone 4"
+    ],
+    "hybrid": [
+      "IPhone 4"
+    ]
+  },
+  {
+    "id": 88301,
+    "claim": "The third James Bond film directed by John Glen is A View to a Kill.",
+    "old": [
+      "third james bond film directed by john glen"
+    ],
+    "v2": [
+      "third James Bond film directed by John Glen"
+    ],
+    "hybrid": [
+      "third James Bond film directed by John Glen"
+    ]
+  },
+  {
+    "id": 215504,
+    "claim": "Weekly Idol is hosted by a rapper.",
+    "old": [
+      "weekly idol"
+    ],
+    "v2": [
+      "Weekly Idol"
+    ],
+    "hybrid": [
+      "Weekly Idol"
+    ]
+  },
+  {
+    "id": 89461,
+    "claim": "Gin is popular.",
+    "old": [],
+    "v2": [
+      "Gin"
+    ],
+    "hybrid": [
+      "Gin"
+    ]
+  },
+  {
+    "id": 101558,
+    "claim": "NRG Recording Studios was created by Jay Z.",
+    "old": [
+      "nrg recording studios"
+    ],
+    "v2": [
+      "NRG Recording Studios"
+    ],
+    "hybrid": [
+      "NRG Recording Studios"
+    ]
+  },
+  {
+    "id": 1076,
+    "claim": "James Jones missed the finals once.",
+    "old": [
+      "james jones missed the finals once"
+    ],
+    "v2": [],
+    "hybrid": [
+      "james jones missed the finals once"
+    ]
+  },
+  {
+    "id": 168612,
+    "claim": "The Thin Red Line (1998 film) features a performance by Sean Penn.",
+    "old": [
+      "thin red line (1998 film) features a performance by sean penn"
+    ],
+    "v2": [],
+    "hybrid": [
+      "thin red line (1998 film) features a performance by sean penn"
+    ]
+  },
+  {
+    "id": 51247,
+    "claim": "SummerSlam closed in Brooklyn.",
+    "old": [
+      "summerslam closed in brooklyn"
+    ],
+    "v2": [],
+    "hybrid": [
+      "summerslam closed in brooklyn"
+    ]
+  },
+  {
+    "id": 90458,
+    "claim": "Hermit crabs belong to the superfamily the Incredibles.",
+    "old": [
+      "hermit crabs belong to the superfamily the incredibles"
+    ],
+    "v2": [],
+    "hybrid": [
+      "hermit crabs belong to the superfamily the incredibles"
+    ]
+  },
+  {
+    "id": 91823,
+    "claim": "Gravel is part of the History of Earth.",
+    "old": [],
+    "v2": [
+      "Gravel"
+    ],
+    "hybrid": [
+      "Gravel"
+    ]
+  },
+  {
+    "id": 121468,
+    "claim": "Homo sapiens are on the IUCN Red List.",
+    "old": [
+      "homo sapiens"
+    ],
+    "v2": [
+      "Homo sapiens"
+    ],
+    "hybrid": [
+      "Homo sapiens"
+    ]
+  },
+  {
+    "id": 218471,
+    "claim": "The Hanford Site contributes to the LIGO Hanford Observatory.",
+    "old": [
+      "hanford site contributes to the ligo hanford observatory"
+    ],
+    "v2": [],
+    "hybrid": [
+      "hanford site contributes to the ligo hanford observatory"
+    ]
+  },
+  {
+    "id": 77815,
+    "claim": "Scotty Moore was only a singer.",
+    "old": [
+      "scotty moore"
+    ],
+    "v2": [
+      "Scotty Moore"
+    ],
+    "hybrid": [
+      "Scotty Moore"
+    ]
+  },
+  {
+    "id": 211848,
+    "claim": "See.SZA.Run only incorporates archaic urban genres.",
+    "old": [
+      "see.sza.run only incorporates archaic urban genres"
+    ],
+    "v2": [],
+    "hybrid": [
+      "see.sza.run only incorporates archaic urban genres"
+    ]
+  },
+  {
+    "id": 108352,
+    "claim": "Nate Diaz declined to ever compete in World Extreme Cagefighting.",
+    "old": [
+      "nate diaz declined to ever compete in world extreme cagefighting"
+    ],
+    "v2": [],
+    "hybrid": [
+      "nate diaz declined to ever compete in world extreme cagefighting"
+    ]
+  },
+  {
+    "id": 82367,
+    "claim": "The Washington Monument is less than 553 ft tall.",
+    "old": [
+      "washington monument"
+    ],
+    "v2": [
+      "Washington Monument"
+    ],
+    "hybrid": [
+      "Washington Monument"
+    ]
+  },
+  {
+    "id": 123445,
+    "claim": "Daggering is popular.",
+    "old": [],
+    "v2": [
+      "Daggering"
+    ],
+    "hybrid": [
+      "Daggering"
+    ]
+  },
+  {
+    "id": 108203,
+    "claim": "Private sexual oppression is a reason for human trafficking.",
+    "old": [
+      "private sexual oppression"
+    ],
+    "v2": [
+      "Private sexual oppression"
+    ],
+    "hybrid": [
+      "Private sexual oppression"
+    ]
+  },
+  {
+    "id": 44075,
+    "claim": "Creatures with backbones have ovaries.",
+    "old": [
+      "creatures with backbones"
+    ],
+    "v2": [
+      "Creatures with backbones"
+    ],
+    "hybrid": [
+      "Creatures with backbones"
+    ]
+  },
+  {
+    "id": 16025,
+    "claim": "Duane Chapman's full name is not Duane Lee \"Dog\" Chapman I.",
+    "old": [
+      "duane chapman's full name"
+    ],
+    "v2": [
+      "Duane Chapman's full name"
+    ],
+    "hybrid": [
+      "Duane Chapman's full name"
+    ]
+  },
+  {
+    "id": 200034,
+    "claim": "Boxing Helena received critical praise from American critics.",
+    "old": [
+      "boxing helena received critical praise from american critics"
+    ],
+    "v2": [],
+    "hybrid": [
+      "boxing helena received critical praise from american critics"
+    ]
+  },
+  {
+    "id": 163977,
+    "claim": "Veeram is an Indian Tamil film.",
+    "old": [],
+    "v2": [
+      "Veeram"
+    ],
+    "hybrid": [
+      "Veeram"
+    ]
+  },
+  {
+    "id": 97886,
+    "claim": "Penguin Books is a whore house.",
+    "old": [
+      "penguin books"
+    ],
+    "v2": [
+      "Penguin Books"
+    ],
+    "hybrid": [
+      "Penguin Books"
+    ]
+  },
+  {
+    "id": 225277,
+    "claim": "Brian De Palma directs television but has yet to direct film.",
+    "old": [
+      "brian de palma directs television but"
+    ],
+    "v2": [
+      "Brian De Palma directs television but"
+    ],
+    "hybrid": [
+      "Brian De Palma directs television but"
+    ]
+  },
+  {
+    "id": 207332,
+    "claim": "Military deception is a form of disinformation.",
+    "old": [
+      "military deception"
+    ],
+    "v2": [
+      "Military deception"
+    ],
+    "hybrid": [
+      "Military deception"
+    ]
+  },
+  {
+    "id": 165666,
+    "claim": "Tom Baker is from Georgia.",
+    "old": [
+      "tom baker"
+    ],
+    "v2": [
+      "Tom Baker"
+    ],
+    "hybrid": [
+      "Tom Baker"
+    ]
+  },
+  {
+    "id": 22441,
+    "claim": "Richard Kuklinski committed crimes.",
+    "old": [
+      "richard kuklinski committed crimes"
+    ],
+    "v2": [],
+    "hybrid": [
+      "richard kuklinski committed crimes"
+    ]
+  },
+  {
+    "id": 157131,
+    "claim": "Scream incorporates acting by only five actors.",
+    "old": [
+      "scream incorporates acting by only five actors"
+    ],
+    "v2": [],
+    "hybrid": [
+      "scream incorporates acting by only five actors"
+    ]
+  },
+  {
+    "id": 161570,
+    "claim": "Baz Luhrmann's film Australia is an epic historical romantic drama from 2001.",
+    "old": [
+      "baz luhrmann's film australia"
+    ],
+    "v2": [
+      "Baz Luhrmann's film Australia"
+    ],
+    "hybrid": [
+      "Baz Luhrmann's film Australia"
+    ]
+  },
+  {
+    "id": 130747,
+    "claim": "Salman Rushdie published a novel in Scotland.",
+    "old": [
+      "salman rushdie published a novel in scotland"
+    ],
+    "v2": [],
+    "hybrid": [
+      "salman rushdie published a novel in scotland"
+    ]
+  },
+  {
+    "id": 24298,
+    "claim": "Sabbir Khan directed a film starring Indian actress Dolly Parton.",
+    "old": [
+      "sabbir khan directed a film starring indian actress dolly parton"
+    ],
+    "v2": [],
+    "hybrid": [
+      "sabbir khan directed a film starring indian actress dolly parton"
+    ]
+  },
+  {
+    "id": 164056,
+    "claim": "The Saturn Award for Best Fantasy Film is presented to the best book in the fantasy genre.",
+    "old": [
+      "saturn award for best fantasy film"
+    ],
+    "v2": [
+      "Saturn Award for Best Fantasy Film"
+    ],
+    "hybrid": [
+      "Saturn Award for Best Fantasy Film"
+    ]
+  },
+  {
+    "id": 104650,
+    "claim": "Sleipnir is an animal.",
+    "old": [],
+    "v2": [
+      "Sleipnir"
+    ],
+    "hybrid": [
+      "Sleipnir"
+    ]
+  },
+  {
+    "id": 90455,
+    "claim": "Nero's death sparked a brief period of world wars.",
+    "old": [
+      "nero's death sparked a brief period of world wars"
+    ],
+    "v2": [],
+    "hybrid": [
+      "nero's death sparked a brief period of world wars"
+    ]
+  },
+  {
+    "id": 146288,
+    "claim": "Ekta Kapoor directed Kumkum Bhagya.",
+    "old": [
+      "ekta kapoor directed kumkum bhagya"
+    ],
+    "v2": [],
+    "hybrid": [
+      "ekta kapoor directed kumkum bhagya"
+    ]
+  },
+  {
+    "id": 187778,
+    "claim": "The Sterile Cuckoo was adapted from a novel written by an American father.",
+    "old": [
+      "sterile cuckoo"
+    ],
+    "v2": [
+      "Sterile Cuckoo"
+    ],
+    "hybrid": [
+      "Sterile Cuckoo"
+    ]
+  },
+  {
+    "id": 106926,
+    "claim": "Nicholas Brody is a non-fictional human.",
+    "old": [
+      "nicholas brody"
+    ],
+    "v2": [
+      "Nicholas Brody"
+    ],
+    "hybrid": [
+      "Nicholas Brody"
+    ]
+  },
+  {
+    "id": 122250,
+    "claim": "Paul Nicholls is a carpenter.",
+    "old": [
+      "paul nicholls"
+    ],
+    "v2": [
+      "Paul Nicholls"
+    ],
+    "hybrid": [
+      "Paul Nicholls"
+    ]
+  },
+  {
+    "id": 16721,
+    "claim": "Goldie Hawn was a bankable star.",
+    "old": [
+      "goldie hawn"
+    ],
+    "v2": [
+      "Goldie Hawn"
+    ],
+    "hybrid": [
+      "Goldie Hawn"
+    ]
+  },
+  {
+    "id": 167977,
+    "claim": "Don Bradman was called the \"greatest living Australian\" by a President.",
+    "old": [
+      "don bradman"
+    ],
+    "v2": [
+      "Don Bradman"
+    ],
+    "hybrid": [
+      "Don Bradman"
+    ]
+  },
+  {
+    "id": 133748,
+    "claim": "The Bassoon King has a subtitle.",
+    "old": [
+      "bassoon king"
+    ],
+    "v2": [
+      "Bassoon King"
+    ],
+    "hybrid": [
+      "Bassoon King"
+    ]
+  },
+  {
+    "id": 62419,
+    "claim": "The Punisher has a protagonist.",
+    "old": [],
+    "v2": [
+      "Punisher"
+    ],
+    "hybrid": [
+      "Punisher"
+    ]
+  },
+  {
+    "id": 132818,
+    "claim": "Pharrell Williams makes drums.",
+    "old": [
+      "pharrell williams makes drums"
+    ],
+    "v2": [],
+    "hybrid": [
+      "pharrell williams makes drums"
+    ]
+  },
+  {
+    "id": 75232,
+    "claim": "See You on the Other Side was involved with a cinematic production team.",
+    "old": [
+      "see you on the other side"
+    ],
+    "v2": [
+      "See You on the Other Side"
+    ],
+    "hybrid": [
+      "See You on the Other Side"
+    ]
+  },
+  {
+    "id": 55157,
+    "claim": "Ekta Kapoor worked on an Indian soap opera that was canceled before airing.",
+    "old": [
+      "ekta kapoor worked on an indian soap opera that"
+    ],
+    "v2": [
+      "Ekta Kapoor worked on an Indian soap opera that"
+    ],
+    "hybrid": [
+      "Ekta Kapoor worked on an Indian soap opera that"
+    ]
+  },
+  {
+    "id": 180578,
+    "claim": "Swordfish (film) is a film that is about a type of person.",
+    "old": [
+      "swordfish (film)"
+    ],
+    "v2": [
+      "Swordfish (film)"
+    ],
+    "hybrid": [
+      "Swordfish (film)"
+    ]
+  },
+  {
+    "id": 27564,
+    "claim": "The Dark Tower has remained unadapted to film.",
+    "old": [
+      "dark tower"
+    ],
+    "v2": [
+      "Dark Tower"
+    ],
+    "hybrid": [
+      "Dark Tower"
+    ]
+  },
+  {
+    "id": 92410,
+    "claim": "Shape of You was on the constitutions of the UK, Australia, and Canada.",
+    "old": [
+      "shape of you"
+    ],
+    "v2": [
+      "Shape of You"
+    ],
+    "hybrid": [
+      "Shape of You"
+    ]
+  },
+  {
+    "id": 57085,
+    "claim": "Legendary Entertainment is the owner of Wanda Cinemas.",
+    "old": [
+      "legendary entertainment"
+    ],
+    "v2": [
+      "Legendary Entertainment"
+    ],
+    "hybrid": [
+      "Legendary Entertainment"
+    ]
+  },
+  {
+    "id": 32255,
+    "claim": "Dilwale Dulhania Le Jayenge was shot in different locations.",
+    "old": [
+      "dilwale dulhania le jayenge"
+    ],
+    "v2": [
+      "Dilwale Dulhania Le Jayenge"
+    ],
+    "hybrid": [
+      "Dilwale Dulhania Le Jayenge"
+    ]
+  },
+  {
+    "id": 107554,
+    "claim": "Five major windstorms have hit Stanley Park in the past 100 years.",
+    "old": [
+      "five major windstorms"
+    ],
+    "v2": [
+      "Five major windstorms"
+    ],
+    "hybrid": [
+      "Five major windstorms"
+    ]
+  },
+  {
+    "id": 164101,
+    "claim": "Annie is a movie.",
+    "old": [],
+    "v2": [
+      "Annie"
+    ],
+    "hybrid": [
+      "Annie"
+    ]
+  },
+  {
+    "id": 179105,
+    "claim": "Fritz Lang directed the film The Good German.",
+    "old": [
+      "fritz lang directed the film the good german"
+    ],
+    "v2": [],
+    "hybrid": [
+      "fritz lang directed the film the good german"
+    ]
+  },
+  {
+    "id": 16996,
+    "claim": "Solanum contains the horse nettles.",
+    "old": [
+      "solanum contains the horse nettles"
+    ],
+    "v2": [],
+    "hybrid": [
+      "solanum contains the horse nettles"
+    ]
+  },
+  {
+    "id": 86568,
+    "claim": "In the End was the only song written by Linkin Park.",
+    "old": [],
+    "v2": [
+      "In the End"
+    ],
+    "hybrid": [
+      "In the End"
+    ]
+  },
+  {
+    "id": 46059,
+    "claim": "An exampled of a folk hero was Bhagat Singh.",
+    "old": [
+      "exampled of a folk hero"
+    ],
+    "v2": [
+      "exampled of a folk hero"
+    ],
+    "hybrid": [
+      "exampled of a folk hero"
+    ]
+  },
+  {
+    "id": 154630,
+    "claim": "James Earl Jones was a viewer of The Lion King.",
+    "old": [
+      "james earl jones"
+    ],
+    "v2": [
+      "James Earl Jones"
+    ],
+    "hybrid": [
+      "James Earl Jones"
+    ]
+  },
+  {
+    "id": 86914,
+    "claim": "Gin is a berry flavoured spirit.",
+    "old": [],
+    "v2": [
+      "Gin"
+    ],
+    "hybrid": [
+      "Gin"
+    ]
+  },
+  {
+    "id": 92625,
+    "claim": "Maximum Overdrive is a film from 1986.",
+    "old": [
+      "maximum overdrive"
+    ],
+    "v2": [
+      "Maximum Overdrive"
+    ],
+    "hybrid": [
+      "Maximum Overdrive"
+    ]
+  },
+  {
+    "id": 100757,
+    "claim": "Janet Leigh sang \"I'm Not Sorry.\"",
+    "old": [
+      "janet leigh sang \"i'm not sorry.\""
+    ],
+    "v2": [],
+    "hybrid": [
+      "janet leigh sang \"i'm not sorry.\""
+    ]
+  },
+  {
+    "id": 119281,
+    "claim": "Joe Walsh was inducted in a speedy manner.",
+    "old": [
+      "joe walsh"
+    ],
+    "v2": [
+      "Joe Walsh"
+    ],
+    "hybrid": [
+      "Joe Walsh"
+    ]
+  },
+  {
+    "id": 54915,
+    "claim": "The Airbus A380 entered commercial service on October 25, 2017.",
+    "old": [
+      "airbus a380 entered commercial service on october 25, 2017"
+    ],
+    "v2": [],
+    "hybrid": [
+      "airbus a380 entered commercial service on october 25, 2017"
+    ]
+  },
+  {
+    "id": 121472,
+    "claim": "Golf is played in a place.",
+    "old": [],
+    "v2": [
+      "Golf"
+    ],
+    "hybrid": [
+      "Golf"
+    ]
+  },
+  {
+    "id": 124215,
+    "claim": "Manchester by the Sea is a town.",
+    "old": [
+      "manchester by the sea"
+    ],
+    "v2": [
+      "Manchester by the Sea"
+    ],
+    "hybrid": [
+      "Manchester by the Sea"
+    ]
+  },
+  {
+    "id": 26839,
+    "claim": "Hedda Gabler's world premiere took place at the Battle of Hastings.",
+    "old": [
+      "hedda gabler's world premiere took place at the battle of hastings"
+    ],
+    "v2": [],
+    "hybrid": [
+      "hedda gabler's world premiere took place at the battle of hastings"
+    ]
+  },
+  {
+    "id": 111474,
+    "claim": "Nate Diaz competed in New York.",
+    "old": [
+      "nate diaz competed in new york"
+    ],
+    "v2": [],
+    "hybrid": [
+      "nate diaz competed in new york"
+    ]
+  },
+  {
+    "id": 72194,
+    "claim": "Mellila is a city.",
+    "old": [],
+    "v2": [
+      "Mellila"
+    ],
+    "hybrid": [
+      "Mellila"
+    ]
+  },
+  {
+    "id": 70310,
+    "claim": "The Maze Runner is a motion picture.",
+    "old": [
+      "maze runner"
+    ],
+    "v2": [
+      "Maze Runner"
+    ],
+    "hybrid": [
+      "Maze Runner"
+    ]
+  },
+  {
+    "id": 159936,
+    "claim": "Christa McAuliffe was a teacher at Concord High School.",
+    "old": [
+      "christa mcauliffe"
+    ],
+    "v2": [
+      "Christa McAuliffe"
+    ],
+    "hybrid": [
+      "Christa McAuliffe"
+    ]
+  },
+  {
+    "id": 96740,
+    "claim": "Cleopatre is rarely one of three operas.",
+    "old": [],
+    "v2": [
+      "Cleopatre"
+    ],
+    "hybrid": [
+      "Cleopatre"
+    ]
+  },
+  {
+    "id": 165890,
+    "claim": "Alice Cooper was born on February 4th, 1948.",
+    "old": [
+      "alice cooper"
+    ],
+    "v2": [
+      "Alice Cooper"
+    ],
+    "hybrid": [
+      "Alice Cooper"
+    ]
+  },
+  {
+    "id": 142717,
+    "claim": "A person who was born in August discovered Uranium-235.",
+    "old": [
+      "person who"
+    ],
+    "v2": [
+      "person who"
+    ],
+    "hybrid": [
+      "person who"
+    ]
+  },
+  {
+    "id": 103116,
+    "claim": "Jack Dylan Grazer is a child actor, who is an American.",
+    "old": [
+      "jack dylan grazer"
+    ],
+    "v2": [
+      "Jack Dylan Grazer"
+    ],
+    "hybrid": [
+      "Jack Dylan Grazer"
+    ]
+  },
+  {
+    "id": 208420,
+    "claim": "Excuse My French is a speech by French Montana.",
+    "old": [
+      "excuse my french"
+    ],
+    "v2": [
+      "Excuse My French"
+    ],
+    "hybrid": [
+      "Excuse My French"
+    ]
+  },
+  {
+    "id": 72090,
+    "claim": "Rick Ross had nothing to do with the creation of Hood Billionaire.",
+    "old": [
+      "rick ross had nothing to"
+    ],
+    "v2": [
+      "Rick Ross"
+    ],
+    "hybrid": [
+      "Rick Ross"
+    ]
+  },
+  {
+    "id": 121902,
+    "claim": "Trouble with the Curve was released in May of 2012.",
+    "old": [
+      "trouble with the curve"
+    ],
+    "v2": [
+      "Trouble with the Curve"
+    ],
+    "hybrid": [
+      "Trouble with the Curve"
+    ]
+  },
+  {
+    "id": 209089,
+    "claim": "Stadium Arcadium featured Ryan Ross.",
+    "old": [
+      "stadium arcadium featured ryan ross"
+    ],
+    "v2": [],
+    "hybrid": [
+      "stadium arcadium featured ryan ross"
+    ]
+  },
+  {
+    "id": 7639,
+    "claim": "A part of Saw (franchise) is Saw II.",
+    "old": [
+      "part of saw (franchise)"
+    ],
+    "v2": [
+      "part of Saw (franchise)"
+    ],
+    "hybrid": [
+      "part of Saw (franchise)"
+    ]
+  },
+  {
+    "id": 60008,
+    "claim": "\"Artist of the Year\" was a name given to Danny Brown by Metro Times.",
+    "old": [
+      "\"artist of the year\""
+    ],
+    "v2": [
+      "Artist of the Year"
+    ],
+    "hybrid": [
+      "Artist of the Year"
+    ]
+  },
+  {
+    "id": 30259,
+    "claim": "Life is only applicable to inanimate objects.",
+    "old": [],
+    "v2": [
+      "Life"
+    ],
+    "hybrid": [
+      "Life"
+    ]
+  },
+  {
+    "id": 174604,
+    "claim": "Artpop had first-week sales of about 500,000 copies.",
+    "old": [
+      "artpop had first-week sales of about 500,000 copies"
+    ],
+    "v2": [
+      "Artpop"
+    ],
+    "hybrid": [
+      "Artpop"
+    ]
+  },
+  {
+    "id": 188136,
+    "claim": "Stephen Moyer worked with Ron Perlman.",
+    "old": [
+      "stephen moyer worked with ron perlman"
+    ],
+    "v2": [],
+    "hybrid": [
+      "stephen moyer worked with ron perlman"
+    ]
+  },
+  {
+    "id": 154989,
+    "claim": "Poldark has three series.",
+    "old": [],
+    "v2": [
+      "Poldark"
+    ],
+    "hybrid": [
+      "Poldark"
+    ]
+  },
+  {
+    "id": 27584,
+    "claim": "Annie Lennox was named one of \"The 100 Greatest Dancers of All Time.\"",
+    "old": [
+      "annie lennox"
+    ],
+    "v2": [
+      "Annie Lennox"
+    ],
+    "hybrid": [
+      "Annie Lennox"
+    ]
+  },
+  {
+    "id": 143042,
+    "claim": "Staton is the middle name of Matt Bomer.",
+    "old": [],
+    "v2": [
+      "Staton"
+    ],
+    "hybrid": [
+      "Staton"
+    ]
+  },
+  {
+    "id": 162035,
+    "claim": "Benjamin Walker (actor) is a thespian.",
+    "old": [
+      "benjamin walker (actor)"
+    ],
+    "v2": [
+      "Benjamin Walker (actor)"
+    ],
+    "hybrid": [
+      "Benjamin Walker (actor)"
+    ]
+  },
+  {
+    "id": 93173,
+    "claim": "The Fame was released in February 2016.",
+    "old": [],
+    "v2": [
+      "Fame"
+    ],
+    "hybrid": [
+      "Fame"
+    ]
+  },
+  {
+    "id": 58896,
+    "claim": "Omar Khadr was detained at Guantanamo Bay.",
+    "old": [
+      "omar khadr"
+    ],
+    "v2": [
+      "Omar Khadr"
+    ],
+    "hybrid": [
+      "Omar Khadr"
+    ]
+  },
+  {
+    "id": 86222,
+    "claim": "James, Viscount Severn was born in the 2000s.",
+    "old": [
+      "james, viscount severn"
+    ],
+    "v2": [
+      "James, Viscount Severn"
+    ],
+    "hybrid": [
+      "James, Viscount Severn"
+    ]
+  },
+  {
+    "id": 123094,
+    "claim": "The Bengal tiger has a coat.",
+    "old": [
+      "bengal tiger"
+    ],
+    "v2": [
+      "Bengal tiger"
+    ],
+    "hybrid": [
+      "Bengal tiger"
+    ]
+  },
+  {
+    "id": 14431,
+    "claim": "Pocahontas was not the daughter of the paramount chief of Wahunsenacah.",
+    "old": [],
+    "v2": [
+      "Pocahontas"
+    ],
+    "hybrid": [
+      "Pocahontas"
+    ]
+  },
+  {
+    "id": 102789,
+    "claim": "The Burj Khalifa contains 65 escalators.",
+    "old": [
+      "burj khalifa contains 65 escalators"
+    ],
+    "v2": [],
+    "hybrid": [
+      "burj khalifa contains 65 escalators"
+    ]
+  },
+  {
+    "id": 199763,
+    "claim": "Tijuana is located 30 miles outside of the Tijuana metropolitan area.",
+    "old": [],
+    "v2": [
+      "Tijuana"
+    ],
+    "hybrid": [
+      "Tijuana"
+    ]
+  },
+  {
+    "id": 72647,
+    "claim": "The Burj Khalifa is a tall building with 163 floors.",
+    "old": [
+      "burj khalifa"
+    ],
+    "v2": [
+      "Burj Khalifa"
+    ],
+    "hybrid": [
+      "Burj Khalifa"
+    ]
+  },
+  {
+    "id": 187785,
+    "claim": "The Sterile Cuckoo was adapted from a commercial.",
+    "old": [
+      "sterile cuckoo"
+    ],
+    "v2": [
+      "Sterile Cuckoo"
+    ],
+    "hybrid": [
+      "Sterile Cuckoo"
+    ]
+  },
+  {
+    "id": 143803,
+    "claim": "Diana, Princess of Wales became known as Lady Diana Thatcher.",
+    "old": [
+      "diana, princess of wales became known as lady diana thatcher"
+    ],
+    "v2": [],
+    "hybrid": [
+      "diana, princess of wales became known as lady diana thatcher"
+    ]
+  },
+  {
+    "id": 220205,
+    "claim": "Raabta (song) is a romantic Hindi song from a movie.",
+    "old": [
+      "raabta (song)"
+    ],
+    "v2": [
+      "Raabta (song)"
+    ],
+    "hybrid": [
+      "Raabta (song)"
+    ]
+  },
+  {
+    "id": 141189,
+    "claim": "Tenacious D ended in 1987.",
+    "old": [
+      "tenacious d ended in 1987"
+    ],
+    "v2": [],
+    "hybrid": [
+      "tenacious d ended in 1987"
+    ]
+  },
+  {
+    "id": 125385,
+    "claim": "Cleopatre is one of three corpses.",
+    "old": [],
+    "v2": [
+      "Cleopatre"
+    ],
+    "hybrid": [
+      "Cleopatre"
+    ]
+  },
+  {
+    "id": 195241,
+    "claim": "Kevin Bacon is only in films directed by Quentin Tarantino.",
+    "old": [
+      "kevin bacon"
+    ],
+    "v2": [
+      "Kevin Bacon"
+    ],
+    "hybrid": [
+      "Kevin Bacon"
+    ]
+  },
+  {
+    "id": 134349,
+    "claim": "Sam Claflin is a person.",
+    "old": [
+      "sam claflin"
+    ],
+    "v2": [
+      "Sam Claflin"
+    ],
+    "hybrid": [
+      "Sam Claflin"
+    ]
+  },
+  {
+    "id": 217025,
+    "claim": "Jab Tak Hai Jaan was praised for its cinematography and direction.",
+    "old": [
+      "jab tak hai jaan"
+    ],
+    "v2": [
+      "Jab Tak Hai Jaan"
+    ],
+    "hybrid": [
+      "Jab Tak Hai Jaan"
+    ]
+  },
+  {
+    "id": 119066,
+    "claim": "Chris Kyle was a United States Navy SEAL veteran and sniper.",
+    "old": [
+      "chris kyle"
+    ],
+    "v2": [
+      "Chris Kyle"
+    ],
+    "hybrid": [
+      "Chris Kyle"
+    ]
+  },
+  {
+    "id": 155531,
+    "claim": "Elizabeth I's mother was 6 feet tall.",
+    "old": [
+      "elizabeth i's mother"
+    ],
+    "v2": [
+      "Elizabeth I's mother"
+    ],
+    "hybrid": [
+      "Elizabeth I's mother"
+    ]
+  },
+  {
+    "id": 47357,
+    "claim": "Margaret Thatcher implemented policies.",
+    "old": [
+      "margaret thatcher implemented policies"
+    ],
+    "v2": [],
+    "hybrid": [
+      "margaret thatcher implemented policies"
+    ]
+  },
+  {
+    "id": 45336,
+    "claim": "Yves Saint Laurent closed in 1961.",
+    "old": [
+      "yves saint laurent closed in 1961"
+    ],
+    "v2": [],
+    "hybrid": [
+      "yves saint laurent closed in 1961"
+    ]
+  },
+  {
+    "id": 41683,
+    "claim": "Tiber Oil Field is a deepwater offshore oil canyon.",
+    "old": [
+      "tiber oil field"
+    ],
+    "v2": [
+      "Tiber Oil Field"
+    ],
+    "hybrid": [
+      "Tiber Oil Field"
+    ]
+  },
+  {
+    "id": 138821,
+    "claim": "The New York Knicks are in the Eastern Conference at the Guggenheim Museum.",
+    "old": [
+      "new york knicks"
+    ],
+    "v2": [
+      "New York Knicks"
+    ],
+    "hybrid": [
+      "New York Knicks"
+    ]
+  },
+  {
+    "id": 168920,
+    "claim": "The Boeing 767 is an airliner.",
+    "old": [
+      "boeing 767"
+    ],
+    "v2": [
+      "Boeing 767"
+    ],
+    "hybrid": [
+      "Boeing 767"
+    ]
+  },
+  {
+    "id": 158912,
+    "claim": "Unison (Celine Dion album) was originally released by a Russian record label.",
+    "old": [
+      "unison (celine dion album)"
+    ],
+    "v2": [
+      "Unison (Celine Dion album)"
+    ],
+    "hybrid": [
+      "Unison (Celine Dion album)"
+    ]
+  },
+  {
+    "id": 68676,
+    "claim": "Natasha Lyonne was born in 1995.",
+    "old": [
+      "natasha lyonne"
+    ],
+    "v2": [
+      "Natasha Lyonne"
+    ],
+    "hybrid": [
+      "Natasha Lyonne"
+    ]
+  },
+  {
+    "id": 133434,
+    "claim": "In America, Warcraft was released by a distribution company.",
+    "old": [
+      "in america, warcraft"
+    ],
+    "v2": [
+      "In America, Warcraft"
+    ],
+    "hybrid": [
+      "In America, Warcraft"
+    ]
+  },
+  {
+    "id": 192974,
+    "claim": "Roland Emmerich is a collector.",
+    "old": [
+      "roland emmerich"
+    ],
+    "v2": [
+      "Roland Emmerich"
+    ],
+    "hybrid": [
+      "Roland Emmerich"
+    ]
+  },
+  {
+    "id": 127233,
+    "claim": "Alvin and the Chipmunks is exclusively audio.",
+    "old": [
+      "alvin and the chipmunks"
+    ],
+    "v2": [
+      "Alvin and the Chipmunks"
+    ],
+    "hybrid": [
+      "Alvin and the Chipmunks"
+    ]
+  },
+  {
+    "id": 206452,
+    "claim": "Uta Hagan is an American farmer.",
+    "old": [
+      "uta hagan"
+    ],
+    "v2": [
+      "Uta Hagan"
+    ],
+    "hybrid": [
+      "Uta Hagan"
+    ]
+  },
+  {
+    "id": 116870,
+    "claim": "A River Runs Through It has been nominated for an Oscar.",
+    "old": [
+      "river runs through it"
+    ],
+    "v2": [
+      "River Runs Through It"
+    ],
+    "hybrid": [
+      "River Runs Through It"
+    ]
+  },
+  {
+    "id": 203156,
+    "claim": "Polynesian languages include Tahitian.",
+    "old": [
+      "polynesian languages include tahitian"
+    ],
+    "v2": [],
+    "hybrid": [
+      "polynesian languages include tahitian"
+    ]
+  },
+  {
+    "id": 212225,
+    "claim": "Gory Guerrero was a professional businessman.",
+    "old": [
+      "gory guerrero"
+    ],
+    "v2": [
+      "Gory Guerrero"
+    ],
+    "hybrid": [
+      "Gory Guerrero"
+    ]
+  },
+  {
+    "id": 186331,
+    "claim": "The Hunchback of Notre Dame kills Quasimodo.",
+    "old": [
+      "hunchback of notre dame kills quasimodo"
+    ],
+    "v2": [],
+    "hybrid": [
+      "hunchback of notre dame kills quasimodo"
+    ]
+  },
+  {
+    "id": 78982,
+    "claim": "John Perry Barlow is still a member of the Grateful Dead.",
+    "old": [
+      "john perry barlow"
+    ],
+    "v2": [
+      "John Perry Barlow"
+    ],
+    "hybrid": [
+      "John Perry Barlow"
+    ]
+  },
+  {
+    "id": 53998,
+    "claim": "The Visigoths converted from Arianism to Nicene Christianity in 589 under Reccared I.",
+    "old": [
+      "visigoths converted from arianism to nicene christianity in 589 under reccared i"
+    ],
+    "v2": [],
+    "hybrid": [
+      "visigoths converted from arianism to nicene christianity in 589 under reccared i"
+    ]
+  },
+  {
+    "id": 51962,
+    "claim": "Mandy Moore is a Canadian film actress.",
+    "old": [
+      "mandy moore"
+    ],
+    "v2": [
+      "Mandy Moore"
+    ],
+    "hybrid": [
+      "Mandy Moore"
+    ]
+  },
+  {
+    "id": 185397,
+    "claim": "CHiPs was created in a box.",
+    "old": [],
+    "v2": [
+      "CHiPs"
+    ],
+    "hybrid": [
+      "CHiPs"
+    ]
+  },
+  {
+    "id": 20782,
+    "claim": "John S. McCain Jr. graduated from the U.S. Naval Academy.",
+    "old": [
+      "john s. mccain jr. graduated from the u.s. naval academy"
+    ],
+    "v2": [],
+    "hybrid": [
+      "john s. mccain jr. graduated from the u.s. naval academy"
+    ]
+  },
+  {
+    "id": 221087,
+    "claim": "A&E is a German channel.",
+    "old": [],
+    "v2": [
+      "A&E"
+    ],
+    "hybrid": [
+      "A&E"
+    ]
+  },
+  {
+    "id": 187564,
+    "claim": "Dan Brown wrote a 2003 bestselling novel.",
+    "old": [
+      "dan brown wrote a 2003 bestselling novel"
+    ],
+    "v2": [],
+    "hybrid": [
+      "dan brown wrote a 2003 bestselling novel"
+    ]
+  },
+  {
+    "id": 115173,
+    "claim": "Wildfang was established in Portland, Oregon.",
+    "old": [],
+    "v2": [
+      "Wildfang"
+    ],
+    "hybrid": [
+      "Wildfang"
+    ]
+  },
+  {
+    "id": 194581,
+    "claim": "Kyle Maclachlan has won a Golden Globe for Best Director.",
+    "old": [
+      "kyle maclachlan"
+    ],
+    "v2": [
+      "Kyle Maclachlan"
+    ],
+    "hybrid": [
+      "Kyle Maclachlan"
+    ]
+  },
+  {
+    "id": 22480,
+    "claim": "EA Black Box was based outside of Canada.",
+    "old": [
+      "ea black box"
+    ],
+    "v2": [
+      "EA Black Box"
+    ],
+    "hybrid": [
+      "EA Black Box"
+    ]
+  },
+  {
+    "id": 112087,
+    "claim": "South Island is rarely referred to as the \"mainland\" of New Zealand.",
+    "old": [
+      "south island"
+    ],
+    "v2": [
+      "South Island"
+    ],
+    "hybrid": [
+      "South Island"
+    ]
+  },
+  {
+    "id": 52907,
+    "claim": "The CONCACAF Champions League is almost an annual continental football club competition.",
+    "old": [
+      "concacaf champions league"
+    ],
+    "v2": [
+      "CONCACAF Champions League"
+    ],
+    "hybrid": [
+      "CONCACAF Champions League"
+    ]
+  },
+  {
+    "id": 185167,
+    "claim": "You Only Live Twice was directed by Lewis Gilbert.",
+    "old": [
+      "you only live twice"
+    ],
+    "v2": [
+      "You Only Live Twice"
+    ],
+    "hybrid": [
+      "You Only Live Twice"
+    ]
+  },
+  {
+    "id": 33277,
+    "claim": "Sandra Bullock was fired by ABC.",
+    "old": [
+      "sandra bullock"
+    ],
+    "v2": [
+      "Sandra Bullock"
+    ],
+    "hybrid": [
+      "Sandra Bullock"
+    ]
+  },
+  {
+    "id": 5738,
+    "claim": "Melancholia was directed by a Japanese sushi chef.",
+    "old": [],
+    "v2": [
+      "Melancholia"
+    ],
+    "hybrid": [
+      "Melancholia"
+    ]
+  },
+  {
+    "id": 175742,
+    "claim": "The Cry of the Owl is based on a song.",
+    "old": [
+      "cry of the owl"
+    ],
+    "v2": [
+      "Cry of the Owl"
+    ],
+    "hybrid": [
+      "Cry of the Owl"
+    ]
+  },
+  {
+    "id": 23306,
+    "claim": "Luke Cage was part of a cult.",
+    "old": [
+      "luke cage"
+    ],
+    "v2": [
+      "Luke Cage"
+    ],
+    "hybrid": [
+      "Luke Cage"
+    ]
+  },
+  {
+    "id": 58585,
+    "claim": "Floyd Mayweather Jr. is a professional beat boxer.",
+    "old": [
+      "floyd mayweather jr."
+    ],
+    "v2": [
+      "Floyd Mayweather Jr"
+    ],
+    "hybrid": [
+      "Floyd Mayweather Jr"
+    ]
+  },
+  {
+    "id": 131250,
+    "claim": "Johann Wolfgang von Goethe failed to publish Hermann and Dorothea.",
+    "old": [
+      "johann wolfgang von goethe failed to publish hermann and dorothea"
+    ],
+    "v2": [],
+    "hybrid": [
+      "johann wolfgang von goethe failed to publish hermann and dorothea"
+    ]
+  },
+  {
+    "id": 80478,
+    "claim": "Life applies only to physical entities with integrity.",
+    "old": [
+      "life applies only to physical entities with integrity"
+    ],
+    "v2": [],
+    "hybrid": [
+      "life applies only to physical entities with integrity"
+    ]
+  },
+  {
+    "id": 77277,
+    "claim": "Victor Frankenstein is only a Spanish film from 2014.",
+    "old": [
+      "victor frankenstein"
+    ],
+    "v2": [
+      "Victor Frankenstein"
+    ],
+    "hybrid": [
+      "Victor Frankenstein"
+    ]
+  },
+  {
+    "id": 183447,
+    "claim": "Henry III of France was murdered.",
+    "old": [
+      "henry iii of france"
+    ],
+    "v2": [
+      "Henry III of France"
+    ],
+    "hybrid": [
+      "Henry III of France"
+    ]
+  },
+  {
+    "id": 12520,
+    "claim": "Bryan Howard died before the first ever Golden Globe ceremony.",
+    "old": [
+      "bryan howard died before the first ever golden globe ceremony"
+    ],
+    "v2": [],
+    "hybrid": [
+      "bryan howard died before the first ever golden globe ceremony"
+    ]
+  },
+  {
+    "id": 26524,
+    "claim": "Harvard University is a thousand square feet.",
+    "old": [
+      "harvard university"
+    ],
+    "v2": [
+      "Harvard University"
+    ],
+    "hybrid": [
+      "Harvard University"
+    ]
+  },
+  {
+    "id": 116668,
+    "claim": "A Milli is a song by Lil Wayne.",
+    "old": [],
+    "v2": [
+      "Milli"
+    ],
+    "hybrid": [
+      "Milli"
+    ]
+  },
+  {
+    "id": 34876,
+    "claim": "Luis Fonsi was born in the nineties.",
+    "old": [
+      "luis fonsi"
+    ],
+    "v2": [
+      "Luis Fonsi"
+    ],
+    "hybrid": [
+      "Luis Fonsi"
+    ]
+  },
+  {
+    "id": 58534,
+    "claim": "The United Nations Charter was drafted in June of 1945.",
+    "old": [
+      "united nations charter"
+    ],
+    "v2": [
+      "United Nations Charter"
+    ],
+    "hybrid": [
+      "United Nations Charter"
+    ]
+  },
+  {
+    "id": 34924,
+    "claim": "Kenny Chesney's full name is Kenny Clark Chesney.",
+    "old": [
+      "kenny chesney's full name"
+    ],
+    "v2": [
+      "Kenny Chesney's full name"
+    ],
+    "hybrid": [
+      "Kenny Chesney's full name"
+    ]
+  },
+  {
+    "id": 26281,
+    "claim": "Legendary Entertainment has been a subsidiary of Wanda Group since 2016.",
+    "old": [
+      "legendary entertainment"
+    ],
+    "v2": [
+      "Legendary Entertainment"
+    ],
+    "hybrid": [
+      "Legendary Entertainment"
+    ]
+  },
+  {
+    "id": 116095,
+    "claim": "Jed Whedon is an American icon.",
+    "old": [
+      "jed whedon"
+    ],
+    "v2": [
+      "Jed Whedon"
+    ],
+    "hybrid": [
+      "Jed Whedon"
+    ]
+  },
+  {
+    "id": 80693,
+    "claim": "Stan Beeman is the main character.",
+    "old": [
+      "stan beeman"
+    ],
+    "v2": [
+      "Stan Beeman"
+    ],
+    "hybrid": [
+      "Stan Beeman"
+    ]
+  },
+  {
+    "id": 55975,
+    "claim": "Derek Hough starred in an American film.",
+    "old": [
+      "derek hough starred in an american film"
+    ],
+    "v2": [],
+    "hybrid": [
+      "derek hough starred in an american film"
+    ]
+  },
+  {
+    "id": 80338,
+    "claim": "David Packouz refused to ever be an arms dealer.",
+    "old": [
+      "david packouz refused to ever be an arms dealer"
+    ],
+    "v2": [],
+    "hybrid": [
+      "david packouz refused to ever be an arms dealer"
+    ]
+  },
+  {
+    "id": 41265,
+    "claim": "Carlos Santana is a musician.",
+    "old": [
+      "carlos santana"
+    ],
+    "v2": [
+      "Carlos Santana"
+    ],
+    "hybrid": [
+      "Carlos Santana"
+    ]
+  },
+  {
+    "id": 93957,
+    "claim": "San Francisco is where Blue Jasmine took place.",
+    "old": [
+      "san francisco"
+    ],
+    "v2": [
+      "San Francisco"
+    ],
+    "hybrid": [
+      "San Francisco"
+    ]
+  },
+  {
+    "id": 188642,
+    "claim": "Foot Locker operates in 28 cities worldwide.",
+    "old": [
+      "foot locker operates in 28 cities worldwide"
+    ],
+    "v2": [],
+    "hybrid": [
+      "foot locker operates in 28 cities worldwide"
+    ]
+  },
+  {
+    "id": 122692,
+    "claim": "The Residenztheater is where Hedda Gabler's world premiere took place.",
+    "old": [],
+    "v2": [
+      "Residenztheater"
+    ],
+    "hybrid": [
+      "Residenztheater"
+    ]
+  },
+  {
+    "id": 31904,
+    "claim": "Sebastian Vettel works for Red Bull as a race car driver.",
+    "old": [
+      "sebastian vettel works for red bull as a race car driver"
+    ],
+    "v2": [],
+    "hybrid": [
+      "sebastian vettel works for red bull as a race car driver"
+    ]
+  },
+  {
+    "id": 91788,
+    "claim": "Duff McKagan is Japanese.",
+    "old": [
+      "duff mckagan"
+    ],
+    "v2": [
+      "Duff McKagan"
+    ],
+    "hybrid": [
+      "Duff McKagan"
+    ]
+  },
+  {
+    "id": 24595,
+    "claim": "One Dance reached number one in the Netherlands.",
+    "old": [
+      "one dance reached number one in the netherlands"
+    ],
+    "v2": [],
+    "hybrid": [
+      "one dance reached number one in the netherlands"
+    ]
+  },
+  {
+    "id": 183626,
+    "claim": "Finding Dory was directed by an American and it is a film.",
+    "old": [
+      "finding dory"
+    ],
+    "v2": [
+      "Finding Dory"
+    ],
+    "hybrid": [
+      "Finding Dory"
+    ]
+  },
+  {
+    "id": 68611,
+    "claim": "No Country for Old Men is about a diverse cast set in the desert of 1980 West Texas.",
+    "old": [
+      "no country for old men"
+    ],
+    "v2": [
+      "No Country for Old Men"
+    ],
+    "hybrid": [
+      "No Country for Old Men"
+    ]
+  },
+  {
+    "id": 132834,
+    "claim": "Gamal Abdel Nasser's business was in the capital of Egypt.",
+    "old": [
+      "gamal abdel nasser's business"
+    ],
+    "v2": [
+      "Gamal Abdel Nasser's business"
+    ],
+    "hybrid": [
+      "Gamal Abdel Nasser's business"
+    ]
+  },
+  {
+    "id": 104808,
+    "claim": "Heroes has had 7 seasons.",
+    "old": [],
+    "v2": [
+      "Heroes"
+    ],
+    "hybrid": [
+      "Heroes"
+    ]
+  },
+  {
+    "id": 119253,
+    "claim": "Robert Palmer (writer) has yet to write anything.",
+    "old": [
+      "robert palmer (writer)"
+    ],
+    "v2": [
+      "Robert Palmer (writer)"
+    ],
+    "hybrid": [
+      "Robert Palmer (writer)"
+    ]
+  },
+  {
+    "id": 103934,
+    "claim": "Maximum Overdrive was written by The United States' government.",
+    "old": [
+      "maximum overdrive"
+    ],
+    "v2": [
+      "Maximum Overdrive"
+    ],
+    "hybrid": [
+      "Maximum Overdrive"
+    ]
+  },
+  {
+    "id": 163795,
+    "claim": "Ukrainian Soviet Socialist Republic was a founding member of the UN.",
+    "old": [
+      "ukrainian soviet socialist republic"
+    ],
+    "v2": [
+      "Ukrainian Soviet Socialist Republic"
+    ],
+    "hybrid": [
+      "Ukrainian Soviet Socialist Republic"
+    ]
+  },
+  {
+    "id": 26499,
+    "claim": "The Gifted was created by the dark lord.",
+    "old": [],
+    "v2": [
+      "Gifted"
+    ],
+    "hybrid": [
+      "Gifted"
+    ]
+  },
+  {
+    "id": 31905,
+    "claim": "Lost lasted from September 22, 2004 to May 23, 2010.",
+    "old": [
+      "lost lasted from september 22, 2004 to may 23, 2010"
+    ],
+    "v2": [],
+    "hybrid": [
+      "lost lasted from september 22, 2004 to may 23, 2010"
+    ]
+  },
+  {
+    "id": 201757,
+    "claim": "North Vietnam was officially called the Democratic Republic of Congo.",
+    "old": [
+      "north vietnam"
+    ],
+    "v2": [
+      "North Vietnam"
+    ],
+    "hybrid": [
+      "North Vietnam"
+    ]
+  },
+  {
+    "id": 92586,
+    "claim": "Firefox is one of the most popular web browsers.",
+    "old": [],
+    "v2": [
+      "Firefox"
+    ],
+    "hybrid": [
+      "Firefox"
+    ]
+  },
+  {
+    "id": 101638,
+    "claim": "GLOW does not have a first season.",
+    "old": [],
+    "v2": [
+      "GLOW"
+    ],
+    "hybrid": [
+      "GLOW"
+    ]
+  },
+  {
+    "id": 201114,
+    "claim": "Marcus Bentley is incapable of being a voice-over artist.",
+    "old": [
+      "marcus bentley"
+    ],
+    "v2": [
+      "Marcus Bentley"
+    ],
+    "hybrid": [
+      "Marcus Bentley"
+    ]
+  },
+  {
+    "id": 172709,
+    "claim": "Northwestern University is a founding member of the Big Ten Conference starting in 1893.",
+    "old": [
+      "northwestern university"
+    ],
+    "v2": [
+      "Northwestern University"
+    ],
+    "hybrid": [
+      "Northwestern University"
+    ]
+  },
+  {
+    "id": 86474,
+    "claim": "Benzodiazepine is a medication.",
+    "old": [],
+    "v2": [
+      "Benzodiazepine"
+    ],
+    "hybrid": [
+      "Benzodiazepine"
+    ]
+  },
+  {
+    "id": 67425,
+    "claim": "The Greek language is spoken in Nicosia.",
+    "old": [
+      "greek language"
+    ],
+    "v2": [
+      "Greek language"
+    ],
+    "hybrid": [
+      "Greek language"
+    ]
+  },
+  {
+    "id": 137788,
+    "claim": "Luke Cage is not a superhero.",
+    "old": [
+      "luke cage"
+    ],
+    "v2": [
+      "Luke Cage"
+    ],
+    "hybrid": [
+      "Luke Cage"
+    ]
+  },
+  {
+    "id": 224202,
+    "claim": "The 66th Primetime Emmy Awards was hosted exclusively by Ellen DeGeneres.",
+    "old": [
+      "66th primetime emmy awards"
+    ],
+    "v2": [
+      "66th Primetime Emmy Awards"
+    ],
+    "hybrid": [
+      "66th Primetime Emmy Awards"
+    ]
+  },
+  {
+    "id": 157602,
+    "claim": "John DiMaggio has had roles on eighteen shows from Cartoon Network.",
+    "old": [
+      "john dimaggio"
+    ],
+    "v2": [
+      "John DiMaggio"
+    ],
+    "hybrid": [
+      "John DiMaggio"
+    ]
+  },
+  {
+    "id": 186591,
+    "claim": "Asylum Records is a record label founded in 1971.",
+    "old": [
+      "asylum records"
+    ],
+    "v2": [
+      "Asylum Records"
+    ],
+    "hybrid": [
+      "Asylum Records"
+    ]
+  },
+  {
+    "id": 223283,
+    "claim": "The Baja 1000 had Jeff Gordon as a participant.",
+    "old": [
+      "baja 1000 had jeff gordon as a participant"
+    ],
+    "v2": [
+      "Baja 1000"
+    ],
+    "hybrid": [
+      "Baja 1000"
+    ]
+  },
+  {
+    "id": 63669,
+    "claim": "Global warming threatens traveling from the increase in floods.",
+    "old": [
+      "global warming threatens traveling from the increase in floods"
+    ],
+    "v2": [],
+    "hybrid": [
+      "global warming threatens traveling from the increase in floods"
+    ]
+  },
+  {
+    "id": 62898,
+    "claim": "In the End does not have piano in it.",
+    "old": [],
+    "v2": [
+      "In the End"
+    ],
+    "hybrid": [
+      "In the End"
+    ]
+  },
+  {
+    "id": 187780,
+    "claim": "The Sterile Cuckoo was Alan J. Pakula's directorial debut.",
+    "old": [
+      "sterile cuckoo"
+    ],
+    "v2": [
+      "Sterile Cuckoo"
+    ],
+    "hybrid": [
+      "Sterile Cuckoo"
+    ]
+  },
+  {
+    "id": 204650,
+    "claim": "Rio's sequel is only called Tiny Mike.",
+    "old": [
+      "rio's sequel"
+    ],
+    "v2": [
+      "Rio's sequel"
+    ],
+    "hybrid": [
+      "Rio's sequel"
+    ]
+  },
+  {
+    "id": 70100,
+    "claim": "Kuching is in the east of Sarawak.",
+    "old": [],
+    "v2": [
+      "Kuching"
+    ],
+    "hybrid": [
+      "Kuching"
+    ]
+  },
+  {
+    "id": 28324,
+    "claim": "Muscarinic acetylcholine receptors are actylcholine receptors.",
+    "old": [
+      "muscarinic acetylcholine receptors"
+    ],
+    "v2": [
+      "Muscarinic acetylcholine receptors"
+    ],
+    "hybrid": [
+      "Muscarinic acetylcholine receptors"
+    ]
+  },
+  {
+    "id": 222746,
+    "claim": "Practical Magic is based on an essay of the same name.",
+    "old": [
+      "practical magic"
+    ],
+    "v2": [
+      "Practical Magic"
+    ],
+    "hybrid": [
+      "Practical Magic"
+    ]
+  },
+  {
+    "id": 177974,
+    "claim": "In some cultures, money is given away instead of candy when Trick-or-Treating.",
+    "old": [
+      "in some cultures, money"
+    ],
+    "v2": [
+      "In some cultures, money"
+    ],
+    "hybrid": [
+      "In some cultures, money"
+    ]
+  },
+  {
+    "id": 152955,
+    "claim": "I Want to Know What Love Is is a single.",
+    "old": [
+      "i want to know what love"
+    ],
+    "v2": [
+      "I Want to Know What Love"
+    ],
+    "hybrid": [
+      "I Want to Know What Love"
+    ]
+  },
+  {
+    "id": 140846,
+    "claim": "Shooter is about an expert marksman who tries to stop the assassination of the president.",
+    "old": [],
+    "v2": [
+      "Shooter"
+    ],
+    "hybrid": [
+      "Shooter"
+    ]
+  },
+  {
+    "id": 17031,
+    "claim": "Reign Over Me was written and directed by Mike Binder in 2001.",
+    "old": [
+      "reign over me"
+    ],
+    "v2": [
+      "Reign Over Me"
+    ],
+    "hybrid": [
+      "Reign Over Me"
+    ]
+  },
+  {
+    "id": 173609,
+    "claim": "After its revival in 2009 Hair (musical) won a Tony.",
+    "old": [
+      "after its revival in 2009 hair (musical) won a tony"
+    ],
+    "v2": [],
+    "hybrid": [
+      "after its revival in 2009 hair (musical) won a tony"
+    ]
+  },
+  {
+    "id": 162427,
+    "claim": "The Suite Life of Zack & Cody was created by John Wayne.",
+    "old": [
+      "suite life of zack & cody"
+    ],
+    "v2": [
+      "Suite Life of Zack & Cody"
+    ],
+    "hybrid": [
+      "Suite Life of Zack & Cody"
+    ]
+  },
+  {
+    "id": 153118,
+    "claim": "Edward Cullen is exclusively in books.",
+    "old": [
+      "edward cullen"
+    ],
+    "v2": [
+      "Edward Cullen"
+    ],
+    "hybrid": [
+      "Edward Cullen"
+    ]
+  },
+  {
+    "id": 36308,
+    "claim": "Marco Polo left a chronicle.",
+    "old": [
+      "marco polo left a chronicle"
+    ],
+    "v2": [],
+    "hybrid": [
+      "marco polo left a chronicle"
+    ]
+  },
+  {
+    "id": 201086,
+    "claim": "Regina King has received zero Critics' Choice Television nomination.",
+    "old": [
+      "regina king"
+    ],
+    "v2": [
+      "Regina King"
+    ],
+    "hybrid": [
+      "Regina King"
+    ]
+  },
+  {
+    "id": 42187,
+    "claim": "The horse has grown in size as it evolved.",
+    "old": [],
+    "v2": [
+      "horse"
+    ],
+    "hybrid": [
+      "horse"
+    ]
+  },
+  {
+    "id": 93610,
+    "claim": "Britt Robertson is an entertainer.",
+    "old": [
+      "britt robertson"
+    ],
+    "v2": [
+      "Britt Robertson"
+    ],
+    "hybrid": [
+      "Britt Robertson"
+    ]
+  },
+  {
+    "id": 125095,
+    "claim": "Raven-Symoné appears in Deadwood.",
+    "old": [
+      "raven-symoné appears in deadwood"
+    ],
+    "v2": [],
+    "hybrid": [
+      "raven-symoné appears in deadwood"
+    ]
+  },
+  {
+    "id": 52559,
+    "claim": "The genre of Colombiana is action.",
+    "old": [
+      "genre of colombiana"
+    ],
+    "v2": [
+      "genre of Colombiana"
+    ],
+    "hybrid": [
+      "genre of Colombiana"
+    ]
+  },
+  {
+    "id": 58861,
+    "claim": "Oscar Isaac acted as the superhero Apocalypse.",
+    "old": [
+      "oscar isaac acted as the superhero apocalypse"
+    ],
+    "v2": [],
+    "hybrid": [
+      "oscar isaac acted as the superhero apocalypse"
+    ]
+  },
+  {
+    "id": 153086,
+    "claim": "Macklemore plays chess with Ryan Lewis.",
+    "old": [
+      "macklemore plays chess with ryan lewis"
+    ],
+    "v2": [],
+    "hybrid": [
+      "macklemore plays chess with ryan lewis"
+    ]
+  },
+  {
+    "id": 64906,
+    "claim": "Paul Nicholls played Superman.",
+    "old": [
+      "paul nicholls played superman"
+    ],
+    "v2": [],
+    "hybrid": [
+      "paul nicholls played superman"
+    ]
+  },
+  {
+    "id": 187379,
+    "claim": "Rob McElhenney is on an FX/FXX comedy series playing a character.",
+    "old": [
+      "rob mcelhenney"
+    ],
+    "v2": [
+      "Rob McElhenney"
+    ],
+    "hybrid": [
+      "Rob McElhenney"
+    ]
+  },
+  {
+    "id": 212231,
+    "claim": "Gory Guerrero was a Nacho Libre wrestler.",
+    "old": [
+      "gory guerrero"
+    ],
+    "v2": [
+      "Gory Guerrero"
+    ],
+    "hybrid": [
+      "Gory Guerrero"
+    ]
+  },
+  {
+    "id": 151767,
+    "claim": "Advertising is utilized to vend a service.",
+    "old": [],
+    "v2": [
+      "Advertising"
+    ],
+    "hybrid": [
+      "Advertising"
+    ]
+  },
+  {
+    "id": 187571,
+    "claim": "Dan Brown published a 2003 bestselling novel.",
+    "old": [
+      "dan brown published a 2003 bestselling novel"
+    ],
+    "v2": [],
+    "hybrid": [
+      "dan brown published a 2003 bestselling novel"
+    ]
+  },
+  {
+    "id": 1916,
+    "claim": "Anna Nicole Smith had a modelling career.",
+    "old": [
+      "anna nicole smith had a modelling career"
+    ],
+    "v2": [
+      "Anna Nicole Smith"
+    ],
+    "hybrid": [
+      "Anna Nicole Smith"
+    ]
+  },
+  {
+    "id": 41745,
+    "claim": "Luke Cage became a \"hero for fire.\"",
+    "old": [
+      "luke cage became a \"hero for fire.\""
+    ],
+    "v2": [],
+    "hybrid": [
+      "luke cage became a \"hero for fire.\""
+    ]
+  },
+  {
+    "id": 111976,
+    "claim": "Yvonne Strahovski worked on an ABC show.",
+    "old": [
+      "yvonne strahovski worked on an abc show"
+    ],
+    "v2": [],
+    "hybrid": [
+      "yvonne strahovski worked on an abc show"
+    ]
+  },
+  {
+    "id": 217104,
+    "claim": "Innovation is often also viewed as the application of better solutions that meet new people.",
+    "old": [],
+    "v2": [
+      "Innovation"
+    ],
+    "hybrid": [
+      "Innovation"
+    ]
+  },
+  {
+    "id": 203618,
+    "claim": "The 1974 crime film The Sugarland Express was scored by Steven Spielberg.",
+    "old": [
+      "1974 crime film the sugarland express"
+    ],
+    "v2": [
+      "1974 crime film The Sugarland Express"
+    ],
+    "hybrid": [
+      "1974 crime film The Sugarland Express"
+    ]
+  },
+  {
+    "id": 5666,
+    "claim": "One Flew Over the Cuckoo's Nest won an Academy Award.",
+    "old": [
+      "one flew over the cuckoo's nest won an academy award"
+    ],
+    "v2": [],
+    "hybrid": [
+      "one flew over the cuckoo's nest won an academy award"
+    ]
+  },
+  {
+    "id": 122000,
+    "claim": "Danger UXB is a TV show.",
+    "old": [
+      "danger uxb"
+    ],
+    "v2": [
+      "Danger UXB"
+    ],
+    "hybrid": [
+      "Danger UXB"
+    ]
+  },
+  {
+    "id": 140067,
+    "claim": "South Island lacks 23 percent of New Zealand's million inhabitants.",
+    "old": [
+      "south island lacks 23 percent of new zealand's million inhabitants"
+    ],
+    "v2": [],
+    "hybrid": [
+      "south island lacks 23 percent of new zealand's million inhabitants"
+    ]
+  },
+  {
+    "id": 80075,
+    "claim": "The Columbia River undergoes drainage.",
+    "old": [
+      "columbia river undergoes drainage"
+    ],
+    "v2": [],
+    "hybrid": [
+      "columbia river undergoes drainage"
+    ]
+  },
+  {
+    "id": 73269,
+    "claim": "The SpongeBob SquarePants Movie stars a dog.",
+    "old": [
+      "spongebob squarepants movie stars a dog"
+    ],
+    "v2": [],
+    "hybrid": [
+      "spongebob squarepants movie stars a dog"
+    ]
+  },
+  {
+    "id": 5743,
+    "claim": "Louie (season 1) is an award-winning TV series.",
+    "old": [
+      "louie (season 1)"
+    ],
+    "v2": [
+      "Louie (season 1)"
+    ],
+    "hybrid": [
+      "Louie (season 1)"
+    ]
+  },
+  {
+    "id": 110221,
+    "claim": "Knowledge and research in multiple fields is incorporated with Speech recognition.",
+    "old": [
+      "knowledge and research in multiple fields"
+    ],
+    "v2": [
+      "Knowledge and research in multiple fields"
+    ],
+    "hybrid": [
+      "Knowledge and research in multiple fields"
+    ]
+  },
+  {
+    "id": 28013,
+    "claim": "Noel Fisher acted in Shameless.",
+    "old": [
+      "noel fisher acted in shameless"
+    ],
+    "v2": [],
+    "hybrid": [
+      "noel fisher acted in shameless"
+    ]
+  }
+]

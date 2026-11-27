@@ -1,0 +1,41 @@
+﻿id,claim,gold_label,ml_prediction,ml_correct,evidence_hit_at_5,complete_evidence_set_at_5,gold_sentence_recall_at_5,matched_gold_sentences,total_gold_sentences,matched_evidence
+200262,Quentin Tarantino's original screenplay was the basis for the film Natural Born Killers.,SUPPORTS,NOT ENOUGH INFO,False,True,True,1.0,1,1,Natural_Born_Killers:5
+92586,Firefox is one of the most popular web browsers.,SUPPORTS,SUPPORTS,True,True,True,0.25,1,4,Firefox:13
+28324,Muscarinic acetylcholine receptors are actylcholine receptors.,SUPPORTS,SUPPORTS,True,True,True,1.0,1,1,Muscarinic_acetylcholine_receptor:0
+46059,An exampled of a folk hero was Bhagat Singh.,SUPPORTS,SUPPORTS,True,True,True,1.0,2,2,Bhagat_Singh:0; Bhagat_Singh:19
+209093,Stadium Arcadium was released in or before 1997.,REFUTES,NOT ENOUGH INFO,False,True,True,1.0,1,1,Stadium_Arcadium:1
+26289,Fist of Legend is a direct sequel to Fist of Fury.,REFUTES,REFUTES,True,True,True,1.0,1,1,Fist_of_Legend:2
+70310,The Maze Runner is a motion picture.,SUPPORTS,REFUTES,False,False,False,0.0,0,1,
+207332,Military deception is a form of disinformation.,SUPPORTS,NOT ENOUGH INFO,False,True,True,1.0,1,1,Military_deception:2
+72194,Mellila is a city.,SUPPORTS,SUPPORTS,True,False,False,0.0,0,2,
+51683,Toy Story 2 was released by North Korea.,REFUTES,NOT ENOUGH INFO,False,True,True,0.3333333333333333,1,3,Toy_Story_2:0
+136214,Two and a Half Men is an American television sitcom released in 1999.,REFUTES,REFUTES,True,True,True,1.0,1,1,Two_and_a_Half_Men:0
+54761,A.J. Styles is a German DJ.,REFUTES,REFUTES,True,False,False,0.0,0,1,
+128584,Natasha Lyonne is also known as Natasha Rebecca Lyonne Renner.,REFUTES,REFUTES,True,True,True,1.0,1,1,Natasha_Lyonne:0
+188640,Foot Locker operates in only 11 countries.,REFUTES,REFUTES,True,True,True,1.0,1,1,Foot_Locker:0
+128837,Quay premiered in 2001.,REFUTES,REFUTES,True,True,True,1.0,1,1,Quay_-LRB-film-RRB-:1
+86914,Gin is a berry flavoured spirit.,SUPPORTS,SUPPORTS,True,True,True,1.0,1,1,Gin:0
+191428,Keith Urban was released by a Belgian-based record label.,REFUTES,REFUTES,True,False,False,0.0,0,1,
+124189,"On May 19, 1945, Ian Gillan was born.",REFUTES,REFUTES,True,True,True,1.0,1,1,Ian_Gillan:0
+194222,Mike Friedrich is only German.,REFUTES,REFUTES,True,True,True,1.0,1,1,Mike_Friedrich:0
+20603,"Yemen does not have an area of 203,850 square miles.",SUPPORTS,NOT ENOUGH INFO,False,True,True,1.0,1,1,Yemen:1
+211016,Resident Evil is an unadapted video game.,REFUTES,REFUTES,True,False,False,0.0,0,3,
+142717,A person who was born in August discovered Uranium-235.,SUPPORTS,NOT ENOUGH INFO,False,True,False,0.5,1,2,Uranium-235:6
+61025,Road House is only a book.,REFUTES,REFUTES,True,False,False,0.0,0,1,
+183447,Henry III of France was murdered.,SUPPORTS,SUPPORTS,True,True,True,1.0,1,1,Henry_III_of_France:23
+102745,Uganda was not a protectorate.,REFUTES,REFUTES,True,False,False,0.0,0,1,
+41265,Carlos Santana is a musician.,SUPPORTS,SUPPORTS,True,True,True,1.0,2,2,Carlos_Santana:0; Carlos_Santana:4
+173505,Sancho Panza is a character in a novel written by an author.,SUPPORTS,SUPPORTS,True,True,True,1.0,1,1,Sancho_Panza:0
+86474,Benzodiazepine is a medication.,SUPPORTS,SUPPORTS,True,False,False,0.0,0,2,
+116870,A River Runs Through It has been nominated for an Oscar.,SUPPORTS,NOT ENOUGH INFO,False,True,True,1.0,1,1,A_River_Runs_Through_It_-LRB-film-RRB-:5
+121468,Homo sapiens are on the IUCN Red List.,SUPPORTS,SUPPORTS,True,True,True,1.0,1,1,Homo_sapiens:3
+163795,Ukrainian Soviet Socialist Republic was a founding member of the UN.,SUPPORTS,SUPPORTS,True,True,True,1.0,1,1,Ukrainian_Soviet_Socialist_Republic:7
+141072,Telemundo is owned by ESPN.,REFUTES,REFUTES,True,True,True,1.0,1,1,Telemundo:0
+195038,Girl is by Waluigi.,REFUTES,REFUTES,True,False,False,0.0,0,8,
+19169,"Poseidon lost $181,674,817.",REFUTES,REFUTES,True,True,True,1.0,1,1,Poseidon_-LRB-film-RRB-:6
+203156,Polynesian languages include Tahitian.,SUPPORTS,SUPPORTS,True,True,True,1.0,1,1,Polynesian_languages:6
+104135,Anneliese van der Pol is a mayor.,REFUTES,REFUTES,True,True,True,1.0,1,1,Anneliese_van_der_Pol:0
+5578,Australia (2008 film) production took place in Kununurra.,SUPPORTS,REFUTES,False,True,True,1.0,1,1,Australia_-LRB-2008_film-RRB-:4
+126962,Chumlee is the stage name of Tom Cruise.,REFUTES,REFUTES,True,True,True,1.0,1,1,Chumlee:0
+93610,Britt Robertson is an entertainer.,SUPPORTS,REFUTES,False,True,True,0.4166666666666667,5,12,Britt_Robertson:0; Britt_Robertson:12; Britt_Robertson:15; Britt_Robertson:3; Britt_Robertson:6
+79525,"The first inauguration of Bill Clinton was held on June 20th, 1993.",REFUTES,REFUTES,True,True,True,1.0,1,1,First_inauguration_of_Bill_Clinton:0

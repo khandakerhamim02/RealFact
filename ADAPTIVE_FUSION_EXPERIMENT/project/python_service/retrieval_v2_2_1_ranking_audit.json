@@ -1,0 +1,910 @@
+{
+  "method": "V2.2 vs V2.2.1 Ranking Impact Audit",
+  "summary": {
+    "claims_compared": 98,
+    "evidence_order_changed": 61,
+    "evidence_order_unchanged": 37,
+    "first_gold_rank_status": {
+      "improved": 2,
+      "worsened": 5,
+      "unchanged": 91,
+      "missing_in_both": 13
+    },
+    "gold_found": {
+      "V2_2": 85,
+      "V2_2_1": 85
+    },
+    "mean_first_gold_rank_paired_claims": {
+      "V2_2": 2.4,
+      "V2_2_1": 2.565
+    },
+    "MRR": {
+      "V2_2": 0.62,
+      "V2_2_1": 0.6183
+    }
+  },
+  "per_claim": [
+    {
+      "id": 1076,
+      "claim": "James Jones missed the finals once.",
+      "order_changed": false,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 1916,
+      "claim": "Anna Nicole Smith had a modelling career.",
+      "order_changed": false,
+      "old_first_gold_rank": 2,
+      "new_first_gold_rank": 2,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 5578,
+      "claim": "Australia (2008 film) production took place in Kununurra.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 5666,
+      "claim": "One Flew Over the Cuckoo's Nest won an Academy Award.",
+      "order_changed": true,
+      "old_first_gold_rank": null,
+      "new_first_gold_rank": null,
+      "rank_improvement": null,
+      "status": "missing_both"
+    },
+    {
+      "id": 7639,
+      "claim": "A part of Saw (franchise) is Saw II.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 8550,
+      "claim": "The Mirny (sloop-of-war) was commanded by a person.",
+      "order_changed": false,
+      "old_first_gold_rank": 2,
+      "new_first_gold_rank": 2,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 16025,
+      "claim": "Duane Chapman's full name is not Duane Lee \"Dog\" Chapman I.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 16996,
+      "claim": "Solanum contains the horse nettles.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 20603,
+      "claim": "Yemen does not have an area of 203,850 square miles.",
+      "order_changed": true,
+      "old_first_gold_rank": 3,
+      "new_first_gold_rank": 3,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 20782,
+      "claim": "John S. McCain Jr. graduated from the U.S. Naval Academy.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 22441,
+      "claim": "Richard Kuklinski committed crimes.",
+      "order_changed": false,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 24204,
+      "claim": "Pink is an actress.",
+      "order_changed": false,
+      "old_first_gold_rank": 5,
+      "new_first_gold_rank": 5,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 24595,
+      "claim": "One Dance reached number one in the Netherlands.",
+      "order_changed": true,
+      "old_first_gold_rank": 2,
+      "new_first_gold_rank": 2,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 25739,
+      "claim": "Jamie Lee Curtis' father is Tony Curtis.",
+      "order_changed": false,
+      "old_first_gold_rank": 3,
+      "new_first_gold_rank": 3,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 26839,
+      "claim": "Hedda Gabler's world premiere took place at the Battle of Hastings.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 27564,
+      "claim": "The Dark Tower has remained unadapted to film.",
+      "order_changed": true,
+      "old_first_gold_rank": 2,
+      "new_first_gold_rank": 2,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 28013,
+      "claim": "Noel Fisher acted in Shameless.",
+      "order_changed": false,
+      "old_first_gold_rank": 6,
+      "new_first_gold_rank": 6,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 28324,
+      "claim": "Muscarinic acetylcholine receptors are actylcholine receptors.",
+      "order_changed": false,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 30259,
+      "claim": "Life is only applicable to inanimate objects.",
+      "order_changed": true,
+      "old_first_gold_rank": null,
+      "new_first_gold_rank": null,
+      "rank_improvement": null,
+      "status": "missing_both"
+    },
+    {
+      "id": 31904,
+      "claim": "Sebastian Vettel works for Red Bull as a race car driver.",
+      "order_changed": true,
+      "old_first_gold_rank": 8,
+      "new_first_gold_rank": 10,
+      "rank_improvement": -2,
+      "status": "worsened"
+    },
+    {
+      "id": 31905,
+      "claim": "Lost lasted from September 22, 2004 to May 23, 2010.",
+      "order_changed": true,
+      "old_first_gold_rank": 3,
+      "new_first_gold_rank": 3,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 34924,
+      "claim": "Kenny Chesney's full name is Kenny Clark Chesney.",
+      "order_changed": false,
+      "old_first_gold_rank": 5,
+      "new_first_gold_rank": 5,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 36308,
+      "claim": "Marco Polo left a chronicle.",
+      "order_changed": false,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 42187,
+      "claim": "The horse has grown in size as it evolved.",
+      "order_changed": true,
+      "old_first_gold_rank": null,
+      "new_first_gold_rank": null,
+      "rank_improvement": null,
+      "status": "missing_both"
+    },
+    {
+      "id": 46059,
+      "claim": "An exampled of a folk hero was Bhagat Singh.",
+      "order_changed": false,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 47357,
+      "claim": "Margaret Thatcher implemented policies.",
+      "order_changed": false,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 50074,
+      "claim": "The Tenth Doctor travels alone in The End of Time.",
+      "order_changed": true,
+      "old_first_gold_rank": 2,
+      "new_first_gold_rank": 2,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 52559,
+      "claim": "The genre of Colombiana is action.",
+      "order_changed": false,
+      "old_first_gold_rank": 2,
+      "new_first_gold_rank": 2,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 53998,
+      "claim": "The Visigoths converted from Arianism to Nicene Christianity in 589 under Reccared I.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 54915,
+      "claim": "The Airbus A380 entered commercial service on October 25, 2017.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 60008,
+      "claim": "\"Artist of the Year\" was a name given to Danny Brown by Metro Times.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 61504,
+      "claim": "Yale University's alumni doesn't include heads of state.",
+      "order_changed": true,
+      "old_first_gold_rank": 2,
+      "new_first_gold_rank": 2,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 72090,
+      "claim": "Rick Ross had nothing to do with the creation of Hood Billionaire.",
+      "order_changed": false,
+      "old_first_gold_rank": 3,
+      "new_first_gold_rank": 3,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 72194,
+      "claim": "Mellila is a city.",
+      "order_changed": false,
+      "old_first_gold_rank": null,
+      "new_first_gold_rank": null,
+      "rank_improvement": null,
+      "status": "missing_both"
+    },
+    {
+      "id": 73269,
+      "claim": "The SpongeBob SquarePants Movie stars a dog.",
+      "order_changed": false,
+      "old_first_gold_rank": null,
+      "new_first_gold_rank": null,
+      "rank_improvement": null,
+      "status": "missing_both"
+    },
+    {
+      "id": 79208,
+      "claim": "Arizona is not a part of the United States.",
+      "order_changed": true,
+      "old_first_gold_rank": null,
+      "new_first_gold_rank": null,
+      "rank_improvement": null,
+      "status": "missing_both"
+    },
+    {
+      "id": 80075,
+      "claim": "The Columbia River undergoes drainage.",
+      "order_changed": false,
+      "old_first_gold_rank": 6,
+      "new_first_gold_rank": 6,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 80338,
+      "claim": "David Packouz refused to ever be an arms dealer.",
+      "order_changed": false,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 88301,
+      "claim": "The third James Bond film directed by John Glen is A View to a Kill.",
+      "order_changed": true,
+      "old_first_gold_rank": 4,
+      "new_first_gold_rank": 4,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 90981,
+      "claim": "Lucy Hale works in the entertainment industry.",
+      "order_changed": false,
+      "old_first_gold_rank": 3,
+      "new_first_gold_rank": 3,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 93173,
+      "claim": "The Fame was released in February 2016.",
+      "order_changed": true,
+      "old_first_gold_rank": 6,
+      "new_first_gold_rank": 9,
+      "rank_improvement": -3,
+      "status": "worsened"
+    },
+    {
+      "id": 96740,
+      "claim": "Cleopatre is rarely one of three operas.",
+      "order_changed": false,
+      "old_first_gold_rank": null,
+      "new_first_gold_rank": null,
+      "rank_improvement": null,
+      "status": "missing_both"
+    },
+    {
+      "id": 102789,
+      "claim": "The Burj Khalifa contains 65 escalators.",
+      "order_changed": false,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 103005,
+      "claim": "Wish Upon did not star Ryan Phillipe.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 104808,
+      "claim": "Heroes has had 7 seasons.",
+      "order_changed": true,
+      "old_first_gold_rank": 7,
+      "new_first_gold_rank": 10,
+      "rank_improvement": -3,
+      "status": "worsened"
+    },
+    {
+      "id": 108352,
+      "claim": "Nate Diaz declined to ever compete in World Extreme Cagefighting.",
+      "order_changed": false,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 109831,
+      "claim": "Wolfgang Amadeus Mozart had at least two sons.",
+      "order_changed": false,
+      "old_first_gold_rank": 3,
+      "new_first_gold_rank": 3,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 110221,
+      "claim": "Knowledge and research in multiple fields is incorporated with Speech recognition.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 111976,
+      "claim": "Yvonne Strahovski worked on an ABC show.",
+      "order_changed": true,
+      "old_first_gold_rank": null,
+      "new_first_gold_rank": null,
+      "rank_improvement": null,
+      "status": "missing_both"
+    },
+    {
+      "id": 116870,
+      "claim": "A River Runs Through It has been nominated for an Oscar.",
+      "order_changed": true,
+      "old_first_gold_rank": 4,
+      "new_first_gold_rank": 4,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 119253,
+      "claim": "Robert Palmer (writer) has yet to write anything.",
+      "order_changed": true,
+      "old_first_gold_rank": 3,
+      "new_first_gold_rank": 3,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 121472,
+      "claim": "Golf is played in a place.",
+      "order_changed": true,
+      "old_first_gold_rank": null,
+      "new_first_gold_rank": null,
+      "rank_improvement": null,
+      "status": "missing_both"
+    },
+    {
+      "id": 121645,
+      "claim": "Billboard Dad stars Ashley and Mary-Kate Olsen.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 122692,
+      "claim": "The Residenztheater is where Hedda Gabler's world premiere took place.",
+      "order_changed": false,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 124862,
+      "claim": "How to Train Your Dragon 2 used old animation software.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 125385,
+      "claim": "Cleopatre is one of three corpses.",
+      "order_changed": false,
+      "old_first_gold_rank": null,
+      "new_first_gold_rank": null,
+      "rank_improvement": null,
+      "status": "missing_both"
+    },
+    {
+      "id": 131250,
+      "claim": "Johann Wolfgang von Goethe failed to publish Hermann and Dorothea.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 131625,
+      "claim": "Amancio Ortega owns a retail company.",
+      "order_changed": false,
+      "old_first_gold_rank": 5,
+      "new_first_gold_rank": 5,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 135113,
+      "claim": "The Raven (2012 film) was released in the United States on April 27, 2012.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 135459,
+      "claim": "Jarhead, a 2005 Grammy-winning R&B album, was produced by Sam Mendes.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 140067,
+      "claim": "South Island lacks 23 percent of New Zealand's million inhabitants.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 141189,
+      "claim": "Tenacious D ended in 1987.",
+      "order_changed": false,
+      "old_first_gold_rank": null,
+      "new_first_gold_rank": null,
+      "rank_improvement": null,
+      "status": "missing_both"
+    },
+    {
+      "id": 142717,
+      "claim": "A person who was born in August discovered Uranium-235.",
+      "order_changed": true,
+      "old_first_gold_rank": 3,
+      "new_first_gold_rank": 3,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 143046,
+      "claim": "Henry Cavill played Superman.",
+      "order_changed": true,
+      "old_first_gold_rank": 4,
+      "new_first_gold_rank": 4,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 143803,
+      "claim": "Diana, Princess of Wales became known as Lady Diana Thatcher.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 145041,
+      "claim": "The House of the Spirits is about the life of a young lady named Clara during the military dictatorship in Algeria.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 146288,
+      "claim": "Ekta Kapoor directed Kumkum Bhagya.",
+      "order_changed": false,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 148755,
+      "claim": "Humphrey Bogart received an award nomination.",
+      "order_changed": false,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 152021,
+      "claim": "Penguin Books had zero impact on publishing in the 1930s.",
+      "order_changed": false,
+      "old_first_gold_rank": 2,
+      "new_first_gold_rank": 2,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 152955,
+      "claim": "I Want to Know What Love Is is a single.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 158912,
+      "claim": "Unison (Celine Dion album) was originally released by a Russian record label.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 161570,
+      "claim": "Baz Luhrmann's film Australia is an epic historical romantic drama from 2001.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 162035,
+      "claim": "Benjamin Walker (actor) is a thespian.",
+      "order_changed": false,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 164101,
+      "claim": "Annie is a movie.",
+      "order_changed": true,
+      "old_first_gold_rank": null,
+      "new_first_gold_rank": null,
+      "rank_improvement": null,
+      "status": "missing_both"
+    },
+    {
+      "id": 165666,
+      "claim": "Tom Baker is from Georgia.",
+      "order_changed": true,
+      "old_first_gold_rank": null,
+      "new_first_gold_rank": null,
+      "rank_improvement": null,
+      "status": "missing_both"
+    },
+    {
+      "id": 168612,
+      "claim": "The Thin Red Line (1998 film) features a performance by Sean Penn.",
+      "order_changed": true,
+      "old_first_gold_rank": 2,
+      "new_first_gold_rank": 2,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 174604,
+      "claim": "Artpop had first-week sales of about 500,000 copies.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 175742,
+      "claim": "The Cry of the Owl is based on a song.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 177974,
+      "claim": "In some cultures, money is given away instead of candy when Trick-or-Treating.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 179105,
+      "claim": "Fritz Lang directed the film The Good German.",
+      "order_changed": true,
+      "old_first_gold_rank": 17,
+      "new_first_gold_rank": 16,
+      "rank_improvement": 1,
+      "status": "improved"
+    },
+    {
+      "id": 180578,
+      "claim": "Swordfish (film) is a film that is about a type of person.",
+      "order_changed": true,
+      "old_first_gold_rank": 6,
+      "new_first_gold_rank": 7,
+      "rank_improvement": -1,
+      "status": "worsened"
+    },
+    {
+      "id": 184099,
+      "claim": "Ernest Medina played a role in a Vietnam War mass murder.",
+      "order_changed": true,
+      "old_first_gold_rank": 6,
+      "new_first_gold_rank": 18,
+      "rank_improvement": -12,
+      "status": "worsened"
+    },
+    {
+      "id": 187564,
+      "claim": "Dan Brown wrote a 2003 bestselling novel.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 187571,
+      "claim": "Dan Brown published a 2003 bestselling novel.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 187785,
+      "claim": "The Sterile Cuckoo was adapted from a commercial.",
+      "order_changed": false,
+      "old_first_gold_rank": 3,
+      "new_first_gold_rank": 3,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 188136,
+      "claim": "Stephen Moyer worked with Ron Perlman.",
+      "order_changed": false,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 188646,
+      "claim": "Foot Locker's headquarters are in Mobile, Alabama.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 189874,
+      "claim": "Augutus Prew's mother was a clothing designer.",
+      "order_changed": false,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 200034,
+      "claim": "Boxing Helena received critical praise from American critics.",
+      "order_changed": true,
+      "old_first_gold_rank": 6,
+      "new_first_gold_rank": 6,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 200262,
+      "claim": "Quentin Tarantino's original screenplay was the basis for the film Natural Born Killers.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 203156,
+      "claim": "Polynesian languages include Tahitian.",
+      "order_changed": true,
+      "old_first_gold_rank": 2,
+      "new_first_gold_rank": 2,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 204647,
+      "claim": "Rio's sequel was released on April 11, 2012.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 204650,
+      "claim": "Rio's sequel is only called Tiny Mike.",
+      "order_changed": true,
+      "old_first_gold_rank": 12,
+      "new_first_gold_rank": 6,
+      "rank_improvement": 6,
+      "status": "improved"
+    },
+    {
+      "id": 211848,
+      "claim": "See.SZA.Run only incorporates archaic urban genres.",
+      "order_changed": false,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 212309,
+      "claim": "Mary-Kate Olsen and Ashley Olsen are also known as the Olsen twins.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 218471,
+      "claim": "The Hanford Site contributes to the LIGO Hanford Observatory.",
+      "order_changed": false,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 220205,
+      "claim": "Raabta (song) is a romantic Hindi song from a movie.",
+      "order_changed": true,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    },
+    {
+      "id": 225277,
+      "claim": "Brian De Palma directs television but has yet to direct film.",
+      "order_changed": false,
+      "old_first_gold_rank": 1,
+      "new_first_gold_rank": 1,
+      "rank_improvement": 0,
+      "status": "unchanged"
+    }
+  ]
+}

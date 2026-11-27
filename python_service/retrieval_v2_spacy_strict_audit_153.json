@@ -1,0 +1,955 @@
+{
+  "total": 153,
+  "strict_matched": [
+    {
+      "claim": "John DiMaggio did a voice-over role in a series created by Alex Hirsch.",
+      "matches": [
+        {
+          "candidate": "John DiMaggio",
+          "title": "John DiMaggio"
+        }
+      ]
+    },
+    {
+      "claim": "Yale University's alumni doesn't include heads of state.",
+      "matches": [
+        {
+          "candidate": "Yale University",
+          "title": "Yale University"
+        }
+      ]
+    },
+    {
+      "claim": "Penguin Books had zero impact on publishing in the 1930s.",
+      "matches": [
+        {
+          "candidate": "Penguin Books",
+          "title": "Penguin Books"
+        }
+      ]
+    },
+    {
+      "claim": "Tamerlan Tsarnaev had a sister.",
+      "matches": [
+        {
+          "candidate": "Tamerlan Tsarnaev",
+          "title": "Tamerlan Tsarnaev"
+        }
+      ]
+    },
+    {
+      "claim": "Mary-Kate Olsen and Ashley Olsen are also known as the Olsen twins.",
+      "matches": [
+        {
+          "candidate": "Kate Olsen",
+          "title": "Kate Olsen"
+        },
+        {
+          "candidate": "Ashley Olsen",
+          "title": "Ashley Olsen"
+        }
+      ]
+    },
+    {
+      "claim": "Jamie Lee Curtis' father is Tony Curtis.",
+      "matches": [
+        {
+          "candidate": "Jamie Lee Curtis",
+          "title": "Jamie Lee Curtis"
+        }
+      ]
+    },
+    {
+      "claim": "Amancio Ortega owns a retail company.",
+      "matches": [
+        {
+          "candidate": "Amancio Ortega",
+          "title": "Amancio Ortega"
+        }
+      ]
+    },
+    {
+      "claim": "Simon Cowell burns down charities.",
+      "matches": [
+        {
+          "candidate": "Simon Cowell",
+          "title": "Simon Cowell"
+        }
+      ]
+    },
+    {
+      "claim": "Ernest Medina played a role in a Vietnam War mass murder.",
+      "matches": [
+        {
+          "candidate": "Ernest Medina",
+          "title": "Ernest Medina"
+        }
+      ]
+    },
+    {
+      "claim": "Jenna Jameson only worked as a professional actress.",
+      "matches": [
+        {
+          "candidate": "Jenna Jameson",
+          "title": "Jenna Jameson"
+        }
+      ]
+    },
+    {
+      "claim": "Joni Mitchell released her final album in 2007.",
+      "matches": [
+        {
+          "candidate": "Joni Mitchell",
+          "title": "Joni Mitchell"
+        }
+      ]
+    },
+    {
+      "claim": "The Mirny (sloop-of-war) was commanded by a person.",
+      "matches": [
+        {
+          "candidate": "Mirny",
+          "title": "Mirny"
+        }
+      ]
+    },
+    {
+      "claim": "Janelle Monáe's full name is Janelle Monáe Sokolowski.",
+      "matches": [
+        {
+          "candidate": "Janelle Monáe",
+          "title": "Janelle Monáe"
+        }
+      ]
+    },
+    {
+      "claim": "Henry Cavill played Superman.",
+      "matches": [
+        {
+          "candidate": "Henry Cavill",
+          "title": "Henry Cavill"
+        }
+      ]
+    },
+    {
+      "claim": "Quentin Tarantino's original screenplay was the basis for the film Natural Born Killers.",
+      "matches": [
+        {
+          "candidate": "Quentin Tarantino",
+          "title": "Quentin Tarantino"
+        }
+      ]
+    },
+    {
+      "claim": "Foot Locker's headquarters are in Mobile, Alabama.",
+      "matches": [
+        {
+          "candidate": "Foot Locker",
+          "title": "Foot Locker"
+        }
+      ]
+    },
+    {
+      "claim": "Exotic Birds opened in America.",
+      "matches": [
+        {
+          "candidate": "Exotic Birds",
+          "title": "Exotic Birds"
+        }
+      ]
+    },
+    {
+      "claim": "Gaius Julius Caesar died in May of 85 BC.",
+      "matches": [
+        {
+          "candidate": "Gaius Julius Caesar",
+          "title": "Gaius Julius Caesar"
+        }
+      ]
+    },
+    {
+      "claim": "Jarhead, a 2005 Grammy-winning R&B album, was produced by Sam Mendes.",
+      "matches": [
+        {
+          "candidate": "Jarhead",
+          "title": "Jarhead"
+        }
+      ]
+    },
+    {
+      "claim": "Lucy Hale works in the entertainment industry.",
+      "matches": [
+        {
+          "candidate": "Lucy Hale",
+          "title": "Lucy Hale"
+        }
+      ]
+    },
+    {
+      "claim": "Species distribution can be understood through factors such as continental drift and extinction.",
+      "matches": [
+        {
+          "candidate": "Species distribution",
+          "title": "Species distribution"
+        }
+      ]
+    },
+    {
+      "claim": "Humphrey Bogart received an award nomination.",
+      "matches": [
+        {
+          "candidate": "Humphrey Bogart",
+          "title": "Humphrey Bogart"
+        }
+      ]
+    },
+    {
+      "claim": "Wolfgang Amadeus Mozart had at least two sons.",
+      "matches": [
+        {
+          "candidate": "Wolfgang Amadeus Mozart",
+          "title": "Wolfgang Amadeus Mozart"
+        }
+      ]
+    },
+    {
+      "claim": "L. Ron Hubbard spent the last years of his life on his ranch.",
+      "matches": [
+        {
+          "candidate": "L. Ron Hubbard",
+          "title": "L. Ron Hubbard"
+        }
+      ]
+    },
+    {
+      "claim": "Billboard Dad stars Ashley and Mary-Kate Olsen.",
+      "matches": [
+        {
+          "candidate": "Billboard Dad",
+          "title": "Billboard Dad"
+        }
+      ]
+    },
+    {
+      "claim": "The third James Bond film directed by John Glen is A View to a Kill.",
+      "matches": [
+        {
+          "candidate": "James Bond",
+          "title": "James Bond"
+        }
+      ]
+    },
+    {
+      "claim": "James Jones missed the finals once.",
+      "matches": [
+        {
+          "candidate": "James Jones",
+          "title": "James Jones"
+        }
+      ]
+    },
+    {
+      "claim": "The Thin Red Line (1998 film) features a performance by Sean Penn.",
+      "matches": [
+        {
+          "candidate": "The Thin Red Line",
+          "title": "The Thin Red Line"
+        }
+      ]
+    },
+    {
+      "claim": "SummerSlam closed in Brooklyn.",
+      "matches": [
+        {
+          "candidate": "SummerSlam",
+          "title": "SummerSlam"
+        }
+      ]
+    },
+    {
+      "claim": "Hermit crabs belong to the superfamily the Incredibles.",
+      "matches": [
+        {
+          "candidate": "Hermit",
+          "title": "Hermit"
+        }
+      ]
+    },
+    {
+      "claim": "The Hanford Site contributes to the LIGO Hanford Observatory.",
+      "matches": [
+        {
+          "candidate": "Hanford Site",
+          "title": "Hanford Site"
+        }
+      ]
+    },
+    {
+      "claim": "Nate Diaz declined to ever compete in World Extreme Cagefighting.",
+      "matches": [
+        {
+          "candidate": "Nate Diaz",
+          "title": "Nate Diaz"
+        }
+      ]
+    },
+    {
+      "claim": "Duane Chapman's full name is not Duane Lee \"Dog\" Chapman I.",
+      "matches": [
+        {
+          "candidate": "Duane Chapman",
+          "title": "Duane Chapman"
+        }
+      ]
+    },
+    {
+      "claim": "Boxing Helena received critical praise from American critics.",
+      "matches": [
+        {
+          "candidate": "Boxing Helena",
+          "title": "Boxing Helena"
+        }
+      ]
+    },
+    {
+      "claim": "Brian De Palma directs television but has yet to direct film.",
+      "matches": [
+        {
+          "candidate": "Brian De Palma",
+          "title": "Brian De Palma"
+        }
+      ]
+    },
+    {
+      "claim": "Richard Kuklinski committed crimes.",
+      "matches": [
+        {
+          "candidate": "Richard Kuklinski",
+          "title": "Richard Kuklinski"
+        }
+      ]
+    },
+    {
+      "claim": "Baz Luhrmann's film Australia is an epic historical romantic drama from 2001.",
+      "matches": [
+        {
+          "candidate": "Baz Luhrmann",
+          "title": "Baz Luhrmann"
+        }
+      ]
+    },
+    {
+      "claim": "Salman Rushdie published a novel in Scotland.",
+      "matches": [
+        {
+          "candidate": "Salman Rushdie",
+          "title": "Salman Rushdie"
+        }
+      ]
+    },
+    {
+      "claim": "Sabbir Khan directed a film starring Indian actress Dolly Parton.",
+      "matches": [
+        {
+          "candidate": "Sabbir Khan",
+          "title": "Sabbir Khan"
+        }
+      ]
+    },
+    {
+      "claim": "Nero's death sparked a brief period of world wars.",
+      "matches": [
+        {
+          "candidate": "Nero",
+          "title": "Nero"
+        }
+      ]
+    },
+    {
+      "claim": "Ekta Kapoor directed Kumkum Bhagya.",
+      "matches": [
+        {
+          "candidate": "Ekta Kapoor",
+          "title": "Ekta Kapoor"
+        }
+      ]
+    },
+    {
+      "claim": "The Sterile Cuckoo was adapted from a novel written by an American father.",
+      "matches": [
+        {
+          "candidate": "The Sterile Cuckoo",
+          "title": "The Sterile Cuckoo"
+        }
+      ]
+    },
+    {
+      "claim": "The Bassoon King has a subtitle.",
+      "matches": [
+        {
+          "candidate": "The Bassoon King",
+          "title": "The Bassoon King"
+        }
+      ]
+    },
+    {
+      "claim": "Pharrell Williams makes drums.",
+      "matches": [
+        {
+          "candidate": "Pharrell Williams",
+          "title": "Pharrell Williams"
+        }
+      ]
+    },
+    {
+      "claim": "Ekta Kapoor worked on an Indian soap opera that was canceled before airing.",
+      "matches": [
+        {
+          "candidate": "Ekta Kapoor",
+          "title": "Ekta Kapoor"
+        }
+      ]
+    },
+    {
+      "claim": "Swordfish (film) is a film that is about a type of person.",
+      "matches": [
+        {
+          "candidate": "Swordfish",
+          "title": "Swordfish"
+        }
+      ]
+    },
+    {
+      "claim": "The Dark Tower has remained unadapted to film.",
+      "matches": [
+        {
+          "candidate": "The Dark Tower",
+          "title": "The Dark Tower"
+        }
+      ]
+    },
+    {
+      "claim": "Fritz Lang directed the film The Good German.",
+      "matches": [
+        {
+          "candidate": "Fritz Lang",
+          "title": "Fritz Lang"
+        }
+      ]
+    },
+    {
+      "claim": "Solanum contains the horse nettles.",
+      "matches": [
+        {
+          "candidate": "Solanum",
+          "title": "Solanum"
+        }
+      ]
+    },
+    {
+      "claim": "Janet Leigh sang \"I'm Not Sorry.\"",
+      "matches": [
+        {
+          "candidate": "Janet Leigh",
+          "title": "Janet Leigh"
+        }
+      ]
+    },
+    {
+      "claim": "The Airbus A380 entered commercial service on October 25, 2017.",
+      "matches": [
+        {
+          "candidate": "Airbus",
+          "title": "Airbus"
+        }
+      ]
+    },
+    {
+      "claim": "Hedda Gabler's world premiere took place at the Battle of Hastings.",
+      "matches": [
+        {
+          "candidate": "Hedda Gabler",
+          "title": "Hedda Gabler"
+        }
+      ]
+    },
+    {
+      "claim": "Nate Diaz competed in New York.",
+      "matches": [
+        {
+          "candidate": "Nate Diaz",
+          "title": "Nate Diaz"
+        }
+      ]
+    },
+    {
+      "claim": "Rick Ross had nothing to do with the creation of Hood Billionaire.",
+      "matches": [
+        {
+          "candidate": "Rick Ross",
+          "title": "Rick Ross"
+        }
+      ]
+    },
+    {
+      "claim": "Stadium Arcadium featured Ryan Ross.",
+      "matches": [
+        {
+          "candidate": "Stadium Arcadium",
+          "title": "Stadium Arcadium"
+        }
+      ]
+    },
+    {
+      "claim": "Artpop had first-week sales of about 500,000 copies.",
+      "matches": [
+        {
+          "candidate": "Artpop",
+          "title": "Artpop"
+        }
+      ]
+    },
+    {
+      "claim": "Stephen Moyer worked with Ron Perlman.",
+      "matches": [
+        {
+          "candidate": "Stephen Moyer",
+          "title": "Stephen Moyer"
+        }
+      ]
+    },
+    {
+      "claim": "Benjamin Walker (actor) is a thespian.",
+      "matches": [
+        {
+          "candidate": "Benjamin Walker",
+          "title": "Benjamin Walker"
+        }
+      ]
+    },
+    {
+      "claim": "The Fame was released in February 2016.",
+      "matches": [
+        {
+          "candidate": "The Fame",
+          "title": "The Fame"
+        }
+      ]
+    },
+    {
+      "claim": "The Burj Khalifa contains 65 escalators.",
+      "matches": [
+        {
+          "candidate": "Burj Khalifa",
+          "title": "Burj Khalifa"
+        }
+      ]
+    },
+    {
+      "claim": "The Sterile Cuckoo was adapted from a commercial.",
+      "matches": [
+        {
+          "candidate": "The Sterile Cuckoo",
+          "title": "The Sterile Cuckoo"
+        }
+      ]
+    },
+    {
+      "claim": "Raabta (song) is a romantic Hindi song from a movie.",
+      "matches": [
+        {
+          "candidate": "Raabta",
+          "title": "Raabta"
+        }
+      ]
+    },
+    {
+      "claim": "Tenacious D ended in 1987.",
+      "matches": [
+        {
+          "candidate": "Tenacious D",
+          "title": "Tenacious D"
+        }
+      ]
+    },
+    {
+      "claim": "Margaret Thatcher implemented policies.",
+      "matches": [
+        {
+          "candidate": "Margaret Thatcher",
+          "title": "Margaret Thatcher"
+        }
+      ]
+    },
+    {
+      "claim": "Yves Saint Laurent closed in 1961.",
+      "matches": [
+        {
+          "candidate": "Yves Saint Laurent",
+          "title": "Yves Saint Laurent"
+        }
+      ]
+    },
+    {
+      "claim": "Unison (Celine Dion album) was originally released by a Russian record label.",
+      "matches": [
+        {
+          "candidate": "Unison",
+          "title": "UniSon"
+        },
+        {
+          "candidate": "Unison",
+          "title": "Unison"
+        },
+        {
+          "candidate": "Unison",
+          "title": "UNISON"
+        }
+      ]
+    },
+    {
+      "claim": "In America, Warcraft was released by a distribution company.",
+      "matches": [
+        {
+          "candidate": "Warcraft",
+          "title": "Warcraft"
+        }
+      ]
+    },
+    {
+      "claim": "Polynesian languages include Tahitian.",
+      "matches": [
+        {
+          "candidate": "Polynesian languages",
+          "title": "Polynesian languages"
+        }
+      ]
+    },
+    {
+      "claim": "John S. McCain Jr. graduated from the U.S. Naval Academy.",
+      "matches": [
+        {
+          "candidate": "John S. McCain Jr.",
+          "title": "John S. McCain Jr."
+        }
+      ]
+    },
+    {
+      "claim": "Dan Brown wrote a 2003 bestselling novel.",
+      "matches": [
+        {
+          "candidate": "Dan Brown",
+          "title": "Dan Brown"
+        }
+      ]
+    },
+    {
+      "claim": "Johann Wolfgang von Goethe failed to publish Hermann and Dorothea.",
+      "matches": [
+        {
+          "candidate": "Johann Wolfgang von Goethe",
+          "title": "Johann Wolfgang von Goethe"
+        }
+      ]
+    },
+    {
+      "claim": "Kenny Chesney's full name is Kenny Clark Chesney.",
+      "matches": [
+        {
+          "candidate": "Kenny Chesney",
+          "title": "Kenny Chesney"
+        }
+      ]
+    },
+    {
+      "claim": "Derek Hough starred in an American film.",
+      "matches": [
+        {
+          "candidate": "Derek Hough",
+          "title": "Derek Hough"
+        }
+      ]
+    },
+    {
+      "claim": "David Packouz refused to ever be an arms dealer.",
+      "matches": [
+        {
+          "candidate": "David Packouz",
+          "title": "David Packouz"
+        }
+      ]
+    },
+    {
+      "claim": "San Francisco is where Blue Jasmine took place.",
+      "matches": [
+        {
+          "candidate": "Blue Jasmine",
+          "title": "Blue Jasmine"
+        }
+      ]
+    },
+    {
+      "claim": "Foot Locker operates in 28 cities worldwide.",
+      "matches": [
+        {
+          "candidate": "Foot Locker",
+          "title": "Foot Locker"
+        }
+      ]
+    },
+    {
+      "claim": "The Residenztheater is where Hedda Gabler's world premiere took place.",
+      "matches": [
+        {
+          "candidate": "Hedda Gabler",
+          "title": "Hedda Gabler"
+        }
+      ]
+    },
+    {
+      "claim": "Sebastian Vettel works for Red Bull as a race car driver.",
+      "matches": [
+        {
+          "candidate": "Sebastian Vettel",
+          "title": "Sebastian Vettel"
+        }
+      ]
+    },
+    {
+      "claim": "Gamal Abdel Nasser's business was in the capital of Egypt.",
+      "matches": [
+        {
+          "candidate": "Gamal Abdel Nasser",
+          "title": "Gamal Abdel Nasser"
+        }
+      ]
+    },
+    {
+      "claim": "Robert Palmer (writer) has yet to write anything.",
+      "matches": [
+        {
+          "candidate": "Robert Palmer",
+          "title": "Robert Palmer"
+        }
+      ]
+    },
+    {
+      "claim": "The Baja 1000 had Jeff Gordon as a participant.",
+      "matches": [
+        {
+          "candidate": "Baja",
+          "title": "Baja"
+        }
+      ]
+    },
+    {
+      "claim": "Global warming threatens traveling from the increase in floods.",
+      "matches": [
+        {
+          "candidate": "Global warming",
+          "title": "Global warming"
+        }
+      ]
+    },
+    {
+      "claim": "The Sterile Cuckoo was Alan J. Pakula's directorial debut.",
+      "matches": [
+        {
+          "candidate": "The Sterile Cuckoo",
+          "title": "The Sterile Cuckoo"
+        }
+      ]
+    },
+    {
+      "claim": "Marco Polo left a chronicle.",
+      "matches": [
+        {
+          "candidate": "Marco Polo",
+          "title": "Marco Polo"
+        }
+      ]
+    },
+    {
+      "claim": "The horse has grown in size as it evolved.",
+      "matches": [
+        {
+          "candidate": "The horse",
+          "title": "The Horse"
+        }
+      ]
+    },
+    {
+      "claim": "Raven-Symoné appears in Deadwood.",
+      "matches": [
+        {
+          "candidate": "Raven-Symoné",
+          "title": "Raven-Symoné"
+        }
+      ]
+    },
+    {
+      "claim": "Oscar Isaac acted as the superhero Apocalypse.",
+      "matches": [
+        {
+          "candidate": "Oscar Isaac",
+          "title": "Oscar Isaac"
+        }
+      ]
+    },
+    {
+      "claim": "Macklemore plays chess with Ryan Lewis.",
+      "matches": [
+        {
+          "candidate": "Macklemore",
+          "title": "Macklemore"
+        }
+      ]
+    },
+    {
+      "claim": "Paul Nicholls played Superman.",
+      "matches": [
+        {
+          "candidate": "Paul Nicholls",
+          "title": "Paul Nicholls"
+        }
+      ]
+    },
+    {
+      "claim": "Dan Brown published a 2003 bestselling novel.",
+      "matches": [
+        {
+          "candidate": "Dan Brown",
+          "title": "Dan Brown"
+        }
+      ]
+    },
+    {
+      "claim": "Anna Nicole Smith had a modelling career.",
+      "matches": [
+        {
+          "candidate": "Anna Nicole Smith",
+          "title": "Anna Nicole Smith"
+        }
+      ]
+    },
+    {
+      "claim": "Luke Cage became a \"hero for fire.\"",
+      "matches": [
+        {
+          "candidate": "Luke Cage",
+          "title": "Luke Cage"
+        }
+      ]
+    },
+    {
+      "claim": "Yvonne Strahovski worked on an ABC show.",
+      "matches": [
+        {
+          "candidate": "Yvonne Strahovski",
+          "title": "Yvonne Strahovski"
+        }
+      ]
+    },
+    {
+      "claim": "The 1974 crime film The Sugarland Express was scored by Steven Spielberg.",
+      "matches": [
+        {
+          "candidate": "The Sugarland Express",
+          "title": "The Sugarland Express"
+        }
+      ]
+    },
+    {
+      "claim": "One Flew Over the Cuckoo's Nest won an Academy Award.",
+      "matches": [
+        {
+          "candidate": "Flew",
+          "title": "Flew"
+        }
+      ]
+    },
+    {
+      "claim": "South Island lacks 23 percent of New Zealand's million inhabitants.",
+      "matches": [
+        {
+          "candidate": "South Island",
+          "title": "South Island"
+        }
+      ]
+    },
+    {
+      "claim": "The Columbia River undergoes drainage.",
+      "matches": [
+        {
+          "candidate": "Columbia River",
+          "title": "Columbia River"
+        }
+      ]
+    },
+    {
+      "claim": "The SpongeBob SquarePants Movie stars a dog.",
+      "matches": [
+        {
+          "candidate": "The SpongeBob SquarePants Movie",
+          "title": "The SpongeBob SquarePants Movie"
+        }
+      ]
+    },
+    {
+      "claim": "Louie (season 1) is an award-winning TV series.",
+      "matches": [
+        {
+          "candidate": "Louie",
+          "title": "Louie"
+        }
+      ]
+    },
+    {
+      "claim": "Noel Fisher acted in Shameless.",
+      "matches": [
+        {
+          "candidate": "Noel Fisher",
+          "title": "Noel Fisher"
+        }
+      ]
+    }
+  ],
+  "false_matches": [
+    {
+      "claim": "Rio's sequel was released on April 11, 2012.",
+      "candidate": "Rio",
+      "database_title": ".rio"
+    },
+    {
+      "claim": "Janet Leigh sang \"I'm Not Sorry.\"",
+      "candidate": "I",
+      "database_title": "-i"
+    },
+    {
+      "claim": "The Cry of the Owl is based on a song.",
+      "candidate": "The Cry",
+      "database_title": "The Cry!"
+    },
+    {
+      "claim": "Rio's sequel is only called Tiny Mike.",
+      "candidate": "Rio",
+      "database_title": ".rio"
+    },
+    {
+      "claim": "I Want to Know What Love Is is a single.",
+      "candidate": "I",
+      "database_title": "-i"
+    },
+    {
+      "claim": "The horse has grown in size as it evolved.",
+      "candidate": "it",
+      "database_title": ".it"
+    }
+  ],
+  "unmatched": [
+    "Rio's sequel was released on April 11, 2012.",
+    "The Cry of the Owl is based on a song.",
+    "Rio's sequel is only called Tiny Mike.",
+    "I Want to Know What Love Is is a single."
+  ]
+}

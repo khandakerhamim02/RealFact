@@ -1,0 +1,556 @@
+{
+  "method": "Exact page_id, exact title, then Unicode-normalized fallback",
+  "summary": {
+    "gold_pages_checked": 24,
+    "exact_page_matches": 24,
+    "unmatched_pages": 0,
+    "gold_sentences_checked": 40,
+    "gold_sentences_found": 40
+  },
+  "results": [
+    {
+      "claim_id": "5666",
+      "claim": "One Flew Over the Cuckoo's Nest won an Academy Award.",
+      "gold_title": "One Flew Over the Cuckoo's Nest (film)",
+      "gold_page_slug": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-film-RRB-",
+      "matched": true,
+      "match_method": "exact_page_id",
+      "matches": [
+        {
+          "page_title": "One Flew Over the Cuckoo's Nest -LRB-film-RRB-",
+          "page_id": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-film-RRB-",
+          "sentence_checks": [
+            {
+              "sentence_id": "5",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "claim_id": "30259",
+      "claim": "Life is only applicable to inanimate objects.",
+      "gold_title": "Life",
+      "gold_page_slug": "Life",
+      "matched": true,
+      "match_method": "exact_page_id",
+      "matches": [
+        {
+          "page_title": "Life",
+          "page_id": "Life",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "claim_id": "42187",
+      "claim": "The horse has grown in size as it evolved.",
+      "gold_title": "Horse",
+      "gold_page_slug": "Horse",
+      "matched": true,
+      "match_method": "exact_page_id",
+      "matches": [
+        {
+          "page_title": "Horse",
+          "page_id": "Horse",
+          "sentence_checks": [
+            {
+              "sentence_id": "2",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "claim_id": "72194",
+      "claim": "Mellila is a city.",
+      "gold_title": "Melilla",
+      "gold_page_slug": "Melilla",
+      "matched": true,
+      "match_method": "exact_page_id",
+      "matches": [
+        {
+          "page_title": "Melilla",
+          "page_id": "Melilla",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            },
+            {
+              "sentence_id": "1",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "claim_id": "73269",
+      "claim": "The SpongeBob SquarePants Movie stars a dog.",
+      "gold_title": "The SpongeBob SquarePants Movie",
+      "gold_page_slug": "The_SpongeBob_SquarePants_Movie",
+      "matched": true,
+      "match_method": "exact_page_id",
+      "matches": [
+        {
+          "page_title": "The SpongeBob SquarePants Movie",
+          "page_id": "The_SpongeBob_SquarePants_Movie",
+          "sentence_checks": [
+            {
+              "sentence_id": "1",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "claim_id": "79208",
+      "claim": "Arizona is not a part of the United States.",
+      "gold_title": "Arizona",
+      "gold_page_slug": "Arizona",
+      "matched": true,
+      "match_method": "exact_page_id",
+      "matches": [
+        {
+          "page_title": "Arizona",
+          "page_id": "Arizona",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            },
+            {
+              "sentence_id": "1",
+              "found": true
+            },
+            {
+              "sentence_id": "15",
+              "found": true
+            },
+            {
+              "sentence_id": "16",
+              "found": true
+            },
+            {
+              "sentence_id": "17",
+              "found": true
+            },
+            {
+              "sentence_id": "18",
+              "found": true
+            },
+            {
+              "sentence_id": "2",
+              "found": true
+            },
+            {
+              "sentence_id": "21",
+              "found": true
+            },
+            {
+              "sentence_id": "22",
+              "found": true
+            },
+            {
+              "sentence_id": "3",
+              "found": true
+            },
+            {
+              "sentence_id": "4",
+              "found": true
+            },
+            {
+              "sentence_id": "9",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "claim_id": "79208",
+      "claim": "Arizona is not a part of the United States.",
+      "gold_title": "Western United States",
+      "gold_page_slug": "Western_United_States",
+      "matched": true,
+      "match_method": "exact_page_id",
+      "matches": [
+        {
+          "page_title": "Western United States",
+          "page_id": "Western_United_States",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "claim_id": "79208",
+      "claim": "Arizona is not a part of the United States.",
+      "gold_title": "List of U.S. states and territories by area",
+      "gold_page_slug": "List_of_U.S._states_and_territories_by_area",
+      "matched": true,
+      "match_method": "exact_page_id",
+      "matches": [
+        {
+          "page_title": "List of U.S. states and territories by area",
+          "page_id": "List_of_U.S._states_and_territories_by_area",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "claim_id": "79208",
+      "claim": "Arizona is not a part of the United States.",
+      "gold_title": "Phoenix, Arizona",
+      "gold_page_slug": "Phoenix,_Arizona",
+      "matched": true,
+      "match_method": "exact_page_id",
+      "matches": [
+        {
+          "page_title": "Phoenix, Arizona",
+          "page_id": "Phoenix,_Arizona",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "claim_id": "79208",
+      "claim": "Arizona is not a part of the United States.",
+      "gold_title": "Four Corners",
+      "gold_page_slug": "Four_Corners",
+      "matched": true,
+      "match_method": "exact_page_id",
+      "matches": [
+        {
+          "page_title": "Four Corners",
+          "page_id": "Four_Corners",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "claim_id": "79208",
+      "claim": "Arizona is not a part of the United States.",
+      "gold_title": "Contiguous United States",
+      "gold_page_slug": "Contiguous_United_States",
+      "matched": true,
+      "match_method": "exact_page_id",
+      "matches": [
+        {
+          "page_title": "Contiguous United States",
+          "page_id": "Contiguous_United_States",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "claim_id": "79208",
+      "claim": "Arizona is not a part of the United States.",
+      "gold_title": "Southern Arizona",
+      "gold_page_slug": "Southern_Arizona",
+      "matched": true,
+      "match_method": "exact_page_id",
+      "matches": [
+        {
+          "page_title": "Southern Arizona",
+          "page_id": "Southern_Arizona",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "claim_id": "79208",
+      "claim": "Arizona is not a part of the United States.",
+      "gold_title": "Northern Arizona",
+      "gold_page_slug": "Northern_Arizona",
+      "matched": true,
+      "match_method": "exact_page_id",
+      "matches": [
+        {
+          "page_title": "Northern Arizona",
+          "page_id": "Northern_Arizona",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "claim_id": "79208",
+      "claim": "Arizona is not a part of the United States.",
+      "gold_title": "Alpine, Arizona",
+      "gold_page_slug": "Alpine,_Arizona",
+      "matched": true,
+      "match_method": "exact_page_id",
+      "matches": [
+        {
+          "page_title": "Alpine, Arizona",
+          "page_id": "Alpine,_Arizona",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "claim_id": "79208",
+      "claim": "Arizona is not a part of the United States.",
+      "gold_title": "Grand Canyon",
+      "gold_page_slug": "Grand_Canyon",
+      "matched": true,
+      "match_method": "exact_page_id",
+      "matches": [
+        {
+          "page_title": "Grand Canyon",
+          "page_id": "Grand_Canyon",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "claim_id": "79208",
+      "claim": "Arizona is not a part of the United States.",
+      "gold_title": "U.S. state",
+      "gold_page_slug": "U.S._state",
+      "matched": true,
+      "match_method": "exact_page_id",
+      "matches": [
+        {
+          "page_title": "U.S. state",
+          "page_id": "U.S._state",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "claim_id": "96740",
+      "claim": "Cleopatre is rarely one of three operas.",
+      "gold_title": "Cléopâtre",
+      "gold_page_slug": "Cléopâtre",
+      "matched": true,
+      "match_method": "unicode_normalized_fts_candidate",
+      "matches": [
+        {
+          "page_title": "Cléopâtre",
+          "page_id": "Cléopâtre",
+          "sentence_checks": [
+            {
+              "sentence_id": "4",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "claim_id": "111976",
+      "claim": "Yvonne Strahovski worked on an ABC show.",
+      "gold_title": "Yvonne Strahovski",
+      "gold_page_slug": "Yvonne_Strahovski",
+      "matched": true,
+      "match_method": "exact_page_id",
+      "matches": [
+        {
+          "page_title": "Yvonne Strahovski",
+          "page_id": "Yvonne_Strahovski",
+          "sentence_checks": [
+            {
+              "sentence_id": "4",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "claim_id": "111976",
+      "claim": "Yvonne Strahovski worked on an ABC show.",
+      "gold_title": "The Astronaut Wives Club",
+      "gold_page_slug": "The_Astronaut_Wives_Club",
+      "matched": true,
+      "match_method": "exact_page_id",
+      "matches": [
+        {
+          "page_title": "The Astronaut Wives Club",
+          "page_id": "The_Astronaut_Wives_Club",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "claim_id": "121472",
+      "claim": "Golf is played in a place.",
+      "gold_title": "Golf",
+      "gold_page_slug": "Golf",
+      "matched": true,
+      "match_method": "exact_page_id",
+      "matches": [
+        {
+          "page_title": "Golf",
+          "page_id": "Golf",
+          "sentence_checks": [
+            {
+              "sentence_id": "4",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "claim_id": "125385",
+      "claim": "Cleopatre is one of three corpses.",
+      "gold_title": "Cléopâtre",
+      "gold_page_slug": "Cléopâtre",
+      "matched": true,
+      "match_method": "unicode_normalized_fts_candidate",
+      "matches": [
+        {
+          "page_title": "Cléopâtre",
+          "page_id": "Cléopâtre",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            },
+            {
+              "sentence_id": "1",
+              "found": true
+            },
+            {
+              "sentence_id": "4",
+              "found": true
+            },
+            {
+              "sentence_id": "5",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "claim_id": "141189",
+      "claim": "Tenacious D ended in 1987.",
+      "gold_title": "Tenacious D",
+      "gold_page_slug": "Tenacious_D",
+      "matched": true,
+      "match_method": "exact_page_id",
+      "matches": [
+        {
+          "page_title": "Tenacious D",
+          "page_id": "Tenacious_D",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            },
+            {
+              "sentence_id": "1",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "claim_id": "164101",
+      "claim": "Annie is a movie.",
+      "gold_title": "Annie (2014 film)",
+      "gold_page_slug": "Annie_-LRB-2014_film-RRB-",
+      "matched": true,
+      "match_method": "exact_page_id",
+      "matches": [
+        {
+          "page_title": "Annie -LRB-2014 film-RRB-",
+          "page_id": "Annie_-LRB-2014_film-RRB-",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "claim_id": "165666",
+      "claim": "Tom Baker is from Georgia.",
+      "gold_title": "Tom Baker (English actor)",
+      "gold_page_slug": "Tom_Baker_-LRB-English_actor-RRB-",
+      "matched": true,
+      "match_method": "exact_page_id",
+      "matches": [
+        {
+          "page_title": "Tom Baker -LRB-English actor-RRB-",
+          "page_id": "Tom_Baker_-LRB-English_actor-RRB-",
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "total_missed": 13,
+  "claims": [
+    {
+      "id": 5666,
+      "claim": "One Flew Over the Cuckoo's Nest won an Academy Award.",
+      "old_first_gold_rank": null,
+      "new_first_gold_rank": null,
+      "candidates": [
+        {
+          "text": "One Flew",
+          "source": "subject_noun_chunk"
+        },
+        {
+          "text": "Flew",
+          "source": "proper_noun_sequence"
+        },
+        {
+          "text": "Nest",
+          "source": "proper_noun_sequence"
+        },
+        {
+          "text": "Academy Award",
+          "source": "proper_noun_sequence"
+        }
+      ],
+      "phrases": []
+    },
+    {
+      "id": 30259,
+      "claim": "Life is only applicable to inanimate objects.",
+      "old_first_gold_rank": null,
+      "new_first_gold_rank": null,
+      "candidates": [
+        {
+          "text": "Life",
+          "source": "subject_noun_chunk"
+        }
+      ],
+      "phrases": []
+    },
+    {
+      "id": 42187,
+      "claim": "The horse has grown in size as it evolved.",
+      "old_first_gold_rank": null,
+      "new_first_gold_rank": null,
+      "candidates": [
+        {
+          "text": "The horse",
+          "source": "subject_noun_chunk"
+        },
+        {
+          "text": "it",
+          "source": "subject_noun_chunk"
+        }
+      ],
+      "phrases": []
+    },
+    {
+      "id": 72194,
+      "claim": "Mellila is a city.",
+      "old_first_gold_rank": null,
+      "new_first_gold_rank": null,
+      "candidates": [
+        {
+          "text": "Mellila",
+          "source": "subject_noun_chunk"
+        }
+      ],
+      "phrases": []
+    },
+    {
+      "id": 73269,
+      "claim": "The SpongeBob SquarePants Movie stars a dog.",
+      "old_first_gold_rank": null,
+      "new_first_gold_rank": null,
+      "candidates": [
+        {
+          "text": "The SpongeBob SquarePants Movie",
+          "source": "subject_noun_chunk"
+        },
+        {
+          "text": "SpongeBob SquarePants Movie",
+          "source": "proper_noun_sequence"
+        }
+      ],
+      "phrases": []
+    },
+    {
+      "id": 79208,
+      "claim": "Arizona is not a part of the United States.",
+      "old_first_gold_rank": null,
+      "new_first_gold_rank": null,
+      "candidates": [
+        {
+          "text": "Arizona",
+          "source": "subject_noun_chunk"
+        },
+        {
+          "text": "United States",
+          "source": "proper_noun_sequence"
+        }
+      ],
+      "phrases": []
+    },
+    {
+      "id": 96740,
+      "claim": "Cleopatre is rarely one of three operas.",
+      "old_first_gold_rank": null,
+      "new_first_gold_rank": null,
+      "candidates": [
+        {
+          "text": "Cleopatre",
+          "source": "subject_noun_chunk"
+        }
+      ],
+      "phrases": []
+    },
+    {
+      "id": 111976,
+      "claim": "Yvonne Strahovski worked on an ABC show.",
+      "old_first_gold_rank": null,
+      "new_first_gold_rank": null,
+      "candidates": [
+        {
+          "text": "Yvonne Strahovski",
+          "source": "subject_noun_chunk"
+        },
+        {
+          "text": "ABC",
+          "source": "proper_noun_sequence"
+        }
+      ],
+      "phrases": []
+    },
+    {
+      "id": 121472,
+      "claim": "Golf is played in a place.",
+      "old_first_gold_rank": null,
+      "new_first_gold_rank": null,
+      "candidates": [
+        {
+          "text": "Golf",
+          "source": "subject_noun_chunk"
+        }
+      ],
+      "phrases": []
+    },
+    {
+      "id": 125385,
+      "claim": "Cleopatre is one of three corpses.",
+      "old_first_gold_rank": null,
+      "new_first_gold_rank": null,
+      "candidates": [
+        {
+          "text": "Cleopatre",
+          "source": "subject_noun_chunk"
+        }
+      ],
+      "phrases": []
+    },
+    {
+      "id": 141189,
+      "claim": "Tenacious D ended in 1987.",
+      "old_first_gold_rank": null,
+      "new_first_gold_rank": null,
+      "candidates": [
+        {
+          "text": "Tenacious D",
+          "source": "subject_noun_chunk"
+        }
+      ],
+      "phrases": []
+    },
+    {
+      "id": 164101,
+      "claim": "Annie is a movie.",
+      "old_first_gold_rank": null,
+      "new_first_gold_rank": null,
+      "candidates": [
+        {
+          "text": "Annie",
+          "source": "subject_noun_chunk"
+        }
+      ],
+      "phrases": []
+    },
+    {
+      "id": 165666,
+      "claim": "Tom Baker is from Georgia.",
+      "old_first_gold_rank": null,
+      "new_first_gold_rank": null,
+      "candidates": [
+        {
+          "text": "Tom Baker",
+          "source": "subject_noun_chunk"
+        },
+        {
+          "text": "Georgia",
+          "source": "proper_noun_sequence"
+        }
+      ],
+      "phrases": []
+    }
+  ]
+}

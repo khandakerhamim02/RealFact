@@ -1,0 +1,821 @@
+{
+  "method": "FEVER Gold page and sentence database audit",
+  "summary": {
+    "claims_checked": 13,
+    "gold_pages_checked": 24,
+    "exact_title_found": 19,
+    "fts5_title_found": 21,
+    "gold_sentence_found": 52,
+    "gold_sentence_checked": 68
+  },
+  "claims": [
+    {
+      "id": "5666",
+      "claim": "One Flew Over the Cuckoo's Nest won an Academy Award.",
+      "gold_pages": [
+        {
+          "gold_title_slug": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-film-RRB-",
+          "decoded_title": "One Flew Over the Cuckoo's Nest (film)",
+          "gold_sentence_ids": [
+            "5"
+          ],
+          "exact_title_found": false,
+          "fts5_title_found": false,
+          "matched_db_titles": [],
+          "sentence_checks": []
+        }
+      ]
+    },
+    {
+      "id": "30259",
+      "claim": "Life is only applicable to inanimate objects.",
+      "gold_pages": [
+        {
+          "gold_title_slug": "Life",
+          "decoded_title": "Life",
+          "gold_sentence_ids": [
+            "0"
+          ],
+          "exact_title_found": true,
+          "fts5_title_found": true,
+          "matched_db_titles": [
+            {
+              "page_title": "Life",
+              "page_id": "Life"
+            }
+          ],
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "42187",
+      "claim": "The horse has grown in size as it evolved.",
+      "gold_pages": [
+        {
+          "gold_title_slug": "Horse",
+          "decoded_title": "Horse",
+          "gold_sentence_ids": [
+            "2"
+          ],
+          "exact_title_found": true,
+          "fts5_title_found": true,
+          "matched_db_titles": [
+            {
+              "page_title": "HORSE",
+              "page_id": "HORSE"
+            },
+            {
+              "page_title": "Horse",
+              "page_id": "Horse"
+            }
+          ],
+          "sentence_checks": [
+            {
+              "sentence_id": "2",
+              "found": false
+            },
+            {
+              "sentence_id": "2",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "72194",
+      "claim": "Mellila is a city.",
+      "gold_pages": [
+        {
+          "gold_title_slug": "Melilla",
+          "decoded_title": "Melilla",
+          "gold_sentence_ids": [
+            "0",
+            "1"
+          ],
+          "exact_title_found": true,
+          "fts5_title_found": true,
+          "matched_db_titles": [
+            {
+              "page_title": "Melilla",
+              "page_id": "Melilla"
+            }
+          ],
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            },
+            {
+              "sentence_id": "1",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "73269",
+      "claim": "The SpongeBob SquarePants Movie stars a dog.",
+      "gold_pages": [
+        {
+          "gold_title_slug": "The_SpongeBob_SquarePants_Movie",
+          "decoded_title": "The SpongeBob SquarePants Movie",
+          "gold_sentence_ids": [
+            "1"
+          ],
+          "exact_title_found": true,
+          "fts5_title_found": true,
+          "matched_db_titles": [
+            {
+              "page_title": "The SpongeBob SquarePants Movie",
+              "page_id": "The_SpongeBob_SquarePants_Movie"
+            }
+          ],
+          "sentence_checks": [
+            {
+              "sentence_id": "1",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "79208",
+      "claim": "Arizona is not a part of the United States.",
+      "gold_pages": [
+        {
+          "gold_title_slug": "Arizona",
+          "decoded_title": "Arizona",
+          "gold_sentence_ids": [
+            "0",
+            "1",
+            "15",
+            "16",
+            "17",
+            "18",
+            "2",
+            "21",
+            "22",
+            "3",
+            "4",
+            "9"
+          ],
+          "exact_title_found": true,
+          "fts5_title_found": true,
+          "matched_db_titles": [
+            {
+              "page_title": "Arizona",
+              "page_id": "Arizona"
+            }
+          ],
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            },
+            {
+              "sentence_id": "1",
+              "found": true
+            },
+            {
+              "sentence_id": "15",
+              "found": true
+            },
+            {
+              "sentence_id": "16",
+              "found": true
+            },
+            {
+              "sentence_id": "17",
+              "found": true
+            },
+            {
+              "sentence_id": "18",
+              "found": true
+            },
+            {
+              "sentence_id": "2",
+              "found": true
+            },
+            {
+              "sentence_id": "21",
+              "found": true
+            },
+            {
+              "sentence_id": "22",
+              "found": true
+            },
+            {
+              "sentence_id": "3",
+              "found": true
+            },
+            {
+              "sentence_id": "4",
+              "found": true
+            },
+            {
+              "sentence_id": "9",
+              "found": true
+            }
+          ]
+        },
+        {
+          "gold_title_slug": "Western_United_States",
+          "decoded_title": "Western United States",
+          "gold_sentence_ids": [
+            "0"
+          ],
+          "exact_title_found": true,
+          "fts5_title_found": true,
+          "matched_db_titles": [
+            {
+              "page_title": "Western United States",
+              "page_id": "Western_United_States"
+            }
+          ],
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        },
+        {
+          "gold_title_slug": "List_of_U.S._states_and_territories_by_area",
+          "decoded_title": "List of U.S. states and territories by area",
+          "gold_sentence_ids": [
+            "0"
+          ],
+          "exact_title_found": true,
+          "fts5_title_found": true,
+          "matched_db_titles": [
+            {
+              "page_title": "List of U.S. states and territories by area",
+              "page_id": "List_of_U.S._states_and_territories_by_area"
+            }
+          ],
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        },
+        {
+          "gold_title_slug": "Phoenix,_Arizona",
+          "decoded_title": "Phoenix, Arizona",
+          "gold_sentence_ids": [
+            "0"
+          ],
+          "exact_title_found": true,
+          "fts5_title_found": true,
+          "matched_db_titles": [
+            {
+              "page_title": "Phoenix, Arizona",
+              "page_id": "Phoenix,_Arizona"
+            }
+          ],
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        },
+        {
+          "gold_title_slug": "Four_Corners",
+          "decoded_title": "Four Corners",
+          "gold_sentence_ids": [
+            "0"
+          ],
+          "exact_title_found": true,
+          "fts5_title_found": true,
+          "matched_db_titles": [
+            {
+              "page_title": "Four Corners",
+              "page_id": "Four_Corners"
+            }
+          ],
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        },
+        {
+          "gold_title_slug": "Contiguous_United_States",
+          "decoded_title": "Contiguous United States",
+          "gold_sentence_ids": [
+            "0"
+          ],
+          "exact_title_found": true,
+          "fts5_title_found": true,
+          "matched_db_titles": [
+            {
+              "page_title": "Contiguous United States",
+              "page_id": "Contiguous_United_States"
+            }
+          ],
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        },
+        {
+          "gold_title_slug": "Southern_Arizona",
+          "decoded_title": "Southern Arizona",
+          "gold_sentence_ids": [
+            "0"
+          ],
+          "exact_title_found": true,
+          "fts5_title_found": true,
+          "matched_db_titles": [
+            {
+              "page_title": "Southern Arizona",
+              "page_id": "Southern_Arizona"
+            }
+          ],
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        },
+        {
+          "gold_title_slug": "Northern_Arizona",
+          "decoded_title": "Northern Arizona",
+          "gold_sentence_ids": [
+            "0"
+          ],
+          "exact_title_found": true,
+          "fts5_title_found": true,
+          "matched_db_titles": [
+            {
+              "page_title": "Northern Arizona",
+              "page_id": "Northern_Arizona"
+            }
+          ],
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        },
+        {
+          "gold_title_slug": "Alpine,_Arizona",
+          "decoded_title": "Alpine, Arizona",
+          "gold_sentence_ids": [
+            "0"
+          ],
+          "exact_title_found": true,
+          "fts5_title_found": true,
+          "matched_db_titles": [
+            {
+              "page_title": "Alpine, Arizona",
+              "page_id": "Alpine,_Arizona"
+            }
+          ],
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        },
+        {
+          "gold_title_slug": "Grand_Canyon",
+          "decoded_title": "Grand Canyon",
+          "gold_sentence_ids": [
+            "0"
+          ],
+          "exact_title_found": true,
+          "fts5_title_found": true,
+          "matched_db_titles": [
+            {
+              "page_title": "Grand Canyon",
+              "page_id": "Grand_Canyon"
+            }
+          ],
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        },
+        {
+          "gold_title_slug": "U.S._state",
+          "decoded_title": "U.S. state",
+          "gold_sentence_ids": [
+            "0"
+          ],
+          "exact_title_found": true,
+          "fts5_title_found": true,
+          "matched_db_titles": [
+            {
+              "page_title": "U.S. state",
+              "page_id": "U.S._state"
+            }
+          ],
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "96740",
+      "claim": "Cleopatre is rarely one of three operas.",
+      "gold_pages": [
+        {
+          "gold_title_slug": "Cléopâtre",
+          "decoded_title": "Cléopâtre",
+          "gold_sentence_ids": [
+            "4"
+          ],
+          "exact_title_found": false,
+          "fts5_title_found": true,
+          "matched_db_titles": [
+            {
+              "page_title": "Astérix et Cléopâtre",
+              "page_id": "Astérix_et_Cléopâtre"
+            },
+            {
+              "page_title": "Cléopâtre captive",
+              "page_id": "Cléopâtre_captive"
+            },
+            {
+              "page_title": "Cléopâtre Darleux",
+              "page_id": "Cléopâtre_Darleux"
+            },
+            {
+              "page_title": "Cléopâtre -LRB-ballet-RRB-",
+              "page_id": "Cléopâtre_-LRB-ballet-RRB-"
+            },
+            {
+              "page_title": "Cléopâtre",
+              "page_id": "Cléopâtre"
+            },
+            {
+              "page_title": "French frigate Cléopâtre -LRB-1781-RRB-",
+              "page_id": "French_frigate_Cléopâtre_-LRB-1781-RRB-"
+            },
+            {
+              "page_title": "Prix Cléopâtre",
+              "page_id": "Prix_Cléopâtre"
+            }
+          ],
+          "sentence_checks": [
+            {
+              "sentence_id": "4",
+              "found": true
+            },
+            {
+              "sentence_id": "4",
+              "found": false
+            },
+            {
+              "sentence_id": "4",
+              "found": true
+            },
+            {
+              "sentence_id": "4",
+              "found": false
+            },
+            {
+              "sentence_id": "4",
+              "found": true
+            },
+            {
+              "sentence_id": "4",
+              "found": false
+            },
+            {
+              "sentence_id": "4",
+              "found": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "111976",
+      "claim": "Yvonne Strahovski worked on an ABC show.",
+      "gold_pages": [
+        {
+          "gold_title_slug": "Yvonne_Strahovski",
+          "decoded_title": "Yvonne Strahovski",
+          "gold_sentence_ids": [
+            "4"
+          ],
+          "exact_title_found": true,
+          "fts5_title_found": true,
+          "matched_db_titles": [
+            {
+              "page_title": "Yvonne Strahovski",
+              "page_id": "Yvonne_Strahovski"
+            }
+          ],
+          "sentence_checks": [
+            {
+              "sentence_id": "4",
+              "found": true
+            }
+          ]
+        },
+        {
+          "gold_title_slug": "The_Astronaut_Wives_Club",
+          "decoded_title": "The Astronaut Wives Club",
+          "gold_sentence_ids": [
+            "0"
+          ],
+          "exact_title_found": true,
+          "fts5_title_found": true,
+          "matched_db_titles": [
+            {
+              "page_title": "The Astronaut Wives Club",
+              "page_id": "The_Astronaut_Wives_Club"
+            }
+          ],
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "121472",
+      "claim": "Golf is played in a place.",
+      "gold_pages": [
+        {
+          "gold_title_slug": "Golf",
+          "decoded_title": "Golf",
+          "gold_sentence_ids": [
+            "4"
+          ],
+          "exact_title_found": true,
+          "fts5_title_found": true,
+          "matched_db_titles": [
+            {
+              "page_title": "Golf",
+              "page_id": "Golf"
+            }
+          ],
+          "sentence_checks": [
+            {
+              "sentence_id": "4",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "125385",
+      "claim": "Cleopatre is one of three corpses.",
+      "gold_pages": [
+        {
+          "gold_title_slug": "Cléopâtre",
+          "decoded_title": "Cléopâtre",
+          "gold_sentence_ids": [
+            "0",
+            "1",
+            "4",
+            "5"
+          ],
+          "exact_title_found": false,
+          "fts5_title_found": true,
+          "matched_db_titles": [
+            {
+              "page_title": "Astérix et Cléopâtre",
+              "page_id": "Astérix_et_Cléopâtre"
+            },
+            {
+              "page_title": "Cléopâtre captive",
+              "page_id": "Cléopâtre_captive"
+            },
+            {
+              "page_title": "Cléopâtre Darleux",
+              "page_id": "Cléopâtre_Darleux"
+            },
+            {
+              "page_title": "Cléopâtre -LRB-ballet-RRB-",
+              "page_id": "Cléopâtre_-LRB-ballet-RRB-"
+            },
+            {
+              "page_title": "Cléopâtre",
+              "page_id": "Cléopâtre"
+            },
+            {
+              "page_title": "French frigate Cléopâtre -LRB-1781-RRB-",
+              "page_id": "French_frigate_Cléopâtre_-LRB-1781-RRB-"
+            },
+            {
+              "page_title": "Prix Cléopâtre",
+              "page_id": "Prix_Cléopâtre"
+            }
+          ],
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            },
+            {
+              "sentence_id": "1",
+              "found": false
+            },
+            {
+              "sentence_id": "4",
+              "found": true
+            },
+            {
+              "sentence_id": "5",
+              "found": false
+            },
+            {
+              "sentence_id": "0",
+              "found": true
+            },
+            {
+              "sentence_id": "1",
+              "found": true
+            },
+            {
+              "sentence_id": "4",
+              "found": false
+            },
+            {
+              "sentence_id": "5",
+              "found": false
+            },
+            {
+              "sentence_id": "0",
+              "found": true
+            },
+            {
+              "sentence_id": "1",
+              "found": true
+            },
+            {
+              "sentence_id": "4",
+              "found": true
+            },
+            {
+              "sentence_id": "5",
+              "found": false
+            },
+            {
+              "sentence_id": "0",
+              "found": true
+            },
+            {
+              "sentence_id": "1",
+              "found": true
+            },
+            {
+              "sentence_id": "4",
+              "found": false
+            },
+            {
+              "sentence_id": "5",
+              "found": false
+            },
+            {
+              "sentence_id": "0",
+              "found": true
+            },
+            {
+              "sentence_id": "1",
+              "found": true
+            },
+            {
+              "sentence_id": "4",
+              "found": true
+            },
+            {
+              "sentence_id": "5",
+              "found": true
+            },
+            {
+              "sentence_id": "0",
+              "found": true
+            },
+            {
+              "sentence_id": "1",
+              "found": true
+            },
+            {
+              "sentence_id": "4",
+              "found": false
+            },
+            {
+              "sentence_id": "5",
+              "found": false
+            },
+            {
+              "sentence_id": "0",
+              "found": true
+            },
+            {
+              "sentence_id": "1",
+              "found": true
+            },
+            {
+              "sentence_id": "4",
+              "found": false
+            },
+            {
+              "sentence_id": "5",
+              "found": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "141189",
+      "claim": "Tenacious D ended in 1987.",
+      "gold_pages": [
+        {
+          "gold_title_slug": "Tenacious_D",
+          "decoded_title": "Tenacious D",
+          "gold_sentence_ids": [
+            "0",
+            "1"
+          ],
+          "exact_title_found": true,
+          "fts5_title_found": true,
+          "matched_db_titles": [
+            {
+              "page_title": "Tenacious D",
+              "page_id": "Tenacious_D"
+            }
+          ],
+          "sentence_checks": [
+            {
+              "sentence_id": "0",
+              "found": true
+            },
+            {
+              "sentence_id": "1",
+              "found": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "164101",
+      "claim": "Annie is a movie.",
+      "gold_pages": [
+        {
+          "gold_title_slug": "Annie_-LRB-2014_film-RRB-",
+          "decoded_title": "Annie (2014 film)",
+          "gold_sentence_ids": [
+            "0"
+          ],
+          "exact_title_found": false,
+          "fts5_title_found": false,
+          "matched_db_titles": [],
+          "sentence_checks": []
+        }
+      ]
+    },
+    {
+      "id": "165666",
+      "claim": "Tom Baker is from Georgia.",
+      "gold_pages": [
+        {
+          "gold_title_slug": "Tom_Baker_-LRB-English_actor-RRB-",
+          "decoded_title": "Tom Baker (English actor)",
+          "gold_sentence_ids": [
+            "0"
+          ],
+          "exact_title_found": false,
+          "fts5_title_found": false,
+          "matched_db_titles": [],
+          "sentence_checks": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4514 @@
+{
+  "summary": {
+    "verifiable_claims": 98,
+    "claims_with_gold_title_hit_at20": 60,
+    "gold_title_hit_at20_percent": 61.22,
+    "candidate_title_queries": 210,
+    "unique_retrieved_titles_across_claims": 2218
+  },
+  "results": [
+    {
+      "id": 204647,
+      "claim": "Rio's sequel was released on April 11, 2012.",
+      "gold_titles": [
+        "Rio_-LRB-2011_film-RRB-"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "Rio's sequel",
+          "titles_found": []
+        },
+        {
+          "candidate": "Rio",
+          "titles_found": [
+            "1958 Rio de Janeiro train crash",
+            "1997 Rio de Janeiro motorcycle Grand Prix",
+            "1996 IndyCar Rio 400",
+            "1960 Rio de Janeiro mid-air collision",
+            "1999 Rio de Janeiro motorcycle Grand Prix",
+            "16 Biggest Hits -LRB-Diamond Rio album-RRB-",
+            "1978 Rio de la Plata Championships",
+            "1888 Río de la Plata earthquake",
+            "1996 Rio de Janeiro motorcycle Grand Prix",
+            "1995 Rio de Janeiro motorcycle Grand Prix",
+            "1989 Rio de Janeiro Open – Doubles",
+            "1989 Rio de Janeiro Open",
+            "1989 Rio de Janeiro Open – Singles",
+            ".rio",
+            "1999 Grand Prix Telemar Rio 200",
+            "1998 Rio 400",
+            "1941 Rio de Janeiro Grand Prix",
+            "2012 Rio Quente Resorts Tennis Classic – Doubles",
+            "2012 collapse of Rio de Janeiro buildings",
+            "2004 Rio de Janeiro motorcycle Grand Prix"
+          ]
+        },
+        {
+          "candidate": "April",
+          "titles_found": [
+            "1997 April Fool's Day blizzard",
+            "15 April 2013 Iraq attacks",
+            "1977 ATP Buenos Aires -LRB-April-RRB- – Singles",
+            "1964 in spaceflight -LRB-April–June-RRB-",
+            "1947 Scottish League Cup Final -LRB-April-RRB-",
+            "1. April 2000",
+            "19th of April Movement",
+            "11 April 2007 Algiers bombings",
+            "'t Was één April",
+            "13 April 1999 Albania–Yugoslav border incident",
+            "12 April 1993 Srebrenica shelling",
+            "19 April 2010 Peshawar bombing",
+            "1 April attacks -LRB-Cyprus-RRB-",
+            "1965 in spaceflight -LRB-April–June-RRB-",
+            "18 April 2007 Baghdad bombings",
+            "1969 Scottish League Cup Final -LRB-April-RRB-",
+            "1962 in spaceflight -LRB-April–June-RRB-",
+            "1963 South Boston 400 -LRB-April-RRB-",
+            "18 April 2013 Baghdad bombing",
+            "2010 ITF Men's Circuit -LRB-April–June-RRB-"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 61504,
+      "claim": "Yale University's alumni doesn't include heads of state.",
+      "gold_titles": [
+        "Yale_University"
+      ],
+      "matched_gold_titles": [
+        "Yale_University"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Yale University's alumni",
+          "titles_found": []
+        },
+        {
+          "candidate": "Yale University",
+          "titles_found": [
+            "Berkeley College -LRB-Yale University-RRB-",
+            "Betts House -LRB-Yale University-RRB-",
+            "Franklin College -LRB-Yale University-RRB-",
+            "List of Presidents of Yale University",
+            "List of Yale University people",
+            "Marsh Hall -LRB-Yale University-RRB-",
+            "Old Campus -LRB-Yale University-RRB-",
+            "Out of the Blue -LRB-Yale University-RRB-",
+            "Residential colleges of Yale University",
+            "Science Hill -LRB-Yale University-RRB-",
+            "The Jonathan Edwards Center at Yale University",
+            "Welch Hall -LRB-Yale University-RRB-",
+            "Yale University Observatory",
+            "Yale University Library",
+            "Yale University Art Gallery",
+            "Yale University Collection of Musical Instruments",
+            "Yale University",
+            "Yale University Press",
+            "Yale University Coat of Arms"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152021,
+      "claim": "Penguin Books had zero impact on publishing in the 1930s.",
+      "gold_titles": [
+        "Penguin_Books"
+      ],
+      "matched_gold_titles": [
+        "Penguin_Books"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Penguin Books",
+          "titles_found": [
+            "Irving v Penguin Books Ltd",
+            "Penguin Books Ltd. v. India Book Distributors and Others",
+            "Penguin Books",
+            "R v Penguin Books Ltd"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 212309,
+      "claim": "Mary-Kate Olsen and Ashley Olsen are also known as the Olsen twins.",
+      "gold_titles": [
+        "Mary-Kate_and_Ashley_Olsen"
+      ],
+      "matched_gold_titles": [
+        "Mary-Kate_and_Ashley_Olsen"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Mary-Kate Olsen and Ashley Olsen",
+          "titles_found": []
+        },
+        {
+          "candidate": "Mary",
+          "titles_found": [
+            "1957 William & Mary Indians football team",
+            "1942 William & Mary Indians football team",
+            "1895–96 Southampton St. Mary's F.C. season",
+            "1932–33 William & Mary Indians men's basketball team",
+            "1922–23 William & Mary Indians men's basketball team",
+            "1892–93 St. Mary's F.C. season",
+            "1961–62 William & Mary Indians men's basketball team",
+            "1955–56 William & Mary Indians men's basketball team",
+            "1933 William & Mary Indians football team",
+            "1963–64 William & Mary Indians men's basketball team",
+            "1951–52 William & Mary Indians men's basketball team",
+            "1907 William & Mary Orange and White football team",
+            "1997–98 William & Mary Tribe men's basketball team",
+            "1938–39 William & Mary Indians men's basketball team",
+            "1911–12 William & Mary Indians men's basketball team",
+            "1921 Saint Mary's Gaels football team",
+            "1914 Dayton St. Mary's Cadets season",
+            "1959 William & Mary Indians football team",
+            "1913 Dayton St. Mary's Cadets season",
+            "1970 William & Mary Indians football team"
+          ]
+        },
+        {
+          "candidate": "Kate Olsen",
+          "titles_found": [
+            "Kate Olsen",
+            "Mary-Kate Olsen"
+          ]
+        },
+        {
+          "candidate": "Ashley Olsen",
+          "titles_found": [
+            "Ashley Olsen",
+            "Mary-Kate and Ashley Olsen"
+          ]
+        },
+        {
+          "candidate": "Olsen",
+          "titles_found": [
+            "...But the Olsen Gang Wasn't Dead",
+            "Adam Olsen",
+            "Agnete Olsen",
+            "Aasulv Olsen Bryggesaa",
+            "Ammon Olsen",
+            "Alfred Olsen",
+            "Alf Gowart Olsen",
+            "Alan Olsen",
+            "Ambrotius Olsen Lindvig",
+            "Ambrose Olsen",
+            "Allan Olsen",
+            "Alf Olsen",
+            "Anette S. Olsen",
+            "Anders Olsen",
+            "Arne Thomas Olsen",
+            "Arthur Olsen -LRB-politician-RRB-",
+            "Andreas Olsen",
+            "Arthur Olsen",
+            "Arnulf Olsen",
+            "Andreas Hanche-Olsen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 25739,
+      "claim": "Jamie Lee Curtis' father is Tony Curtis.",
+      "gold_titles": [
+        "Jamie_Lee_Curtis"
+      ],
+      "matched_gold_titles": [
+        "Jamie_Lee_Curtis"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Jamie Lee Curtis' father",
+          "titles_found": []
+        },
+        {
+          "candidate": "Jamie Lee Curtis",
+          "titles_found": [
+            "Jamie Lee Curtis"
+          ]
+        },
+        {
+          "candidate": "Tony Curtis",
+          "titles_found": [
+            "The Jill & Tony Curtis Story",
+            "Tony Curtis -LRB-American football-RRB-",
+            "Tony Curtis -LRB-Irish poet-RRB-",
+            "Tony Curtis",
+            "Tony Curtis -LRB-Welsh poet-RRB-",
+            "Tony Curtis -LRB-disambiguation-RRB-"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5578,
+      "claim": "Australia (2008 film) production took place in Kununurra.",
+      "gold_titles": [
+        "Australia_-LRB-2008_film-RRB-"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "Australia",
+          "titles_found": [
+            "1911 in Australia",
+            "171st Aviation Squadron -LRB-Australia-RRB-",
+            "1999 Australia national soccer team season",
+            "1909 in Australia",
+            "1930 in Australia",
+            "1994 Australia national soccer team season",
+            "1962 Australia Cup",
+            "17th Brigade -LRB-Australia-RRB-",
+            "1994 Italy rugby union tour of Australia",
+            "1968 New Zealand rugby union tour of Australia and Fiji",
+            "1st Commando Regiment -LRB-Australia-RRB-",
+            "1975 Queen's Birthday Honours -LRB-Australia-RRB-",
+            "1969 Championship of Australia",
+            "1955 Australia rugby union tour of New Zealand",
+            "1937 in Australia",
+            "1949 Australia rugby union tour of New Zealand",
+            "1987 Korea rugby union tour of Australia",
+            "1984 New Zealand rugby union tour of Australia",
+            "1961 Australia rugby union tour of South Africa",
+            "1908 in Australia"
+          ]
+        },
+        {
+          "candidate": "Kununurra",
+          "titles_found": [
+            "Eurysticta kununurra",
+            "Lake Kununurra",
+            "Kununurra, Western Australia",
+            "Lakes Argyle and Kununurra Ramsar Site"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 131625,
+      "claim": "Amancio Ortega owns a retail company.",
+      "gold_titles": [
+        "Amancio_Ortega"
+      ],
+      "matched_gold_titles": [
+        "Amancio_Ortega"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Amancio Ortega",
+          "titles_found": [
+            "Amancio Ortega"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 184099,
+      "claim": "Ernest Medina played a role in a Vietnam War mass murder.",
+      "gold_titles": [
+        "Ernest_Medina",
+        "My_Lai_Massacre"
+      ],
+      "matched_gold_titles": [
+        "Ernest_Medina"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Ernest Medina",
+          "titles_found": [
+            "Ernest Medina"
+          ]
+        },
+        {
+          "candidate": "Vietnam War",
+          "titles_found": [
+            "1955 in the Vietnam War",
+            "1975 in the Vietnam War",
+            "1972 in the Vietnam War",
+            "1961 in the Vietnam War",
+            "1965 in the Vietnam War",
+            "1947–50 in the Vietnam War",
+            "1960 in the Vietnam War",
+            "1968 in the Vietnam War",
+            "1957 in the Vietnam War",
+            "1962 in the Vietnam War",
+            "1963 in the Vietnam War",
+            "1973 in the Vietnam War",
+            "1959 in the Vietnam War",
+            "1964 in the Vietnam War",
+            "1958 in the Vietnam War",
+            "1940–46 in the Vietnam War",
+            "1954 in the Vietnam War",
+            "1956 in the Vietnam War",
+            "A Touch of Home-COLON- The Vietnam War's Red Cross Girls",
+            "American Writers Against the Vietnam War"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 135113,
+      "claim": "The Raven (2012 film) was released in the United States on April 27, 2012.",
+      "gold_titles": [
+        "The_Raven_-LRB-2012_film-RRB-"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "The Raven (2012 film",
+          "titles_found": []
+        },
+        {
+          "candidate": "Raven",
+          "titles_found": [
+            "Abbe Raven",
+            "AeroVironment RQ-11 Raven",
+            "All for One -LRB-Raven album-RRB-",
+            "Alexander Raven Thomson",
+            "Armored Core-COLON- Last Raven",
+            "Andrew Raven",
+            "Arlene Raven",
+            "Australian raven",
+            "Beneath the Raven Moon",
+            "Bertram Raven",
+            "Big Raven Plateau",
+            "Brittainey Raven",
+            "Black Raven",
+            "Brown-necked raven",
+            "Cake Man Raven",
+            "Charles Edmund Raven",
+            "Charlotte Raven",
+            "Chihuahuan raven",
+            "Charles E. Raven",
+            "Charles Raven"
+          ]
+        },
+        {
+          "candidate": "United States",
+          "titles_found": [
+            "1988–89 United States network television schedule -LRB-late night-RRB-",
+            "140th Infantry Regiment -LRB-United States-RRB-",
+            "174th Infantry Regiment -LRB-United States-RRB-",
+            "168th Aviation Regiment -LRB-United States-RRB-",
+            "12th Marine Regiment -LRB-United States-RRB-",
+            "13th Combat Sustainment Support Battalion -LRB-United States-RRB-",
+            "1962–63 United States network television schedule -LRB-weekday-RRB-",
+            "169th Infantry Regiment -LRB-United States-RRB-",
+            "1956–57 United States network television schedule",
+            "1867 in the United States",
+            "1876 in the United States",
+            "1993 United States Interregional Soccer League",
+            "103rd Infantry Division -LRB-United States-RRB-",
+            "19th century in the United States",
+            "1902 in the United States",
+            "100th United States Congress",
+            "104th Infantry Regiment -LRB-United States-RRB-",
+            "1800 United States Census",
+            "1970–71 United States network television schedule",
+            "1990–91 United States network television schedule -LRB-late night-RRB-"
+          ]
+        },
+        {
+          "candidate": "April",
+          "titles_found": [
+            "1997 April Fool's Day blizzard",
+            "15 April 2013 Iraq attacks",
+            "1977 ATP Buenos Aires -LRB-April-RRB- – Singles",
+            "1964 in spaceflight -LRB-April–June-RRB-",
+            "1947 Scottish League Cup Final -LRB-April-RRB-",
+            "1. April 2000",
+            "19th of April Movement",
+            "11 April 2007 Algiers bombings",
+            "'t Was één April",
+            "13 April 1999 Albania–Yugoslav border incident",
+            "12 April 1993 Srebrenica shelling",
+            "19 April 2010 Peshawar bombing",
+            "1 April attacks -LRB-Cyprus-RRB-",
+            "1965 in spaceflight -LRB-April–June-RRB-",
+            "18 April 2007 Baghdad bombings",
+            "1969 Scottish League Cup Final -LRB-April-RRB-",
+            "1962 in spaceflight -LRB-April–June-RRB-",
+            "1963 South Boston 400 -LRB-April-RRB-",
+            "18 April 2013 Baghdad bombing",
+            "2010 ITF Men's Circuit -LRB-April–June-RRB-"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 189874,
+      "claim": "Augutus Prew's mother was a clothing designer.",
+      "gold_titles": [
+        "Augustus_Prew"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "Augutus Prew's mother",
+          "titles_found": []
+        },
+        {
+          "candidate": "Augutus Prew",
+          "titles_found": []
+        }
+      ]
+    },
+    {
+      "id": 8550,
+      "claim": "The Mirny (sloop-of-war) was commanded by a person.",
+      "gold_titles": [
+        "Mirny_-LRB-sloop-of-war-RRB-"
+      ],
+      "matched_gold_titles": [
+        "Mirny_-LRB-sloop-of-war-RRB-"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "The Mirny",
+          "titles_found": []
+        },
+        {
+          "candidate": "Mirny",
+          "titles_found": [
+            "Alyosha Mirny",
+            "Alrosa Mirny Air Enterprise Flight 514",
+            "Mirny",
+            "Mirny, Sakha Republic",
+            "Mirny Polytechnic Institute",
+            "Mirny Urban Settlement",
+            "Mirny -LRB-sloop-of-war-RRB-",
+            "Mirny Station",
+            "Mirny, Arkhangelsk Oblast",
+            "Mirny, Russia",
+            "Mirny Airport",
+            "Oleg Mirny",
+            "Stanislav Mirny"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 143046,
+      "claim": "Henry Cavill played Superman.",
+      "gold_titles": [
+        "Henry_Cavill"
+      ],
+      "matched_gold_titles": [
+        "Henry_Cavill"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Henry Cavill",
+          "titles_found": [
+            "Henry Cavill"
+          ]
+        },
+        {
+          "candidate": "Superman",
+          "titles_found": [
+            "-LRB-Wish I Could Fly Like-RRB- Superman",
+            "Adventures of Superman -LRB-TV series-RRB-",
+            "A Man Who Was Superman",
+            "Abar, the First Black Superman",
+            "Adventures of Superman",
+            "All-Star Superman -LRB-film-RRB-",
+            "All-Star Superman",
+            "Alternative versions of Superman",
+            "Argoman the Fantastic Superman",
+            "Banksia 'Superman'",
+            "Atom Man vs. Superman",
+            "Batman and Superman",
+            "Batman v Superman-COLON- Dawn of Justice -LRB-soundtrack-RRB-",
+            "Batman/Superman/Wonder Woman-COLON- Trinity",
+            "Batman v Superman-COLON- Dawn of Justice",
+            "Black Superman",
+            "Composite Superman",
+            "Cyborg Superman",
+            "DC Universe Presents Batman Superman",
+            "Goldface, the Fantastic Superman"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 103005,
+      "claim": "Wish Upon did not star Ryan Phillipe.",
+      "gold_titles": [
+        "Wish_Upon"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "Upon",
+          "titles_found": [
+            "...Upon My Wicked Son",
+            "1st Newcastle-upon-Tyne Artillery Volunteers",
+            "A Curious Thing -LRB-Once Upon a Time-RRB-",
+            "A Ballad upon the Popish Plot",
+            "Adwick upon Dearne",
+            "A Hill to Die Upon",
+            "A Fire Upon the Deep",
+            "A Gift Upon the Shore",
+            "A Cinderella Story-COLON- Once Upon a Song",
+            "A Tale of Two Sisters -LRB-Once Upon a Time-RRB-",
+            "A new loyal song, upon King William's Progress into Ireland",
+            "4 Words -LRB-To Choke Upon-RRB-",
+            "An Essay Upon Projects",
+            "An Extempore upon a Faggot",
+            "All Saints’ Church, Aston-upon-Trent",
+            "All Saints, Burton upon Trent",
+            "An Essay upon the Cultivation of the Lands, and Improvements of the Revenues, of Bengal",
+            "All Saints' Church, Newcastle upon Tyne",
+            "All Saints Church, Kingston upon Thames",
+            "Archives, museums and art galleries in Richmond upon Thames"
+          ]
+        },
+        {
+          "candidate": "Ryan Phillipe",
+          "titles_found": []
+        }
+      ]
+    },
+    {
+      "id": 200262,
+      "claim": "Quentin Tarantino's original screenplay was the basis for the film Natural Born Killers.",
+      "gold_titles": [
+        "Natural_Born_Killers"
+      ],
+      "matched_gold_titles": [
+        "Natural_Born_Killers"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Quentin Tarantino's original screenplay",
+          "titles_found": []
+        },
+        {
+          "candidate": "Quentin Tarantino",
+          "titles_found": [
+            "Quentin Tarantino Film Festival",
+            "Quentin Tarantino",
+            "Quentin Tarantino filmography"
+          ]
+        },
+        {
+          "candidate": "Natural Born Killers",
+          "titles_found": [
+            "List of Natural Born Killers characters",
+            "List of alleged Natural Born Killers copycat crimes",
+            "Natural Born Killers -LRB-soundtrack-RRB-",
+            "Natural Born Killers"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 188646,
+      "claim": "Foot Locker's headquarters are in Mobile, Alabama.",
+      "gold_titles": [
+        "Foot_Locker"
+      ],
+      "matched_gold_titles": [
+        "Foot_Locker"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Foot Locker's headquarters",
+          "titles_found": []
+        },
+        {
+          "candidate": "Foot Locker",
+          "titles_found": [
+            "2009 Foot Locker Cross Country Championships",
+            "Foot Locker Elite Classic – High Stakes Hoops",
+            "Foot Locker",
+            "Foot Locker Cross Country Championships"
+          ]
+        },
+        {
+          "candidate": "Mobile",
+          "titles_found": [
+            "1999 Mobile Alabama Bowl",
+            "1 Mobile",
+            "120th Armed Police Mobile Division -LRB-People's Republic of China-RRB-",
+            "187th Armed Police Mobile Division -LRB-People's Republic of China-RRB-",
+            "114th Armed Police Mobile Division",
+            "126th Armed Police Mobile Division -LRB-People's Republic of China-RRB-",
+            "117th Armed Police Mobile Division -LRB-People's Republic of China-RRB-",
+            "1st Carabinieri Mobile Brigade",
+            "2012 Samsung Mobile 500",
+            "1st Mobile Fleet -LRB-Imperial Japanese Navy-RRB-",
+            "2001 Boost Mobile V8 International",
+            "2011 Samsung Mobile 500",
+            "2000 Mobile Alabama Bowl",
+            "2nd Armed Police Mobile Division",
+            "2010–11 Oman Mobile League",
+            "2002 Boost Mobile V8 International",
+            "2009–10 Oman Mobile League",
+            "3 mobile tv -LRB-UK-RRB-",
+            "2010 Samsung Mobile 500",
+            "2nd Carabinieri Mobile Brigade"
+          ]
+        },
+        {
+          "candidate": "Alabama",
+          "titles_found": [
+            "1987 Alabama Crimson Tide football team",
+            "1971 Alabama Crimson Tide football team",
+            "15th Regiment Alabama Infantry",
+            "1990 Alabama Crimson Tide football team",
+            "1965 Alabama Crimson Tide football team",
+            "1929 Alabama Crimson Tide football team",
+            "1910 Alabama Crimson Tide football team",
+            "1979 Alabama Crimson Tide football team",
+            "1966 Alabama Crimson Tide football team",
+            "1951 Alabama Crimson Tide football team",
+            "1953 Alabama Crimson Tide football team",
+            "1980 Alabama Crimson Tide football team",
+            "1998 Alabama Crimson Tide football team",
+            "1963 Alabama Crimson Tide football team",
+            "1st Alabama Cavalry Regiment -LRB-Union-RRB-",
+            "1920 Alabama Crimson Tide football team",
+            "1982 Alabama Crimson Tide football team",
+            "13 Alabama Ghosts and Jeffrey",
+            "1896 Alabama Crimson White football team",
+            "1996–97 Alabama–Huntsville Chargers men's ice hockey season"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 145041,
+      "claim": "The House of the Spirits is about the life of a young lady named Clara during the military dictatorship in Algeria.",
+      "gold_titles": [
+        "The_House_of_the_Spirits_-LRB-film-RRB-"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "The House",
+          "titles_found": [
+            "Adversary in the House",
+            "A Quiet Week in the House",
+            "About the House",
+            "A Spy in the House of Love",
+            "A Man About the House -LRB-disambiguation-RRB-",
+            "A Bird in the House",
+            "A Mouse in the House",
+            "5 Against the House",
+            "A Fine Frenzy Live at the House of Blues Chicago",
+            "Actress in the House",
+            "A Pest in the House",
+            "A Man About the House",
+            "A Mess in the House",
+            "A Spy in the House of Love -LRB-album-RRB-",
+            "A Piano in the House",
+            "A Coyote's in the House",
+            "All Through the House",
+            "Are You in the House Alone?",
+            "Around the House",
+            "Baby of the House"
+          ]
+        },
+        {
+          "candidate": "House",
+          "titles_found": [
+            "1912 White House intrusion",
+            "105 Mile House",
+            "1950s House",
+            "1838 Peter Augustus Jay House",
+            "100 Mile House Wranglers",
+            "1974 White House helicopter incident",
+            "150 Mile House",
+            "100 Mile House",
+            "100 Mile House Airport",
+            "1790 House",
+            "1933 Your House Is Mine",
+            "13th House",
+            "1850 House",
+            "1753 House",
+            "1987 Opera House heist",
+            "1996 Parliament House riot",
+            "\"—And He Built a Crooked House—\"",
+            "1970-COLON- The Complete Fun House Sessions",
+            "1985 White House intrusion",
+            "\"Lockkeeper's\" House"
+          ]
+        },
+        {
+          "candidate": "Spirits",
+          "titles_found": [
+            "1974–75 Spirits of St. Louis season",
+            "1975–76 Spirits of St. Louis season",
+            "99 Spirits",
+            "ABC Fine Wine & Spirits",
+            "A Visitation of Spirits",
+            "7 Spirits",
+            "Alcoholic spirits measure",
+            "Animal spirits -LRB-Keynes-RRB-",
+            "Arc the Lad-COLON- Twilight of the Spirits",
+            "Animal spirits",
+            "Animal Spirits-COLON- How Human Psychology Drives the Economy, and Why It Matters for Global Capitalism",
+            "Arab and Jew-COLON- Wounded Spirits in a Promised Land",
+            "Australian Distilled Spirits Awards",
+            "Banquet of the Spirits",
+            "Bangai-O Spirits",
+            "Battle Spirits-COLON- Shounen Toppa Bashin",
+            "Battle Spirits-COLON- Sword Eyes",
+            "Battle Spirits-COLON- Saikyou Ginga Ultimate Zero",
+            "Big Comic Spirits",
+            "Battle Spirits"
+          ]
+        },
+        {
+          "candidate": "Clara",
+          "titles_found": [
+            "1992 Santa Clara Broncos football team",
+            "1937 Santa Clara Broncos football team",
+            "1936 Santa Clara Broncos football team",
+            "1987 Santa Clara Broncos football team",
+            "1990 Santa Clara Broncos football team",
+            "1985 Santa Clara Broncos football team",
+            "1986 Santa Clara Broncos football team",
+            "1949 Santa Clara Broncos football team",
+            "1989 Santa Clara Broncos football team",
+            "1983 Santa Clara Broncos football team",
+            "1984 Santa Clara Broncos football team",
+            "1988 Santa Clara Broncos football team",
+            "1991 Santa Clara Broncos football team",
+            "1982 Santa Clara Broncos football team",
+            "2016–17 Santa Clara Broncos men's basketball team",
+            "2013–14 Santa Clara Broncos women's basketball team",
+            "2015–16 Santa Clara Broncos men's basketball team",
+            "2013–14 Santa Clara Broncos men's basketball team",
+            "2001–02 C.D. Santa Clara season",
+            "2015–16 Santa Clara Broncos women's basketball team"
+          ]
+        },
+        {
+          "candidate": "Algeria",
+          "titles_found": [
+            "1213 Algeria",
+            "1830 in Algeria",
+            "1995 in Algeria",
+            "1962 in Algeria",
+            "1997 in Algeria",
+            "1954 in Algeria",
+            "2015 in Algeria",
+            "2009 in Algeria",
+            "2008 UNAF U-17 Tournament -LRB-Algeria-RRB-",
+            "2006 in Algeria",
+            "2012 in Algeria",
+            "2000s in Algeria",
+            "2017 in Algeria",
+            "2nd Military Region -LRB-Algeria-RRB-",
+            "2010 in Algeria",
+            "2014 in Algeria",
+            "2011 in Algeria",
+            "2013 in Algeria",
+            "2009 Egypt v Algeria football matches",
+            "2008 in Algeria"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 135459,
+      "claim": "Jarhead, a 2005 Grammy-winning R&B album, was produced by Sam Mendes.",
+      "gold_titles": [
+        "Jarhead_-LRB-film-RRB-"
+      ],
+      "matched_gold_titles": [
+        "Jarhead_-LRB-film-RRB-"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Jarhead",
+          "titles_found": [
+            "Jarhead 2-COLON- Field of Fire",
+            "Jarhead",
+            "Jarhead -LRB-book-RRB-",
+            "Jarhead 3-COLON- The Siege",
+            "Jarhead -LRB-film-RRB-"
+          ]
+        },
+        {
+          "candidate": "Grammy",
+          "titles_found": [
+            "14th Annual Latin Grammy Awards",
+            "11th Annual Latin Grammy Awards",
+            "12th Annual Latin Grammy Awards",
+            "13th Annual Grammy Awards",
+            "1st Annual Grammy Awards",
+            "13th Annual Latin Grammy Awards",
+            "12th Annual Grammy Awards",
+            "10th Annual Latin Grammy Awards",
+            "16th Annual Grammy Awards",
+            "18th Annual Grammy Awards",
+            "14th Annual Grammy Awards",
+            "17th Annual Latin Grammy Awards",
+            "1st Annual Latin Grammy Awards",
+            "10th Annual Grammy Awards",
+            "16th Annual Latin Grammy Awards",
+            "15th Annual Latin Grammy Awards",
+            "17th Annual Grammy Awards",
+            "19th Annual Grammy Awards",
+            "15th Annual Grammy Awards",
+            "11th Annual Grammy Awards"
+          ]
+        },
+        {
+          "candidate": "R&B",
+          "titles_found": [
+            "2013 in R&B music",
+            "A. R. B. Shuttleworth",
+            "Aaliyah-COLON- The Princess of R&B",
+            "A. R. B. Haldane",
+            "American Music Award for Favorite Soul/R&B Album",
+            "American Music Award for Favorite Soul/R&B Female Artist",
+            "American Music Award for Favorite Soul/R&B Male Artist",
+            "American Music Award for Favorite Soul/R&B Band/Duo/Group",
+            "Alternative R&B",
+            "Bad Boy's R&B Hits",
+            "BET Award for Best R&B Artists",
+            "Billboard Hot R&B Hits-COLON- 1984",
+            "Billboard Hot R&B Hits-COLON- 1981",
+            "Billboard Hot R&B Hits-COLON- 1987",
+            "Baroia Chak No. 36/R.B",
+            "Billboard Music Award for Top R&B Song",
+            "Billboard Top R&B Hits",
+            "Billboard Hot R&B Hits-COLON- 1986",
+            "Billboard Hot R&B Hits-COLON- 1988",
+            "Billboard Hot R&B Hits-COLON- 1980"
+          ]
+        },
+        {
+          "candidate": "Sam Mendes",
+          "titles_found": [
+            "Sam Mendes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90981,
+      "claim": "Lucy Hale works in the entertainment industry.",
+      "gold_titles": [
+        "American_Idol",
+        "Lucy_Hale",
+        "Road_Between"
+      ],
+      "matched_gold_titles": [
+        "Lucy_Hale"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Lucy Hale",
+          "titles_found": [
+            "Lucy Hale"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 24204,
+      "claim": "Pink is an actress.",
+      "gold_titles": [
+        "Pink_-LRB-singer-RRB-"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": []
+    },
+    {
+      "id": 50074,
+      "claim": "The Tenth Doctor travels alone in The End of Time.",
+      "gold_titles": [
+        "Tenth_Doctor"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "The Tenth Doctor",
+          "titles_found": [
+            "Doctor Who-COLON- The Tenth Doctor Adventures"
+          ]
+        },
+        {
+          "candidate": "Time",
+          "titles_found": [
+            "1997 UCI Road World Championships – Men's time trial",
+            "1988 Summer Olympics Album-COLON- One Moment in Time",
+            "-LRB-Evening-RRB- Time to Get Away",
+            "-LRB-I'll Be with You-RRB- In Apple Blossom Time",
+            "100 Greatest of All Time",
+            "1998 UCI Road World Championships – Men's under-23 time trial",
+            "1993 UCI Road World Championships – Women's team time trial",
+            "...And a Time to Dance",
+            "1994 UCI Road World Championships – Men's time trial",
+            "1996 UCI Road World Championships – Women's time trial",
+            "1994 UCI Road World Championships – Women's time trial",
+            "...Baby One More Time -LRB-album-RRB-",
+            "1998 UCI Road World Championships – Women's time trial",
+            "1991 UCI Road World Championships – Women's team time trial",
+            "1999 UCI Road World Championships – Women's time trial",
+            "...And Time Begins",
+            "-LRB-I've Had-RRB- The Time of My Life",
+            "1990 UCI Road World Championships – Women's team time trial",
+            "1994 UCI Road World Championships – Women's team time trial",
+            "1998 UCI Road World Championships – Men's time trial"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 79208,
+      "claim": "Arizona is not a part of the United States.",
+      "gold_titles": [
+        "Alpine,_Arizona",
+        "Arizona",
+        "Contiguous_United_States",
+        "Four_Corners",
+        "Grand_Canyon",
+        "List_of_U.S._states_and_territories_by_area",
+        "Northern_Arizona",
+        "Phoenix,_Arizona",
+        "Southern_Arizona",
+        "U.S._state",
+        "Western_United_States"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "Arizona",
+          "titles_found": [
+            "1995 Palo Verde, Arizona derailment",
+            "1952 Arizona Wildcats football team",
+            "1965 Arizona Wildcats football team",
+            "1965 Arizona State Sun Devils baseball team",
+            "1925 Arizona Wildcats football team",
+            "1935 Arizona State Bulldogs football team",
+            "1927 Arizona Wildcats football team",
+            "15th Arizona State Legislature",
+            "1988 Virginia Slims of Arizona",
+            "1939 Arizona Wildcats football team",
+            "1932 Arizona State Bulldogs football team",
+            "1942 Arizona Wildcats football team",
+            "1993 Arizona Rattlers season",
+            "1977 Arizona Wildcats football team",
+            "1995 Arizona Wildcats football team",
+            "1994 Arizona Wildcats football team",
+            "1967 Arizona State Sun Devils baseball team",
+            "16th Arizona State Legislature",
+            "1981 Arizona State Sun Devils football team",
+            "1916 Arizona Wildcats football team"
+          ]
+        },
+        {
+          "candidate": "United States",
+          "titles_found": [
+            "1988–89 United States network television schedule -LRB-late night-RRB-",
+            "140th Infantry Regiment -LRB-United States-RRB-",
+            "174th Infantry Regiment -LRB-United States-RRB-",
+            "168th Aviation Regiment -LRB-United States-RRB-",
+            "12th Marine Regiment -LRB-United States-RRB-",
+            "13th Combat Sustainment Support Battalion -LRB-United States-RRB-",
+            "1962–63 United States network television schedule -LRB-weekday-RRB-",
+            "169th Infantry Regiment -LRB-United States-RRB-",
+            "1956–57 United States network television schedule",
+            "1867 in the United States",
+            "1876 in the United States",
+            "1993 United States Interregional Soccer League",
+            "103rd Infantry Division -LRB-United States-RRB-",
+            "19th century in the United States",
+            "1902 in the United States",
+            "100th United States Congress",
+            "104th Infantry Regiment -LRB-United States-RRB-",
+            "1800 United States Census",
+            "1970–71 United States network television schedule",
+            "1990–91 United States network television schedule -LRB-late night-RRB-"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 148755,
+      "claim": "Humphrey Bogart received an award nomination.",
+      "gold_titles": [
+        "Humphrey_Bogart"
+      ],
+      "matched_gold_titles": [
+        "Humphrey_Bogart"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Humphrey Bogart",
+          "titles_found": [
+            "Humphrey Bogart",
+            "Humphrey Bogart filmography"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124862,
+      "claim": "How to Train Your Dragon 2 used old animation software.",
+      "gold_titles": [
+        "How_to_Train_Your_Dragon_2"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "Dragon",
+          "titles_found": [
+            "1934 Hillman's Airways de Havilland Dragon Rapide crash",
+            "35th Blue Dragon Film Awards",
+            "26th Blue Dragon Film Awards",
+            "33rd Blue Dragon Film Awards",
+            "27th Blue Dragon Film Awards",
+            "28th Blue Dragon Film Awards",
+            "2011 Dragon World Championships",
+            "32nd Blue Dragon Film Awards",
+            "2012 Vintage Yachting Games – Dragon",
+            "34th Blue Dragon Film Awards",
+            "30th Blue Dragon Film Awards",
+            "29th Blue Dragon Film Awards",
+            "2008 Vintage Yachting Games – Dragon",
+            "31st Blue Dragon Film Awards",
+            "30 Nights of Paranormal Activity with the Devil Inside the Girl with the Dragon Tattoo",
+            "36th Blue Dragon Film Awards",
+            "2011 Præstø Fjord dragon boat accident",
+            "2016 Asian Dragon Boat Championships",
+            "2010 Penang dragon boat accident",
+            "37th Blue Dragon Film Awards"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 20603,
+      "claim": "Yemen does not have an area of 203,850 square miles.",
+      "gold_titles": [
+        "Yemen"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "Yemen",
+          "titles_found": [
+            "1992 Yemen hotel bombings",
+            "1962 in North Yemen",
+            "1963 in South Yemen",
+            "1982 North Yemen earthquake",
+            "2007 in Yemen",
+            "2007 attack on tourists in Yemen",
+            "2016 in Yemen",
+            "2006 in Yemen",
+            "2015 in Yemen",
+            "2012 in Yemen",
+            "2013 in Yemen",
+            "2008 Yemen cyclone",
+            "2011 in Yemen",
+            "2006 Yemen prison escape",
+            "2014 hostage rescue operations in Yemen",
+            "2010 in Yemen",
+            "23 May 2016 Yemen bombings",
+            "2014 in Yemen",
+            "2008 attack on tourists in Yemen",
+            "2008 attack on the American Embassy in Yemen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 109831,
+      "claim": "Wolfgang Amadeus Mozart had at least two sons.",
+      "gold_titles": [
+        "Wolfgang_Amadeus_Mozart"
+      ],
+      "matched_gold_titles": [
+        "Wolfgang_Amadeus_Mozart"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Wolfgang Amadeus Mozart",
+          "titles_found": [
+            "Death of Wolfgang Amadeus Mozart",
+            "List of compositions by Wolfgang Amadeus Mozart",
+            "List of sonatas by Wolfgang Amadeus Mozart",
+            "List of solo piano compositions by Wolfgang Amadeus Mozart",
+            "List of concert arias, songs and canons by Wolfgang Amadeus Mozart",
+            "List of masses by Wolfgang Amadeus Mozart",
+            "List of symphonies by Wolfgang Amadeus Mozart",
+            "Piano concertos by Wolfgang Amadeus Mozart",
+            "Wolfgang Amadeus Mozart",
+            "Wolfgang Amadeus Mozart and the Catholic Church",
+            "Wolfgang Amadeus Mozart in popular culture",
+            "Wolfgang Amadeus Mozart and Prague"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 121645,
+      "claim": "Billboard Dad stars Ashley and Mary-Kate Olsen.",
+      "gold_titles": [
+        "Billboard_Dad"
+      ],
+      "matched_gold_titles": [
+        "Billboard_Dad"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Billboard Dad",
+          "titles_found": [
+            "Billboard Dad"
+          ]
+        },
+        {
+          "candidate": "Ashley",
+          "titles_found": [
+            "Action at Ashley's Station",
+            "A. W. Ashley",
+            "After Ashley",
+            "Adam Ashley-Cooper",
+            "Allisyn Ashley Arm",
+            "Alvin Ashley",
+            "Alfred Ashley-Brown",
+            "Alicia Ashley",
+            "Anthony Ashley-Cooper, 8th Earl of Shaftesbury",
+            "Anthony Ashley-Cooper, Lord Ashley",
+            "April Ashley",
+            "Anthony Ashley-Cooper, 2nd Earl of Shaftesbury",
+            "Anthony Ashley Cooper, 1st Earl of Shaftesbury",
+            "Anthony Henry Ashley-Cooper",
+            "Anthony Ashley-Cooper, 7th Earl of Shaftesbury",
+            "Anthony Ashley-Cooper, 10th Earl of Shaftesbury",
+            "Arthur Ashley Sykes",
+            "Anthony Ashley Cooper, 4th Earl of Shaftesbury",
+            "Anthony Ashley Bevan",
+            "Anthony Ashley-Cooper, 9th Earl of Shaftesbury"
+          ]
+        },
+        {
+          "candidate": "Mary",
+          "titles_found": [
+            "1957 William & Mary Indians football team",
+            "1942 William & Mary Indians football team",
+            "1895–96 Southampton St. Mary's F.C. season",
+            "1932–33 William & Mary Indians men's basketball team",
+            "1922–23 William & Mary Indians men's basketball team",
+            "1892–93 St. Mary's F.C. season",
+            "1961–62 William & Mary Indians men's basketball team",
+            "1955–56 William & Mary Indians men's basketball team",
+            "1933 William & Mary Indians football team",
+            "1963–64 William & Mary Indians men's basketball team",
+            "1951–52 William & Mary Indians men's basketball team",
+            "1907 William & Mary Orange and White football team",
+            "1997–98 William & Mary Tribe men's basketball team",
+            "1938–39 William & Mary Indians men's basketball team",
+            "1911–12 William & Mary Indians men's basketball team",
+            "1921 Saint Mary's Gaels football team",
+            "1914 Dayton St. Mary's Cadets season",
+            "1959 William & Mary Indians football team",
+            "1913 Dayton St. Mary's Cadets season",
+            "1970 William & Mary Indians football team"
+          ]
+        },
+        {
+          "candidate": "Kate Olsen",
+          "titles_found": [
+            "Kate Olsen",
+            "Mary-Kate Olsen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 88301,
+      "claim": "The third James Bond film directed by John Glen is A View to a Kill.",
+      "gold_titles": [
+        "A_View_to_a_Kill"
+      ],
+      "matched_gold_titles": [
+        "A_View_to_a_Kill"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "The third James Bond film",
+          "titles_found": []
+        },
+        {
+          "candidate": "James Bond",
+          "titles_found": [
+            "Aki -LRB-James Bond-RRB-",
+            "Andrew James Bond",
+            "Bibliography of James Bond",
+            "Double O Seven, James Bond, A Report",
+            "Filming of James Bond in the 1960s",
+            "Filming of James Bond",
+            "Filming of James Bond in the 1970s",
+            "I Wish I Was James Bond",
+            "Inspirations for James Bond",
+            "James Bond",
+            "James Bond -LRB-ornithologist-RRB-",
+            "James Bond -LRB-speedway rider-RRB-",
+            "James Bond 007-COLON- Everything or Nothing",
+            "James Bond Car Collection",
+            "James Bond 007 -LRB-role-playing game-RRB-",
+            "James Bond -LRB-1999 film-RRB-",
+            "James Bond Beach",
+            "James Bond filmography",
+            "James Bond -LRB-Dynamite Entertainment-RRB-",
+            "James Bond 007 -LRB-1998 video game-RRB-"
+          ]
+        },
+        {
+          "candidate": "John Glen",
+          "titles_found": [
+            "John Glen Wardrop",
+            "John Glen -LRB-director-RRB-",
+            "John Glen",
+            "John Glen -LRB-politician-RRB-",
+            "John Glen -LRB-mayor-RRB-",
+            "John Glen King"
+          ]
+        },
+        {
+          "candidate": "Kill",
+          "titles_found": [
+            "007-COLON- Licence to Kill",
+            "2002 Klamath River fish kill",
+            "3 Teens Kill 4",
+            "3 Days to Kill",
+            "36 Hours to Kill",
+            "A View to a Kill -LRB-disambiguation-RRB-",
+            "Advanced Precision Kill Weapon System",
+            "A Time to Kill -LRB-1955 film-RRB-",
+            "A Cause to Kill",
+            "A View to a Kill -LRB-soundtrack-RRB-",
+            "638 Ways to Kill Castro",
+            "A View to a Kill -LRB-video game-RRB-",
+            "A Quiet Place to Kill",
+            "A Day with Eyes Set to Kill",
+            "A Mission to Kill",
+            "A Time to Kill -LRB-1996 film-RRB-",
+            "A Clean Kill in Tokyo",
+            "Age of Kill",
+            "A View to a Kill -LRB-song-RRB-",
+            "A View to a Kill"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1076,
+      "claim": "James Jones missed the finals once.",
+      "gold_titles": [
+        "James_Jones_-LRB-basketball_player-RRB-",
+        "NBA_playoffs"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "James Jones",
+          "titles_found": [
+            "Alfred James Jones",
+            "David James Jones",
+            "James Jones -LRB-documentary maker-RRB-",
+            "James Jones -LRB-Virginia-RRB-",
+            "James Jones",
+            "James Jones -LRB-wide receiver-RRB-",
+            "James Jones House",
+            "James Jones -LRB-running back, born 1961-RRB-",
+            "James Jones -LRB-defensive lineman-RRB-",
+            "James Jones -LRB-footballer-RRB-",
+            "James Jones -LRB-Archdeacon of Hereford-RRB-",
+            "James Jones -LRB-cricketer, born 1878-RRB-",
+            "James Jones -LRB-1920s cricketer-RRB-",
+            "James Jones -LRB-basketball coach-RRB-",
+            "James Jones Literary Society",
+            "James Jones -LRB-running back, born 1958-RRB-",
+            "James Jones Wilmer",
+            "James Jones -LRB-priest-RRB-",
+            "James Jones -LRB-rugby league-RRB-",
+            "James Jones -LRB-South Dakota politician-RRB-"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 168612,
+      "claim": "The Thin Red Line (1998 film) features a performance by Sean Penn.",
+      "gold_titles": [
+        "The_Thin_Red_Line_-LRB-1998_film-RRB-"
+      ],
+      "matched_gold_titles": [
+        "The_Thin_Red_Line_-LRB-1998_film-RRB-"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "The Thin Red Line",
+          "titles_found": [
+            "The Thin Red Line -LRB-soundtrack-RRB-",
+            "The Thin Red Line -LRB-novel-RRB-",
+            "The Thin Red Line",
+            "The Thin Red Line -LRB-1998 film-RRB-",
+            "The Thin Red Line -LRB-painting-RRB-",
+            "The Thin Red Line -LRB-Battle of Balaclava-RRB-",
+            "The Thin Red Line -LRB-1964 film-RRB-",
+            "The Thin Red Line -LRB-album-RRB-"
+          ]
+        },
+        {
+          "candidate": "Thin Red Line",
+          "titles_found": [
+            "The Thin Red Line -LRB-soundtrack-RRB-",
+            "The Thin Red Line -LRB-novel-RRB-",
+            "The Thin Red Line",
+            "The Thin Red Line -LRB-1998 film-RRB-",
+            "The Thin Red Line -LRB-painting-RRB-",
+            "The Thin Red Line -LRB-Battle of Balaclava-RRB-",
+            "The Thin Red Line -LRB-1964 film-RRB-",
+            "The Thin Red Line -LRB-album-RRB-"
+          ]
+        },
+        {
+          "candidate": "Sean Penn",
+          "titles_found": [
+            "Sean Penn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 218471,
+      "claim": "The Hanford Site contributes to the LIGO Hanford Observatory.",
+      "gold_titles": [
+        "Hanford_Site"
+      ],
+      "matched_gold_titles": [
+        "Hanford_Site"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "The Hanford Site",
+          "titles_found": []
+        },
+        {
+          "candidate": "Hanford Site",
+          "titles_found": [
+            "Hanford Site"
+          ]
+        },
+        {
+          "candidate": "LIGO Hanford Observatory",
+          "titles_found": []
+        }
+      ]
+    },
+    {
+      "id": 211848,
+      "claim": "See.SZA.Run only incorporates archaic urban genres.",
+      "gold_titles": [
+        "See.SZA.Run"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": []
+    },
+    {
+      "id": 108352,
+      "claim": "Nate Diaz declined to ever compete in World Extreme Cagefighting.",
+      "gold_titles": [
+        "Nate_Diaz"
+      ],
+      "matched_gold_titles": [
+        "Nate_Diaz"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Nate Diaz",
+          "titles_found": [
+            "Nate Diaz"
+          ]
+        },
+        {
+          "candidate": "World Extreme Cagefighting",
+          "titles_found": [
+            "2001 in World Extreme Cagefighting",
+            "List of World Extreme Cagefighting champions",
+            "World Extreme Cagefighting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 16025,
+      "claim": "Duane Chapman's full name is not Duane Lee \"Dog\" Chapman I.",
+      "gold_titles": [
+        "Duane_Chapman"
+      ],
+      "matched_gold_titles": [
+        "Duane_Chapman"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Duane Chapman's full name",
+          "titles_found": []
+        },
+        {
+          "candidate": "Duane Chapman",
+          "titles_found": [
+            "Duane Chapman"
+          ]
+        },
+        {
+          "candidate": "Duane Lee",
+          "titles_found": []
+        },
+        {
+          "candidate": "Dog",
+          "titles_found": [
+            ".44 Bull Dog",
+            "10 Promises to My Dog",
+            "2009 Shaanxi dog-free zone",
+            "2 Headed Dog",
+            "20th Century Masters – The Millennium Collection-COLON- The Best of Three Dog Night",
+            "1st Military Working Dog Regiment",
+            "40 Dog",
+            "A Dog's Show",
+            "A Dog's Will",
+            "A Dog's Best Friend",
+            "A Pig-Boy and His Dog",
+            "A Gold Medal Winning Tramp Dog",
+            "A Dog, a Mouse, and a Sputnik",
+            "A Dog's Life-COLON- The Autobiography of a Stray",
+            "A Dog Year",
+            "About a Dog",
+            "African village dog",
+            "Abner, The Invisible Dog",
+            "Adventures of Juku the Dog",
+            "Adultery -LRB-Dog Fashion Disco album-RRB-"
+          ]
+        },
+        {
+          "candidate": "Chapman I.",
+          "titles_found": []
+        }
+      ]
+    },
+    {
+      "id": 200034,
+      "claim": "Boxing Helena received critical praise from American critics.",
+      "gold_titles": [
+        "Boxing_Helena"
+      ],
+      "matched_gold_titles": [
+        "Boxing_Helena"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Boxing Helena",
+          "titles_found": [
+            "Boxing Helena"
+          ]
+        },
+        {
+          "candidate": "Helena",
+          "titles_found": [
+            "1935 Helena earthquake",
+            "12305 Fifth Helena Drive",
+            "1989 Helena train wreck",
+            "101 Helena",
+            "Abercius and Helena",
+            "Alucita helena",
+            "Ana Helena Chacón Echeverría",
+            "Angel -LRB-Helena Paparizou song-RRB-",
+            "Archduchess Helena of Austria -LRB-1543-1574-RRB-",
+            "Archduchess Helena of Austria",
+            "André Héléna",
+            "Bank of St. Helena",
+            "Axel en Helena van der Kraan",
+            "Barren Ground, Saint Helena",
+            "Beatriz Helena Ramos",
+            "Battle of Helena -LRB-disambiguation-RRB-",
+            "Battle of Helena",
+            "Bibliography of Saint Helena, Ascension and Tristan da Cunha",
+            "Beech Street Historic District -LRB-Helena–West Helena, Arkansas-RRB-",
+            "British passport -LRB-Saint Helena-RRB-"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 225277,
+      "claim": "Brian De Palma directs television but has yet to direct film.",
+      "gold_titles": [
+        "Brian_De_Palma"
+      ],
+      "matched_gold_titles": [
+        "Brian_De_Palma"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Brian De Palma",
+          "titles_found": [
+            "Brian De Palma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 165666,
+      "claim": "Tom Baker is from Georgia.",
+      "gold_titles": [
+        "Tom_Baker_-LRB-English_actor-RRB-"
+      ],
+      "matched_gold_titles": [
+        "Tom_Baker_-LRB-English_actor-RRB-"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Tom Baker",
+          "titles_found": [
+            "Tom Baker -LRB-bowler-RRB-",
+            "Tom Baker -LRB-American actor-RRB-",
+            "Tom Baker -LRB-professor-RRB-",
+            "Tom Baker -LRB-footballer, born 1905-RRB-",
+            "Tom Baker -LRB-1930s pitcher-RRB-",
+            "Tom Baker -LRB-priest-RRB-",
+            "Tom Baker -LRB-1960s pitcher-RRB-",
+            "Tom Baker -LRB-Nebraska politician-RRB-",
+            "Tom Baker Cancer Centre",
+            "Tom Baker -LRB-English actor-RRB-"
+          ]
+        },
+        {
+          "candidate": "Georgia",
+          "titles_found": [
+            "1st Battalion, Georgia Cavalry",
+            "1996 Georgia Southern Eagles football team",
+            "135th Georgia General Assembly",
+            "1909 Georgia Bulldogs football team",
+            "1970 Georgia Tech Yellow Jackets football team",
+            "1982 Georgia Bulldogs football team",
+            "1983 Georgia Bulldogs football team",
+            "1919 Georgia Bulldogs football team",
+            "1911 Georgia Bulldogs football team",
+            "1987 Georgia Southern Eagles football team",
+            "1919–20 Georgia Bulldogs basketball team",
+            "1990 Georgia Bulldogs baseball team",
+            "1999 Georgia Southern Eagles football team",
+            "1933 Georgia Bulldogs football team",
+            "1965 Georgia Tech Yellow Jackets football team",
+            "1956 Georgia Bulldogs football team",
+            "1940 Georgia Bulldogs football team",
+            "1912 Georgia Bulldogs football team",
+            "1930 Georgia Southern Eagles football team",
+            "1915–16 Georgia Bulldogs basketball team"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 22441,
+      "claim": "Richard Kuklinski committed crimes.",
+      "gold_titles": [
+        "Richard_Kuklinski"
+      ],
+      "matched_gold_titles": [
+        "Richard_Kuklinski"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Richard Kuklinski",
+          "titles_found": [
+            "Richard Kuklinski"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 161570,
+      "claim": "Baz Luhrmann's film Australia is an epic historical romantic drama from 2001.",
+      "gold_titles": [
+        "Baz_Luhrmann"
+      ],
+      "matched_gold_titles": [
+        "Baz_Luhrmann"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Baz Luhrmann's film",
+          "titles_found": [
+            "Moulin Rouge! Music from Baz Luhrmann's Film, Vol. 2",
+            "Moulin Rouge! Music from Baz Luhrmann's Film",
+            "The Great Gatsby-COLON- Music from Baz Luhrmann's Film"
+          ]
+        },
+        {
+          "candidate": "Baz Luhrmann",
+          "titles_found": [
+            "Baz Luhrmann",
+            "Moulin Rouge! Music from Baz Luhrmann's Film, Vol. 2",
+            "Moulin Rouge! Music from Baz Luhrmann's Film",
+            "Something for Everybody -LRB-Baz Luhrmann album-RRB-",
+            "The Great Gatsby-COLON- Music from Baz Luhrmann's Film"
+          ]
+        },
+        {
+          "candidate": "Australia",
+          "titles_found": [
+            "1911 in Australia",
+            "171st Aviation Squadron -LRB-Australia-RRB-",
+            "1999 Australia national soccer team season",
+            "1909 in Australia",
+            "1930 in Australia",
+            "1994 Australia national soccer team season",
+            "1962 Australia Cup",
+            "17th Brigade -LRB-Australia-RRB-",
+            "1994 Italy rugby union tour of Australia",
+            "1968 New Zealand rugby union tour of Australia and Fiji",
+            "1st Commando Regiment -LRB-Australia-RRB-",
+            "1975 Queen's Birthday Honours -LRB-Australia-RRB-",
+            "1969 Championship of Australia",
+            "1955 Australia rugby union tour of New Zealand",
+            "1937 in Australia",
+            "1949 Australia rugby union tour of New Zealand",
+            "1987 Korea rugby union tour of Australia",
+            "1984 New Zealand rugby union tour of Australia",
+            "1961 Australia rugby union tour of South Africa",
+            "1908 in Australia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 146288,
+      "claim": "Ekta Kapoor directed Kumkum Bhagya.",
+      "gold_titles": [
+        "Ekta_Kapoor",
+        "Kumkum_Bhagya"
+      ],
+      "matched_gold_titles": [
+        "Kumkum_Bhagya",
+        "Ekta_Kapoor"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Ekta Kapoor",
+          "titles_found": [
+            "Ekta Kapoor"
+          ]
+        },
+        {
+          "candidate": "Kumkum Bhagya",
+          "titles_found": [
+            "Kumkum Bhagya"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 180578,
+      "claim": "Swordfish (film) is a film that is about a type of person.",
+      "gold_titles": [
+        "Security_hacker",
+        "Swordfish_-LRB-film-RRB-"
+      ],
+      "matched_gold_titles": [
+        "Swordfish_-LRB-film-RRB-"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Swordfish",
+          "titles_found": [
+            "Fairey Swordfish",
+            "HMS Swordfish -LRB-1895-RRB-",
+            "HMS Swordfish -LRB-1916-RRB-",
+            "HMS Swordfish -LRB-61S-RRB-",
+            "HMS Swordfish",
+            "Swordfish Studios",
+            "Swordfish -LRB-clipper-RRB-",
+            "Swordfish Long Range Tracking Radar",
+            "Swordfish -LRB-password-RRB-",
+            "Swordfish -LRB-disambiguation-RRB-",
+            "Swordfish-class destroyer",
+            "Swordfish Translation Editor",
+            "Swordfish -LRB-film-RRB-",
+            "Swordfish",
+            "Swordfish -LRB-soundtrack-RRB-",
+            "The Secret of the Swordfish",
+            "USS Swordfish -LRB-SS-193-RRB-",
+            "USS Swordfish -LRB-SSN-579-RRB-",
+            "USS Swordfish",
+            "Wrestling Swordfish"
+          ]
+        },
+        {
+          "candidate": "that",
+          "titles_found": [
+            "-LRB-I Heard That-RRB- Lonesome Whistle",
+            "-LRB-Shake That-RRB- Cosmic Thing",
+            "1966 and All That -LRB-radio-RRB-",
+            "10 Days That Unexpectedly Changed America",
+            "...That's the Way It Is",
+            "-LRB-Loneliness Made Me Realize-RRB- It's You That I Need",
+            ". . . That Thou Art Mindful of Him",
+            "...All That Might Have Been...",
+            "1066 and All That",
+            "102 Minutes That Changed America",
+            "13 Things That Don't Make Sense",
+            "-LRB-Not That You Asked-RRB- Rants, Exploits and Obsessions",
+            "...-LRB-And That's No Lie-RRB-",
+            "-LRB-Are You-RRB- The One That I've Been Waiting For",
+            "100 Photographs that Changed the World",
+            "1966 and All That",
+            "...That Great October Sound",
+            "-LRB-How Much Is-RRB- That Doggie in the Window?",
+            "-LRB-It's Just-RRB- The Way That You Love Me",
+            "...Now That She's in Town"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 27564,
+      "claim": "The Dark Tower has remained unadapted to film.",
+      "gold_titles": [
+        "The_Dark_Tower_-LRB-2017_film-RRB-"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "The Dark Tower",
+          "titles_found": [
+            "Childe Roland to the Dark Tower Came",
+            "List of The Dark Tower characters",
+            "Places in The Dark Tower series",
+            "The Dark Tower-COLON- The Gunslinger Born",
+            "The Dark Tower V-COLON- Wolves of the Calla",
+            "The Dark Tower -LRB-play-RRB-",
+            "The Dark Tower-COLON- The Little Sisters of Eluria",
+            "The Dark Tower-COLON- Treachery",
+            "The Dark Tower-COLON- The Gunslinger",
+            "The Dark Tower -LRB-comics-RRB-",
+            "The Dark Tower IV-COLON- Wizard and Glass",
+            "The Dark Tower",
+            "The Dark Tower VI-COLON- Song of Susannah",
+            "The Dark Tower III-COLON- The Waste Lands",
+            "The Dark Tower-COLON- The Sorcerer",
+            "The Dark Tower-COLON- The Journey Begins",
+            "The Dark Tower -LRB-Nox Arcana album-RRB-",
+            "The Dark Tower VII-COLON- The Dark Tower",
+            "The Dark Tower II-COLON- The Drawing of the Three",
+            "The Dark Tower -LRB-Lewis novel-RRB-"
+          ]
+        },
+        {
+          "candidate": "Dark Tower",
+          "titles_found": [
+            "Childe Roland to the Dark Tower Came",
+            "Dark Tower -LRB-module-RRB-",
+            "Dark Tower -LRB-game-RRB-",
+            "Dark Tower -LRB-1987 film-RRB-",
+            "List of The Dark Tower characters",
+            "Places in The Dark Tower series",
+            "The Dark Tower-COLON- The Gunslinger Born",
+            "The Dark Tower V-COLON- Wolves of the Calla",
+            "The Dark Tower -LRB-play-RRB-",
+            "The Dark Tower-COLON- The Little Sisters of Eluria",
+            "The Dark Tower-COLON- Treachery",
+            "The Dark Tower-COLON- The Gunslinger",
+            "The Dark Tower -LRB-comics-RRB-",
+            "The Dark Tower IV-COLON- Wizard and Glass",
+            "The Dark Tower",
+            "The Dark Tower VI-COLON- Song of Susannah",
+            "The Dark Tower III-COLON- The Waste Lands",
+            "The Dark Tower-COLON- The Sorcerer",
+            "The Dark Tower-COLON- The Journey Begins",
+            "The Dark Tower -LRB-Nox Arcana album-RRB-"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164101,
+      "claim": "Annie is a movie.",
+      "gold_titles": [
+        "Annie_-LRB-2014_film-RRB-"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "Annie",
+          "titles_found": [
+            "28th Annie Awards",
+            "36th Annie Awards",
+            "32nd Annie Awards",
+            "33rd Annie Awards",
+            "35th Annie Awards",
+            "25th Annie Awards",
+            "40th Annie Awards",
+            "41st Annie Awards",
+            "30th Annie Awards",
+            "21st Annie Awards",
+            "34th Annie Awards",
+            "38th Annie Awards",
+            "39th Annie Awards",
+            "20th Annie Awards",
+            "31st Annie Awards",
+            "23rd Annie Awards",
+            "27th Annie Awards",
+            "22nd Annie Awards",
+            "24th Annie Awards",
+            "37th Annie Awards"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 179105,
+      "claim": "Fritz Lang directed the film The Good German.",
+      "gold_titles": [
+        "The_Good_German"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "Fritz Lang",
+          "titles_found": [
+            "Fritz Lang",
+            "Fritz Lang filmography",
+            "Fritz Lang -LRB-artist-RRB-",
+            "Fritz Lang bibliography"
+          ]
+        },
+        {
+          "candidate": "German",
+          "titles_found": [
+            "1992 German Grand Prix",
+            "1968 German Grand Prix",
+            "16th Reserve Division -LRB-German Empire-RRB-",
+            "19th Reserve Division -LRB-German Empire-RRB-",
+            "1999 German Formula Three Championship",
+            "1991 ATP German Open – Singles",
+            "1983 German Supercup",
+            "1989 in German television",
+            "1991 German motorcycle Grand Prix",
+            "119th Infantry Division -LRB-German Empire-RRB-",
+            "1921 German Ice Hockey Championship",
+            "1967 in German television",
+            "1997 German Figure Skating Championships",
+            "11th Landwehr Division -LRB-German Empire-RRB-",
+            "113th Infantry Division -LRB-German Empire-RRB-",
+            "1988 German Formula Three Championship",
+            "1911 German football championship",
+            "1963 German Grand Prix",
+            "1995 German Grand Prix",
+            "1998 WTA German Open – Doubles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 16996,
+      "claim": "Solanum contains the horse nettles.",
+      "gold_titles": [
+        "Solanum"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "Solanum",
+          "titles_found": [
+            "List of Lepidoptera that feed on Solanum",
+            "List of Solanum species",
+            "Solanum centrale",
+            "Solanum citrullifolium",
+            "Solanum paniculatum",
+            "Solanum pseudoquina",
+            "Solanum parishii",
+            "Solanum pinetorum",
+            "Solanum sycocarpum",
+            "Solanum anguivi",
+            "Solanum tepuiense",
+            "Solanum incompletum",
+            "Solanum tampicense",
+            "Solanum diphyllum",
+            "Solanum hypermegethes",
+            "Solanum curvicuspe",
+            "Solanum xanti",
+            "Solanum pyracanthos",
+            "Solanum catilliflorum",
+            "Solanum burtonii"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 46059,
+      "claim": "An exampled of a folk hero was Bhagat Singh.",
+      "gold_titles": [
+        "Bhagat_Singh"
+      ],
+      "matched_gold_titles": [
+        "Bhagat_Singh"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Bhagat Singh",
+          "titles_found": [
+            "Bhagat Singh Memorial Foundation",
+            "Bhagat Singh Koshyari",
+            "Bhagat Singh",
+            "Bhagat Singh Kranti Sena",
+            "Bhagat Singh Thind",
+            "Shaheed Bhagat Singh Nagar district",
+            "Shaheed Bhagat Singh College",
+            "Shaheed Bhagat Singh College of Engineering & Technology",
+            "Shaheed Bhagat Singh Stadium",
+            "Shaheed Bhagat Singh State Technical Campus",
+            "The Legend of Bhagat Singh",
+            "United States v. Bhagat Singh Thind"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 54915,
+      "claim": "The Airbus A380 entered commercial service on October 25, 2017.",
+      "gold_titles": [
+        "Airbus_A380"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "The Airbus A380",
+          "titles_found": []
+        },
+        {
+          "candidate": "Airbus",
+          "titles_found": [
+            "2015 Services Air Airbus A310-300 crash",
+            "2015 Seville Airbus A400M Atlas crash",
+            "Accidents and incidents involving the Airbus A320 family",
+            "A320 Airbus -LRB-video game-RRB-",
+            "Airbus Group",
+            "Airbus A320 family",
+            "Airbus Helicopters",
+            "Airbus A330",
+            "Airbus A319 MPA",
+            "Airbus Mobile",
+            "Airbus A318",
+            "Airbus A300",
+            "Airbus Corporate Jets",
+            "Airbus Helicopters H160",
+            "Airbus Helicopters, Inc.",
+            "Airbus A330neo",
+            "Airbus UK Broughton F.C.",
+            "Airbus A320neo family",
+            "Airbus Defence and Space",
+            "Airbus E-Fan"
+          ]
+        },
+        {
+          "candidate": "October",
+          "titles_found": [
+            "14 October -LRB-newspaper-RRB-",
+            "1965 in spaceflight -LRB-October–December-RRB-",
+            "18 October Coalition for Rights and Freedoms",
+            "1975 October Revolution Parade",
+            "1990 October Revolution Parade",
+            "1987 October Revolution Parade",
+            "1984 Scottish League Cup Final -LRB-October-RRB-",
+            "1941 October Revolution Parade",
+            "1967 October Revolution Parade",
+            "15 October 2011 global protests",
+            "1963 October Revolution Parade",
+            "1989 October Revolution Parade",
+            "1949 Scottish League Cup Final -LRB-October-RRB-",
+            "1989 Minsk October Revolution Parade",
+            "...That Great October Sound",
+            "1983 October Revolution Parade",
+            "1995 Eurocard Open -LRB-October-RRB-",
+            "1981 October Revolution Parade",
+            "1977 October Revolution Parade",
+            "1980 October Revolution Parade"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 121472,
+      "claim": "Golf is played in a place.",
+      "gold_titles": [
+        "Golf"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "Golf",
+          "titles_found": [
+            "1897 U.S. Open -LRB-golf-RRB-",
+            "1972 U.S. Open -LRB-golf-RRB-",
+            "1965 U.S. Open -LRB-golf-RRB-",
+            "1961 U.S. Women's Open Golf Championship",
+            "1920 Big Ten Conference Men's Golf Championship",
+            "1961 NCAA Golf Championship",
+            "1953 U.S. Open -LRB-golf-RRB-",
+            "1954 U.S. Women's Open Golf Championship",
+            "1916 U.S. Open -LRB-golf-RRB-",
+            "1915 U.S. Open -LRB-golf-RRB-",
+            "1922 U.S. Open -LRB-golf-RRB-",
+            "1995 U.S. Women's Open Golf Championship",
+            "1968 U.S. Women's Open Golf Championship",
+            "1900 U.S. Open -LRB-golf-RRB-",
+            "1989 U.S. Women's Open Golf Championship",
+            "1990 U.S. Women's Open Golf Championship",
+            "1982 U.S. Women's Open Golf Championship",
+            "1970 U.S. Open -LRB-golf-RRB-",
+            "1964 U.S. Women's Open Golf Championship",
+            "1961 U.S. Open -LRB-golf-RRB-"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 26839,
+      "claim": "Hedda Gabler's world premiere took place at the Battle of Hastings.",
+      "gold_titles": [
+        "Hedda_Gabler"
+      ],
+      "matched_gold_titles": [
+        "Hedda_Gabler"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Hedda Gabler's world premiere",
+          "titles_found": []
+        },
+        {
+          "candidate": "Hedda Gabler",
+          "titles_found": [
+            "Hedda Gabler -LRB-1925 film-RRB-",
+            "Hedda Gabler filmography",
+            "Hedda Gabler -LRB-1920 film-RRB-",
+            "Hedda Gabler -LRB-2015 film-RRB-",
+            "Hedda Gabler -LRB-1961 film-RRB-",
+            "Hedda Gabler"
+          ]
+        },
+        {
+          "candidate": "Battle",
+          "titles_found": [
+            "1943-COLON- The Battle of Midway",
+            "...Nor the Battle to the Strong",
+            "1066 The Battle for Middle Earth",
+            "1998 Battle of Kilinochchi",
+            "1st Battle Squadron -LRB-United Kingdom-RRB-",
+            "...And the Battle Begun",
+            "2008–09 Battle of Kilinochchi",
+            "403 Battle Group -LRB-Bangladesh-RRB-",
+            "3rd Battle Squadron -LRB-United Kingdom-RRB-",
+            "2014 Battle of Basilan",
+            "2nd Battle of Kidal",
+            "2016 Pilot Flying J Battle at Bristol",
+            "24 Hour Restaurant Battle",
+            "2nd Battle Squadron -LRB-United Kingdom-RRB-",
+            "3-2-1, Rattle Battle!",
+            "2003 invasion of Iraq order of battle",
+            "2010 Bossier–Shreveport Battle Wings season",
+            "A Regular Epic Final Battle",
+            "Abrams Battle Tank",
+            "Adventure Time-COLON- Battle Party"
+          ]
+        },
+        {
+          "candidate": "Hastings",
+          "titles_found": [
+            "2007 Hastings Direct International Championships",
+            "2003 Hastings Direct International Championships",
+            "2007 Hastings Direct International Championships – Doubles",
+            "2003 Hastings Direct International Championships – Singles",
+            "2004 Hastings Direct International Championships – Singles",
+            "2006 Hastings Direct International Championships – Singles",
+            "2005 Hastings Direct International Championships",
+            "2005 Hastings Direct International Championships – Doubles",
+            "2004 Hastings Direct International Championships – Doubles",
+            "2006 Hastings Direct International Championships – Doubles",
+            "2004 Hastings Direct International Championships",
+            "2005 Hastings Direct International Championships – Singles",
+            "2006 Hastings Direct International Championships",
+            "2003 Hastings Direct International Championships – Doubles",
+            "2008 Hastings earthquake",
+            "2007 Hastings Direct International Championships – Singles",
+            "Adrian Hastings",
+            "Abney-Hastings",
+            "Adam Hastings",
+            "Abney-Hastings baronets"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 72194,
+      "claim": "Mellila is a city.",
+      "gold_titles": [
+        "Melilla"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "Mellila",
+          "titles_found": [
+            "Mellilä",
+            "Mellila, Morocco"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 96740,
+      "claim": "Cleopatre is rarely one of three operas.",
+      "gold_titles": [
+        "Cléopâtre"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "Cleopatre",
+          "titles_found": [
+            "Astérix et Cléopâtre",
+            "Cléopâtre captive",
+            "Cléopâtre Darleux",
+            "Cléopâtre -LRB-ballet-RRB-",
+            "Cléopâtre",
+            "French frigate Cléopâtre -LRB-1781-RRB-",
+            "Prix Cléopâtre"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 142717,
+      "claim": "A person who was born in August discovered Uranium-235.",
+      "gold_titles": [
+        "Arthur_Jeffrey_Dempster",
+        "Uranium-235"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "A person",
+          "titles_found": [
+            "A Person of Interest -LRB-album-RRB-",
+            "A Person of Interest -LRB-novel-RRB-",
+            "Draw-a-Person test",
+            "List of legislation named for a person",
+            "Mix Me a Person",
+            "Think of Me First as a Person",
+            "You Could Drive a Person Crazy"
+          ]
+        },
+        {
+          "candidate": "who",
+          "titles_found": [
+            "101 People Who Are Really Screwing America",
+            "100 People Who Are Screwing Up America",
+            "12 Who Don't Agree",
+            "-LRB-The Man Who Shot-RRB- Liberty Valance",
+            "...And the Women Who Love Them",
+            "-LRB-Who Says-RRB- You Can't Have It All",
+            "\"Rommel?\" \"Gunner Who?\"",
+            "1001 Nights -LRB-Doctor Who audio-RRB-",
+            "10 -LRB-The Guess Who album-RRB-",
+            "...Ye Who Enter Here",
+            "-LRB-Remember Me-RRB- I'm the One Who Loves You",
+            "-LRB-Remember Me-RRB- I'm the One Who Loves You -LRB-album-RRB-",
+            "42 -LRB-Doctor Who-RRB-",
+            "Accrington Stanley, Who Are They?",
+            "After You, Who?",
+            "Adam Mitchell -LRB-Doctor Who-RRB-",
+            "A Toast to Those Who Are Gone",
+            "A Woman Who Understood",
+            "A Man Who Liked Funerals",
+            "A Fool Who'll"
+          ]
+        },
+        {
+          "candidate": "August",
+          "titles_found": [
+            "10 August -LRB-French Revolution-RRB-",
+            "13th August -LRB-instrumental-RRB-",
+            "100 Books by August Derleth",
+            "17 August 2005 Baghdad bombings",
+            "15 August -LRB-2001 film-RRB-",
+            "10 August 2015 Kabul suicide bombing",
+            "1 August 2007 Baghdad bombings",
+            "17 August 2010 Baghdad bombings",
+            "16 August 2012 Iraq attacks",
+            "15 August 2011 Iraq attacks",
+            "25 August 2010 Iraq bombings",
+            "2009 flu pandemic table August 2009",
+            "25 August 2003 Mumbai bombings",
+            "23 August, Constanța",
+            "22 August 2015 Kabul suicide bombing",
+            "25 August 2009 Pristina protests",
+            "28 August 2011 Baghdad bombing",
+            "23 August -LRB-disambiguation-RRB-",
+            "Action of 17 August 1712",
+            "Action of 14 August 1564"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 72090,
+      "claim": "Rick Ross had nothing to do with the creation of Hood Billionaire.",
+      "gold_titles": [
+        "Rick_Ross"
+      ],
+      "matched_gold_titles": [
+        "Rick_Ross"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Rick Ross",
+          "titles_found": [
+            "\"Freeway\" Rick Ross",
+            "Black Market -LRB-Rick Ross album-RRB-",
+            "Freeway Rick Ross -LRB-book-RRB-",
+            "Here I Am -LRB-Rick Ross song-RRB-",
+            "Magnificent -LRB-Rick Ross song-RRB-",
+            "Mastermind -LRB-Rick Ross album-RRB-",
+            "Nobody -LRB-Rick Ross song-RRB-",
+            "Push It -LRB-Rick Ross song-RRB-",
+            "Rick Ross",
+            "Rick Ross discography",
+            "Rise to Power -LRB-Rick Ross album-RRB-",
+            "Sorry -LRB-Rick Ross song-RRB-",
+            "The Boss -LRB-Rick Ross song-RRB-"
+          ]
+        },
+        {
+          "candidate": "Hood Billionaire",
+          "titles_found": [
+            "Hood Billionaire"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7639,
+      "claim": "A part of Saw (franchise) is Saw II.",
+      "gold_titles": [
+        "Saw_-LRB-franchise-RRB-",
+        "Saw_II"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "A part",
+          "titles_found": [
+            "A Part of America Therein, 1981",
+            "Bande à part -LRB-radio-RRB-",
+            "Bande à part -LRB-film-RRB-",
+            "Bande à Part -LRB-album-RRB-",
+            "Bande à part",
+            "List of The Devil Is a Part-Timer! episodes",
+            "Pick a Part That's New",
+            "Play a Part EP",
+            "Pull-A-Part",
+            "Project A Part II",
+            "The Absolutely True Diary of a Part-Time Indian",
+            "The Devil Is a Part-Timer!"
+          ]
+        },
+        {
+          "candidate": "Saw",
+          "titles_found": [
+            "...And Then We Saw Land",
+            "Abrasive saw",
+            "6×45mm SAW",
+            "American Saw and Manufacturing Company",
+            "Ale Pyinthe -LRB-Saw Rahan II-RRB-",
+            "And the Ass Saw the Angel",
+            "And to Think That I Saw It on Mulberry Street",
+            "Anohana-COLON- The Flower We Saw That Day",
+            "Ba Saw Nyo",
+            "Ba Saw Phyu",
+            "Athelstan Saw",
+            "As I Was Moving Ahead Occasionally I Saw Brief Glimpses of Beauty",
+            "Battle of \"The Saw\"",
+            "Bea Saw",
+            "Bermuda saw-whet owl",
+            "Black saw-wing",
+            "Bow saw",
+            "Carbide saw",
+            "Chatham Saw Mill",
+            "Chain Saw Confidential"
+          ]
+        },
+        {
+          "candidate": "II",
+          "titles_found": [
+            "1994 NCAA Division II football season",
+            "1978 NCAA Division II Basketball Tournament",
+            "1992 Grand Prix Hassan II",
+            "1991 NCAA Division II Men's Basketball Tournament",
+            "1990 NCAA Division II football rankings",
+            "1996 Fed Cup Asia/Oceania Zone Group II – Pool B",
+            "...Best II",
+            "1995 Fed Cup Asia/Oceania Zone Group II – Pool B",
+            "1973 NCAA Division II football season",
+            "1997 Fed Cup World Group II Play-offs",
+            "1992 NAIA Division II football season",
+            "1995 Fed Cup Europe/Africa Zone Group II – Pool C",
+            "1. FC Saarbrücken II",
+            "1998 NCAA Division II football rankings",
+            "1998 King Hassan II International Cup Tournament",
+            "1979 NCAA Division II Basketball Tournament",
+            "1999 Fed Cup Asia/Oceania Zone Group II – Pool B",
+            "1987 NAIA Division II football season",
+            "1990 NAIA Division II football season",
+            "15 cm sIG 33 auf Fahrgestell Panzerkampfwagen II -LRB-Sf-RRB-"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 60008,
+      "claim": "\"Artist of the Year\" was a name given to Danny Brown by Metro Times.",
+      "gold_titles": [
+        "Danny_Brown"
+      ],
+      "matched_gold_titles": [
+        "Danny_Brown"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Artist",
+          "titles_found": [
+            "1987 -LRB-artist-RRB-",
+            "108 -LRB-artist-RRB-",
+            "25th Young Artist Awards",
+            "34th Young Artist Awards",
+            "38th Young Artist Awards",
+            "36th Young Artist Awards",
+            "2009 National Artist of the Philippines controversy",
+            "26th Young Artist Awards",
+            "37th Young Artist Awards",
+            "35th Young Artist Awards",
+            "33rd Young Artist Awards",
+            "27th Young Artist Awards",
+            "23rd Young Artist Awards",
+            "29th Young Artist Awards",
+            "31st Young Artist Awards",
+            "24th Young Artist Awards",
+            "28th Young Artist Awards",
+            "30th Young Artist Awards",
+            "22nd Young Artist Awards",
+            "32nd Young Artist Awards"
+          ]
+        },
+        {
+          "candidate": "Year",
+          "titles_found": [
+            "1969 New Year Honours",
+            "1893 New Year Honours",
+            "1922 New Year Honours",
+            "12th Five-Year Plan -LRB-India-RRB-",
+            "1952 New Year Honours",
+            "1919 New Year Honours",
+            "1995 FIFA World Player of the Year",
+            "1898 New Year Honours",
+            "1990 New Year Honours",
+            "14 cm/40 11th Year Type naval gun",
+            "1988 New Year Honours",
+            "1959 New Year Honours",
+            "1997 FIFA World Player of the Year",
+            "1899 New Year Honours",
+            "1979 Lunar New Year Cup",
+            "1991-COLON- The Year Punk Broke",
+            "1966 New Year Honours",
+            "1936 New Year Honours",
+            "1950 New Year Honours",
+            "1892 New Year Honours"
+          ]
+        },
+        {
+          "candidate": "Danny Brown",
+          "titles_found": [
+            "Danny Brown -LRB-footballer-RRB-",
+            "Danny Brown",
+            "Danny Brown discography",
+            "Danny Brown -LRB-American football-RRB-",
+            "Old -LRB-Danny Brown album-RRB-",
+            "Really Doe -LRB-Danny Brown song-RRB-",
+            "XXX -LRB-Danny Brown album-RRB-"
+          ]
+        },
+        {
+          "candidate": "Metro Times",
+          "titles_found": [
+            "Metro Times"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 30259,
+      "claim": "Life is only applicable to inanimate objects.",
+      "gold_titles": [
+        "Life"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "Life",
+          "titles_found": [
+            "-LRB-Life May Be-RRB- A Big Insanity",
+            "18 and Life",
+            "...Life Is but a Dream",
+            "-LRB-Want You-RRB- Back in My Life Again",
+            "10 Things I Hate About Life",
+            "1988 Miller High Life 400 -LRB-September-RRB-",
+            "'Cos Life Hurts",
+            "1986 Miller High Life 400",
+            "10-20-Life",
+            "14 Days to Life",
+            "-LRB-I've Had-RRB- The Time of My Life",
+            "1988 Miller High Life 400 -LRB-June-RRB-",
+            "18 to Life",
+            "1 Life 2 Live",
+            "1977 Mutual Benefit Life Open",
+            "-LRB-There's Gotta Be-RRB- More to Life",
+            "16 to Life",
+            "1 Life -LRB-Xandee song-RRB-",
+            "1972 Miller High Life 500",
+            "1983 Pioneer Life World Women's Curling Championship"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 174604,
+      "claim": "Artpop had first-week sales of about 500,000 copies.",
+      "gold_titles": [
+        "Artpop"
+      ],
+      "matched_gold_titles": [
+        "Artpop"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Artpop",
+          "titles_found": [
+            "ArtRave-COLON- The Artpop Ball",
+            "Artpop",
+            "Artpop -LRB-song-RRB-"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 188136,
+      "claim": "Stephen Moyer worked with Ron Perlman.",
+      "gold_titles": [
+        "Stephen_Moyer"
+      ],
+      "matched_gold_titles": [
+        "Stephen_Moyer"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Stephen Moyer",
+          "titles_found": [
+            "Stephen Moyer"
+          ]
+        },
+        {
+          "candidate": "Ron Perlman",
+          "titles_found": [
+            "Ron Perlman"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 162035,
+      "claim": "Benjamin Walker (actor) is a thespian.",
+      "gold_titles": [
+        "Benjamin_Walker_-LRB-actor-RRB-"
+      ],
+      "matched_gold_titles": [
+        "Benjamin_Walker_-LRB-actor-RRB-"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Benjamin Walker",
+          "titles_found": [
+            "Benjamin Walker",
+            "Benjamin Walker -LRB-New York-RRB-",
+            "Benjamin Walker -LRB-actor-RRB-",
+            "Benjamin Walker -LRB-author-RRB-"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 93173,
+      "claim": "The Fame was released in February 2016.",
+      "gold_titles": [
+        "The_Fame"
+      ],
+      "matched_gold_titles": [
+        "The_Fame"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "The Fame",
+          "titles_found": [
+            "The Fame Ball Tour",
+            "The Fame Monster",
+            "The Fame",
+            "The Fame Game"
+          ]
+        },
+        {
+          "candidate": "Fame",
+          "titles_found": [
+            "1986 Hall of Fame Bowl",
+            "10 Years of Cheap Fame",
+            "15 minutes of fame",
+            "1995 Hall of Fame Bowl",
+            "1990 Hall of Fame Bowl",
+            "1998 Hall of Fame Tennis Championships – Singles",
+            "1996 Miller Lite Hall of Fame Championships – Doubles",
+            "1991 Hall of Fame Bowl",
+            "1993 Hall of Fame Bowl",
+            "1982 Hall of Fame Classic",
+            "1989 Hall of Fame Bowl",
+            "1983 Virginia Slims Hall of Fame Classic",
+            "1988 Hall of Fame Bowl",
+            "1980 Hall of Fame Classic",
+            "1985 Hall of Fame Tennis Championships",
+            "1978 Hall of Fame Classic",
+            "1995 Rock and Roll Hall of Fame Induction Ceremony",
+            "1996 Miller Lite Hall of Fame Championships – Singles",
+            "1987 Hall of Fame Tennis Championships",
+            "1998 Hall of Fame Tennis Championships – Doubles"
+          ]
+        },
+        {
+          "candidate": "February",
+          "titles_found": [
+            "18 February 2007 Baghdad bombings",
+            "1 February 2008 Baghdad bombings",
+            "12 February 2007 Baghdad bombings",
+            "15 February 2003 anti-war protests",
+            "1 February 2010 Baghdad bombing",
+            "2010 Bahrain International Circuit GP2 Asia Series round -LRB-February-RRB-",
+            "2014 W-League Grand Final -LRB-February-RRB-",
+            "3 February 2007 Baghdad market bombing",
+            "30 Degrees in February",
+            "23 February 2012 Iraq attacks",
+            "Action of 14 February 1944",
+            "Action of 15 February 1783",
+            "Action of 10 February 1809",
+            "Action of 7 February 1813",
+            "Action of 14 February 1795",
+            "Action of 28 February 1799",
+            "Action of 24 February 1780",
+            "Action of 1 February 1625",
+            "Adam Smith -LRB-footballer, born February 1985-RRB-",
+            "Action of 27 February 1809"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 102789,
+      "claim": "The Burj Khalifa contains 65 escalators.",
+      "gold_titles": [
+        "Burj_Khalifa"
+      ],
+      "matched_gold_titles": [
+        "Burj_Khalifa"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "The Burj Khalifa",
+          "titles_found": []
+        },
+        {
+          "candidate": "Burj Khalifa",
+          "titles_found": [
+            "Burj Khalifa",
+            "Burj Khalifa/Dubai Mall -LRB-Dubai Metro-RRB-",
+            "The Mansion at Burj Khalifa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 187785,
+      "claim": "The Sterile Cuckoo was adapted from a commercial.",
+      "gold_titles": [
+        "The_Sterile_Cuckoo"
+      ],
+      "matched_gold_titles": [
+        "The_Sterile_Cuckoo"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "The Sterile Cuckoo",
+          "titles_found": [
+            "The Sterile Cuckoo",
+            "The Sterile Cuckoo -LRB-novel-RRB-"
+          ]
+        },
+        {
+          "candidate": "Sterile Cuckoo",
+          "titles_found": [
+            "The Sterile Cuckoo",
+            "The Sterile Cuckoo -LRB-novel-RRB-"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 143803,
+      "claim": "Diana, Princess of Wales became known as Lady Diana Thatcher.",
+      "gold_titles": [
+        "Diana,_Princess_of_Wales"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "Princess",
+          "titles_found": [
+            "1997 Toyota Princess Cup – Singles",
+            "1997 Toyota Princess Cup – Doubles",
+            "1998 Toyota Princess Cup – Singles",
+            "1997 Toyota Princess Cup",
+            "1998 Toyota Princess Cup",
+            "1999 Toyota Princess Cup – Singles",
+            "1998 Toyota Princess Cup – Doubles",
+            "10th Princess Mary's Own Gurkha Rifles",
+            "1999 Toyota Princess Cup",
+            "1999 Toyota Princess Cup – Doubles",
+            "1½ Knights – In Search of the Ravishing Princess Herzelinde",
+            "2015 The Princess Maha Chackri Sirindhon's Cup",
+            "A Princess of the Blood",
+            "A Princess of Kensington",
+            "A Yankee Princess",
+            "A Princess of Landover",
+            "Aaliyah-COLON- The Princess of R&B",
+            "A Little Princess -LRB-1973 miniseries-RRB-",
+            "A Princess of Mars",
+            "89th -LRB-Princess Victoria's-RRB- Regiment of Foot"
+          ]
+        },
+        {
+          "candidate": "Diana",
+          "titles_found": [
+            "20 Golden Greats -LRB-Diana Ross album-RRB-",
+            "Adesmus diana",
+            "78 Diana",
+            "Aimo Diana",
+            "All the Great Hits -LRB-Diana Ross album-RRB-",
+            "An Evening with Diana Ross",
+            "All of You -LRB-Julio Iglesias and Diana Ross song-RRB-",
+            "Ancestry charts of Lady Diana Spencer and Catherine Middleton",
+            "Apatelodes diana",
+            "Antonino Diana",
+            "Asota diana",
+            "Ashley Diana Morris",
+            "Bertram and Diana Firestone",
+            "Blue Skies -LRB-Diana DeGarmo album-RRB-",
+            "Body & Soul-COLON- Diana & Kathy",
+            "Blue -LRB-Diana Ross album-RRB-",
+            "Callibia diana",
+            "Camp Diana-Dalmaqua",
+            "Chain Reaction -LRB-Diana Ross song-RRB-",
+            "Cefalà Diana"
+          ]
+        },
+        {
+          "candidate": "Wales",
+          "titles_found": [
+            "1844 in Wales",
+            "1981 in Wales",
+            "1985 Wales v Scotland football match",
+            "1719 in Wales",
+            "1770 in Wales",
+            "1822 in Wales",
+            "1916 in Wales",
+            "1752 in Wales",
+            "1969 New South Wales Open",
+            "1799 in Wales",
+            "1726 in Wales",
+            "1766 in Wales",
+            "1812 in Wales",
+            "1758 in Wales",
+            "1733 in Wales",
+            "1872 in Wales",
+            "1936 in Wales",
+            "1819 in Wales",
+            "1888 in Wales",
+            "1894 in Wales"
+          ]
+        },
+        {
+          "candidate": "Lady Diana Thatcher",
+          "titles_found": []
+        }
+      ]
+    },
+    {
+      "id": 220205,
+      "claim": "Raabta (song) is a romantic Hindi song from a movie.",
+      "gold_titles": [
+        "Raabta_-LRB-song-RRB-"
+      ],
+      "matched_gold_titles": [
+        "Raabta_-LRB-song-RRB-"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Raabta",
+          "titles_found": [
+            "Raabta -LRB-film-RRB-",
+            "Raabta",
+            "Raabta -LRB-song-RRB-"
+          ]
+        },
+        {
+          "candidate": "Hindi",
+          "titles_found": [
+            "Abdul-Ghaffar Hasan Al-Hindi",
+            "Akira -LRB-2016 Hindi film-RRB-",
+            "Ali ibn Abd-al-Malik al-Hindi",
+            "Alone -LRB-2015 Hindi film-RRB-",
+            "Amin al-Hindi",
+            "Akhlaq-e-Hindi",
+            "Amma -LRB-Hindi TV series-RRB-",
+            "Andaman Creole Hindi",
+            "Anti-Hindi agitation of 1937–40",
+            "Anti-Hindi agitations of Tamil Nadu",
+            "BFJA Awards for Best Supporting Actress -LRB-Hindi-RRB-",
+            "Bakit Hindi Ka Crush ng Crush Mo? -LRB-book-RRB-",
+            "BFJA Awards for Best Actor -LRB-Hindi-RRB-",
+            "Baby -LRB-2015 Hindi film-RRB-",
+            "Babul -LRB-Hindi word-RRB-",
+            "Bakit Hindi Ka Crush ng Crush Mo?",
+            "Ayman Al-Hindi",
+            "Atal Bihari Vajpayee Hindi Vishwavidyalaya",
+            "Bible translations into Hindi and Urdu",
+            "Bengal Film Journalists' Association Award for Best Actress -LRB-Hindi-RRB-"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 141189,
+      "claim": "Tenacious D ended in 1987.",
+      "gold_titles": [
+        "Tenacious_D"
+      ],
+      "matched_gold_titles": [
+        "Tenacious_D"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Tenacious D",
+          "titles_found": [
+            "Jazz -LRB-Tenacious D album-RRB-",
+            "List of songs recorded by Tenacious D",
+            "Tenacious D Live",
+            "Tenacious D-COLON- Time Fixers",
+            "Tenacious D in The Pick of Destiny",
+            "Tenacious D",
+            "Tenacious D -LRB-album-RRB-",
+            "Tenacious D -LRB-disambiguation-RRB-",
+            "Tenacious D discography",
+            "Tenacious D -LRB-TV series-RRB-",
+            "Wonderboy -LRB-Tenacious D song-RRB-"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 125385,
+      "claim": "Cleopatre is one of three corpses.",
+      "gold_titles": [
+        "Cléopâtre"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "Cleopatre",
+          "titles_found": [
+            "Astérix et Cléopâtre",
+            "Cléopâtre captive",
+            "Cléopâtre Darleux",
+            "Cléopâtre -LRB-ballet-RRB-",
+            "Cléopâtre",
+            "French frigate Cléopâtre -LRB-1781-RRB-",
+            "Prix Cléopâtre"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 47357,
+      "claim": "Margaret Thatcher implemented policies.",
+      "gold_titles": [
+        "Margaret_Thatcher"
+      ],
+      "matched_gold_titles": [
+        "Margaret_Thatcher"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Margaret Thatcher",
+          "titles_found": [
+            "Cultural depictions of Margaret Thatcher",
+            "Decapitation of a statue of Margaret Thatcher",
+            "Death and funeral of Margaret Thatcher",
+            "Electoral history of Margaret Thatcher",
+            "I'm in Love with Margaret Thatcher",
+            "List of ministers under Margaret Thatcher",
+            "Margaret Thatcher Professor of Enterprise Studies",
+            "Margaret Thatcher -LRB-disambiguation-RRB-",
+            "Margaret Thatcher",
+            "Premiership of Margaret Thatcher",
+            "Shadow Cabinet of Margaret Thatcher",
+            "Statue of Margaret Thatcher",
+            "Statue of Margaret Thatcher, Palace of Westminster",
+            "The Path to Power -LRB-Margaret Thatcher-RRB-",
+            "There Is No Alternative-COLON- Why Margaret Thatcher Matters"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 158912,
+      "claim": "Unison (Celine Dion album) was originally released by a Russian record label.",
+      "gold_titles": [
+        "Columbia_Records",
+        "Unison_-LRB-Celine_Dion_album-RRB-"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "Unison",
+          "titles_found": [
+            "Augmented unison",
+            "Battle of Unison",
+            "Broderbund Software Inc. v. Unison World, Inc.",
+            "HMS Unison",
+            "IMS Unison University",
+            "RCO Support Services Ltd v Unison",
+            "Super Unison",
+            "Unison, Virginia",
+            "Unison Online Service",
+            "Unison-COLON- Rebels of Rhythm & Dance",
+            "Unison -LRB-disambiguation-RRB-",
+            "Unison Networks",
+            "Unison -LRB-George Mraz and Zoe Rahman album-RRB-",
+            "Unison Industries",
+            "Unison Historic District",
+            "Unison -LRB-Angels and Agony album-RRB-",
+            "Unison -LRB-collaboration software-RRB-",
+            "UniSon",
+            "UNISoN -LRB-Social Network Analysis Tool-RRB-",
+            "Unison"
+          ]
+        },
+        {
+          "candidate": "Celine Dion",
+          "titles_found": [
+            "Celine Dion videography",
+            "Celine Dion singles discography",
+            "Celine Dion",
+            "Celine Dion albums discography",
+            "Celine Dion in Concert",
+            "Celine Dion Live",
+            "Celine Dion -LRB-album-RRB-",
+            "Celine Dion Parfums",
+            "Complete Best -LRB-Celine Dion album-RRB-",
+            "Céline Dion en concert",
+            "Céline Dion chante Noël",
+            "Céline Dion en concert -LRB-tour-RRB-",
+            "Dreamin' of You -LRB-Celine Dion song-RRB-",
+            "Eyes on Me -LRB-Celine Dion song-RRB-",
+            "Faith -LRB-Celine Dion song-RRB-",
+            "Gold Vol. 2 -LRB-Celine Dion album-RRB-",
+            "Gold Vol. 1 -LRB-Celine Dion album-RRB-",
+            "I'm Alive -LRB-Celine Dion song-RRB-",
+            "Hymn -LRB-Celine Dion song-RRB-",
+            "Incognito -LRB-Celine Dion album-RRB-"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 116870,
+      "claim": "A River Runs Through It has been nominated for an Oscar.",
+      "gold_titles": [
+        "A_River_Runs_Through_It_-LRB-film-RRB-"
+      ],
+      "matched_gold_titles": [
+        "A_River_Runs_Through_It_-LRB-film-RRB-"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "A River Runs",
+          "titles_found": [
+            "A River Runs Through It -LRB-film-RRB-",
+            "A River Runs Through Bob",
+            "A River Runs Through It -LRB-novel-RRB-",
+            "A River Runs Through It",
+            "Like a River Runs"
+          ]
+        },
+        {
+          "candidate": "River Runs",
+          "titles_found": [
+            "'Til Your River Runs Dry",
+            "A River Runs Through It -LRB-film-RRB-",
+            "A River Runs Through Bob",
+            "A River Runs Through It -LRB-novel-RRB-",
+            "A River Runs Through It",
+            "Like a River Runs",
+            "River Runs Red",
+            "Where the River Runs Black"
+          ]
+        },
+        {
+          "candidate": "Oscar",
+          "titles_found": [
+            "31 Days of Oscar",
+            "AMSAT-OSCAR 7",
+            "A Tribute to Oscar Peterson – Live at the Town Hall",
+            "Affinity -LRB-Oscar Peterson album-RRB-",
+            "AMSAT-OSCAR 16",
+            "AMSAT-OSCAR 6",
+            "A Conversation with Oscar Wilde",
+            "Action -LRB-Oscar Peterson album-RRB-",
+            "Achille Ernest Oscar Joseph Delesse",
+            "Alfredo Oscar Saint Jean",
+            "Alfred Oscar Coffin",
+            "Alfons Oscar Saligny",
+            "An Evening with Oscar Peterson",
+            "Alfred Oscar Elzner",
+            "An Oscar Peterson Christmas",
+            "Another One -LRB-Oscar Pettiford album-RRB-",
+            "Arsene-OSCAR 24",
+            "André Oscar Wallenberg",
+            "Another Day -LRB-Oscar Peterson album-RRB-",
+            "Autódromo Juan y Oscar Gálvez"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 203156,
+      "claim": "Polynesian languages include Tahitian.",
+      "gold_titles": [
+        "Polynesian_languages"
+      ],
+      "matched_gold_titles": [
+        "Polynesian_languages"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Polynesian languages",
+          "titles_found": [
+            "Central–Eastern Malayo-Polynesian languages",
+            "Malayo-Polynesian languages",
+            "Nuclear Malayo-Polynesian languages",
+            "Nuclear Polynesian languages",
+            "Polynesian languages",
+            "Western Malayo-Polynesian languages"
+          ]
+        },
+        {
+          "candidate": "Tahitian",
+          "titles_found": [
+            "Democratic Rally of the Tahitian People",
+            "Franco-Tahitian War",
+            "List of Tahitian records in swimming",
+            "Maui -LRB-Tahitian mythology-RRB-",
+            "Rata -LRB-Tahitian mythology-RRB-",
+            "Tahitian Football Federation",
+            "Tahitian ukulele",
+            "Tahitian Handball League",
+            "Tahitian language",
+            "Tahitian Dog",
+            "Tahitian pearl",
+            "Tahitian",
+            "Tahitian Terrace",
+            "Tales of Tahitian Waters",
+            "Tahitian Women on the Beach",
+            "Tahitian drumming",
+            "The Tahitian Choir",
+            "Vahieroa -LRB-Tahitian mythology-RRB-",
+            "Two Tahitian Women"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 53998,
+      "claim": "The Visigoths converted from Arianism to Nicene Christianity in 589 under Reccared I.",
+      "gold_titles": [
+        "Visigoths"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "The Visigoths",
+          "titles_found": []
+        },
+        {
+          "candidate": "Arianism",
+          "titles_found": [
+            "Arianism",
+            "Semi-Arianism"
+          ]
+        },
+        {
+          "candidate": "Nicene Christianity",
+          "titles_found": [
+            "Nicene Christianity"
+          ]
+        },
+        {
+          "candidate": "Reccared I.",
+          "titles_found": [
+            "Reccared I"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 20782,
+      "claim": "John S. McCain Jr. graduated from the U.S. Naval Academy.",
+      "gold_titles": [
+        "John_S._McCain_Jr."
+      ],
+      "matched_gold_titles": [
+        "John_S._McCain_Jr."
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "John S. McCain Jr.",
+          "titles_found": [
+            "John S. McCain Jr."
+          ]
+        },
+        {
+          "candidate": "U.S. Naval Academy",
+          "titles_found": [
+            "U.S. Naval Academy Museum"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 187564,
+      "claim": "Dan Brown wrote a 2003 bestselling novel.",
+      "gold_titles": [
+        "Dan_Brown"
+      ],
+      "matched_gold_titles": [
+        "Dan_Brown"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Dan Brown",
+          "titles_found": [
+            "Dan Brown",
+            "Dan Brown -LRB-blogger-RRB-",
+            "Inferno -LRB-Dan Brown novel-RRB-"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 175742,
+      "claim": "The Cry of the Owl is based on a song.",
+      "gold_titles": [
+        "The_Cry_of_the_Owl_-LRB-2009_film-RRB-"
+      ],
+      "matched_gold_titles": [
+        "The_Cry_of_the_Owl_-LRB-2009_film-RRB-"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "The Cry",
+          "titles_found": [
+            "As the Cry Flows",
+            "Gertrude – The Cry",
+            "The Cry of the Halidon",
+            "The Cry of the Owl -LRB-2009 film-RRB-",
+            "The Cry of Love",
+            "The Cry of My People",
+            "The Cry Baby Killer",
+            "The Cry -LRB-book-RRB-",
+            "The Cry of the Owl -LRB-1987 film-RRB-",
+            "The Cry and the Covenant",
+            "The Cry -LRB-2007 film-RRB-",
+            "The Cry of the Weak",
+            "The Cry -LRB-1964 film-RRB-",
+            "The Cry for Myth",
+            "The Cry of the Owl -LRB-disambiguation-RRB-",
+            "The Cry!",
+            "The Cry of the Children",
+            "The Cry of the Wild Goose",
+            "The Cry of the Icemark",
+            "The Cry of the Onlies"
+          ]
+        },
+        {
+          "candidate": "Cry",
+          "titles_found": [
+            "-LRB-My My-RRB- Baby's Gonna Cry",
+            "'Til You Cry",
+            "A Cry in the Night -LRB-song-RRB-",
+            "A Cry in the Night",
+            "A Child's Cry for Help",
+            "A Cry for Help -LRB-1975 film-RRB-",
+            "A Far Cry -LRB-1959 film-RRB-",
+            "A Cry Farewell",
+            "A Cry in the Wild",
+            "A Far Cry from Kensington",
+            "A Cry for Help -LRB-Upstairs, Downstairs-RRB-",
+            "A Cry in the Woods",
+            "A Shoulder to Cry On -LRB-Tommy Page song-RRB-",
+            "Above the Buried Cry",
+            "A Cry from Heaven",
+            "A Far Cry from Home",
+            "A Cry in the Night -LRB-film-RRB-",
+            "A Cry for Help-COLON- The Tracey Thurman Story",
+            "A Swift Pure Cry",
+            "A Far Cry from You"
+          ]
+        },
+        {
+          "candidate": "Owl",
+          "titles_found": [
+            "African grass owl",
+            "African wood owl",
+            "Aachen Lacquer Shield Owl pigeon",
+            "Abyssinian owl",
+            "African Owl pigeon",
+            "A Wise Old Owl",
+            "African scops owl",
+            "Akun eagle-owl",
+            "An Owl in a Thornbush",
+            "Amazonian pygmy owl",
+            "An Occurrence at Owl Creek Bridge",
+            "American barn owl",
+            "An Occurrence at Owl Creek Bridge -LRB-film-RRB-",
+            "Andaman scops owl",
+            "Andaman hawk-owl",
+            "Annobón scops owl",
+            "Andaman masked owl",
+            "Andean pygmy owl",
+            "Anjouan scops owl",
+            "Arabian scops owl"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 131250,
+      "claim": "Johann Wolfgang von Goethe failed to publish Hermann and Dorothea.",
+      "gold_titles": [
+        "Johann_Wolfgang_von_Goethe"
+      ],
+      "matched_gold_titles": [
+        "Johann_Wolfgang_von_Goethe"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Johann Wolfgang von Goethe",
+          "titles_found": [
+            "Johann-Wolfgang-von-Goethe-Gymnasium",
+            "Johann Wolfgang von Goethe",
+            "Johann Wolfgang von Goethe bibliography",
+            "Johann Wolfgang von Goethe -LRB-Fischer-RRB-"
+          ]
+        },
+        {
+          "candidate": "Hermann",
+          "titles_found": [
+            "1st Fallschirm-Panzer Division Hermann Göring",
+            "Adolf Hermann Hagen",
+            "Alexander Hermann, Count of Wartensleben",
+            "Alfred-Hermann Reinhardt",
+            "Alexander Hermann",
+            "Al Hermann",
+            "Alfred Hermann Fried",
+            "Arnold Hermann Ludwig Heeren",
+            "Andrew Hermann",
+            "Anton Heinrich Hermann Fassl",
+            "Anton-Hermann Chroust",
+            "Arthur Hermann",
+            "August Heinrich Hermann von Dönhoff",
+            "August Hermann Ewerbeck",
+            "August Hermann Niemeyer",
+            "August Hermann Francke",
+            "August Hermann Francke -LRB-Tibetologist-RRB-",
+            "August Hermann",
+            "Binger Hermann",
+            "Bob Hermann"
+          ]
+        },
+        {
+          "candidate": "Dorothea",
+          "titles_found": [
+            "339 Dorothea",
+            "Acacia dorothea",
+            "Anna Dorothea, Abbess of Quedlinburg",
+            "Anna Dorothea",
+            "Archduchess Maria Dorothea of Austria",
+            "Archduchess Maria Dorothea",
+            "Archduchess Dorothea of Austria",
+            "Anna Dorothea Therbusch",
+            "Augusta Dorothea, Abbess of Gandersheim",
+            "Augusta Dorothea Eklund",
+            "Augusta Dorothea of Brunswick-Wolfenbüttel",
+            "Bicyclus dorothea",
+            "Church of St. Dorothea, Wrocław",
+            "Countess Palatine Dorothea Catherine of Birkenfeld-Bischweiler",
+            "Countess Palatine Dorothea Sophie of Neuburg",
+            "Countess Katharina Dorothea Finck of Finckenstein",
+            "Convent of Saint Dorothea",
+            "Countess Palatine Dorothea of Simmern",
+            "Dorothea Baird",
+            "Dorothea Brooking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 34924,
+      "claim": "Kenny Chesney's full name is Kenny Clark Chesney.",
+      "gold_titles": [
+        "Kenny_Chesney"
+      ],
+      "matched_gold_titles": [
+        "Kenny_Chesney"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Kenny Chesney's full name",
+          "titles_found": []
+        },
+        {
+          "candidate": "Kenny Chesney",
+          "titles_found": [
+            "All I Need to Know -LRB-Kenny Chesney song-RRB-",
+            "Big Star -LRB-Kenny Chesney song-RRB-",
+            "Come Over -LRB-Kenny Chesney song-RRB-",
+            "Greatest Hits II -LRB-Kenny Chesney album-RRB-",
+            "Greatest Hits -LRB-Kenny Chesney album-RRB-",
+            "Kenny Chesney",
+            "Kenny Chesney discography",
+            "Me and You -LRB-Kenny Chesney album-RRB-",
+            "Me and You -LRB-Kenny Chesney song-RRB-",
+            "Reality -LRB-Kenny Chesney song-RRB-",
+            "Save It for a Rainy Day -LRB-Kenny Chesney song-RRB-",
+            "Super Hits -LRB-Kenny Chesney album-RRB-",
+            "Summertime -LRB-Kenny Chesney song-RRB-",
+            "The Tin Man -LRB-Kenny Chesney song-RRB-",
+            "When the Sun Goes Down -LRB-Kenny Chesney album-RRB-",
+            "Wild Child -LRB-Kenny Chesney and Grace Potter song-RRB-",
+            "When the Sun Goes Down -LRB-Kenny Chesney song-RRB-",
+            "Young -LRB-Kenny Chesney song-RRB-"
+          ]
+        },
+        {
+          "candidate": "Kenny Clark Chesney",
+          "titles_found": []
+        }
+      ]
+    },
+    {
+      "id": 80338,
+      "claim": "David Packouz refused to ever be an arms dealer.",
+      "gold_titles": [
+        "David_Packouz"
+      ],
+      "matched_gold_titles": [
+        "David_Packouz"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "David Packouz",
+          "titles_found": [
+            "David Packouz"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 122692,
+      "claim": "The Residenztheater is where Hedda Gabler's world premiere took place.",
+      "gold_titles": [
+        "Hedda_Gabler"
+      ],
+      "matched_gold_titles": [
+        "Hedda_Gabler"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "The Residenztheater",
+          "titles_found": []
+        },
+        {
+          "candidate": "Hedda Gabler's world premiere",
+          "titles_found": []
+        },
+        {
+          "candidate": "Residenztheater",
+          "titles_found": [
+            "Residenztheater -LRB-Munich-RRB-"
+          ]
+        },
+        {
+          "candidate": "Hedda Gabler",
+          "titles_found": [
+            "Hedda Gabler -LRB-1925 film-RRB-",
+            "Hedda Gabler filmography",
+            "Hedda Gabler -LRB-1920 film-RRB-",
+            "Hedda Gabler -LRB-2015 film-RRB-",
+            "Hedda Gabler -LRB-1961 film-RRB-",
+            "Hedda Gabler"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 31904,
+      "claim": "Sebastian Vettel works for Red Bull as a race car driver.",
+      "gold_titles": [
+        "Sebastian_Vettel"
+      ],
+      "matched_gold_titles": [
+        "Sebastian_Vettel"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Sebastian Vettel",
+          "titles_found": [
+            "Sebastian Vettel"
+          ]
+        },
+        {
+          "candidate": "Red Bull",
+          "titles_found": [
+            "2015 Red Bull Air Race of Abu Dhabi",
+            "2008 Red Bull Air Race World Series",
+            "2016 Red Bull Air Race of Ascot",
+            "2008 Red Bull MotoGP Rookies Cup",
+            "2009 Red Bull Air Race World Championship",
+            "2016 Red Bull Air Race World Championship",
+            "2014–15 FC Red Bull Salzburg season",
+            "2006 Red Bull Air Race World Series",
+            "2016 Red Bull Air Race of Budapest",
+            "2002 Batang Red Bull Thunder season",
+            "2014 Red Bull Frozen Rush",
+            "2013–14 FC Red Bull Salzburg season",
+            "2015 Red Bull Frozen Rush",
+            "2011 Red Bull MotoGP Rookies Cup",
+            "2015 Red Bull Air Race of Spielberg",
+            "2015 Red Bull Air Race of Las Vegas",
+            "2015 Red Bull Air Race World Championship",
+            "2016 Red Bull MotoGP Rookies Cup",
+            "2004–05 Red Bull Barako season",
+            "2005 Red Bull Air Race World Series"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 24595,
+      "claim": "One Dance reached number one in the Netherlands.",
+      "gold_titles": [
+        "One_Dance"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "One Dance",
+          "titles_found": [
+            "List of RPM number-one dance singles of 2000",
+            "List of RPM number-one dance singles of 1990",
+            "List of RPM number-one dance singles of 1978",
+            "List of RPM number-one dance singles of 1998",
+            "List of RPM number-one dance singles of 1993",
+            "List of RPM number-one dance singles of 1996",
+            "List of Billboard number-one dance airplay hits",
+            "List of Billboard number-one dance club songs",
+            "List of RPM number-one dance singles of 1988",
+            "List of RPM number-one dance singles of 1976",
+            "List of RPM number-one dance singles of 1995",
+            "List of RPM number-one dance singles of 1979",
+            "List of RPM number-one dance singles of 1991",
+            "List of RPM number-one dance singles of 1992",
+            "List of RPM number-one dance singles of 1999",
+            "List of RPM number-one dance singles of 1989",
+            "List of RPM number-one dance singles of 1997",
+            "List of RPM number-one dance singles of 1994",
+            "List of number-one dance singles of 1992 -LRB-U.S.-RRB-",
+            "List of number-one dance singles of 1977 -LRB-U.S.-RRB-"
+          ]
+        },
+        {
+          "candidate": "Dance",
+          "titles_found": [
+            "...And a Time to Dance",
+            "-LRB-Dance With The-RRB- Guitar Man",
+            "...And I Know You Wanna Dance",
+            "-LRB-Baby Tell Me-RRB- Can You Dance",
+            "3001 -LRB-Dance or Die album-RRB-",
+            "A God That Can Dance",
+            "Abby's Ultimate Dance Competition",
+            "ABC Barn Dance",
+            "Aboriginal Islander Dance Theatre",
+            "Acceptance Speech -LRB-Dance Gavin Dance album-RRB-",
+            "A Little Song and Dance",
+            "Adowa dance",
+            "Acoustic Dance Party",
+            "Aekalavya Dance Festival",
+            "After the Dance -LRB-song-RRB-",
+            "ABCD-COLON- Any Body Can Dance",
+            "A Collection of Great Dance Songs",
+            "A Typical and Autoctonal Venezuelan Dance Band",
+            "AXIS Dance Company",
+            "A Passage in Time -LRB-Dead Can Dance album-RRB-"
+          ]
+        },
+        {
+          "candidate": "Netherlands",
+          "titles_found": [
+            "1899–1900 Netherlands Football League Championship",
+            "1730 in the Netherlands",
+            "120 Squadron Royal Netherlands Air Force",
+            "1929–30 Netherlands Football League Championship",
+            "1906–07 Netherlands Football League Championship",
+            "13th Light Brigade -LRB-Netherlands-RRB-",
+            "1930–31 Netherlands Football League Championship",
+            "1943–44 Netherlands Football League Championship",
+            "11th Airmobile Brigade -LRB-Netherlands-RRB-",
+            "1984 in the Netherlands",
+            "1933–34 Netherlands Football League Championship",
+            "1920–21 Netherlands Football League Championship",
+            "1955–56 Netherlands Football League Championship",
+            "1941–42 Netherlands Football League Championship",
+            "1940–41 Netherlands Football League Championship",
+            "1918–19 Netherlands Football League Championship",
+            "1982 in the Netherlands",
+            "1931–32 Netherlands Football League Championship",
+            "1908–09 Netherlands Football League Championship",
+            "1936–37 Netherlands Football League Championship"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 104808,
+      "claim": "Heroes has had 7 seasons.",
+      "gold_titles": [
+        "Heroes_-LRB-TV_series-RRB-"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "Heroes",
+          "titles_found": [
+            "\"Heroes\" -LRB-David Bowie song-RRB-",
+            "\"Heroes\" -LRB-David Bowie album-RRB-",
+            "...For the Kids -LRB-Gym Class Heroes album-RRB-",
+            "100 Welsh Heroes",
+            "1961 -LRB-Heroes-RRB-",
+            "3D Dot Game Heroes",
+            "2015 Heroes of the Storm World Championship",
+            "2016 in Glory of Heroes",
+            "2017 in Glory of Heroes",
+            "2015 Quicken Loans Race for Heroes 500",
+            "2002 MBNA All-American Heroes 400",
+            "2014 Quicken Loans Race for Heroes 500",
+            "AFI's 100 Years...100 Heroes & Villains",
+            "800 Heroes Song",
+            "A Time for Heroes",
+            "A Tribute to Blink 182-COLON- Pacific Ridge Records Heroes of Pop-Punk",
+            "Advanced Dungeons & Dragons-COLON- Heroes of the Lance",
+            "A Thousand Heroes",
+            "Age of Heroes",
+            "Age of Heroes -LRB-video game-RRB-"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 119253,
+      "claim": "Robert Palmer (writer) has yet to write anything.",
+      "gold_titles": [
+        "Robert_Palmer_-LRB-writer-RRB-"
+      ],
+      "matched_gold_titles": [
+        "Robert_Palmer_-LRB-writer-RRB-"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Robert Palmer",
+          "titles_found": [
+            "20th Century Masters – The Millennium Collection-COLON- The Best of Robert Palmer",
+            "Best of Both Worlds -LRB-Robert Palmer song-RRB-",
+            "Clues -LRB-Robert Palmer album-RRB-",
+            "Drive -LRB-Robert Palmer album-RRB-",
+            "Don't Explain -LRB-Robert Palmer album-RRB-",
+            "Happiness -LRB-Robert Palmer song-RRB-",
+            "Honey -LRB-Robert Palmer album-RRB-",
+            "Leonard Robert Palmer",
+            "Live at the Apollo -LRB-Robert Palmer album-RRB-",
+            "Pride -LRB-Robert Palmer album-RRB-",
+            "Rhythm & Blues -LRB-Robert Palmer album-RRB-",
+            "Robert Palmer -LRB-skier-RRB-",
+            "Robert Palmer -LRB-writer-RRB-",
+            "Ridin' High -LRB-Robert Palmer album-RRB-",
+            "Robert Palmer discography",
+            "Robert Palmer",
+            "Robert Palmer, 1st Baron Rusholme",
+            "Robert Palmer -LRB-computer businessman-RRB-",
+            "Robert Palmer -LRB-vintner-RRB-",
+            "Robert Palmer Abbott"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 31905,
+      "claim": "Lost lasted from September 22, 2004 to May 23, 2010.",
+      "gold_titles": [
+        "Lost_-LRB-TV_series-RRB-"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "Lost",
+          "titles_found": [
+            "-LRB-I-RRB- Get Lost",
+            "2009-COLON- Lost Memories",
+            "316 -LRB-Lost-RRB-",
+            "A Little Girl Lost",
+            "A Lost Life",
+            "ATLA – A Story of the Lost Island",
+            "A Lost Lady of Old Years",
+            "A Lost Letter -LRB-film-RRB-",
+            "Adrift -LRB-Lost-RRB-",
+            "A Life Once Lost",
+            "A Lost Man",
+            "A Little Boy Lost",
+            "? -LRB-Lost-RRB-",
+            "Adrift-COLON- 76 Days Lost At Sea",
+            "A Family Lost",
+            "A Preface to Paradise Lost",
+            "A Village Lost and Found",
+            "A Lost Paradise",
+            "Against All Odds-COLON- Lost and Found",
+            "A Good Thing Lost"
+          ]
+        },
+        {
+          "candidate": "September",
+          "titles_found": [
+            "13 September 2008 Delhi bombings",
+            "11 September 1922 Revolution",
+            "1990 Miller Genuine Draft 400 -LRB-September-RRB-",
+            "19 September 2010 Baghdad bombings",
+            "10 September -LRB-political group-RRB-",
+            "1988 Miller High Life 400 -LRB-September-RRB-",
+            "14 September 2005 Baghdad bombings",
+            "11'09\"01 September 11",
+            "1965 in spaceflight -LRB-July–September-RRB-",
+            "19 September Network against Coup d'Etat",
+            "1962 in spaceflight -LRB-July–September-RRB-",
+            "14 September 2004 Baghdad bombing",
+            "1964 in spaceflight -LRB-July–September-RRB-",
+            "2015 ITF Men's Circuit -LRB-July–September-RRB-",
+            "2016 September Pakistan mosque bombing",
+            "2011 ITF Men's Circuit -LRB-July–September-RRB-",
+            "2013 ITF Men's Circuit -LRB-July–September-RRB-",
+            "28 September 2008 Baghdad bombings",
+            "20 September Samarra attack",
+            "2010 ITF Men's Circuit -LRB-July–September-RRB-"
+          ]
+        },
+        {
+          "candidate": "May",
+          "titles_found": [
+            "1919 -LRB-Feb-May-RRB- Northern Rugby Football Union Victory season",
+            "-LRB-Life May Be-RRB- A Big Insanity",
+            "1880 Garret Rock May Day riot",
+            "10 May 2012 Damascus bombings",
+            "18 May 1811 Medal",
+            "11 May 2016 Baghdad bombings",
+            "1,000 first-class runs before the end of May",
+            "13 May Incident",
+            "1964 May 1 Parade",
+            "15th of May -LRB-city-RRB-",
+            "12 May Karachi violence",
+            "1971 May Day protests",
+            "1 May 1944 Kaisariani executions",
+            "16 May 1877 crisis",
+            "13 May 1945 German deserter execution",
+            "15 May Organization",
+            "10 May 2010 Iraq attacks",
+            "22nd of May -LRB-film-RRB-",
+            "27 May 2013 Baghdad bombings",
+            "2015 May Day protests"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 204650,
+      "claim": "Rio's sequel is only called Tiny Mike.",
+      "gold_titles": [
+        "Rio_-LRB-2011_film-RRB-"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "Rio's sequel",
+          "titles_found": []
+        },
+        {
+          "candidate": "Rio",
+          "titles_found": [
+            "1958 Rio de Janeiro train crash",
+            "1997 Rio de Janeiro motorcycle Grand Prix",
+            "1996 IndyCar Rio 400",
+            "1960 Rio de Janeiro mid-air collision",
+            "1999 Rio de Janeiro motorcycle Grand Prix",
+            "16 Biggest Hits -LRB-Diamond Rio album-RRB-",
+            "1978 Rio de la Plata Championships",
+            "1888 Río de la Plata earthquake",
+            "1996 Rio de Janeiro motorcycle Grand Prix",
+            "1995 Rio de Janeiro motorcycle Grand Prix",
+            "1989 Rio de Janeiro Open – Doubles",
+            "1989 Rio de Janeiro Open",
+            "1989 Rio de Janeiro Open – Singles",
+            ".rio",
+            "1999 Grand Prix Telemar Rio 200",
+            "1998 Rio 400",
+            "1941 Rio de Janeiro Grand Prix",
+            "2012 Rio Quente Resorts Tennis Classic – Doubles",
+            "2012 collapse of Rio de Janeiro buildings",
+            "2004 Rio de Janeiro motorcycle Grand Prix"
+          ]
+        },
+        {
+          "candidate": "Tiny Mike",
+          "titles_found": []
+        }
+      ]
+    },
+    {
+      "id": 28324,
+      "claim": "Muscarinic acetylcholine receptors are actylcholine receptors.",
+      "gold_titles": [
+        "Muscarinic_acetylcholine_receptor"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "Muscarinic acetylcholine receptors",
+          "titles_found": []
+        }
+      ]
+    },
+    {
+      "id": 177974,
+      "claim": "In some cultures, money is given away instead of candy when Trick-or-Treating.",
+      "gold_titles": [
+        "Trick-or-treating"
+      ],
+      "matched_gold_titles": [
+        "Trick-or-treating"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "money",
+          "titles_found": [
+            "123 Money",
+            "'Tis Money makes a Man-COLON- Or, The Good-Fellows Folly",
+            "-LRB-I Do It-RRB- For the Money",
+            "A Phule and His Money",
+            "A Fool and His Money",
+            "A Taste of Money",
+            "A Treatise on Money",
+            "50 Cent-COLON- The Money and the Power",
+            "A History of Money and Banking in the United States",
+            "About the Money",
+            "A Run for Your Money",
+            "A Fool and His Money -LRB-1920 film-RRB-",
+            "A Fool and His Money -LRB-1989 film-RRB-",
+            "A Fool and His Money -LRB-1925 film-RRB-",
+            "All Money In",
+            "Allowance -LRB-money-RRB-",
+            "All That Money Wants",
+            "All the Money's Gone",
+            "America's Money Class with Suze Orman",
+            "All the Pain Money Can Buy"
+          ]
+        },
+        {
+          "candidate": "Treating",
+          "titles_found": [
+            "Amine gas treating",
+            "Heat treating",
+            "Treating",
+            "Treating Survivors of Satanist Abuse",
+            "Trick-or-treating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 152955,
+      "claim": "I Want to Know What Love Is is a single.",
+      "gold_titles": [
+        "I_Want_to_Know_What_Love_Is"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "I",
+          "titles_found": [
+            "-LRB-I'm Not Your-RRB- Steppin' Stone",
+            "1951 Buenos Aires Grand Prix -LRB-I-RRB-",
+            "-LRB-I Don't Want to Love You But-RRB- You Got Me Anyway",
+            "1986 NCAA Division I-AA football rankings",
+            "1973 NCAA Division I football rankings",
+            "-LRB-I've Just Begun-RRB- Having My Fun",
+            "1985 NCAA Division I Field Hockey Championship",
+            "1982 NCAA Division I Men's Tennis Championships",
+            "1975 NAIA Division I Men's Basketball Tournament",
+            "1994 NCAA Division I Men's Swimming and Diving Championships",
+            "1976 NAIA Division I football season",
+            "1991–92 NCAA Division I men's basketball rankings",
+            "1963–64 Swedish Division I season",
+            "-LRB-Now and Then There's-RRB- A Fool Such as I",
+            "1957 Nemzeti Bajnokság I",
+            "1997 NCAA Division I Men's Basketball Tournament",
+            "1993–94 OB I bajnoksag season",
+            "1991 NCAA Division I Women's Volleyball Tournament",
+            "1956 Országos Bajnokság I -LRB-men's water polo-RRB-",
+            "-LRB-I'm Always Touched by Your-RRB- Presence, Dear"
+          ]
+        },
+        {
+          "candidate": "Love",
+          "titles_found": [
+            "-LRB-I Don't Want to Love You But-RRB- You Got Me Anyway",
+            "-LRB-You're My One and Only-RRB- True Love",
+            "'65 Love Affair",
+            "1984 -LRB-For the Love of Big Brother-RRB-",
+            "...with Love",
+            "100% Love -LRB-2012 film-RRB-",
+            "-LRB-Do You Love Me-RRB- Just Say Yes",
+            "-LRB-Love Is-RRB- The Tender Trap",
+            "$pringfield -LRB-or, How I Learned to Stop Worrying and Love Legalized Gambling-RRB-",
+            "'Round and 'Round -LRB-Merry Go 'Round of Love-RRB-",
+            "-LRB-My Baby Don't Love Me-RRB- No More",
+            "-LRB-Turn Out the Light And-RRB- Love Me Tonight",
+            "100% Pure Love",
+            "...And the Women Who Love Them",
+            "-LRB-Until-RRB- Your Love Broke Through",
+            "...If I Ever Fall in Love",
+            "-LRB-I Love You-RRB- For Sentimental Reasons",
+            "1942-COLON- A Love Story",
+            "-LRB-Love Moves in-RRB- Mysterious Ways",
+            "-LRB-Our Love-RRB- Don't Throw It All Away"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 36308,
+      "claim": "Marco Polo left a chronicle.",
+      "gold_titles": [
+        "Marco_Polo"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "Marco Polo",
+          "titles_found": [
+            "CMA CGM Marco Polo",
+            "Did Marco Polo Go to China?",
+            "Fronte Marco Polo",
+            "Italian cruiser Marco Polo",
+            "In Search of Marco Polo",
+            "In the Footsteps of Marco Polo",
+            "La pietra di Marco Polo",
+            "Lamborghini Marco Polo",
+            "List of Marco Polo episodes",
+            "MS Marco Polo",
+            "Marco Polo Hotels",
+            "Marco Polo -LRB-TV series-RRB-",
+            "Marco Polo -LRB-crater-RRB-",
+            "Marco Polo Cycling–Donckers Koffie",
+            "Marco Polo Ortigas Manila",
+            "Marco Polo -LRB-spacecraft-RRB-",
+            "Marco Polo Del Nero",
+            "Marco Polo -LRB-producer-RRB-",
+            "Marco Polo sheep",
+            "Marco Polo Cycling Club"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 42187,
+      "claim": "The horse has grown in size as it evolved.",
+      "gold_titles": [
+        "Horse"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "The horse",
+          "titles_found": [
+            "And the Horse They Rode In On",
+            "And the Horse You Rode in On",
+            "Boxer the Horse",
+            "Bringing Down the Horse",
+            "Captain Jinks of the Horse Marines",
+            "Cart before the horse",
+            "Circulatory system of the horse",
+            "Dark Side of the Horse",
+            "Domestication of the horse",
+            "Evolution of the horse",
+            "Gentleman of the Horse",
+            "History of the horse in Britain",
+            "History of the horse in South Asia",
+            "James Baxter the Horse",
+            "Johnny the Horse",
+            "Keepin' the Horse Between Me and the Ground",
+            "List of Masters of the Horse",
+            "Law of the Horse",
+            "Limbs of the horse",
+            "List of Masters of the Horse to British royal consorts"
+          ]
+        },
+        {
+          "candidate": "it",
+          "titles_found": [
+            "'Bout It",
+            "-LRB-I Just Want It-RRB- To Be Over",
+            "-LRB-It's Gonna Be a-RRB- Lonely Christmas",
+            "-LRB-I Wish I Knew How It Would Feel to Be-RRB- Free / One",
+            "-LRB-Freak-RRB- And U Know It",
+            "-LRB-This Thing Called-RRB- Wantin' and Havin' It All",
+            "...And It's Deep Too!",
+            "-LRB-It's Always Gonna Be-RRB- Someday",
+            "'Til It Kills",
+            "...That's the Way It Is",
+            "-LRB-Who Says-RRB- You Can't Have It All",
+            "-LRB-Loneliness Made Me Realize-RRB- It's You That I Need",
+            "\"It's Alright\"",
+            "-LRB-Our Love-RRB- Don't Throw It All Away",
+            "'S Make It",
+            "'It's Alive!'",
+            "...It's Only Just Begun...",
+            "-LRB-Chet Baker Sings-RRB- It Could Happen to You",
+            "-LRB-It's All Down to-RRB- Goodnight Vienna",
+            "'Til I Can Make It on My Own"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 52559,
+      "claim": "The genre of Colombiana is action.",
+      "gold_titles": [
+        "Colombiana"
+      ],
+      "matched_gold_titles": [
+        "Colombiana"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "The genre",
+          "titles_found": [
+            "In Defense of the Genre",
+            "Mnet Asian Music Awards in the Genre-Specific Awards Category"
+          ]
+        },
+        {
+          "candidate": "Colombiana",
+          "titles_found": [
+            "2014 Superliga Colombiana",
+            "2013 Superliga Colombiana",
+            "2016 Superliga Colombiana",
+            "2012 Superliga Colombiana",
+            "2017 Superliga Colombiana",
+            "2015 Superliga Colombiana",
+            "Aechmea colombiana",
+            "Aa colombiana",
+            "Acta Biológica Colombiana",
+            "A. colombiana",
+            "Academia Colombiana de la Lengua",
+            "Alvania colombiana",
+            "Amucallia colombiana",
+            "C. colombiana",
+            "Cacostola colombiana",
+            "Clathrodrillia colombiana",
+            "Colombiana de Televisión",
+            "Colobothea colombiana",
+            "Compañía Colombiana Automotriz",
+            "Colombiana"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 187571,
+      "claim": "Dan Brown published a 2003 bestselling novel.",
+      "gold_titles": [
+        "Dan_Brown"
+      ],
+      "matched_gold_titles": [
+        "Dan_Brown"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Dan Brown",
+          "titles_found": [
+            "Dan Brown",
+            "Dan Brown -LRB-blogger-RRB-",
+            "Inferno -LRB-Dan Brown novel-RRB-"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1916,
+      "claim": "Anna Nicole Smith had a modelling career.",
+      "gold_titles": [
+        "Anna_Nicole_Smith"
+      ],
+      "matched_gold_titles": [
+        "Anna_Nicole_Smith"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Anna Nicole Smith",
+          "titles_found": [
+            "Anna Nicole Smith",
+            "The Anna Nicole Smith Story"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 111976,
+      "claim": "Yvonne Strahovski worked on an ABC show.",
+      "gold_titles": [
+        "The_Astronaut_Wives_Club",
+        "Yvonne_Strahovski"
+      ],
+      "matched_gold_titles": [
+        "Yvonne_Strahovski"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Yvonne Strahovski",
+          "titles_found": [
+            "Yvonne Strahovski"
+          ]
+        },
+        {
+          "candidate": "ABC",
+          "titles_found": [
+            "1963 ABC Championship",
+            "1983 ABC Championship",
+            "1974 ABC Championship for Women",
+            "1999 ABC Champions Cup",
+            "1984 ABC Championship for Women",
+            "1968 ABC Championship for Women",
+            "1062 ABC Riverland",
+            "1999 ABC Championship for Women",
+            "1986 ABC Championship for Women",
+            "1967 ABC Championship",
+            "1998 ABC Champions Cup",
+            "1998 ABC Under-18 Championship for Women",
+            "1995 ABC Under-18 Championship",
+            "1981 ABC Championship",
+            "1999 ABC Championship qualification",
+            "1970 ABC Under-18 Championship for Women",
+            ".abc",
+            "1999 ABC Championship",
+            "1989 ABC Under-18 Championship",
+            "107.9 ABC Ballarat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5666,
+      "claim": "One Flew Over the Cuckoo's Nest won an Academy Award.",
+      "gold_titles": [
+        "One_Flew_Over_the_Cuckoo's_Nest_-LRB-film-RRB-"
+      ],
+      "matched_gold_titles": [
+        "One_Flew_Over_the_Cuckoo's_Nest_-LRB-film-RRB-"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "One Flew",
+          "titles_found": [
+            "One Flew Over the Cuckoo's Nest -LRB-novel-RRB-",
+            "One Flew Over the Cuckoo Clock",
+            "One Flew Over the Cuckoo's Nest -LRB-film-RRB-",
+            "One Flew Over the Cuckoo's Nest",
+            "One Flew Over the Cuckoo's Nest -LRB-play-RRB-",
+            "One Flew South"
+          ]
+        },
+        {
+          "candidate": "Flew",
+          "titles_found": [
+            "After the Wreck, I Picked Myself Up, Spread My Wings, and Flew Away",
+            "Antony Flew",
+            "Flew",
+            "One Flew Over the Cuckoo's Nest -LRB-novel-RRB-",
+            "One Flew Over the Cuckoo Clock",
+            "One Flew Over the Cuckoo's Nest -LRB-film-RRB-",
+            "One Flew Over the Cuckoo's Nest",
+            "One Flew Over the Cuckoo's Nest -LRB-play-RRB-",
+            "One Flew South",
+            "Planes That Never Flew",
+            "Robert Newton Flew",
+            "The Avion My Uncle Flew",
+            "Terry Flew",
+            "The Butterfly That Flew Over the Sea",
+            "They Flew Alone",
+            "Three Flew Over the Cuckoo's Nest",
+            "When Magoo Flew"
+          ]
+        },
+        {
+          "candidate": "Nest",
+          "titles_found": [
+            "192nd -LRB-Crow's Nest Pass-RRB- Battalion, CEF",
+            "A Cuckoo in the Nest -LRB-film-RRB-",
+            "African foam-nest tree frog",
+            "A Nest of Occasionals",
+            "Af-nest",
+            "Agalloch / Nest",
+            "A Cruel Bird Came to the Nest and Looked In",
+            "A Cuckoo in the Nest",
+            "A Nest Unfeathered",
+            "All That Glitters Is a Mares Nest",
+            "Angel Nest",
+            "Ant nest beetle",
+            "Bird Nest Roys -LRB-album-RRB-",
+            "Bird Nest Roys",
+            "Bird's-nest fern",
+            "Bird's nest",
+            "Birds Nest Foundation",
+            "Batts Nest, Alabama",
+            "Bird nest",
+            "Birds Nest -LRB-horse-RRB-"
+          ]
+        },
+        {
+          "candidate": "Academy Award",
+          "titles_found": [
+            "Academy Award for Best Makeup and Hairstyling",
+            "Africa Movie Academy Award for Best Actor in a Supporting Role",
+            "Africa Movie Academy Award for Best Soundtrack",
+            "Africa Movie Academy Award for Best Documentary",
+            "Academy Award for Best Cinematography",
+            "Academy Award for Best Assistant Director",
+            "Academy Award for Best Live Action Short Film",
+            "Africa Movie Academy Award for Best Production Design",
+            "Academy Award for Best Adapted Screenplay",
+            "Academy Award for Best Documentary Feature",
+            "Africa Movie Academy Award for Best Actress in a Leading Role",
+            "Academy Award Performance-COLON- And the Envelope, Please",
+            "Academy Award for Best Sound Editing",
+            "Academy Award for Best Foreign Language Film",
+            "Academy Award for Best Original Score",
+            "Academy Award for Best Original Musical",
+            "Africa Movie Academy Award for Best Cinematography",
+            "Africa Movie Academy Award for Best Film in an African Language",
+            "Academy Award for Best Original Song",
+            "Africa Movie Academy Award for Best Director"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 140067,
+      "claim": "South Island lacks 23 percent of New Zealand's million inhabitants.",
+      "gold_titles": [
+        "South_Island"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "South Island",
+          "titles_found": [
+            "History of the South Island Line and West Island Line",
+            "Lists of cities and towns in the South Island by population",
+            "List of military units based in or affiliated with the South Island",
+            "List of South Island companies",
+            "List of cities and towns in the South Island",
+            "NZ South Island Party",
+            "Scenes from the South Island",
+            "South Island piopio",
+            "South Island saddleback",
+            "South Island Line -LRB-West-RRB-",
+            "South Island Organ Company",
+            "South Island Landless Natives Act 1906",
+            "South Island Main Trunk Railway",
+            "South Island Line",
+            "South Island kōkako",
+            "South Island robin",
+            "South Island cricket team",
+            "South Island -LRB-disambiguation-RRB-",
+            "South Island takahē",
+            "South Island giant moa"
+          ]
+        },
+        {
+          "candidate": "New Zealand",
+          "titles_found": [
+            "1983 New Zealand NBL season",
+            "1980 New Zealand National Soccer League",
+            "1972 New Zealand Grand Prix",
+            "1955 New Zealand Grand Prix",
+            "1912 in New Zealand",
+            "1976 New Zealand National Soccer League",
+            "1957 New Zealand Grand Prix",
+            "1975 New Zealand Grand Prix",
+            "1958 New Zealand Grand Prix",
+            "1970 New Zealand National Soccer League",
+            "1915 New Zealand rugby league season",
+            "1983 New Zealand rugby league season",
+            "1975 in New Zealand television",
+            "1882–83 New Zealand cricket season",
+            "1973 New Zealand rugby league season",
+            "1993 New Zealand rugby union tour of Britain",
+            "1977 New Zealand rugby union tour of Italy and France",
+            "1803 in New Zealand",
+            "1983 New Zealand National Soccer League",
+            "1921 New Zealand rugby league season"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 80075,
+      "claim": "The Columbia River undergoes drainage.",
+      "gold_titles": [
+        "Columbia_River",
+        "Drainage_basin"
+      ],
+      "matched_gold_titles": [
+        "Columbia_River"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "The Columbia River",
+          "titles_found": [
+            "Big Bend of the Columbia River",
+            "List of cities on the Columbia River",
+            "List of rapids of the Columbia River",
+            "List of steamboats on the Columbia River",
+            "List of tributaries of the Columbia River",
+            "List of crossings of the Columbia River",
+            "List of dams in the Columbia River watershed",
+            "Roll on Columbia-COLON- Woody Guthrie and the Columbia River Songs",
+            "Steamboats of the Columbia River, Wenatchee Reach",
+            "Steamboats of the Columbia River",
+            "The Columbia River Collection"
+          ]
+        },
+        {
+          "candidate": "Columbia River",
+          "titles_found": [
+            "Big Bend of the Columbia River",
+            "Beaver River -LRB-Columbia River-RRB-",
+            "China Creek -LRB-Columbia River-RRB-",
+            "Cascade and Columbia River Railroad",
+            "Columbia River -LRB-electoral district-RRB-",
+            "Columbia River Subdivision",
+            "Columbia River Highway",
+            "Columbia River Washington Temple",
+            "Columbia River Gorge",
+            "Columbia River Estuary",
+            "Columbia River Crossing",
+            "Columbia River Bridge -LRB-Bridgeport, Washington-RRB-",
+            "Columbia River and Oregon Central Railroad",
+            "Columbia River Bridge -LRB-Wenatchee, Washington-RRB-",
+            "Columbia River Basalt Group",
+            "Columbia River Exhibition of History, Science, and Technology",
+            "Columbia River",
+            "Columbia River redband trout",
+            "Columbia River Shipbuilding Company",
+            "Columbia River Treaty"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 73269,
+      "claim": "The SpongeBob SquarePants Movie stars a dog.",
+      "gold_titles": [
+        "The_SpongeBob_SquarePants_Movie"
+      ],
+      "matched_gold_titles": [
+        "The_SpongeBob_SquarePants_Movie"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "The SpongeBob SquarePants Movie",
+          "titles_found": [
+            "The SpongeBob SquarePants Movie -LRB-video game-RRB-",
+            "The SpongeBob SquarePants Movie",
+            "The SpongeBob SquarePants Movie – Music from the Movie and More..."
+          ]
+        },
+        {
+          "candidate": "SpongeBob SquarePants Movie",
+          "titles_found": [
+            "The SpongeBob SquarePants Movie -LRB-video game-RRB-",
+            "The SpongeBob SquarePants Movie",
+            "The SpongeBob SquarePants Movie – Music from the Movie and More..."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 110221,
+      "claim": "Knowledge and research in multiple fields is incorporated with Speech recognition.",
+      "gold_titles": [
+        "Speech_recognition"
+      ],
+      "matched_gold_titles": [],
+      "title_hit_at20": false,
+      "candidate_searches": [
+        {
+          "candidate": "Knowledge",
+          "titles_found": [
+            "Advent Online Knowledge, Inc.",
+            "Activist knowledge",
+            "Access to Knowledge movement",
+            "A Treatise Concerning the Principles of Human Knowledge",
+            "A History of Knowledge",
+            "A Guide to the Scientific Knowledge of Things Familiar",
+            "A Guide to the Business Analysis Body of Knowledge",
+            "ACE Electoral Knowledge Network",
+            "ACE STAR Model of Knowledge Transformation",
+            "An Outline of Modern Knowledge",
+            "Air Force Knowledge Now",
+            "American Magazine of Useful and Entertaining Knowledge",
+            "Aladdin Knowledge Systems",
+            "Army Knowledge Online",
+            "Answers Solutions Knowledge",
+            "Arab Knowledge and Management Society",
+            "Appropriation of knowledge",
+            "BBC Knowledge -LRB-international-RRB-",
+            "Aryabhatta Knowledge University",
+            "BBC Knowledge -LRB-magazine-RRB-"
+          ]
+        },
+        {
+          "candidate": "Speech",
+          "titles_found": [
+            "1936 Madison Square Garden speech",
+            "2006 Chávez speech at the United Nations",
+            "Acceptance Speech -LRB-Dance Gavin Dance album-RRB-",
+            "Acceptance Speech -LRB-Hip Hop Pantsula album-RRB-",
+            "A More Perfect Union -LRB-speech-RRB-",
+            "7th March Speech of Bangabandhu",
+            "Abraham Lincoln's Peoria speech",
+            "Acceptance Speech",
+            "All India Institute of Speech and Hearing",
+            "Alaryngeal speech",
+            "American University speech",
+            "Alberta Debate And Speech Association",
+            "American Speech",
+            "American Speech–Language–Hearing Association",
+            "Apraxia of speech",
+            "Arabic Speech Corpus",
+            "Apostrophe -LRB-figure of speech-RRB-",
+            "Android Apps to convert Text To Speech",
+            "Backward speech",
+            "Barack Obama speech to joint session of Congress, September 2009"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 28013,
+      "claim": "Noel Fisher acted in Shameless.",
+      "gold_titles": [
+        "Noel_Fisher"
+      ],
+      "matched_gold_titles": [
+        "Noel_Fisher"
+      ],
+      "title_hit_at20": true,
+      "candidate_searches": [
+        {
+          "candidate": "Noel Fisher",
+          "titles_found": [
+            "Noel Fisher -LRB-footballer-RRB-",
+            "Noel Fisher -LRB-disambiguation-RRB-",
+            "Noel Fisher"
+          ]
+        },
+        {
+          "candidate": "Shameless",
+          "titles_found": [
+            "Doctor Shameless",
+            "Frank Gallagher -LRB-Shameless-RRB-",
+            "I'm Not Your Steppin' Stone-COLON- Shameless",
+            "Lifestyles of the Rich & Shameless",
+            "List of Shameless -LRB-U.S. TV series-RRB- episodes",
+            "List of Shameless -LRB-UK TV series-RRB- episodes",
+            "List of Shameless episodes",
+            "List of Shameless characters",
+            "List of Shameless -LRB-U.S. TV series-RRB- characters",
+            "Mickey Maguire -LRB-Shameless-RRB-",
+            "Naked & Shameless",
+            "Salilyn 'N Erin's Shameless",
+            "Shameless -LRB-season 6-RRB-",
+            "Shameless -LRB-song-RRB-",
+            "Shameless -LRB-season 8-RRB-",
+            "Shameless -LRB-season 5-RRB-",
+            "Shameless -LRB-2012 film-RRB-",
+            "Shameless -LRB-band-RRB-",
+            "Shameless -LRB-2008 film-RRB-",
+            "Shameless-COLON- The Art of Disability"
+          ]
+        }
+      ]
+    }
+  ]
+}

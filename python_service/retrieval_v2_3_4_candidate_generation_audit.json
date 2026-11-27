@@ -1,0 +1,1206 @@
+{
+  "claims_checked": 13,
+  "gold_page_recovered_in_expansion": 1,
+  "results": [
+    {
+      "id": 5666,
+      "claim": "One Flew Over the Cuckoo's Nest won an Academy Award.",
+      "candidate_phrases": [
+        {
+          "text": "One Flew",
+          "source": "subject_noun_chunk"
+        },
+        {
+          "text": "Flew",
+          "source": "proper_noun_sequence"
+        },
+        {
+          "text": "Nest",
+          "source": "proper_noun_sequence"
+        },
+        {
+          "text": "Academy Award",
+          "source": "proper_noun_sequence"
+        }
+      ],
+      "gold_pages": [
+        {
+          "title": "One Flew Over the Cuckoo's Nest (film)",
+          "page_id": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-film-RRB-"
+        }
+      ],
+      "gold_page_in_v22_top20": true,
+      "v22_expansion_candidates": [
+        {
+          "candidate": "One Flew",
+          "page_title": "One Flew Over the Cuckoo's Nest -LRB-novel-RRB-",
+          "page_id": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-novel-RRB-",
+          "sentence_id": "3",
+          "is_gold_page": false,
+          "evidence": "Bo Goldman adapted the novel into a 1975 film directed by Miloš Forman , which won five Academy Awards ."
+        },
+        {
+          "candidate": "One Flew",
+          "page_title": "One Flew Over the Cuckoo's Nest -LRB-film-RRB-",
+          "page_id": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-film-RRB-",
+          "sentence_id": "6",
+          "is_gold_page": true,
+          "evidence": "It also won numerous Golden Globe and BAFTA Awards ."
+        },
+        {
+          "candidate": "One Flew",
+          "page_title": "One Flew Over the Cuckoo's Nest -LRB-play-RRB-",
+          "page_id": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-play-RRB-",
+          "sentence_id": "23",
+          "is_gold_page": false,
+          "evidence": "In 2001 , the Steppenwolf Theatre Company produced a Broadway revival , winning the Tony Award for Best Play Revival ."
+        },
+        {
+          "candidate": "One Flew",
+          "page_title": "One Flew Over the Cuckoo's Nest -LRB-play-RRB-",
+          "page_id": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-play-RRB-",
+          "sentence_id": "6",
+          "is_gold_page": false,
+          "evidence": "DeVito reprised his stage role in the film ."
+        },
+        {
+          "candidate": "One Flew",
+          "page_title": "One Flew Over the Cuckoo's Nest",
+          "page_id": "One_Flew_Over_the_Cuckoo's_Nest",
+          "sentence_id": "7",
+          "is_gold_page": false,
+          "evidence": "One Flew Over the Cuckoo 's Nest -LRB- film -RRB- , a 1975 film adaptation of the novel"
+        },
+        {
+          "candidate": "One Flew",
+          "page_title": "One Flew Over the Cuckoo's Nest -LRB-novel-RRB-",
+          "page_id": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-novel-RRB-",
+          "sentence_id": "0",
+          "is_gold_page": false,
+          "evidence": "One Flew Over the Cuckoo 's Nest -LRB- 1962 -RRB- is a novel written by Ken Kesey ."
+        },
+        {
+          "candidate": "One Flew",
+          "page_title": "One Flew Over the Cuckoo's Nest -LRB-play-RRB-",
+          "page_id": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-play-RRB-",
+          "sentence_id": "20",
+          "is_gold_page": false,
+          "evidence": "They raised # 100,000 in 24 hours to bring the play to the London theatre ."
+        },
+        {
+          "candidate": "One Flew",
+          "page_title": "One Flew Over the Cuckoo's Nest -LRB-novel-RRB-",
+          "page_id": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-novel-RRB-",
+          "sentence_id": "2",
+          "is_gold_page": false,
+          "evidence": "It was adapted into the Broadway play One Flew Over the Cuckoo 's Nest by Dale Wasserman in 1963 ."
+        },
+        {
+          "candidate": "One Flew",
+          "page_title": "One Flew Over the Cuckoo's Nest -LRB-play-RRB-",
+          "page_id": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-play-RRB-",
+          "sentence_id": "11",
+          "is_gold_page": false,
+          "evidence": "Eventually , he gave the rights to his son Michael , who succeeded in getting the film produced ."
+        },
+        {
+          "candidate": "One Flew",
+          "page_title": "One Flew Over the Cuckoo's Nest -LRB-novel-RRB-",
+          "page_id": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-novel-RRB-",
+          "sentence_id": "6",
+          "is_gold_page": false,
+          "evidence": "Time Magazine included the novel in its `` 100 Best English-language Novels from 1923 to 2005 '' list ."
+        },
+        {
+          "candidate": "One Flew",
+          "page_title": "One Flew Over the Cuckoo's Nest -LRB-play-RRB-",
+          "page_id": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-play-RRB-",
+          "sentence_id": "18",
+          "is_gold_page": false,
+          "evidence": "In April 1988 , the Playhouse Theatre was the site for the first London production of One Flew Over the Cuckoo 's Nest ."
+        },
+        {
+          "candidate": "One Flew",
+          "page_title": "One Flew Over the Cuckoo's Nest -LRB-play-RRB-",
+          "page_id": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-play-RRB-",
+          "sentence_id": "19",
+          "is_gold_page": false,
+          "evidence": "The play was brought to the London stage by Cuckoo Productions , formed by Diane Hilton , Karin Parnaby , and Judy Kershaw ."
+        },
+        {
+          "candidate": "One Flew",
+          "page_title": "One Flew Over the Cuckoo's Nest -LRB-play-RRB-",
+          "page_id": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-play-RRB-",
+          "sentence_id": "0",
+          "is_gold_page": false,
+          "evidence": "One Flew Over the Cuckoo 's Nest -LRB- 1963 -RRB- is a play based on Ken Kesey 's 1962 novel of the same name ."
+        },
+        {
+          "candidate": "One Flew",
+          "page_title": "One Flew Over the Cuckoo's Nest -LRB-play-RRB-",
+          "page_id": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-play-RRB-",
+          "sentence_id": "5",
+          "is_gold_page": false,
+          "evidence": "The film version One Flew Over the Cuckoo 's Nest was released in 1975 was based on the novel , but not on the play ."
+        },
+        {
+          "candidate": "One Flew",
+          "page_title": "One Flew Over the Cuckoo's Nest -LRB-film-RRB-",
+          "page_id": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-film-RRB-",
+          "sentence_id": "1",
+          "is_gold_page": true,
+          "evidence": "The film stars Jack Nicholson and features a supporting cast of Louise Fletcher , William Redfield , Will Sampson , and Brad Dourif ."
+        }
+      ]
+    },
+    {
+      "id": 30259,
+      "claim": "Life is only applicable to inanimate objects.",
+      "candidate_phrases": [
+        {
+          "text": "Life",
+          "source": "subject_noun_chunk"
+        }
+      ],
+      "gold_pages": [
+        {
+          "title": "Life",
+          "page_id": "Life"
+        }
+      ],
+      "gold_page_in_v22_top20": false,
+      "v22_expansion_candidates": [
+        {
+          "candidate": "Life",
+          "page_title": "Still Life with Profile of Laval",
+          "page_id": "Still_Life_with_Profile_of_Laval",
+          "sentence_id": "1",
+          "is_gold_page": false,
+          "evidence": "It depicts Gauguin 's friend Charles Laval in profile with an assortment of inanimate objects , including a ceramic pot Gauguin made himself ."
+        },
+        {
+          "candidate": "Life",
+          "page_title": "School of Chemical and Life Sciences, Nanyang Polytechnic",
+          "page_id": "School_of_Chemical_and_Life_Sciences,_Nanyang_Polytechnic",
+          "sentence_id": "22",
+          "is_gold_page": false,
+          "evidence": "Such career prospects are only applicable to the Dip ."
+        },
+        {
+          "candidate": "Life",
+          "page_title": "Still Life -LRB-disambiguation-RRB-",
+          "page_id": "Still_Life_-LRB-disambiguation-RRB-",
+          "sentence_id": "0",
+          "is_gold_page": false,
+          "evidence": "A still life is a work of art depicting inanimate subject matter ."
+        },
+        {
+          "candidate": "Life",
+          "page_title": "Living Still Life",
+          "page_id": "Living_Still_Life",
+          "sentence_id": "24",
+          "is_gold_page": false,
+          "evidence": "Not only does Dali portray his objects flying around the scene , he shows them twisted in usual ways ."
+        },
+        {
+          "candidate": "Life",
+          "page_title": "The Short Happy Life of the Brown Oxford",
+          "page_id": "The_Short_Happy_Life_of_the_Brown_Oxford",
+          "sentence_id": "3",
+          "is_gold_page": false,
+          "evidence": "The story is told from a first person perspective of a young man and his friend , a scientist named Doc Labyrinth , who develops a new device called The Animator , which gives life to otherwise inanimate objects ."
+        },
+        {
+          "candidate": "Life",
+          "page_title": "The Elementary Forms of the Religious Life",
+          "page_id": "The_Elementary_Forms_of_the_Religious_Life",
+          "sentence_id": "6",
+          "is_gold_page": false,
+          "evidence": "According to Durkheim , early humans associated such feelings not only with one another , but as well with objects in their environment ."
+        },
+        {
+          "candidate": "Life",
+          "page_title": "Still life",
+          "page_id": "Still_life",
+          "sentence_id": "0",
+          "is_gold_page": false,
+          "evidence": "A still life -LRB- plural : still lifes -RRB- is a work of art depicting mostly inanimate subject matter , typically commonplace objects which may be either natural -LRB- food , flowers , dead animals , plants , rocks , or shells -RRB- or man-made -LRB- drinking glasses , books , vases , jewelry , coins , pipes , and so on -RRB- ."
+        },
+        {
+          "candidate": "Life",
+          "page_title": "Only Life",
+          "page_id": "Only_Life",
+          "sentence_id": "0",
+          "is_gold_page": false,
+          "evidence": "Only Life is the third album released by the Feelies ."
+        },
+        {
+          "candidate": "Life",
+          "page_title": "After All It's Only Life",
+          "page_id": "After_All_It's_Only_Life",
+          "sentence_id": "1",
+          "is_gold_page": false,
+          "evidence": "The film stars Gerardo Romano ."
+        },
+        {
+          "candidate": "Life",
+          "page_title": "Living Still Life",
+          "page_id": "Living_Still_Life",
+          "sentence_id": "38",
+          "is_gold_page": false,
+          "evidence": "The disarray of the objects alludes to his interest in nuclear mysticism ."
+        },
+        {
+          "candidate": "Life",
+          "page_title": "Only One Love in My Life",
+          "page_id": "Only_One_Love_in_My_Life",
+          "sentence_id": "7",
+          "is_gold_page": false,
+          "evidence": "It was ultimately certified as Gold ."
+        },
+        {
+          "candidate": "Life",
+          "page_title": "Life zone",
+          "page_id": "Life_zone",
+          "sentence_id": "5",
+          "is_gold_page": false,
+          "evidence": "He tried to develop a system that is applicable across the North American continent , but that system is rarely referred to ."
+        },
+        {
+          "candidate": "Life",
+          "page_title": "List of 2012 This American Life episodes",
+          "page_id": "List_of_2012_This_American_Life_episodes",
+          "sentence_id": "113",
+          "is_gold_page": false,
+          "evidence": "Act 2 : Objects May Be Closer Than They Appear"
+        },
+        {
+          "candidate": "Life",
+          "page_title": "Right to Life Australia",
+          "page_id": "Right_to_Life_Australia",
+          "sentence_id": "36",
+          "is_gold_page": false,
+          "evidence": "To co-operate with other organisations in pursuance of the above objects ."
+        },
+        {
+          "candidate": "Life",
+          "page_title": "Living Still Life",
+          "page_id": "Living_Still_Life",
+          "sentence_id": "37",
+          "is_gold_page": false,
+          "evidence": "Even though most of the objects Dali portrays are ordinary things , he puts a spin , literally and figuratively , on the motion and placement of the objects ."
+        }
+      ]
+    },
+    {
+      "id": 42187,
+      "claim": "The horse has grown in size as it evolved.",
+      "candidate_phrases": [
+        {
+          "text": "The horse",
+          "source": "subject_noun_chunk"
+        },
+        {
+          "text": "it",
+          "source": "subject_noun_chunk"
+        }
+      ],
+      "gold_pages": [
+        {
+          "title": "Horse",
+          "page_id": "Horse"
+        }
+      ],
+      "gold_page_in_v22_top20": false,
+      "v22_expansion_candidates": [
+        {
+          "candidate": "The horse",
+          "page_title": "The Chronicle of the Horse",
+          "page_id": "The_Chronicle_of_the_Horse",
+          "sentence_id": "6",
+          "is_gold_page": false,
+          "evidence": "In 1953 , it changed from tabloid to magazine size ."
+        },
+        {
+          "candidate": "The horse",
+          "page_title": "Limbs of the horse",
+          "page_id": "Limbs_of_the_horse",
+          "sentence_id": "9",
+          "is_gold_page": false,
+          "evidence": "Large differences in bone structure and size can be found in horses used for different activities , but correct conformation remains relatively similar across the spectrum ."
+        },
+        {
+          "candidate": "The horse",
+          "page_title": "Limbs of the horse",
+          "page_id": "Limbs_of_the_horse",
+          "sentence_id": "5",
+          "is_gold_page": false,
+          "evidence": "As the horse developed as a cursorial animal , with a primary defense mechanism of running over hard ground , its legs evolved to the long , sturdy , light-weight , one-toed form seen today ."
+        }
+      ]
+    },
+    {
+      "id": 72194,
+      "claim": "Mellila is a city.",
+      "candidate_phrases": [
+        {
+          "text": "Mellila",
+          "source": "subject_noun_chunk"
+        }
+      ],
+      "gold_pages": [
+        {
+          "title": "Melilla",
+          "page_id": "Melilla"
+        }
+      ],
+      "gold_page_in_v22_top20": false,
+      "v22_expansion_candidates": []
+    },
+    {
+      "id": 73269,
+      "claim": "The SpongeBob SquarePants Movie stars a dog.",
+      "candidate_phrases": [
+        {
+          "text": "The SpongeBob SquarePants Movie",
+          "source": "subject_noun_chunk"
+        },
+        {
+          "text": "SpongeBob SquarePants Movie",
+          "source": "proper_noun_sequence"
+        }
+      ],
+      "gold_pages": [
+        {
+          "title": "The SpongeBob SquarePants Movie",
+          "page_id": "The_SpongeBob_SquarePants_Movie"
+        }
+      ],
+      "gold_page_in_v22_top20": false,
+      "v22_expansion_candidates": []
+    },
+    {
+      "id": 79208,
+      "claim": "Arizona is not a part of the United States.",
+      "candidate_phrases": [
+        {
+          "text": "Arizona",
+          "source": "subject_noun_chunk"
+        },
+        {
+          "text": "United States",
+          "source": "proper_noun_sequence"
+        }
+      ],
+      "gold_pages": [
+        {
+          "title": "Arizona",
+          "page_id": "Arizona"
+        },
+        {
+          "title": "Western United States",
+          "page_id": "Western_United_States"
+        },
+        {
+          "title": "List of U.S. states and territories by area",
+          "page_id": "List_of_U.S._states_and_territories_by_area"
+        },
+        {
+          "title": "Phoenix, Arizona",
+          "page_id": "Phoenix,_Arizona"
+        },
+        {
+          "title": "Four Corners",
+          "page_id": "Four_Corners"
+        },
+        {
+          "title": "Contiguous United States",
+          "page_id": "Contiguous_United_States"
+        },
+        {
+          "title": "Southern Arizona",
+          "page_id": "Southern_Arizona"
+        },
+        {
+          "title": "Northern Arizona",
+          "page_id": "Northern_Arizona"
+        },
+        {
+          "title": "Alpine, Arizona",
+          "page_id": "Alpine,_Arizona"
+        },
+        {
+          "title": "Grand Canyon",
+          "page_id": "Grand_Canyon"
+        },
+        {
+          "title": "U.S. state",
+          "page_id": "U.S._state"
+        }
+      ],
+      "gold_page_in_v22_top20": false,
+      "v22_expansion_candidates": [
+        {
+          "candidate": "Arizona",
+          "page_title": "United States presidential election in Arizona, 1996",
+          "page_id": "United_States_presidential_election_in_Arizona,_1996",
+          "sentence_id": "11",
+          "is_gold_page": false,
+          "evidence": "Exit polls suggest he did not change the outcome ."
+        },
+        {
+          "candidate": "Arizona",
+          "page_title": "United States Post Office -LRB-Phoenix, Arizona-RRB-",
+          "page_id": "United_States_Post_Office_-LRB-Phoenix,_Arizona-RRB-",
+          "sentence_id": "1",
+          "is_gold_page": false,
+          "evidence": "It currently is part of Arizona State University at the Downtown Phoenix campus ."
+        },
+        {
+          "candidate": "Arizona",
+          "page_title": "United States presidential election in Arizona, 1984",
+          "page_id": "United_States_presidential_election_in_Arizona,_1984",
+          "sentence_id": "1",
+          "is_gold_page": false,
+          "evidence": "All fifty states and the District of Columbia , were part of the 1984 United States presidential election ."
+        },
+        {
+          "candidate": "Arizona",
+          "page_title": "United States presidential election in Arizona, 1980",
+          "page_id": "United_States_presidential_election_in_Arizona,_1980",
+          "sentence_id": "1",
+          "is_gold_page": false,
+          "evidence": "All fifty states and The District of Columbia were part of the 1980 United States presidential election ."
+        },
+        {
+          "candidate": "Arizona",
+          "page_title": "United States presidential election in Arizona, 1964",
+          "page_id": "United_States_presidential_election_in_Arizona,_1964",
+          "sentence_id": "13",
+          "is_gold_page": false,
+          "evidence": "Indeed , the previous presidential election was the first where the state did not back the winning candidate ."
+        },
+        {
+          "candidate": "Arizona",
+          "page_title": "United States presidential election in Arizona, 1920",
+          "page_id": "United_States_presidential_election_in_Arizona,_1920",
+          "sentence_id": "0",
+          "is_gold_page": false,
+          "evidence": "The 1920 United States presidential election in Arizona took place on November 2 , 1920 as part of the 1920 General Election in which all 48 states participated ."
+        },
+        {
+          "candidate": "Arizona",
+          "page_title": "List of United States Representatives from Arizona",
+          "page_id": "List_of_United_States_Representatives_from_Arizona",
+          "sentence_id": "4",
+          "is_gold_page": false,
+          "evidence": "Statehood was granted in 1912 ."
+        },
+        {
+          "candidate": "Arizona",
+          "page_title": "United States Senate election in Arizona, 1940",
+          "page_id": "United_States_Senate_election_in_Arizona,_1940",
+          "sentence_id": "4",
+          "is_gold_page": false,
+          "evidence": "The twenty-eight-year Democratic incumbent , Henry F. Ashurst , appeared to be unbeatable and did not launch an aggressive campaign to retain his seat ."
+        },
+        {
+          "candidate": "Arizona",
+          "page_title": "United States Senate election in Arizona, 1932",
+          "page_id": "United_States_Senate_election_in_Arizona,_1932",
+          "sentence_id": "5",
+          "is_gold_page": false,
+          "evidence": "Candidates from the Socialist and Communist Parties also ran in the election , but did not garner much support , barely registering at 1 % or less ."
+        },
+        {
+          "candidate": "Arizona",
+          "page_title": "United States presidential election in Arizona, 2000",
+          "page_id": "United_States_presidential_election_in_Arizona,_2000",
+          "sentence_id": "0",
+          "is_gold_page": false,
+          "evidence": "The 2000 United States presidential election in Arizona took place on November 7 , 2000 throughout all 50 states and D.C. , which was part of the 2000 United States presidential election ."
+        },
+        {
+          "candidate": "Arizona",
+          "page_title": "United States presidential election in Arizona, 1976",
+          "page_id": "United_States_presidential_election_in_Arizona,_1976",
+          "sentence_id": "0",
+          "is_gold_page": false,
+          "evidence": "The 1976 United States presidential election in Arizona was part of the 1976 United States presidential election , which took place on November 2 , 1976 throughout all fifty states and D.C. ."
+        },
+        {
+          "candidate": "Arizona",
+          "page_title": "United States presidential election in Arizona, 2004",
+          "page_id": "United_States_presidential_election_in_Arizona,_2004",
+          "sentence_id": "0",
+          "is_gold_page": false,
+          "evidence": "The 2004 United States presidential election in Arizona took place on November 2 , 2004 throughout all 50 states and D.C. , which was part of the 2004 United States presidential election ."
+        },
+        {
+          "candidate": "Arizona",
+          "page_title": "United States presidential election in Arizona, 2008",
+          "page_id": "United_States_presidential_election_in_Arizona,_2008",
+          "sentence_id": "0",
+          "is_gold_page": false,
+          "evidence": "The 2008 United States presidential election in Arizona took place on November 4 , 2008 throughout all 50 states and D.C. , which was part of the 2008 United States presidential election ."
+        },
+        {
+          "candidate": "Arizona",
+          "page_title": "United States presidential elections in Arizona",
+          "page_id": "United_States_presidential_elections_in_Arizona",
+          "sentence_id": "4",
+          "is_gold_page": false,
+          "evidence": "Winners of the state are in bold ."
+        },
+        {
+          "candidate": "Arizona",
+          "page_title": "United States presidential election in Arizona, 2016",
+          "page_id": "United_States_presidential_election_in_Arizona,_2016",
+          "sentence_id": "5",
+          "is_gold_page": false,
+          "evidence": "-LRB- The Libertarian Party uses a privately funded caucus to select its presidential delegates and does not allow independents to vote in its primary . -RRB-"
+        }
+      ]
+    },
+    {
+      "id": 96740,
+      "claim": "Cleopatre is rarely one of three operas.",
+      "candidate_phrases": [
+        {
+          "text": "Cleopatre",
+          "source": "subject_noun_chunk"
+        }
+      ],
+      "gold_pages": [
+        {
+          "title": "Cléopâtre",
+          "page_id": "Cléopâtre"
+        }
+      ],
+      "gold_page_in_v22_top20": false,
+      "v22_expansion_candidates": [
+        {
+          "candidate": "Cleopatre",
+          "page_title": "Cléopâtre -LRB-ballet-RRB-",
+          "page_id": "Cléopâtre_-LRB-ballet-RRB-",
+          "sentence_id": "0",
+          "is_gold_page": false,
+          "evidence": "Cléopâtre is a ballet in one act with choreogaphy by Mikhail Fokine and music by Arensky ."
+        }
+      ]
+    },
+    {
+      "id": 111976,
+      "claim": "Yvonne Strahovski worked on an ABC show.",
+      "candidate_phrases": [
+        {
+          "text": "Yvonne Strahovski",
+          "source": "subject_noun_chunk"
+        },
+        {
+          "text": "ABC",
+          "source": "proper_noun_sequence"
+        }
+      ],
+      "gold_pages": [
+        {
+          "title": "Yvonne Strahovski",
+          "page_id": "Yvonne_Strahovski"
+        },
+        {
+          "title": "The Astronaut Wives Club",
+          "page_id": "The_Astronaut_Wives_Club"
+        }
+      ],
+      "gold_page_in_v22_top20": false,
+      "v22_expansion_candidates": [
+        {
+          "candidate": "ABC",
+          "page_title": "Think Fast -LRB-ABC game show-RRB-",
+          "page_id": "Think_Fast_-LRB-ABC_game_show-RRB-",
+          "sentence_id": "8",
+          "is_gold_page": false,
+          "evidence": "The moderator was Mason Gross for the first episodes , then Gypsy Rose Lee afterward ."
+        },
+        {
+          "candidate": "ABC",
+          "page_title": "Think Fast -LRB-ABC game show-RRB-",
+          "page_id": "Think_Fast_-LRB-ABC_game_show-RRB-",
+          "sentence_id": "0",
+          "is_gold_page": false,
+          "evidence": "Think Fast was an American quiz show that ran on ABC from March 26 , 1949 to October 8 , 1950 ."
+        },
+        {
+          "candidate": "ABC",
+          "page_title": "Think Fast -LRB-ABC game show-RRB-",
+          "page_id": "Think_Fast_-LRB-ABC_game_show-RRB-",
+          "sentence_id": "7",
+          "is_gold_page": false,
+          "evidence": "The regular panelists were Leon Janney , David Broekman , who was also the show 's musical director , and Eloise McElhone ."
+        },
+        {
+          "candidate": "ABC",
+          "page_title": "ABC Radio -LRB-Bangladesh-RRB-",
+          "page_id": "ABC_Radio_-LRB-Bangladesh-RRB-",
+          "sentence_id": "25",
+          "is_gold_page": false,
+          "evidence": "Talks show with celebrities ,"
+        },
+        {
+          "candidate": "ABC",
+          "page_title": "ABC Show",
+          "page_id": "ABC_Show",
+          "sentence_id": "0",
+          "is_gold_page": false,
+          "evidence": "ABC Show -LRB- Advertising Best Collection -RRB- is an advertising festival which demonstrates the collection of most awarded commercials and prints of the leading international advertising awards ."
+        },
+        {
+          "candidate": "ABC",
+          "page_title": "ABC Television Players",
+          "page_id": "ABC_Television_Players",
+          "sentence_id": "8",
+          "is_gold_page": false,
+          "evidence": "The show was broadcast live from Chicago ."
+        },
+        {
+          "candidate": "ABC",
+          "page_title": "ABC Funfit",
+          "page_id": "ABC_Funfit",
+          "sentence_id": "3",
+          "is_gold_page": false,
+          "evidence": "The show was choreographed by Lynne Taylor-Corbett ."
+        },
+        {
+          "candidate": "ABC",
+          "page_title": "Think Fast -LRB-ABC game show-RRB-",
+          "page_id": "Think_Fast_-LRB-ABC_game_show-RRB-",
+          "sentence_id": "12",
+          "is_gold_page": false,
+          "evidence": "The series originally aired on Saturdays until April , followed by Fridays until September , then Sundays for the rest of its run ."
+        },
+        {
+          "candidate": "ABC",
+          "page_title": "ABC Western Plains",
+          "page_id": "ABC_Western_Plains",
+          "sentence_id": "13",
+          "is_gold_page": false,
+          "evidence": "This saw the establishment of a local morning show ."
+        },
+        {
+          "candidate": "ABC",
+          "page_title": "Think Fast -LRB-ABC game show-RRB-",
+          "page_id": "Think_Fast_-LRB-ABC_game_show-RRB-",
+          "sentence_id": "4",
+          "is_gold_page": false,
+          "evidence": "They sat at a large table , each getting a chance to sit at the `` King 's '' throne by out talking the others on subjects decided by the host ."
+        },
+        {
+          "candidate": "ABC",
+          "page_title": "The ABC Comedy Hour",
+          "page_id": "The_ABC_Comedy_Hour",
+          "sentence_id": "6",
+          "is_gold_page": false,
+          "evidence": "The show originally aired on Wednesday at 8:30 p.m. ."
+        },
+        {
+          "candidate": "ABC",
+          "page_title": "ABC Stage 67",
+          "page_id": "ABC_Stage_67",
+          "sentence_id": "11",
+          "is_gold_page": false,
+          "evidence": "Scheduled first against I Spy on Wednesdays and then The Dean Martin Show on Thursdays , the show consistently received low ratings ."
+        },
+        {
+          "candidate": "ABC",
+          "page_title": "Think Fast -LRB-ABC game show-RRB-",
+          "page_id": "Think_Fast_-LRB-ABC_game_show-RRB-",
+          "sentence_id": "3",
+          "is_gold_page": false,
+          "evidence": "The program revolved around a group of five panelists -LRB- three regulars and two weekly guest panelists -RRB- who would compete to see who had the most to say about a particular subject ."
+        },
+        {
+          "candidate": "ABC",
+          "page_title": "ABC DJ",
+          "page_id": "ABC_DJ",
+          "sentence_id": "1",
+          "is_gold_page": false,
+          "evidence": "This show often makes references to sensitive issues such as culture shock and racial discrimination ."
+        },
+        {
+          "candidate": "ABC",
+          "page_title": "Think Fast -LRB-ABC game show-RRB-",
+          "page_id": "Think_Fast_-LRB-ABC_game_show-RRB-",
+          "sentence_id": "9",
+          "is_gold_page": false,
+          "evidence": "McElhone was also host of the DuMont series Quick on the Draw , host of Eloise Salutes the Stars on DuMont , and a panelist on the series Leave It to the Girls on NBC and ABC ."
+        }
+      ]
+    },
+    {
+      "id": 121472,
+      "claim": "Golf is played in a place.",
+      "candidate_phrases": [
+        {
+          "text": "Golf",
+          "source": "subject_noun_chunk"
+        }
+      ],
+      "gold_pages": [
+        {
+          "title": "Golf",
+          "page_id": "Golf"
+        }
+      ],
+      "gold_page_in_v22_top20": false,
+      "v22_expansion_candidates": [
+        {
+          "candidate": "Golf",
+          "page_title": "1921 U.S. Open -LRB-golf-RRB-",
+          "page_id": "1921_U.S._Open_-LRB-golf-RRB-",
+          "sentence_id": "11",
+          "is_gold_page": false,
+          "evidence": "Two-time champion Alex Smith played in his last major and finished in a tie for fifth place ."
+        },
+        {
+          "candidate": "Golf",
+          "page_title": "1912 U.S. Open -LRB-golf-RRB-",
+          "page_id": "1912_U.S._Open_-LRB-golf-RRB-",
+          "sentence_id": "18",
+          "is_gold_page": false,
+          "evidence": "Future U.S. Open champion Jim Barnes played in his first U.S. Open here , finishing in 18th place ."
+        },
+        {
+          "candidate": "Golf",
+          "page_title": "1903 U.S. Open -LRB-golf-RRB-",
+          "page_id": "1903_U.S._Open_-LRB-golf-RRB-",
+          "sentence_id": "18",
+          "is_gold_page": false,
+          "evidence": "Baseball Hall of Famer John Montgomery Ward played in his first of two U.S. Opens here , finishing in 56th place ."
+        },
+        {
+          "candidate": "Golf",
+          "page_title": "1967 U.S. Open -LRB-golf-RRB-",
+          "page_id": "1967_U.S._Open_-LRB-golf-RRB-",
+          "sentence_id": "9",
+          "is_gold_page": false,
+          "evidence": "Hogan , age 54 , played in his final major ; he shot 72 in each of the first two rounds and tied for 34th place ."
+        },
+        {
+          "candidate": "Golf",
+          "page_title": "Soboba Golf Classic",
+          "page_id": "Soboba_Golf_Classic",
+          "sentence_id": "2",
+          "is_gold_page": false,
+          "evidence": "It was first played in 2009 ."
+        },
+        {
+          "candidate": "Golf",
+          "page_title": "1896 U.S. Open -LRB-golf-RRB-",
+          "page_id": "1896_U.S._Open_-LRB-golf-RRB-",
+          "sentence_id": "10",
+          "is_gold_page": false,
+          "evidence": "He finished tied for 6th place ."
+        },
+        {
+          "candidate": "Golf",
+          "page_title": "2017 Pro Golf Tour",
+          "page_id": "2017_Pro_Golf_Tour",
+          "sentence_id": "1",
+          "is_gold_page": false,
+          "evidence": "Events take place in Central Europe and North Africa ."
+        },
+        {
+          "candidate": "Golf",
+          "page_title": "Bank Alfalah Mini Golf",
+          "page_id": "Bank_Alfalah_Mini_Golf",
+          "sentence_id": "2",
+          "is_gold_page": false,
+          "evidence": "It is also a place of entertainment for families ."
+        },
+        {
+          "candidate": "Golf",
+          "page_title": "Emirates Golf Club",
+          "page_id": "Emirates_Golf_Club",
+          "sentence_id": "6",
+          "is_gold_page": false,
+          "evidence": "The first Dubai Desert Classic event took place in 1989 ."
+        },
+        {
+          "candidate": "Golf",
+          "page_title": "2015 Japan Golf Tour",
+          "page_id": "2015_Japan_Golf_Tour",
+          "sentence_id": "2",
+          "is_gold_page": false,
+          "evidence": "One event was played in Thailand ."
+        },
+        {
+          "candidate": "Golf",
+          "page_title": "Torneo Islantilla Golf",
+          "page_id": "Torneo_Islantilla_Golf",
+          "sentence_id": "1",
+          "is_gold_page": false,
+          "evidence": "It was played 1993 in Islantilla , Spain ."
+        },
+        {
+          "candidate": "Golf",
+          "page_title": "Yonex Ladies Golf Tournament",
+          "page_id": "Yonex_Ladies_Golf_Tournament",
+          "sentence_id": "1",
+          "is_gold_page": false,
+          "evidence": "It was first played in 1999 ."
+        },
+        {
+          "candidate": "Golf",
+          "page_title": "Jalapeno Golf Classic",
+          "page_id": "Jalapeno_Golf_Classic",
+          "sentence_id": "2",
+          "is_gold_page": false,
+          "evidence": "It took place at Palm View Golf Course in McAllen , Texas ."
+        },
+        {
+          "candidate": "Golf",
+          "page_title": "Golf Nippon Series JT Cup",
+          "page_id": "Golf_Nippon_Series_JT_Cup",
+          "sentence_id": "1",
+          "is_gold_page": false,
+          "evidence": "It has been played since 1963 ."
+        },
+        {
+          "candidate": "Golf",
+          "page_title": "Philips PFA Golf Classic",
+          "page_id": "Philips_PFA_Golf_Classic",
+          "sentence_id": "1",
+          "is_gold_page": false,
+          "evidence": "It was played from 1997 to 1999 ."
+        }
+      ]
+    },
+    {
+      "id": 125385,
+      "claim": "Cleopatre is one of three corpses.",
+      "candidate_phrases": [
+        {
+          "text": "Cleopatre",
+          "source": "subject_noun_chunk"
+        }
+      ],
+      "gold_pages": [
+        {
+          "title": "Cléopâtre",
+          "page_id": "Cléopâtre"
+        }
+      ],
+      "gold_page_in_v22_top20": false,
+      "v22_expansion_candidates": [
+        {
+          "candidate": "Cleopatre",
+          "page_title": "Cléopâtre -LRB-ballet-RRB-",
+          "page_id": "Cléopâtre_-LRB-ballet-RRB-",
+          "sentence_id": "0",
+          "is_gold_page": false,
+          "evidence": "Cléopâtre is a ballet in one act with choreogaphy by Mikhail Fokine and music by Arensky ."
+        }
+      ]
+    },
+    {
+      "id": 141189,
+      "claim": "Tenacious D ended in 1987.",
+      "candidate_phrases": [
+        {
+          "text": "Tenacious D",
+          "source": "subject_noun_chunk"
+        }
+      ],
+      "gold_pages": [
+        {
+          "title": "Tenacious D",
+          "page_id": "Tenacious_D"
+        }
+      ],
+      "gold_page_in_v22_top20": false,
+      "v22_expansion_candidates": []
+    },
+    {
+      "id": 164101,
+      "claim": "Annie is a movie.",
+      "candidate_phrases": [
+        {
+          "text": "Annie",
+          "source": "subject_noun_chunk"
+        }
+      ],
+      "gold_pages": [
+        {
+          "title": "Annie (2014 film)",
+          "page_id": "Annie_-LRB-2014_film-RRB-"
+        }
+      ],
+      "gold_page_in_v22_top20": false,
+      "v22_expansion_candidates": [
+        {
+          "candidate": "Annie",
+          "page_title": "Justice for Annie-COLON- A Moment of Truth Movie",
+          "page_id": "Justice_for_Annie-COLON-_A_Moment_of_Truth_Movie",
+          "sentence_id": "2",
+          "is_gold_page": false,
+          "evidence": "Filming took place in Toronto ."
+        },
+        {
+          "candidate": "Annie",
+          "page_title": "28th Annie Awards",
+          "page_id": "28th_Annie_Awards",
+          "sentence_id": "22",
+          "is_gold_page": false,
+          "evidence": "An Extremely Goofy Movie"
+        },
+        {
+          "candidate": "Annie",
+          "page_title": "Tugboat Annie Sails Again",
+          "page_id": "Tugboat_Annie_Sails_Again",
+          "sentence_id": "2",
+          "is_gold_page": false,
+          "evidence": "The movie was directed by Lewis Seiler ."
+        },
+        {
+          "candidate": "Annie",
+          "page_title": "Justice for Annie-COLON- A Moment of Truth Movie",
+          "page_id": "Justice_for_Annie-COLON-_A_Moment_of_Truth_Movie",
+          "sentence_id": "1",
+          "is_gold_page": false,
+          "evidence": "The film , based on actual events , is a part of the Moment of Truth franchise and was also made as Death Benefit -LRB- 1996 -RRB- ."
+        },
+        {
+          "candidate": "Annie",
+          "page_title": "Annie -LRB-1976 film-RRB-",
+          "page_id": "Annie_-LRB-1976_film-RRB-",
+          "sentence_id": "11",
+          "is_gold_page": false,
+          "evidence": "This movie is directed by Massimo Dallamano an Italian Director ."
+        },
+        {
+          "candidate": "Annie",
+          "page_title": "Annie's Coming Out",
+          "page_id": "Annie's_Coming_Out",
+          "sentence_id": "0",
+          "is_gold_page": false,
+          "evidence": "For another movie , under similar title , see : The Test of Love"
+        },
+        {
+          "candidate": "Annie",
+          "page_title": "Annie York",
+          "page_id": "Annie_York",
+          "sentence_id": "5",
+          "is_gold_page": false,
+          "evidence": "She was the subject of a movie , Bowl of Bone : Tale of The Syuwe ."
+        },
+        {
+          "candidate": "Annie",
+          "page_title": "Annie Bos",
+          "page_id": "Annie_Bos",
+          "sentence_id": "4",
+          "is_gold_page": false,
+          "evidence": "She played mostly bit parts , until she was discovered by movie director Maurits Binger ."
+        },
+        {
+          "candidate": "Annie",
+          "page_title": "Annie Hall",
+          "page_id": "Annie_Hall",
+          "sentence_id": "14",
+          "is_gold_page": false,
+          "evidence": "Film critic Roger Ebert called it `` just about everyone 's favorite Woody Allen movie '' ."
+        },
+        {
+          "candidate": "Annie",
+          "page_title": "Tugboat Annie",
+          "page_id": "Tugboat_Annie",
+          "sentence_id": "9",
+          "is_gold_page": false,
+          "evidence": "The movie was written by Norman Reilly Raine and Zelda Sears , and directed by Mervyn LeRoy ."
+        },
+        {
+          "candidate": "Annie",
+          "page_title": "Annie Brocoli",
+          "page_id": "Annie_Brocoli",
+          "sentence_id": "17",
+          "is_gold_page": false,
+          "evidence": "The movie consists of computer graphics produced by -LSB- Damnfx -RSB- with Grenier performing via chroma key ."
+        },
+        {
+          "candidate": "Annie",
+          "page_title": "Annie Bos",
+          "page_id": "Annie_Bos",
+          "sentence_id": "5",
+          "is_gold_page": false,
+          "evidence": "Binger had just opened his movie studio Hollandia and contracted Bos as the leading lady of the movies ."
+        },
+        {
+          "candidate": "Annie",
+          "page_title": "Annie -LRB-1976 film-RRB-",
+          "page_id": "Annie_-LRB-1976_film-RRB-",
+          "sentence_id": "12",
+          "is_gold_page": false,
+          "evidence": "The movie is approximately 86 minutes long and was released in Italy on 19 February 1976 ."
+        },
+        {
+          "candidate": "Annie",
+          "page_title": "Annie Bos",
+          "page_id": "Annie_Bos",
+          "sentence_id": "12",
+          "is_gold_page": false,
+          "evidence": "However , when Hollandia neared bankruptcy in 1920 , the studio was renewed and the new movie directors fired Bos , saying she was too old ."
+        },
+        {
+          "candidate": "Annie",
+          "page_title": "Heartbeat -LRB-Annie song-RRB-",
+          "page_id": "Heartbeat_-LRB-Annie_song-RRB-",
+          "sentence_id": "7",
+          "is_gold_page": false,
+          "evidence": "It was also featured in two scenes of Melissa P , an Italian movie based on the writer 's first novel ."
+        }
+      ]
+    },
+    {
+      "id": 165666,
+      "claim": "Tom Baker is from Georgia.",
+      "candidate_phrases": [
+        {
+          "text": "Tom Baker",
+          "source": "subject_noun_chunk"
+        },
+        {
+          "text": "Georgia",
+          "source": "proper_noun_sequence"
+        }
+      ],
+      "gold_pages": [
+        {
+          "title": "Tom Baker (English actor)",
+          "page_id": "Tom_Baker_-LRB-English_actor-RRB-"
+        }
+      ],
+      "gold_page_in_v22_top20": false,
+      "v22_expansion_candidates": [
+        {
+          "candidate": "Georgia",
+          "page_title": "Baker County, Georgia",
+          "page_id": "Baker_County,_Georgia",
+          "sentence_id": "2",
+          "is_gold_page": false,
+          "evidence": "The county seat and only city is Newton ."
+        },
+        {
+          "candidate": "Georgia",
+          "page_title": "Baker County, Georgia",
+          "page_id": "Baker_County,_Georgia",
+          "sentence_id": "6",
+          "is_gold_page": false,
+          "evidence": "Baker County is included in the Albany , GA Metropolitan Statistical Area ."
+        },
+        {
+          "candidate": "Georgia",
+          "page_title": "Baker County, Georgia",
+          "page_id": "Baker_County,_Georgia",
+          "sentence_id": "1",
+          "is_gold_page": false,
+          "evidence": "As of the 2010 census , the population was 3,451 ."
+        },
+        {
+          "candidate": "Georgia",
+          "page_title": "Baker County Courthouse -LRB-Georgia-RRB-",
+          "page_id": "Baker_County_Courthouse_-LRB-Georgia-RRB-",
+          "sentence_id": "2",
+          "is_gold_page": false,
+          "evidence": "Baker County has been struck by flooding from the Flint River ."
+        },
+        {
+          "candidate": "Georgia",
+          "page_title": "Baker High School -LRB-Columbus, Georgia-RRB-",
+          "page_id": "Baker_High_School_-LRB-Columbus,_Georgia-RRB-",
+          "sentence_id": "3",
+          "is_gold_page": false,
+          "evidence": "The first graduates received their diplomas in 1945 ."
+        },
+        {
+          "candidate": "Georgia",
+          "page_title": "Baker County Courthouse -LRB-Georgia-RRB-",
+          "page_id": "Baker_County_Courthouse_-LRB-Georgia-RRB-",
+          "sentence_id": "4",
+          "is_gold_page": false,
+          "evidence": "It houses the public library and the historical society ."
+        },
+        {
+          "candidate": "Georgia",
+          "page_title": "Baker County Courthouse -LRB-Georgia-RRB-",
+          "page_id": "Baker_County_Courthouse_-LRB-Georgia-RRB-",
+          "sentence_id": "6",
+          "is_gold_page": false,
+          "evidence": "The old courthouse was designed by J. W. Golucke ."
+        },
+        {
+          "candidate": "Georgia",
+          "page_title": "Baker County School District -LRB-Georgia-RRB-",
+          "page_id": "Baker_County_School_District_-LRB-Georgia-RRB-",
+          "sentence_id": "1",
+          "is_gold_page": false,
+          "evidence": "It serves the communities of Elmodel and Newton ."
+        },
+        {
+          "candidate": "Georgia",
+          "page_title": "Baker County High School -LRB-Newton, Georgia-RRB-",
+          "page_id": "Baker_County_High_School_-LRB-Newton,_Georgia-RRB-",
+          "sentence_id": "4",
+          "is_gold_page": false,
+          "evidence": "Its sports teams are known as the Bears ."
+        },
+        {
+          "candidate": "Georgia",
+          "page_title": "Baker County Courthouse -LRB-Georgia-RRB-",
+          "page_id": "Baker_County_Courthouse_-LRB-Georgia-RRB-",
+          "sentence_id": "5",
+          "is_gold_page": false,
+          "evidence": "The current courthouse is located in a 1930s-era school ."
+        },
+        {
+          "candidate": "Georgia",
+          "page_title": "Baker County, Georgia",
+          "page_id": "Baker_County,_Georgia",
+          "sentence_id": "9",
+          "is_gold_page": false,
+          "evidence": "The Baker County Courthouse -LRB- Georgia -RRB- is listed on the National Register of Historic Places ."
+        },
+        {
+          "candidate": "Georgia",
+          "page_title": "Baker County Courthouse -LRB-Georgia-RRB-",
+          "page_id": "Baker_County_Courthouse_-LRB-Georgia-RRB-",
+          "sentence_id": "0",
+          "is_gold_page": false,
+          "evidence": "The Baker County Courthouse is located in Courthouse Square at Newton in Baker County , Georgia ."
+        },
+        {
+          "candidate": "Georgia",
+          "page_title": "Baker High School -LRB-Columbus, Georgia-RRB-",
+          "page_id": "Baker_High_School_-LRB-Columbus,_Georgia-RRB-",
+          "sentence_id": "5",
+          "is_gold_page": false,
+          "evidence": "The last class of seniors graduated on June 6 , 1991 ."
+        },
+        {
+          "candidate": "Georgia",
+          "page_title": "Baker Village -LRB-Columbus, Georgia-RRB-",
+          "page_id": "Baker_Village_-LRB-Columbus,_Georgia-RRB-",
+          "sentence_id": "1",
+          "is_gold_page": false,
+          "evidence": "It is located southwest of the central business district of Downtown ."
+        },
+        {
+          "candidate": "Georgia",
+          "page_title": "Baker County High School -LRB-Newton, Georgia-RRB-",
+          "page_id": "Baker_County_High_School_-LRB-Newton,_Georgia-RRB-",
+          "sentence_id": "1",
+          "is_gold_page": false,
+          "evidence": "It shares a campus with its feeder school , Baker County Middle School ."
+        }
+      ]
+    }
+  ]
+}

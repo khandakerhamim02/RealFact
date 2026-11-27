@@ -1,0 +1,495 @@
+{
+  "method": "NFC normalized exact page_id/title audit",
+  "summary": {
+    "claims": 13,
+    "gold_pages": 24,
+    "normalized_exact_pages_found": 19,
+    "exact_gold_sentences_found": 32,
+    "exact_gold_sentences_checked": 32
+  },
+  "claims": [
+    {
+      "id": "5666",
+      "claim": "One Flew Over the Cuckoo's Nest won an Academy Award.",
+      "gold_pages": [
+        {
+          "gold_title": "One Flew Over the Cuckoo's Nest (film)",
+          "gold_slug": "One_Flew_Over_the_Cuckoo's_Nest_-LRB-film-RRB-",
+          "normalized_exact_page_found": false,
+          "exact_page_matches": []
+        }
+      ]
+    },
+    {
+      "id": "30259",
+      "claim": "Life is only applicable to inanimate objects.",
+      "gold_pages": [
+        {
+          "gold_title": "Life",
+          "gold_slug": "Life",
+          "normalized_exact_page_found": true,
+          "exact_page_matches": [
+            {
+              "page_title": "Life",
+              "page_id": "Life",
+              "sentence_checks": [
+                {
+                  "sentence_id": "0",
+                  "found": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "42187",
+      "claim": "The horse has grown in size as it evolved.",
+      "gold_pages": [
+        {
+          "gold_title": "Horse",
+          "gold_slug": "Horse",
+          "normalized_exact_page_found": true,
+          "exact_page_matches": [
+            {
+              "page_title": "Horse",
+              "page_id": "Horse",
+              "sentence_checks": [
+                {
+                  "sentence_id": "2",
+                  "found": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "72194",
+      "claim": "Mellila is a city.",
+      "gold_pages": [
+        {
+          "gold_title": "Melilla",
+          "gold_slug": "Melilla",
+          "normalized_exact_page_found": true,
+          "exact_page_matches": [
+            {
+              "page_title": "Melilla",
+              "page_id": "Melilla",
+              "sentence_checks": [
+                {
+                  "sentence_id": "0",
+                  "found": true
+                },
+                {
+                  "sentence_id": "1",
+                  "found": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "73269",
+      "claim": "The SpongeBob SquarePants Movie stars a dog.",
+      "gold_pages": [
+        {
+          "gold_title": "The SpongeBob SquarePants Movie",
+          "gold_slug": "The_SpongeBob_SquarePants_Movie",
+          "normalized_exact_page_found": true,
+          "exact_page_matches": [
+            {
+              "page_title": "The SpongeBob SquarePants Movie",
+              "page_id": "The_SpongeBob_SquarePants_Movie",
+              "sentence_checks": [
+                {
+                  "sentence_id": "1",
+                  "found": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "79208",
+      "claim": "Arizona is not a part of the United States.",
+      "gold_pages": [
+        {
+          "gold_title": "Arizona",
+          "gold_slug": "Arizona",
+          "normalized_exact_page_found": true,
+          "exact_page_matches": [
+            {
+              "page_title": "Arizona",
+              "page_id": "Arizona",
+              "sentence_checks": [
+                {
+                  "sentence_id": "0",
+                  "found": true
+                },
+                {
+                  "sentence_id": "1",
+                  "found": true
+                },
+                {
+                  "sentence_id": "15",
+                  "found": true
+                },
+                {
+                  "sentence_id": "16",
+                  "found": true
+                },
+                {
+                  "sentence_id": "17",
+                  "found": true
+                },
+                {
+                  "sentence_id": "18",
+                  "found": true
+                },
+                {
+                  "sentence_id": "2",
+                  "found": true
+                },
+                {
+                  "sentence_id": "21",
+                  "found": true
+                },
+                {
+                  "sentence_id": "22",
+                  "found": true
+                },
+                {
+                  "sentence_id": "3",
+                  "found": true
+                },
+                {
+                  "sentence_id": "4",
+                  "found": true
+                },
+                {
+                  "sentence_id": "9",
+                  "found": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gold_title": "Western United States",
+          "gold_slug": "Western_United_States",
+          "normalized_exact_page_found": true,
+          "exact_page_matches": [
+            {
+              "page_title": "Western United States",
+              "page_id": "Western_United_States",
+              "sentence_checks": [
+                {
+                  "sentence_id": "0",
+                  "found": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gold_title": "List of U.S. states and territories by area",
+          "gold_slug": "List_of_U.S._states_and_territories_by_area",
+          "normalized_exact_page_found": true,
+          "exact_page_matches": [
+            {
+              "page_title": "List of U.S. states and territories by area",
+              "page_id": "List_of_U.S._states_and_territories_by_area",
+              "sentence_checks": [
+                {
+                  "sentence_id": "0",
+                  "found": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gold_title": "Phoenix, Arizona",
+          "gold_slug": "Phoenix,_Arizona",
+          "normalized_exact_page_found": true,
+          "exact_page_matches": [
+            {
+              "page_title": "Phoenix, Arizona",
+              "page_id": "Phoenix,_Arizona",
+              "sentence_checks": [
+                {
+                  "sentence_id": "0",
+                  "found": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gold_title": "Four Corners",
+          "gold_slug": "Four_Corners",
+          "normalized_exact_page_found": true,
+          "exact_page_matches": [
+            {
+              "page_title": "Four Corners",
+              "page_id": "Four_Corners",
+              "sentence_checks": [
+                {
+                  "sentence_id": "0",
+                  "found": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gold_title": "Contiguous United States",
+          "gold_slug": "Contiguous_United_States",
+          "normalized_exact_page_found": true,
+          "exact_page_matches": [
+            {
+              "page_title": "Contiguous United States",
+              "page_id": "Contiguous_United_States",
+              "sentence_checks": [
+                {
+                  "sentence_id": "0",
+                  "found": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gold_title": "Southern Arizona",
+          "gold_slug": "Southern_Arizona",
+          "normalized_exact_page_found": true,
+          "exact_page_matches": [
+            {
+              "page_title": "Southern Arizona",
+              "page_id": "Southern_Arizona",
+              "sentence_checks": [
+                {
+                  "sentence_id": "0",
+                  "found": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gold_title": "Northern Arizona",
+          "gold_slug": "Northern_Arizona",
+          "normalized_exact_page_found": true,
+          "exact_page_matches": [
+            {
+              "page_title": "Northern Arizona",
+              "page_id": "Northern_Arizona",
+              "sentence_checks": [
+                {
+                  "sentence_id": "0",
+                  "found": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gold_title": "Alpine, Arizona",
+          "gold_slug": "Alpine,_Arizona",
+          "normalized_exact_page_found": true,
+          "exact_page_matches": [
+            {
+              "page_title": "Alpine, Arizona",
+              "page_id": "Alpine,_Arizona",
+              "sentence_checks": [
+                {
+                  "sentence_id": "0",
+                  "found": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gold_title": "Grand Canyon",
+          "gold_slug": "Grand_Canyon",
+          "normalized_exact_page_found": true,
+          "exact_page_matches": [
+            {
+              "page_title": "Grand Canyon",
+              "page_id": "Grand_Canyon",
+              "sentence_checks": [
+                {
+                  "sentence_id": "0",
+                  "found": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gold_title": "U.S. state",
+          "gold_slug": "U.S._state",
+          "normalized_exact_page_found": true,
+          "exact_page_matches": [
+            {
+              "page_title": "U.S. state",
+              "page_id": "U.S._state",
+              "sentence_checks": [
+                {
+                  "sentence_id": "0",
+                  "found": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "96740",
+      "claim": "Cleopatre is rarely one of three operas.",
+      "gold_pages": [
+        {
+          "gold_title": "Cléopâtre",
+          "gold_slug": "Cléopâtre",
+          "normalized_exact_page_found": false,
+          "exact_page_matches": []
+        }
+      ]
+    },
+    {
+      "id": "111976",
+      "claim": "Yvonne Strahovski worked on an ABC show.",
+      "gold_pages": [
+        {
+          "gold_title": "Yvonne Strahovski",
+          "gold_slug": "Yvonne_Strahovski",
+          "normalized_exact_page_found": true,
+          "exact_page_matches": [
+            {
+              "page_title": "Yvonne Strahovski",
+              "page_id": "Yvonne_Strahovski",
+              "sentence_checks": [
+                {
+                  "sentence_id": "4",
+                  "found": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gold_title": "The Astronaut Wives Club",
+          "gold_slug": "The_Astronaut_Wives_Club",
+          "normalized_exact_page_found": true,
+          "exact_page_matches": [
+            {
+              "page_title": "The Astronaut Wives Club",
+              "page_id": "The_Astronaut_Wives_Club",
+              "sentence_checks": [
+                {
+                  "sentence_id": "0",
+                  "found": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "121472",
+      "claim": "Golf is played in a place.",
+      "gold_pages": [
+        {
+          "gold_title": "Golf",
+          "gold_slug": "Golf",
+          "normalized_exact_page_found": true,
+          "exact_page_matches": [
+            {
+              "page_title": "Golf",
+              "page_id": "Golf",
+              "sentence_checks": [
+                {
+                  "sentence_id": "4",
+                  "found": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "125385",
+      "claim": "Cleopatre is one of three corpses.",
+      "gold_pages": [
+        {
+          "gold_title": "Cléopâtre",
+          "gold_slug": "Cléopâtre",
+          "normalized_exact_page_found": false,
+          "exact_page_matches": []
+        }
+      ]
+    },
+    {
+      "id": "141189",
+      "claim": "Tenacious D ended in 1987.",
+      "gold_pages": [
+        {
+          "gold_title": "Tenacious D",
+          "gold_slug": "Tenacious_D",
+          "normalized_exact_page_found": true,
+          "exact_page_matches": [
+            {
+              "page_title": "Tenacious D",
+              "page_id": "Tenacious_D",
+              "sentence_checks": [
+                {
+                  "sentence_id": "0",
+                  "found": true
+                },
+                {
+                  "sentence_id": "1",
+                  "found": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "164101",
+      "claim": "Annie is a movie.",
+      "gold_pages": [
+        {
+          "gold_title": "Annie (2014 film)",
+          "gold_slug": "Annie_-LRB-2014_film-RRB-",
+          "normalized_exact_page_found": false,
+          "exact_page_matches": []
+        }
+      ]
+    },
+    {
+      "id": "165666",
+      "claim": "Tom Baker is from Georgia.",
+      "gold_pages": [
+        {
+          "gold_title": "Tom Baker (English actor)",
+          "gold_slug": "Tom_Baker_-LRB-English_actor-RRB-",
+          "normalized_exact_page_found": false,
+          "exact_page_matches": []
+        }
+      ]
+    }
+  ]
+}

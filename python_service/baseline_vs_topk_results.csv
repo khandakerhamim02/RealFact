@@ -1,0 +1,7 @@
+﻿"Claim","Expected","Baseline","TopK","Aggregation"
+"The Great Wall of China is located in China.","SUPPORTS","SUPPORTS","SUPPORTS","rank1_only"
+"The Great Wall of China is located in Brazil.","REFUTES","REFUTES","REFUTES","rank1_only"
+"The Eiffel Tower is located in Paris.","SUPPORTS","SUPPORTS","SUPPORTS","rank1_only"
+"The Eiffel Tower is located in London.","REFUTES","NOT ENOUGH INFO","REFUTES","topk_consensus_fallback"
+"The Sydney Opera House is located in Sydney.","SUPPORTS","SUPPORTS","SUPPORTS","rank1_only"
+"The Sydney Opera House is located in Melbourne.","REFUTES","REFUTES","REFUTES","rank1_only"
